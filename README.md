@@ -1,6 +1,6 @@
 # MH370 Open-Science Forensic Checks, Verified Nulls & Audits
 
-This repository is the central hub for **288 reproducible open-science checks** on Malaysia Airlines Flight 370 (28 new studies inside [`studies/`](studies/), 35 standalone public repositories indexed below, and 225 refereed Codex studies in [`codex/`](codex/INDEX.md)).
+This repository is the central hub for **289 reproducible open-science checks** on Malaysia Airlines Flight 370 (28 new studies inside [`studies/`](studies/), 36 standalone public repositories indexed below, and 225 refereed Codex studies in [`codex/`](codex/INDEX.md)).
 
 Most of this work rules out dead ends, logs our own self-falsifications and bug fixes, and narrows the remaining sonar blind spots and open technical checks along the 7th Arc. **We make no wreckage discovery claim.** All seabed coordinates listed here are sonar coverage blanks, steep-slope acoustic shadow zones, or historical records-check targets.
 
@@ -93,7 +93,7 @@ Large raw downloads (`.nc`, `.tif`, `.mseed`, `.pdf`, raw satellite PNGs) are ex
 
 ---
 
-## Section 5 — Standalone `rpinho/mh370-*` Public Repositories (35)
+## Section 5 — Standalone `rpinho/mh370-*` Public Repositories (36)
 
 These standalone public repositories remain live at their original URLs so existing links and DOIs stay intact. Going forward, all new MH370 studies will be added as subfolders inside this hub repository.
 
@@ -134,6 +134,7 @@ These standalone public repositories remain live at their original URLs so exist
 | 33 | [mh370-windage-class-backtrack-2026](https://github.com/rpinho/mh370-windage-class-backtrack-2026) | Pre-registered per-item windage-class agreement test for MH370 7th-arc drift inversion (R1 VERDICT: ACCEPT) |
 | 34 | [mh370-wspr-physics-bound-2026](https://github.com/rpinho/mh370-wspr-physics-bound-2026) | First-principles electromagnetic, coherent WSPR-2 baseband, and empirical quiet-ionosphere bounds on commercial aircraft detectability in long-range HF WSPR links |
 | 35 | [mh370-sonar-repass-2026](https://github.com/rpinho/mh370-sonar-repass-2026) | Which searched cells deserve a second sonar pass: detection probability from the 4 shipwrecks the 2014-17 search found, and a re-pass ranking under 5 end-point priors (doi:10.5281/zenodo.25210436; clean-room referee PASS). The ranking depends on the prior. |
+| 36 | [mh370-hydroacoustic-shadow-7th-arc-2026](https://github.com/rpinho/mh370-hydroacoustic-shadow-7th-arc-2026) | Independent check of hydrophone (HA01/HA08S) shadowing along the 7th arc (doi:10.5281/zenodo.25212037; referee ACCEPT, round 3). No cell is blocked from both stations in this model, but a shadow from both near 32°S is neither shown nor excluded. |
 
 ---
 
