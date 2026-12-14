@@ -1,0 +1,672 @@
+{
+  "policy": "
+  "calibration": {
+    "df0_joint_w5_hz": 149.172,
+    "df0_joint_w5_se_hz": 1.52,
+    "df0_noncircular_excl_2314": {
+      "n_points": 7,
+      "mean_hz": 149.82129230834525,
+      "empirical_std_hz": 1.9966364566587074,
+      "se_holland_hz": 1.6252472339396768,
+      "se_empirical_hz": 0.754657646132019,
+      "shift_vs_joint_hz": 0.6495277629296652
+    }
+  },
+  "call1_1839_1841": {
+    "series_stats": {
+      "n_bursts": 51,
+      "span_sec": 61.0,
+      "t_start_sec": 67195.354,
+      "t_end_sec": 67256.354,
+      "unweighted_mean_hz": 87.824,
+      "time_weighted_mean_hz": 87.093,
+      "linear_midpoint_hz": 88.015,
+      "median_hz": 88.0,
+      "std_hz": 1.26,
+      "min_hz": 86.0,
+      "max_hz": 90.0,
+      "range_hz": 4.0,
+      "linear_slope_hz_per_s": 0.01074,
+      "linear_slope_se_hz_per_s": 0.0084,
+      "linear_slope_hz_per_min": 0.644,
+      "linear_slope_se_hz_per_min": 0.504,
+      "linear_slope_t_stat": 1.28,
+      "linear_slope_p_value": 0.20706,
+      "quadratic_q2_hz_per_s2": 0.002297,
+      "quadratic_q2_se_hz_per_s2": 0.000827,
+      "parabolic_sag_hz": 2.137,
+      "parabolic_sag_se_hz": 0.77,
+      "channels": {
+        "IOR-3730-21000": {
+          "n": 29,
+          "dt_min_s": 0.0,
+          "dt_max_s": 61.0,
+          "mean_hz": 88.069,
+          "std_hz": 1.307
+        },
+        "IOR-373E-21000": {
+          "n": 22,
+          "dt_min_s": 0.861,
+          "dt_max_s": 4.507,
+          "mean_hz": 87.5,
+          "std_hz": 1.144
+        }
+      },
+      "su_types": {
+        "0x30 - Call Progress - Channel Release": {
+          "n": 12,
+          "dt_min_s": 3.67,
+          "dt_max_s": 61.0,
+          "mean_hz": 87.75,
+          "std_hz": 1.422
+        },
+        "0x30 - Call Progress - Status Report": {
+          "n": 6,
+          "dt_min_s": 7.81,
+          "dt_max_s": 57.816,
+          "mean_hz": 87.333,
+          "std_hz": 1.751
+        },
+        "0x30 - Call Progress - Test": {
+          "n": 16,
+          "dt_min_s": 0.0,
+          "dt_max_s": 2.194,
+          "mean_hz": 87.562,
+          "std_hz": 1.365
+        },
+        "0x60 - Telephony Acknowledge": {
+          "n": 17,
+          "dt_min_s": 1.645,
+          "dt_max_s": 3.505,
+          "mean_hz": 88.294,
+          "std_hz": 0.686
+        }
+      },
+      "temporal_blocks": {
+        "initial_handshake_0_5s": {
+          "n": 39,
+          "dt_min_s": 0.0,
+          "dt_max_s": 4.507,
+          "mean_hz": 87.744,
+          "std_hz": 1.141,
+          "se_hz": 0.183
+        },
+        "status_reports_5_59s": {
+          "n": 6,
+          "dt_min_s": 7.81,
+          "dt_max_s": 57.816,
+          "mean_hz": 87.333,
+          "std_hz": 1.751,
+          "se_hz": 0.715
+        },
+        "channel_release_59_62s": {
+          "n": 6,
+          "dt_min_s": 60.145,
+          "dt_max_s": 61.0,
+          "mean_hz": 88.833,
+          "std_hz": 1.169,
+          "se_hz": 0.477
+        }
+      }
+    },
+    "atmosphere_ncep": {
+      "lat_deg": 7.5,
+      "lon_deg": 94.4,
+      "fl": 328.0,
+      "mach": 0.815,
+      "u_ms": 0.469,
+      "v_ms": -0.275,
+      "T_K": 234.79,
+      "delta_isa_C": 11.63,
+      "tas_kt": 486.64,
+      "elevation_deg": 54.63,
+      "vz_sensitivity_hz_per_100fpm": 2.2752
+    },
+    "azimuth_compass": {
+      "bfo_min_hz": 83.46,
+      "track_at_min_deg": 180.2,
+      "bfo_max_hz": 169.92,
+      "peak_to_peak_hz": 86.46,
+      "solved_track_sw_deg": 206.15,
+      "solved_track_sw_1sigma_range_deg": [
+        201.09,
+        210.43
+      ],
+      "solved_track_se_deg": 154.29,
+      "dbfo_dtrack_at_sw_hz_per_deg": 0.3303
+    },
+    "turn_rate_inversion": {
+      "secular_drift_hz_per_s": 0.00349,
+      "observed_minus_secular_slope_hz_per_s": 0.00725,
+      "joint_fit_track0_deg": 206.16,
+      "joint_fit_track0_se_deg": 0.62,
+      "joint_fit_omega_deg_s": 0.0219,
+      "joint_fit_omega_se_deg_s": 0.0245,
+      "joint_fit_bank_deg": 0.56,
+      "joint_fit_bank_se_deg": 0.63,
+      "offset_free_omega_deg_s": 0.0219,
+      "offset_free_omega_se_deg_s": 0.0243,
+      "omega_95ci_deg_s": [
+        -0.0257,
+        0.0694
+      ],
+      "standard_25deg_bank_omega_deg_s": 1.0466,
+      "standard_15deg_bank_omega_deg_s": 0.6014
+    },
+    "vertical_rate_check": {
+      "vz_if_steady_185_9T_fpm": 182.3,
+      "vz_se_from_df0_fpm": 66.8,
+      "vz_2sigma_band_at_206T_fpm": [
+        -133.6,
+        133.6
+      ]
+    },
+    "hypotheses": {
+      "H1a_Steady_SW_HoldLeg_206T": {
+        "description": "Straight SW leg of Fork A IGOGU hold (~206\u00b0T, level)",
+        "track0_deg": 206.15,
+        "omega_deg_s": 0.0,
+        "implied_bank_deg": 0.0,
+        "total_turn_deg": 0.0,
+        "vz_fpm": 0.0,
+        "pred_mean_hz": 87.73,
+        "pred_min_hz": 87.68,
+        "pred_max_hz": 87.9,
+        "pred_slope_hz_per_s": 0.00349,
+        "mean_residual_hz": -0.09,
+        "rms_total_hz": 1.24,
+        "rms_shape_only_hz": 1.24,
+        "delta_chi2_shape": -0.9,
+        "shape_rejection_sigma": 0.0,
+        "abs_offset_z_empirical": 0.03,
+        "abs_offset_z_conservative": 0.02
+      },
+      "H1b_Steady_ZeroLoiter_185.9T": {
+        "description": "Zero-Loiter steady southbound toward 37.36\u00b0S (185.9\u00b0T, level)",
+        "track0_deg": 185.9,
+        "omega_deg_s": 0.0,
+        "implied_bank_deg": 0.0,
+        "total_turn_deg": 0.0,
+        "vz_fpm": 0.0,
+        "pred_mean_hz": 83.58,
+        "pred_min_hz": 83.54,
+        "pred_max_hz": 83.74,
+        "pred_slope_hz_per_s": 0.00334,
+        "mean_residual_hz": -4.24,
+        "rms_total_hz": 4.42,
+        "rms_shape_only_hz": 1.24,
+        "delta_chi2_shape": -0.8,
+        "shape_rejection_sigma": 0.0,
+        "abs_offset_z_empirical": 1.3,
+        "abs_offset_z_conservative": 0.93
+      },
+      "H1b_ZeroLoiter_GentleClimb": {
+        "description": "Zero-Loiter 185.9\u00b0T with gentle +185 fpm climb",
+        "track0_deg": 185.9,
+        "omega_deg_s": 0.0,
+        "implied_bank_deg": 0.0,
+        "total_turn_deg": 0.0,
+        "vz_fpm": 185.0,
+        "pred_mean_hz": 87.79,
+        "pred_min_hz": 87.75,
+        "pred_max_hz": 87.95,
+        "pred_slope_hz_per_s": 0.00338,
+        "mean_residual_hz": -0.03,
+        "rms_total_hz": 1.24,
+        "rms_shape_only_hz": 1.24,
+        "delta_chi2_shape": -0.9,
+        "shape_rejection_sigma": 0.0,
+        "abs_offset_z_empirical": 0.01,
+        "abs_offset_z_conservative": 0.01
+      },
+      "H1c_ActiveLeftTurn_25deg_through_206T": {
+        "description": "Active 25\u00b0-bank left turn finishing FMT through 206\u00b0T",
+        "track0_deg": 238.08,
+        "omega_deg_s": -1.0466,
+        "implied_bank_deg": -25.0,
+        "total_turn_deg": -63.84,
+        "vz_fpm": 0.0,
+        "pred_mean_hz": 98.37,
+        "pred_min_hz": 83.57,
+        "pred_max_hz": 103.55,
+        "pred_slope_hz_per_s": -0.33346,
+        "mean_residual_hz": 10.55,
+        "rms_total_hz": 12.84,
+        "rms_shape_only_hz": 7.32,
+        "delta_chi2_shape": 1670.2,
+        "shape_rejection_sigma": 40.87,
+        "abs_offset_z_empirical": 3.22,
+        "abs_offset_z_conservative": 2.31
+      },
+      "H1c_ActiveRightTurn_25deg_through_206T": {
+        "description": "Active 25\u00b0-bank right turn entering hold through 206\u00b0T",
+        "track0_deg": 174.23,
+        "omega_deg_s": 1.0466,
+        "implied_bank_deg": 25.0,
+        "total_turn_deg": 63.84,
+        "vz_fpm": 0.0,
+        "pred_mean_hz": 86.62,
+        "pred_min_hz": 83.35,
+        "pred_max_hz": 103.79,
+        "pred_slope_hz_per_s": 0.32628,
+        "mean_residual_hz": -1.21,
+        "rms_total_hz": 6.84,
+        "rms_shape_only_hz": 6.74,
+        "delta_chi2_shape": 1407.2,
+        "shape_rejection_sigma": 37.51,
+        "abs_offset_z_empirical": 0.37,
+        "abs_offset_z_conservative": 0.26
+      },
+      "H1c_SymmetricTurn_25deg_through_180T": {
+        "description": "Worst-case fine-tuned 25\u00b0-bank turn symmetric about 180\u00b0T",
+        "track0_deg": 211.92,
+        "omega_deg_s": -1.0466,
+        "implied_bank_deg": -25.0,
+        "total_turn_deg": -63.84,
+        "vz_fpm": 0.0,
+        "pred_mean_hz": 88.63,
+        "pred_min_hz": 83.46,
+        "pred_max_hz": 90.19,
+        "pred_slope_hz_per_s": -0.00149,
+        "mean_residual_hz": 0.81,
+        "rms_total_hz": 1.7,
+        "rms_shape_only_hz": 1.5,
+        "delta_chi2_shape": 22.1,
+        "shape_rejection_sigma": 4.7,
+        "abs_offset_z_empirical": 0.25,
+        "abs_offset_z_conservative": 0.18
+      },
+      "H1c_ActiveLeftTurn_15deg_through_206T": {
+        "description": "Gentle 15\u00b0-bank left turn through 206\u00b0T",
+        "track0_deg": 224.5,
+        "omega_deg_s": -0.6014,
+        "implied_bank_deg": -15.0,
+        "total_turn_deg": -36.68,
+        "vz_fpm": 0.0,
+        "pred_mean_hz": 92.81,
+        "pred_min_hz": 83.92,
+        "pred_max_hz": 95.61,
+        "pred_slope_hz_per_s": -0.19446,
+        "mean_residual_hz": 4.98,
+        "rms_total_hz": 6.67,
+        "rms_shape_only_hz": 4.43,
+        "delta_chi2_shape": 581.3,
+        "shape_rejection_sigma": 24.11,
+        "abs_offset_z_empirical": 1.52,
+        "abs_offset_z_conservative": 1.09
+      },
+      "H1d_LateFMT_NW_300T": {
+        "description": "Family 1 Late-FMT continuing NW along N571 (300\u00b0T)",
+        "track0_deg": 300.0,
+        "omega_deg_s": 0.0,
+        "implied_bank_deg": 0.0,
+        "total_turn_deg": 0.0,
+        "vz_fpm": 0.0,
+        "pred_mean_hz": 148.0,
+        "pred_min_hz": 147.92,
+        "pred_max_hz": 148.3,
+        "pred_slope_hz_per_s": 0.00618,
+        "mean_residual_hz": 60.18,
+        "rms_total_hz": 60.19,
+        "rms_shape_only_hz": 1.23,
+        "delta_chi2_shape": -1.3,
+        "shape_rejection_sigma": 0.0,
+        "abs_offset_z_empirical": 18.4,
+        "abs_offset_z_conservative": 13.19
+      },
+      "H1e_Steady_206T_Climb500fpm": {
+        "description": "Steady 206\u00b0T climbing +500 fpm",
+        "track0_deg": 206.15,
+        "omega_deg_s": 0.0,
+        "implied_bank_deg": 0.0,
+        "total_turn_deg": 0.0,
+        "vz_fpm": 500.0,
+        "pred_mean_hz": 99.11,
+        "pred_min_hz": 99.06,
+        "pred_max_hz": 99.29,
+        "pred_slope_hz_per_s": 0.00373,
+        "mean_residual_hz": 11.28,
+        "rms_total_hz": 11.35,
+        "rms_shape_only_hz": 1.24,
+        "delta_chi2_shape": -0.9,
+        "shape_rejection_sigma": 0.0,
+        "abs_offset_z_empirical": 3.45,
+        "abs_offset_z_conservative": 2.47
+      },
+      "H1e_Steady_206T_Descent500fpm": {
+        "description": "Steady 206\u00b0T descending -500 fpm",
+        "track0_deg": 206.15,
+        "omega_deg_s": 0.0,
+        "implied_bank_deg": 0.0,
+        "total_turn_deg": 0.0,
+        "vz_fpm": -500.0,
+        "pred_mean_hz": 76.35,
+        "pred_min_hz": 76.31,
+        "pred_max_hz": 76.51,
+        "pred_slope_hz_per_s": 0.00325,
+        "mean_residual_hz": -11.47,
+        "rms_total_hz": 11.54,
+        "rms_shape_only_hz": 1.24,
+        "delta_chi2_shape": -0.8,
+        "shape_rejection_sigma": 0.0,
+        "abs_offset_z_empirical": 3.51,
+        "abs_offset_z_conservative": 2.52
+      }
+    }
+  },
+  "call2_2313_2315": {
+    "series_stats": {
+      "n_bursts": 29,
+      "span_sec": 61.128,
+      "t_start_sec": 83640.904,
+      "t_end_sec": 83702.032,
+      "unweighted_mean_hz": 217.276,
+      "time_weighted_mean_hz": 219.389,
+      "linear_midpoint_hz": 217.687,
+      "median_hz": 216.0,
+      "std_hz": 1.688,
+      "min_hz": 216.0,
+      "max_hz": 222.0,
+      "range_hz": 6.0,
+      "linear_slope_hz_per_s": 0.03972,
+      "linear_slope_se_hz_per_s": 0.01005,
+      "linear_slope_hz_per_min": 2.383,
+      "linear_slope_se_hz_per_min": 0.603,
+      "linear_slope_t_stat": 3.95,
+      "linear_slope_p_value": 0.0005,
+      "quadratic_q2_hz_per_s2": -0.004024,
+      "quadratic_q2_se_hz_per_s2": 0.000601,
+      "parabolic_sag_hz": -3.759,
+      "parabolic_sag_se_hz": 0.562,
+      "channels": {
+        "IOR-3737-21000": {
+          "n": 29,
+          "dt_min_s": 0.0,
+          "dt_max_s": 61.128,
+          "mean_hz": 217.276,
+          "std_hz": 1.688
+        }
+      },
+      "su_types": {
+        "0x30 - Call Progress - Channel Release": {
+          "n": 6,
+          "dt_min_s": 60.293,
+          "dt_max_s": 61.128,
+          "mean_hz": 218.167,
+          "std_hz": 0.983
+        },
+        "0x30 - Call Progress - Status Report": {
+          "n": 6,
+          "dt_min_s": 7.792,
+          "dt_max_s": 57.792,
+          "mean_hz": 219.667,
+          "std_hz": 1.506
+        },
+        "0x30 - Call Progress - Test": {
+          "n": 8,
+          "dt_min_s": 0.0,
+          "dt_max_s": 1.292,
+          "mean_hz": 216.125,
+          "std_hz": 0.354
+        },
+        "0x60 - Telephony Acknowledge": {
+          "n": 9,
+          "dt_min_s": 1.482,
+          "dt_max_s": 2.792,
+          "mean_hz": 216.111,
+          "std_hz": 0.333
+        }
+      },
+      "temporal_blocks": {
+        "initial_handshake_0_5s": {
+          "n": 17,
+          "dt_min_s": 0.0,
+          "dt_max_s": 2.792,
+          "mean_hz": 216.118,
+          "std_hz": 0.332,
+          "se_hz": 0.081
+        },
+        "status_reports_5_59s": {
+          "n": 6,
+          "dt_min_s": 7.792,
+          "dt_max_s": 57.792,
+          "mean_hz": 219.667,
+          "std_hz": 1.506,
+          "se_hz": 0.615
+        },
+        "channel_release_59_62s": {
+          "n": 6,
+          "dt_min_s": 60.293,
+          "dt_max_s": 61.128,
+          "mean_hz": 218.167,
+          "std_hz": 0.983,
+          "se_hz": 0.401
+        }
+      }
+    },
+    "bto_available": false,
+    "bto_note": "All 29 Call 2 bursts are C-Channel telephony (no BTO recorded by Inmarsat Classic Aero).",
+    "internal_step_analysis": {
+      "initial_0_3s_mean_hz": 216.118,
+      "status_reports_8_58s_mean_hz": 219.667,
+      "channel_release_60_61s_mean_hz": 218.167,
+      "jump_init_to_status_hz": 3.549,
+      "jump_init_to_release_hz": 2.049,
+      "expected_secular_drift_61s_hz": 0.591,
+      "equivalent_vertical_draft_fpm": 180.1,
+      "forensic_implication": "The +3.56 Hz jump between t=0-3s (216.12 Hz) and t=8-58s (219.67 Hz) inside Call 2 itself proves ~2-3.5 Hz correlated fluctuations occur within a single 61 s call (consistent with ~+180 fpm vertical turbulence or C-channel AFC settling), forbidding naive 1/sqrt(29) error reduction."
+    },
+    "uncertainty_regimes_hz": {
+      "naive_within_plus_df0": 1.552,
+      "empirical_cruise_plus_df0": 3.271,
+      "conservative_holland_plus_df0": 4.561
+    },
+    "scenarios": {
+      "ZeroLoiter_37.36S": {
+        "target_arc7_lat_deg": -37.36,
+        "call2_lat_deg": -29.063,
+        "call2_lon_deg": 90.486,
+        "cruise_fl": 323.4,
+        "cruise_mach": 0.8113,
+        "track_deg": 185.9,
+        "atmosphere": {
+          "u_ms": 25.044,
+          "v_ms": 2.252,
+          "T_K": 232.83,
+          "delta_isa_C": 8.75,
+          "tas_kt": 482.4,
+          "gs0_kt": 470.65,
+          "implied_bank_deg": 0.0,
+          "total_turn_deg": 0.0
+        },
+        "elevation_deg": 44.88,
+        "vz_sensitivity_hz_per_100fpm": 1.969,
+        "dbfo_dtrack_hz_per_deg": 0.0642,
+        "pred_bfo_start_hz": 223.85,
+        "pred_bfo_end_hz": 224.44,
+        "pred_secular_drift_61s_hz": 0.591,
+        "pred_slope_hz_per_min": 0.58,
+        "pred_unweighted_mean_hz": 224.05,
+        "pred_time_weighted_mean_hz": 224.15,
+        "pred_status_report_mean_hz": 224.17,
+        "resid_unweighted_hz": 6.77,
+        "resid_time_weighted_hz": 4.76,
+        "resid_status_report_hz": 4.5,
+        "resid_unweighted_noncirc_df0_hz": 7.42,
+        "resid_time_weighted_noncirc_df0_hz": 5.41,
+        "rms_29bursts_hz": 6.94,
+        "z_unweighted": {
+          "naive_1.55Hz": 4.36,
+          "empirical_3.27Hz": 2.07,
+          "conservative_4.56Hz": 1.48
+        },
+        "z_time_weighted": {
+          "naive_1.55Hz": 3.07,
+          "empirical_3.27Hz": 1.45,
+          "conservative_4.56Hz": 1.04
+        }
+      },
+      "ForkA_34.5S_Hold": {
+        "target_arc7_lat_deg": -34.5,
+        "call2_lat_deg": -25.869,
+        "call2_lon_deg": 93.67,
+        "cruise_fl": 330.0,
+        "cruise_mach": 0.8209,
+        "track_deg": 180.41,
+        "atmosphere": {
+          "u_ms": 17.115,
+          "v_ms": 1.496,
+          "T_K": 232.44,
+          "delta_isa_C": 9.67,
+          "tas_kt": 487.7,
+          "gs0_kt": 483.41,
+          "implied_bank_deg": 0.0,
+          "total_turn_deg": 0.0
+        },
+        "elevation_deg": 44.96,
+        "vz_sensitivity_hz_per_100fpm": 1.9715,
+        "dbfo_dtrack_hz_per_deg": 0.0201,
+        "pred_bfo_start_hz": 218.92,
+        "pred_bfo_end_hz": 219.52,
+        "pred_secular_drift_61s_hz": 0.597,
+        "pred_slope_hz_per_min": 0.586,
+        "pred_unweighted_mean_hz": 219.12,
+        "pred_time_weighted_mean_hz": 219.22,
+        "pred_status_report_mean_hz": 219.24,
+        "resid_unweighted_hz": 1.84,
+        "resid_time_weighted_hz": -0.17,
+        "resid_status_report_hz": -0.42,
+        "resid_unweighted_noncirc_df0_hz": 2.49,
+        "resid_time_weighted_noncirc_df0_hz": 0.48,
+        "rms_29bursts_hz": 2.39,
+        "z_unweighted": {
+          "naive_1.55Hz": 1.19,
+          "empirical_3.27Hz": 0.56,
+          "conservative_4.56Hz": 0.4
+        },
+        "z_time_weighted": {
+          "naive_1.55Hz": -0.11,
+          "empirical_3.27Hz": -0.05,
+          "conservative_4.56Hz": -0.04
+        }
+      },
+      "ForkA_35.0S_Hold": {
+        "target_arc7_lat_deg": -35.0,
+        "call2_lat_deg": -26.424,
+        "call2_lon_deg": 93.179,
+        "cruise_fl": 328.9,
+        "cruise_mach": 0.8191,
+        "track_deg": 181.24,
+        "atmosphere": {
+          "u_ms": 19.868,
+          "v_ms": 1.23,
+          "T_K": 232.53,
+          "delta_isa_C": 9.54,
+          "tas_kt": 486.72,
+          "gs0_kt": 481.96,
+          "implied_bank_deg": 0.0,
+          "total_turn_deg": 0.0
+        },
+        "elevation_deg": 44.94,
+        "vz_sensitivity_hz_per_100fpm": 1.971,
+        "dbfo_dtrack_hz_per_deg": 0.0296,
+        "pred_bfo_start_hz": 219.73,
+        "pred_bfo_end_hz": 220.33,
+        "pred_secular_drift_61s_hz": 0.597,
+        "pred_slope_hz_per_min": 0.586,
+        "pred_unweighted_mean_hz": 219.93,
+        "pred_time_weighted_mean_hz": 220.03,
+        "pred_status_report_mean_hz": 220.05,
+        "resid_unweighted_hz": 2.65,
+        "resid_time_weighted_hz": 0.64,
+        "resid_status_report_hz": 0.39,
+        "resid_unweighted_noncirc_df0_hz": 3.3,
+        "resid_time_weighted_noncirc_df0_hz": 1.29,
+        "rms_29bursts_hz": 3.06,
+        "z_unweighted": {
+          "naive_1.55Hz": 1.71,
+          "empirical_3.27Hz": 0.81,
+          "conservative_4.56Hz": 0.58
+        },
+        "z_time_weighted": {
+          "naive_1.55Hz": 0.41,
+          "empirical_3.27Hz": 0.2,
+          "conservative_4.56Hz": 0.14
+        }
+      },
+      "ForkA_35.6S_Hold": {
+        "target_arc7_lat_deg": -35.6,
+        "call2_lat_deg": -27.051,
+        "call2_lon_deg": 92.591,
+        "cruise_fl": 330.2,
+        "cruise_mach": 0.8218,
+        "track_deg": 182.29,
+        "atmosphere": {
+          "u_ms": 22.933,
+          "v_ms": 1.137,
+          "T_K": 232.04,
+          "delta_isa_C": 9.31,
+          "tas_kt": 487.81,
+          "gs0_kt": 481.79,
+          "implied_bank_deg": 0.0,
+          "total_turn_deg": 0.0
+        },
+        "elevation_deg": 44.93,
+        "vz_sensitivity_hz_per_100fpm": 1.9705,
+        "dbfo_dtrack_hz_per_deg": 0.0407,
+        "pred_bfo_start_hz": 220.59,
+        "pred_bfo_end_hz": 221.18,
+        "pred_secular_drift_61s_hz": 0.597,
+        "pred_slope_hz_per_min": 0.586,
+        "pred_unweighted_mean_hz": 220.79,
+        "pred_time_weighted_mean_hz": 220.89,
+        "pred_status_report_mean_hz": 220.91,
+        "resid_unweighted_hz": 3.51,
+        "resid_time_weighted_hz": 1.5,
+        "resid_status_report_hz": 1.24,
+        "resid_unweighted_noncirc_df0_hz": 4.16,
+        "resid_time_weighted_noncirc_df0_hz": 2.15,
+        "rms_29bursts_hz": 3.82,
+        "z_unweighted": {
+          "naive_1.55Hz": 2.26,
+          "empirical_3.27Hz": 1.07,
+          "conservative_4.56Hz": 0.77
+        },
+        "z_time_weighted": {
+          "naive_1.55Hz": 0.96,
+          "empirical_3.27Hz": 0.46,
+          "conservative_4.56Hz": 0.33
+        }
+      }
+    },
+    "pairwise_fork_a_vs_zero_loiter": {
+      "ZeroLoiter_vs_ForkA_34.5S_Hold": {
+        "delta_bfo_hz": 4.93,
+        "delta_lat_deg": -3.19,
+        "sep_sigma_naive_within_0.31Hz": 15.73,
+        "sep_sigma_empirical_2.90Hz": 1.7,
+        "sep_sigma_conservative_4.30Hz": 1.15,
+        "distinguishes_gt_2sigma_honest": false,
+        "favors": "ForkA_34.5S_Hold"
+      },
+      "ZeroLoiter_vs_ForkA_35.0S_Hold": {
+        "delta_bfo_hz": 4.12,
+        "delta_lat_deg": -2.64,
+        "sep_sigma_naive_within_0.31Hz": 13.14,
+        "sep_sigma_empirical_2.90Hz": 1.42,
+        "sep_sigma_conservative_4.30Hz": 0.96,
+        "distinguishes_gt_2sigma_honest": false,
+        "favors": "ForkA_35.0S_Hold"
+      },
+      "ZeroLoiter_vs_ForkA_35.6S_Hold": {
+        "delta_bfo_hz": 3.26,
+        "delta_lat_deg": -2.01,
+        "sep_sigma_naive_within_0.31Hz": 10.4,
+        "sep_sigma_empirical_2.90Hz": 1.13,
+        "sep_sigma_conservative_4.30Hz": 0.76,
+        "distinguishes_gt_2sigma_honest": false,
+        "favors": "ForkA_35.6S_Hold"
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "night": "2014-03-01",
+    "n_global": 100272,
+    "n_box": 595,
+    "n_unique_paths_box": 125
+  },
+  {
+    "night": "2014-03-02",
+    "n_global": 103749,
+    "n_box": 495,
+    "n_unique_paths_box": 107
+  },
+  {
+    "night": "2014-03-03",
+    "n_global": 118594,
+    "n_box": 1715,
+    "n_unique_paths_box": 283
+  },
+  {
+    "night": "2014-03-04",
+    "n_global": 110074,
+    "n_box": 1028,
+    "n_unique_paths_box": 215
+  },
+  {
+    "night": "2014-03-05",
+    "n_global": 109638,
+    "n_box": 1180,
+    "n_unique_paths_box": 271
+  },
+  {
+    "night": "2014-03-06",
+    "n_global": 101366,
+    "n_box": 1027,
+    "n_unique_paths_box": 250
+  },
+  {
+    "night": "2014-03-07",
+    "n_global": 111923,
+    "n_box": 786,
+    "n_unique_paths_box": 199
+  },
+  {
+    "night": "2014-03-08",
+    "n_global": 117746,
+    "n_box": 1413,
+    "n_unique_paths_box": 296
+  }
+]

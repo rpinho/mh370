@@ -1,0 +1,2449 @@
+{
+  "embargo": "
+  "corridor_deg_s": [
+    -31.8,
+    -32.2
+  ],
+  "verdict_dual_blackout_20db": "FALSIFIED",
+  "verdict_detail": "The claimed 34-41 dB (HA01) / 28-49 dB (HA08s) dual-station blackout at 31.8S-32.2S does NOT survive multibeam GMRT (104 m) bathymetry and unclipped/surface-source physics. 0/9 tested corridor points achieve >=20 dB dual-station shadow for unclipped in-channel or realistic 10 m surface-impact sources. Only asymmetric single-station HA08s shadowing at 32.1S-32.2S (25.1-26.5 dB at 32.2S 0 NM) and a moderate partial shadow at 32.0S 0 NM (13.8-19.1 dB HA01 / 11.1-16.1 dB HA08s) survive.",
+  "n_dual_blackout_20db_unclipped": 0,
+  "n_dual_blackout_20db_surf10m": 0,
+  "ha08s_only_20db_unclipped_ids": [
+    "32.2S_0NM",
+    "32.2S_m30NM"
+  ],
+  "terrain_and_coverage": {
+    "gmrt_native_spacing_m": {
+      "dx_m": 103.8,
+      "dy_m": 103.6
+    },
+    "ausseabed_s32_33_crosscheck": {
+      "n_overlap_pixels": 195563,
+      "mean_bias_m": 3.34,
+      "rmse_m": 12.72,
+      "p95_abs_diff_m": 26.79,
+      "aus_min_depth_m": 678.7,
+      "aus_max_depth_m": 5531.6,
+      "gmrt_min_depth_m": 674.0,
+      "gmrt_max_depth_m": 5530.4
+    },
+    "armada_2025_2026_tracks": {
+      "ARMADA 78 06 - Phase 2 -2025-03-06-to-2025-04-08-MH370-CAPTION.net.kml": {
+        "n_pts": 1596,
+        "lat_min": -36.525,
+        "lat_max": 1.413,
+        "enters_315s_325s": true
+      },
+      "ARMADA 86 05 - Phase 3 - 2025-12-30-to-2026-01-23-MH370-CAPTION.net.kml": {
+        "n_pts": 1714,
+        "lat_min": -35.537,
+        "lat_max": -31.925,
+        "enters_315s_325s": true
+      },
+      "doc.kml": {
+        "n_pts": 1220,
+        "lat_min": -35.239,
+        "lat_max": -19.601,
+        "enters_315s_325s": true
+      }
+    },
+    "band_315s_325s_pm40nm": {
+      "n_points": 1814,
+      "depth_min_m": 716.8,
+      "depth_median_m": 2011.6,
+      "depth_max_m": 5179.9,
+      "slope_mean_deg": 4.01,
+      "slope_median_deg": 1.84,
+      "slope_p90_deg": 10.45,
+      "slope_p95_deg": 15.65,
+      "slope_max_deg": 48.19,
+      "frac_slope_gt_10deg": 0.1036,
+      "frac_slope_gt_15deg": 0.0568,
+      "frac_slope_gt_20deg": 0.0237,
+      "tri_mean_m": 6.8,
+      "tri_p95_m": 26.0,
+      "sigma_z_mean_m": 10.5,
+      "sigma_z_p95_m": 40.9,
+      "rugosity_mean": 1.00761,
+      "rugosity_p95": 1.03879,
+      "mean_koopman_pod": 0.796,
+      "frac_pod_lt_050": 0.091,
+      "frac_in_atsb_2014_2017": 0.0,
+      "frac_in_oi_2018": 0.7537,
+      "frac_in_oi_2024_proposed": 0.0
+    },
+    "core_318s_322s_pm40nm": {
+      "n_points": 856,
+      "depth_min_m": 716.8,
+      "depth_median_m": 1732.5,
+      "depth_max_m": 4718.4,
+      "slope_mean_deg": 3.95,
+      "slope_median_deg": 1.78,
+      "slope_p90_deg": 9.71,
+      "slope_p95_deg": 15.51,
+      "slope_max_deg": 48.19,
+      "frac_slope_gt_10deg": 0.0993,
+      "frac_slope_gt_15deg": 0.0584,
+      "frac_slope_gt_20deg": 0.0292,
+      "tri_mean_m": 6.8,
+      "tri_p95_m": 27.3,
+      "sigma_z_mean_m": 10.4,
+      "sigma_z_p95_m": 38.1,
+      "rugosity_mean": 1.0084,
+      "rugosity_p95": 1.03811,
+      "mean_koopman_pod": 0.801,
+      "frac_pod_lt_050": 0.0923,
+      "frac_in_atsb_2014_2017": 0.0,
+      "frac_in_oi_2018": 0.7561,
+      "frac_in_oi_2024_proposed": 0.0
+    },
+    "core_318s_322s_inner_pm20nm": {
+      "n_points": 441,
+      "depth_min_m": 716.8,
+      "depth_median_m": 1806.3,
+      "depth_max_m": 4551.7,
+      "slope_mean_deg": 4.37,
+      "slope_median_deg": 2.26,
+      "slope_p90_deg": 9.69,
+      "slope_p95_deg": 15.51,
+      "slope_max_deg": 48.19,
+      "frac_slope_gt_10deg": 0.0998,
+      "frac_slope_gt_15deg": 0.059,
+      "frac_slope_gt_20deg": 0.0363,
+      "tri_mean_m": 7.6,
+      "tri_p95_m": 26.1,
+      "sigma_z_mean_m": 11.6,
+      "sigma_z_p95_m": 43.2,
+      "rugosity_mean": 1.00955,
+      "rugosity_p95": 1.03805,
+      "mean_koopman_pod": 0.791,
+      "frac_pod_lt_050": 0.0884,
+      "frac_in_atsb_2014_2017": 0.0,
+      "frac_in_oi_2018": 1.0,
+      "frac_in_oi_2024_proposed": 0.0
+    },
+    "core_318s_322s_west_flank_m40_m22nm": {
+      "n_points": 208,
+      "depth_min_m": 964.8,
+      "depth_median_m": 1296.1,
+      "depth_max_m": 1875.9,
+      "slope_mean_deg": 1.19,
+      "slope_median_deg": 1.05,
+      "slope_p90_deg": 2.11,
+      "slope_p95_deg": 2.46,
+      "slope_max_deg": 3.81,
+      "frac_slope_gt_10deg": 0.0,
+      "frac_slope_gt_15deg": 0.0,
+      "frac_slope_gt_20deg": 0.0,
+      "tri_mean_m": 1.9,
+      "tri_p95_m": 4.1,
+      "sigma_z_mean_m": 3.1,
+      "sigma_z_p95_m": 6.0,
+      "rugosity_mean": 1.00029,
+      "rugosity_p95": 1.00094,
+      "mean_koopman_pod": 0.892,
+      "frac_pod_lt_050": 0.0,
+      "frac_in_atsb_2014_2017": 0.0,
+      "frac_in_oi_2018": 0.1,
+      "frac_in_oi_2024_proposed": 0.0
+    },
+    "core_318s_322s_east_flank_p22_p40nm": {
+      "n_points": 207,
+      "depth_min_m": 1292.8,
+      "depth_median_m": 2731.6,
+      "depth_max_m": 4718.4,
+      "slope_mean_deg": 5.81,
+      "slope_median_deg": 3.06,
+      "slope_p90_deg": 15.77,
+      "slope_p95_deg": 18.27,
+      "slope_max_deg": 38.62,
+      "frac_slope_gt_10deg": 0.1981,
+      "frac_slope_gt_15deg": 0.1159,
+      "frac_slope_gt_20deg": 0.0435,
+      "tri_mean_m": 10.2,
+      "tri_p95_m": 32.6,
+      "sigma_z_mean_m": 15.1,
+      "sigma_z_p95_m": 50.2,
+      "rugosity_mean": 1.01409,
+      "rugosity_p95": 1.05451,
+      "mean_koopman_pod": 0.729,
+      "frac_pod_lt_050": 0.1932,
+      "frac_in_atsb_2014_2017": 0.0,
+      "frac_in_oi_2018": 0.9,
+      "frac_in_oi_2024_proposed": 0.0
+    },
+    "oi2018_cross_arc_bounds": [
+      {
+        "arc_lat": -31.5,
+        "arc_lon_0nm": 96.602,
+        "depth_0nm_m": 1943.2,
+        "slope_0nm_deg": 0.86,
+        "oi2018_min_offset_nm": -21.0,
+        "oi2018_max_offset_nm": 40.0
+      },
+      {
+        "arc_lat": -31.6,
+        "arc_lon_0nm": 96.5095,
+        "depth_0nm_m": 2005.2,
+        "slope_0nm_deg": 0.71,
+        "oi2018_min_offset_nm": -21.0,
+        "oi2018_max_offset_nm": 40.0
+      },
+      {
+        "arc_lat": -31.7,
+        "arc_lon_0nm": 96.4164,
+        "depth_0nm_m": 1937.8,
+        "slope_0nm_deg": 0.47,
+        "oi2018_min_offset_nm": -22.0,
+        "oi2018_max_offset_nm": 39.0
+      },
+      {
+        "arc_lat": -31.8,
+        "arc_lon_0nm": 96.3224,
+        "depth_0nm_m": 1723.9,
+        "slope_0nm_deg": 1.27,
+        "oi2018_min_offset_nm": -22.0,
+        "oi2018_max_offset_nm": 39.0
+      },
+      {
+        "arc_lat": -31.9,
+        "arc_lon_0nm": 96.2278,
+        "depth_0nm_m": 1295.0,
+        "slope_0nm_deg": 2.6,
+        "oi2018_min_offset_nm": -22.0,
+        "oi2018_max_offset_nm": 39.0
+      },
+      {
+        "arc_lat": -32.0,
+        "arc_lon_0nm": 96.1324,
+        "depth_0nm_m": 2319.0,
+        "slope_0nm_deg": 0.83,
+        "oi2018_min_offset_nm": -22.0,
+        "oi2018_max_offset_nm": 39.0
+      },
+      {
+        "arc_lat": -32.1,
+        "arc_lon_0nm": 96.0362,
+        "depth_0nm_m": 2382.6,
+        "slope_0nm_deg": 0.21,
+        "oi2018_min_offset_nm": -23.0,
+        "oi2018_max_offset_nm": 38.0
+      },
+      {
+        "arc_lat": -32.2,
+        "arc_lon_0nm": 95.9393,
+        "depth_0nm_m": 2584.4,
+        "slope_0nm_deg": 8.01,
+        "oi2018_min_offset_nm": -23.0,
+        "oi2018_max_offset_nm": 38.0
+      },
+      {
+        "arc_lat": -32.3,
+        "arc_lon_0nm": 95.8416,
+        "depth_0nm_m": 3393.3,
+        "slope_0nm_deg": 2.47,
+        "oi2018_min_offset_nm": -23.0,
+        "oi2018_max_offset_nm": 38.0
+      },
+      {
+        "arc_lat": -32.4,
+        "arc_lon_0nm": 95.7431,
+        "depth_0nm_m": 3827.4,
+        "slope_0nm_deg": 8.05,
+        "oi2018_min_offset_nm": -23.0,
+        "oi2018_max_offset_nm": 37.0
+      },
+      {
+        "arc_lat": -32.5,
+        "arc_lon_0nm": 95.6438,
+        "depth_0nm_m": 3745.4,
+        "slope_0nm_deg": 25.8,
+        "oi2018_min_offset_nm": -24.0,
+        "oi2018_max_offset_nm": 37.0
+      }
+    ],
+    "top10_steepest_escarpment_points": [
+      {
+        "arc_lat": -31.94,
+        "offset_nm": 12.0,
+        "lat": -32.066,
+        "lon": 96.3726,
+        "depth_m": 1726.9,
+        "slope_deg": 48.19,
+        "tri_m": 102.9,
+        "sigma_z_m": 136.0,
+        "pod_b": 0.0,
+        "in_oi_2018": true
+      },
+      {
+        "arc_lat": -31.98,
+        "offset_nm": 0.0,
+        "lat": -31.98,
+        "lon": 96.1515,
+        "depth_m": 1465.4,
+        "slope_deg": 38.88,
+        "tri_m": 80.3,
+        "sigma_z_m": 117.5,
+        "pod_b": 0.001,
+        "in_oi_2018": true
+      },
+      {
+        "arc_lat": -32.1,
+        "offset_nm": 22.0,
+        "lat": -32.3324,
+        "lon": 96.3711,
+        "depth_m": 3410.4,
+        "slope_deg": 38.62,
+        "tri_m": 74.1,
+        "sigma_z_m": 92.2,
+        "pod_b": 0.001,
+        "in_oi_2018": true
+      },
+      {
+        "arc_lat": -32.06,
+        "offset_nm": 32.0,
+        "lat": -32.3971,
+        "lon": 96.5628,
+        "depth_m": 4270.4,
+        "slope_deg": 37.5,
+        "tri_m": 70.3,
+        "sigma_z_m": 97.5,
+        "pod_b": 0.001,
+        "in_oi_2018": true
+      },
+      {
+        "arc_lat": -32.1,
+        "offset_nm": -6.0,
+        "lat": -32.0365,
+        "lon": 95.9452,
+        "depth_m": 2006.2,
+        "slope_deg": 37.36,
+        "tri_m": 69.9,
+        "sigma_z_m": 106.5,
+        "pod_b": 0.001,
+        "in_oi_2018": true
+      },
+      {
+        "arc_lat": -31.96,
+        "offset_nm": -6.0,
+        "lat": -31.8968,
+        "lon": 96.0794,
+        "depth_m": 1385.7,
+        "slope_deg": 33.55,
+        "tri_m": 63.2,
+        "sigma_z_m": 88.4,
+        "pod_b": 0.004,
+        "in_oi_2018": true
+      },
+      {
+        "arc_lat": -32.02,
+        "offset_nm": 36.0,
+        "lat": -32.3985,
+        "lon": 96.6628,
+        "depth_m": 3265.3,
+        "slope_deg": 33.47,
+        "tri_m": 67.5,
+        "sigma_z_m": 79.0,
+        "pod_b": 0.005,
+        "in_oi_2018": true
+      },
+      {
+        "arc_lat": -31.96,
+        "offset_nm": -4.0,
+        "lat": -31.9179,
+        "lon": 96.1098,
+        "depth_m": 1755.7,
+        "slope_deg": 31.59,
+        "tri_m": 55.4,
+        "sigma_z_m": 84.6,
+        "pod_b": 0.008,
+        "in_oi_2018": true
+      },
+      {
+        "arc_lat": -32.5,
+        "offset_nm": 4.0,
+        "lat": -32.543,
+        "lon": 95.7041,
+        "depth_m": 3898.7,
+        "slope_deg": 31.07,
+        "tri_m": 54.6,
+        "sigma_z_m": 83.5,
+        "pod_b": 0.009,
+        "in_oi_2018": true
+      },
+      {
+        "arc_lat": -32.5,
+        "offset_nm": -8.0,
+        "lat": -32.4139,
+        "lon": 95.5233,
+        "depth_m": 3872.2,
+        "slope_deg": 30.92,
+        "tri_m": 56.1,
+        "sigma_z_m": 93.5,
+        "pod_b": 0.009,
+        "in_oi_2018": true
+      }
+    ]
+  },
+  "acoustic_stresstests": {
+    "test1_source_depth_and_clipping_audit": [
+      {
+        "id": "31.8S_0NM",
+        "arc_lat": -31.8,
+        "offset_nm": 0.0,
+        "lat": -31.8,
+        "lon": 96.3224,
+        "stations": {
+          "HA01": {
+            "range_km": 1689.2,
+            "min_depth_m": 1295.3,
+            "min_depth_range_km": 195.9,
+            "sofar_clamp20m": {
+              "z_s_eff": 1125.0,
+              "tl_real_dB": 112.57,
+              "tl_flat_dB": 104.44,
+              "delta_tl_dB": 8.13
+            },
+            "sofar_clamp200m": {
+              "z_s_eff": 1125.0,
+              "tl_real_dB": 112.57,
+              "tl_flat_dB": 104.44,
+              "delta_tl_dB": 8.13
+            },
+            "shallow_100m": {
+              "z_s_eff": 100.0,
+              "tl_real_dB": 139.05,
+              "tl_flat_dB": 121.39,
+              "delta_tl_dB": 17.66
+            },
+            "surface_10m": {
+              "z_s_eff": 10.0,
+              "tl_real_dB": 147.78,
+              "tl_flat_dB": 129.63,
+              "delta_tl_dB": 18.14
+            }
+          },
+          "HA08s": {
+            "range_km": 3647.7,
+            "min_depth_m": 1553.0,
+            "min_depth_range_km": 166.0,
+            "sofar_clamp20m": {
+              "z_s_eff": 1125.0,
+              "tl_real_dB": 114.8,
+              "tl_flat_dB": 108.87,
+              "delta_tl_dB": 5.92
+            },
+            "sofar_clamp200m": {
+              "z_s_eff": 1125.0,
+              "tl_real_dB": 114.8,
+              "tl_flat_dB": 108.87,
+              "delta_tl_dB": 5.92
+            },
+            "shallow_100m": {
+              "z_s_eff": 100.0,
+              "tl_real_dB": 152.33,
+              "tl_flat_dB": 127.14,
+              "delta_tl_dB": 25.19
+            },
+            "surface_10m": {
+              "z_s_eff": 10.0,
+              "tl_real_dB": 157.43,
+              "tl_flat_dB": 135.43,
+              "delta_tl_dB": 22.0
+            }
+          }
+        },
+        "local_depth_gmrt_m": 1723.9,
+        "z_sofar_local_m": 1125.0
+      },
+      {
+        "id": "31.9S_0NM",
+        "arc_lat": -31.9,
+        "offset_nm": 0.0,
+        "lat": -31.9,
+        "lon": 96.2278,
+        "stations": {
+          "HA01": {
+            "range_km": 1694.7,
+            "min_depth_m": 1211.9,
+            "min_depth_range_km": 96.0,
+            "sofar_clamp20m": {
+              "z_s_eff": 1125.0,
+              "tl_real_dB": 114.43,
+              "tl_flat_dB": 102.51,
+              "delta_tl_dB": 11.93
+            },
+            "sofar_clamp200m": {
+              "z_s_eff": 1095.0,
+              "tl_real_dB": 113.49,
+              "tl_flat_dB": 102.69,
+              "delta_tl_dB": 10.8
+            },
+            "shallow_100m": {
+              "z_s_eff": 100.0,
+              "tl_real_dB": 129.35,
+              "tl_flat_dB": 119.76,
+              "delta_tl_dB": 9.59
+            },
+            "surface_10m": {
+              "z_s_eff": 10.0,
+              "tl_real_dB": 136.6,
+              "tl_flat_dB": 127.9,
+              "delta_tl_dB": 8.7
+            }
+          },
+          "HA08s": {
+            "range_km": 3648.6,
+            "min_depth_m": 1283.5,
+            "min_depth_range_km": 2.0,
+            "sofar_clamp20m": {
+              "z_s_eff": 1125.0,
+              "tl_real_dB": 119.62,
+              "tl_flat_dB": 106.67,
+              "delta_tl_dB": 12.95
+            },
+            "sofar_clamp200m": {
+              "z_s_eff": 1095.0,
+              "tl_real_dB": 118.65,
+              "tl_flat_dB": 106.9,
+              "delta_tl_dB": 11.75
+            },
+            "shallow_100m": {
+              "z_s_eff": 100.0,
+              "tl_real_dB": 130.15,
+              "tl_flat_dB": 122.71,
+              "delta_tl_dB": 7.43
+            },
+            "surface_10m": {
+              "z_s_eff": 10.0,
+              "tl_real_dB": 138.27,
+              "tl_flat_dB": 130.92,
+              "delta_tl_dB": 7.36
+            }
+          }
+        },
+        "local_depth_gmrt_m": 1295.0,
+        "z_sofar_local_m": 1125.0
+      },
+      {
+        "id": "31.9S_p10NM",
+        "arc_lat": -31.9,
+        "offset_nm": 10.0,
+        "lat": -32.0049,
+        "lon": 96.3803,
+        "stations": {
+          "HA01": {
+            "range_km": 1677.6,
+            "min_depth_m": 1031.3,
+            "min_depth_range_km": 0.0,
+            "sofar_clamp20m": {
+              "z_s_eff": 1011.3,
+              "tl_real_dB": 129.18,
+              "tl_flat_dB": 105.19,
+              "delta_tl_dB": 23.99
+            },
+            "sofar_clamp200m": {
+              "z_s_eff": 831.3,
+              "tl_real_dB": 118.56,
+              "tl_flat_dB": 106.65,
+              "delta_tl_dB": 11.91
+            },
+            "shallow_100m": {
+              "z_s_eff": 100.0,
+              "tl_real_dB": 124.36,
+              "tl_flat_dB": 121.17,
+              "delta_tl_dB": 3.19
+            },
+            "surface_10m": {
+              "z_s_eff": 10.0,
+              "tl_real_dB": 132.79,
+              "tl_flat_dB": 129.43,
+              "delta_tl_dB": 3.37
+            }
+          },
+          "HA08s": {
+            "range_km": 3667.1,
+            "min_depth_m": 1023.7,
+            "min_depth_range_km": 2.0,
+            "sofar_clamp20m": {
+              "z_s_eff": 1011.3,
+              "tl_real_dB": 134.51,
+              "tl_flat_dB": 109.72,
+              "delta_tl_dB": 24.79
+            },
+            "sofar_clamp200m": {
+              "z_s_eff": 831.3,
+              "tl_real_dB": 122.22,
+              "tl_flat_dB": 111.14,
+              "delta_tl_dB": 11.09
+            },
+            "shallow_100m": {
+              "z_s_eff": 100.0,
+              "tl_real_dB": 129.74,
+              "tl_flat_dB": 127.3,
+              "delta_tl_dB": 2.44
+            },
+            "surface_10m": {
+              "z_s_eff": 10.0,
+              "tl_real_dB": 137.81,
+              "tl_flat_dB": 135.59,
+              "delta_tl_dB": 2.22
+            }
+          }
+        },
+        "local_depth_gmrt_m": 1031.3,
+        "z_sofar_local_m": 1125.0
+      },
+      {
+        "id": "32.0S_0NM",
+        "arc_lat": -32.0,
+        "offset_nm": 0.0,
+        "lat": -32.0,
+        "lon": 96.1324,
+        "stations": {
+          "HA01": {
+            "range_km": 1700.3,
+            "min_depth_m": 934.0,
+            "min_depth_range_km": 16.0,
+            "sofar_clamp20m": {
+              "z_s_eff": 1125.0,
+              "tl_real_dB": 116.54,
+              "tl_flat_dB": 102.73,
+              "delta_tl_dB": 13.81
+            },
+            "sofar_clamp200m": {
+              "z_s_eff": 1125.0,
+              "tl_real_dB": 116.54,
+              "tl_flat_dB": 102.73,
+              "delta_tl_dB": 13.81
+            },
+            "shallow_100m": {
+              "z_s_eff": 100.0,
+              "tl_real_dB": 138.69,
+              "tl_flat_dB": 119.72,
+              "delta_tl_dB": 18.97
+            },
+            "surface_10m": {
+              "z_s_eff": 10.0,
+              "tl_real_dB": 146.95,
+              "tl_flat_dB": 127.85,
+              "delta_tl_dB": 19.09
+            }
+          },
+          "HA08s": {
+            "range_km": 3649.5,
+            "min_depth_m": 1208.9,
+            "min_depth_range_km": 28.0,
+            "sofar_clamp20m": {
+              "z_s_eff": 1125.0,
+              "tl_real_dB": 125.02,
+              "tl_flat_dB": 108.87,
+              "delta_tl_dB": 16.15
+            },
+            "sofar_clamp200m": {
+              "z_s_eff": 1125.0,
+              "tl_real_dB": 125.02,
+              "tl_flat_dB": 108.87,
+              "delta_tl_dB": 16.15
+            },
+            "shallow_100m": {
+              "z_s_eff": 100.0,
+              "tl_real_dB": 137.99,
+              "tl_flat_dB": 127.11,
+              "delta_tl_dB": 10.87
+            },
+            "surface_10m": {
+              "z_s_eff": 10.0,
+              "tl_real_dB": 146.48,
+              "tl_flat_dB": 135.39,
+              "delta_tl_dB": 11.08
+            }
+          }
+        },
+        "local_depth_gmrt_m": 2319.0,
+        "z_sofar_local_m": 1125.0
+      },
+      {
+        "id": "32.0S_m20NM",
+        "arc_lat": -32.0,
+        "offset_nm": -20.0,
+        "lat": -31.7889,
+        "lon": 95.8289,
+        "stations": {
+          "HA01": {
+            "range_km": 1734.3,
+            "min_depth_m": 983.6,
+            "min_depth_range_km": 22.0,
+            "sofar_clamp20m": {
+              "z_s_eff": 1125.0,
+              "tl_real_dB": 116.11,
+              "tl_flat_dB": 102.42,
+              "delta_tl_dB": 13.69
+            },
+            "sofar_clamp200m": {
+              "z_s_eff": 1125.0,
+              "tl_real_dB": 116.11,
+              "tl_flat_dB": 102.42,
+              "delta_tl_dB": 13.69
+            },
+            "shallow_100m": {
+              "z_s_eff": 100.0,
+              "tl_real_dB": 130.62,
+              "tl_flat_dB": 118.95,
+              "delta_tl_dB": 11.67
+            },
+            "surface_10m": {
+              "z_s_eff": 10.0,
+              "tl_real_dB": 138.2,
+              "tl_flat_dB": 127.08,
+              "delta_tl_dB": 11.12
+            }
+          },
+          "HA08s": {
+            "range_km": 3612.6,
+            "min_depth_m": 1247.0,
+            "min_depth_range_km": 30.0,
+            "sofar_clamp20m": {
+              "z_s_eff": 1125.0,
+              "tl_real_dB": 118.35,
+              "tl_flat_dB": 106.7,
+              "delta_tl_dB": 11.65
+            },
+            "sofar_clamp200m": {
+              "z_s_eff": 1125.0,
+              "tl_real_dB": 118.35,
+              "tl_flat_dB": 106.7,
+              "delta_tl_dB": 11.65
+            },
+            "shallow_100m": {
+              "z_s_eff": 100.0,
+              "tl_real_dB": 136.35,
+              "tl_flat_dB": 122.73,
+              "delta_tl_dB": 13.62
+            },
+            "surface_10m": {
+              "z_s_eff": 10.0,
+              "tl_real_dB": 145.62,
+              "tl_flat_dB": 130.94,
+              "delta_tl_dB": 14.68
+            }
+          }
+        },
+        "local_depth_gmrt_m": 1366.5,
+        "z_sofar_local_m": 1125.0
+      },
+      {
+        "id": "32.1S_0NM",
+        "arc_lat": -32.1,
+        "offset_nm": 0.0,
+        "lat": -32.1,
+        "lon": 96.0362,
+        "stations": {
+          "HA01": {
+            "range_km": 1706.0,
+            "min_depth_m": 1206.0,
+            "min_depth_range_km": 118.0,
+            "sofar_clamp20m": {
+              "z_s_eff": 1156.2,
+              "tl_real_dB": 119.79,
+              "tl_flat_dB": 104.74,
+              "delta_tl_dB": 15.05
+            },
+            "sofar_clamp200m": {
+              "z_s_eff": 1156.2,
+              "tl_real_dB": 119.79,
+              "tl_flat_dB": 104.74,
+              "delta_tl_dB": 15.05
+            },
+            "shallow_100m": {
+              "z_s_eff": 100.0,
+              "tl_real_dB": 131.02,
+              "tl_flat_dB": 122.07,
+              "delta_tl_dB": 8.96
+            },
+            "surface_10m": {
+              "z_s_eff": 10.0,
+              "tl_real_dB": 139.61,
+              "tl_flat_dB": 130.32,
+              "delta_tl_dB": 9.28
+            }
+          },
+          "HA08s": {
+            "range_km": 3650.5,
+            "min_depth_m": 1063.7,
+            "min_depth_range_km": 66.0,
+            "sofar_clamp20m": {
+              "z_s_eff": 1156.2,
+              "tl_real_dB": 125.45,
+              "tl_flat_dB": 106.48,
+              "delta_tl_dB": 18.97
+            },
+            "sofar_clamp200m": {
+              "z_s_eff": 1156.2,
+              "tl_real_dB": 125.45,
+              "tl_flat_dB": 106.48,
+              "delta_tl_dB": 18.97
+            },
+            "shallow_100m": {
+              "z_s_eff": 100.0,
+              "tl_real_dB": 143.89,
+              "tl_flat_dB": 122.71,
+              "delta_tl_dB": 21.18
+            },
+            "surface_10m": {
+              "z_s_eff": 10.0,
+              "tl_real_dB": 151.79,
+              "tl_flat_dB": 130.92,
+              "delta_tl_dB": 20.87
+            }
+          }
+        },
+        "local_depth_gmrt_m": 2382.6,
+        "z_sofar_local_m": 1156.2
+      },
+      {
+        "id": "32.1S_m30NM",
+        "arc_lat": -32.1,
+        "offset_nm": -30.0,
+        "lat": -31.7817,
+        "lon": 95.5823,
+        "stations": {
+          "HA01": {
+            "range_km": 1756.9,
+            "min_depth_m": 1075.1,
+            "min_depth_range_km": 70.0,
+            "sofar_clamp20m": {
+              "z_s_eff": 1098.6,
+              "tl_real_dB": 130.51,
+              "tl_flat_dB": 103.14,
+              "delta_tl_dB": 27.37
+            },
+            "sofar_clamp200m": {
+              "z_s_eff": 918.6,
+              "tl_real_dB": 118.66,
+              "tl_flat_dB": 104.85,
+              "delta_tl_dB": 13.82
+            },
+            "shallow_100m": {
+              "z_s_eff": 100.0,
+              "tl_real_dB": 129.59,
+              "tl_flat_dB": 120.01,
+              "delta_tl_dB": 9.58
+            },
+            "surface_10m": {
+              "z_s_eff": 10.0,
+              "tl_real_dB": 137.84,
+              "tl_flat_dB": 128.14,
+              "delta_tl_dB": 9.71
+            }
+          },
+          "HA08s": {
+            "range_km": 3595.0,
+            "min_depth_m": 1029.9,
+            "min_depth_range_km": 14.0,
+            "sofar_clamp20m": {
+              "z_s_eff": 1098.6,
+              "tl_real_dB": 136.33,
+              "tl_flat_dB": 109.05,
+              "delta_tl_dB": 27.28
+            },
+            "sofar_clamp200m": {
+              "z_s_eff": 918.6,
+              "tl_real_dB": 126.03,
+              "tl_flat_dB": 110.33,
+              "delta_tl_dB": 15.69
+            },
+            "shallow_100m": {
+              "z_s_eff": 100.0,
+              "tl_real_dB": 134.16,
+              "tl_flat_dB": 127.15,
+              "delta_tl_dB": 7.01
+            },
+            "surface_10m": {
+              "z_s_eff": 10.0,
+              "tl_real_dB": 142.68,
+              "tl_flat_dB": 135.42,
+              "delta_tl_dB": 7.25
+            }
+          }
+        },
+        "local_depth_gmrt_m": 1118.6,
+        "z_sofar_local_m": 1125.0
+      },
+      {
+        "id": "32.2S_0NM",
+        "arc_lat": -32.2,
+        "offset_nm": 0.0,
+        "lat": -32.2,
+        "lon": 95.9393,
+        "stations": {
+          "HA01": {
+            "range_km": 1711.9,
+            "min_depth_m": 1645.5,
+            "min_depth_range_km": 1711.9,
+            "sofar_clamp20m": {
+              "z_s_eff": 1156.2,
+              "tl_real_dB": 104.78,
+              "tl_flat_dB": 104.86,
+              "delta_tl_dB": -0.08
+            },
+            "sofar_clamp200m": {
+              "z_s_eff": 1156.2,
+              "tl_real_dB": 104.78,
+              "tl_flat_dB": 104.86,
+              "delta_tl_dB": -0.08
+            },
+            "shallow_100m": {
+              "z_s_eff": 100.0,
+              "tl_real_dB": 133.65,
+              "tl_flat_dB": 122.07,
+              "delta_tl_dB": 11.58
+            },
+            "surface_10m": {
+              "z_s_eff": 10.0,
+              "tl_real_dB": 142.63,
+              "tl_flat_dB": 130.32,
+              "delta_tl_dB": 12.31
+            }
+          },
+          "HA08s": {
+            "range_km": 3651.4,
+            "min_depth_m": 978.3,
+            "min_depth_range_km": 76.0,
+            "sofar_clamp20m": {
+              "z_s_eff": 1156.2,
+              "tl_real_dB": 133.72,
+              "tl_flat_dB": 108.66,
+              "delta_tl_dB": 25.06
+            },
+            "sofar_clamp200m": {
+              "z_s_eff": 1156.2,
+              "tl_real_dB": 133.72,
+              "tl_flat_dB": 108.66,
+              "delta_tl_dB": 25.06
+            },
+            "shallow_100m": {
+              "z_s_eff": 100.0,
+              "tl_real_dB": 153.22,
+              "tl_flat_dB": 127.08,
+              "delta_tl_dB": 26.15
+            },
+            "surface_10m": {
+              "z_s_eff": 10.0,
+              "tl_real_dB": 161.85,
+              "tl_flat_dB": 135.35,
+              "delta_tl_dB": 26.5
+            }
+          }
+        },
+        "local_depth_gmrt_m": 2584.4,
+        "z_sofar_local_m": 1156.2
+      },
+      {
+        "id": "32.2S_m30NM",
+        "arc_lat": -32.2,
+        "offset_nm": -30.0,
+        "lat": -31.8805,
+        "lon": 95.4861,
+        "stations": {
+          "HA01": {
+            "range_km": 1762.5,
+            "min_depth_m": 1087.9,
+            "min_depth_range_km": 154.0,
+            "sofar_clamp20m": {
+              "z_s_eff": 1093.7,
+              "tl_real_dB": 123.85,
+              "tl_flat_dB": 103.11,
+              "delta_tl_dB": 20.74
+            },
+            "sofar_clamp200m": {
+              "z_s_eff": 913.7,
+              "tl_real_dB": 113.69,
+              "tl_flat_dB": 104.79,
+              "delta_tl_dB": 8.91
+            },
+            "shallow_100m": {
+              "z_s_eff": 100.0,
+              "tl_real_dB": 127.38,
+              "tl_flat_dB": 119.92,
+              "delta_tl_dB": 7.46
+            },
+            "surface_10m": {
+              "z_s_eff": 10.0,
+              "tl_real_dB": 134.21,
+              "tl_flat_dB": 128.06,
+              "delta_tl_dB": 6.15
+            }
+          },
+          "HA08s": {
+            "range_km": 3596.0,
+            "min_depth_m": 997.6,
+            "min_depth_range_km": 46.0,
+            "sofar_clamp20m": {
+              "z_s_eff": 1093.7,
+              "tl_real_dB": 142.28,
+              "tl_flat_dB": 109.08,
+              "delta_tl_dB": 33.19
+            },
+            "sofar_clamp200m": {
+              "z_s_eff": 913.7,
+              "tl_real_dB": 132.13,
+              "tl_flat_dB": 110.35,
+              "delta_tl_dB": 21.79
+            },
+            "shallow_100m": {
+              "z_s_eff": 100.0,
+              "tl_real_dB": 140.24,
+              "tl_flat_dB": 127.12,
+              "delta_tl_dB": 13.12
+            },
+            "surface_10m": {
+              "z_s_eff": 10.0,
+              "tl_real_dB": 148.33,
+              "tl_flat_dB": 135.39,
+              "delta_tl_dB": 12.94
+            }
+          }
+        },
+        "local_depth_gmrt_m": 1113.7,
+        "z_sofar_local_m": 1156.2
+      }
+    ],
+    "test2_sofar_axis_sweep_800_1400m": [
+      {
+        "id": "31.8S_0NM",
+        "lat": -31.8,
+        "lon": 96.3224,
+        "sweep": {
+          "HA01": [
+            {
+              "z_sofar_m": 800.0,
+              "inchannel_delta_tl_dB": 4.11,
+              "inchannel_z_s_eff": 800.0,
+              "surface10m_delta_tl_dB": 5.78,
+              "surface10m_tl_real_dB": 133.01
+            },
+            {
+              "z_sofar_m": 950.0,
+              "inchannel_delta_tl_dB": 6.17,
+              "inchannel_z_s_eff": 950.0,
+              "surface10m_delta_tl_dB": 9.72,
+              "surface10m_tl_real_dB": 136.41
+            },
+            {
+              "z_sofar_m": 1100.0,
+              "inchannel_delta_tl_dB": 8.41,
+              "inchannel_z_s_eff": 1100.0,
+              "surface10m_delta_tl_dB": 14.07,
+              "surface10m_tl_real_dB": 141.41
+            },
+            {
+              "z_sofar_m": 1250.0,
+              "inchannel_delta_tl_dB": 11.81,
+              "inchannel_z_s_eff": 1250.0,
+              "surface10m_delta_tl_dB": 16.58,
+              "surface10m_tl_real_dB": 145.75
+            },
+            {
+              "z_sofar_m": 1400.0,
+              "inchannel_delta_tl_dB": 18.92,
+              "inchannel_z_s_eff": 1400.0,
+              "surface10m_delta_tl_dB": 12.85,
+              "surface10m_tl_real_dB": 148.35
+            }
+          ],
+          "HA08s": [
+            {
+              "z_sofar_m": 800.0,
+              "inchannel_delta_tl_dB": 3.62,
+              "inchannel_z_s_eff": 800.0,
+              "surface10m_delta_tl_dB": 8.53,
+              "surface10m_tl_real_dB": 138.91
+            },
+            {
+              "z_sofar_m": 950.0,
+              "inchannel_delta_tl_dB": 3.96,
+              "inchannel_z_s_eff": 950.0,
+              "surface10m_delta_tl_dB": 19.54,
+              "surface10m_tl_real_dB": 150.35
+            },
+            {
+              "z_sofar_m": 1100.0,
+              "inchannel_delta_tl_dB": 5.17,
+              "inchannel_z_s_eff": 1100.0,
+              "surface10m_delta_tl_dB": 16.84,
+              "surface10m_tl_real_dB": 148.13
+            },
+            {
+              "z_sofar_m": 1250.0,
+              "inchannel_delta_tl_dB": 8.37,
+              "inchannel_z_s_eff": 1250.0,
+              "surface10m_delta_tl_dB": 10.61,
+              "surface10m_tl_real_dB": 144.52
+            },
+            {
+              "z_sofar_m": 1400.0,
+              "inchannel_delta_tl_dB": 13.6,
+              "inchannel_z_s_eff": 1400.0,
+              "surface10m_delta_tl_dB": 7.21,
+              "surface10m_tl_real_dB": 147.22
+            }
+          ]
+        }
+      },
+      {
+        "id": "31.9S_0NM",
+        "lat": -31.9,
+        "lon": 96.2278,
+        "sweep": {
+          "HA01": [
+            {
+              "z_sofar_m": 800.0,
+              "inchannel_delta_tl_dB": 4.47,
+              "inchannel_z_s_eff": 800.0,
+              "surface10m_delta_tl_dB": 3.32,
+              "surface10m_tl_real_dB": 131.41
+            },
+            {
+              "z_sofar_m": 950.0,
+              "inchannel_delta_tl_dB": 6.87,
+              "inchannel_z_s_eff": 950.0,
+              "surface10m_delta_tl_dB": 8.44,
+              "surface10m_tl_real_dB": 135.41
+            },
+            {
+              "z_sofar_m": 1100.0,
+              "inchannel_delta_tl_dB": 11.33,
+              "inchannel_z_s_eff": 1095.0,
+              "surface10m_delta_tl_dB": 10.11,
+              "surface10m_tl_real_dB": 137.42
+            },
+            {
+              "z_sofar_m": 1250.0,
+              "inchannel_delta_tl_dB": 12.45,
+              "inchannel_z_s_eff": 1095.0,
+              "surface10m_delta_tl_dB": 13.48,
+              "surface10m_tl_real_dB": 142.62
+            },
+            {
+              "z_sofar_m": 1400.0,
+              "inchannel_delta_tl_dB": 13.34,
+              "inchannel_z_s_eff": 1095.0,
+              "surface10m_delta_tl_dB": 5.07,
+              "surface10m_tl_real_dB": 140.68
+            }
+          ],
+          "HA08s": [
+            {
+              "z_sofar_m": 800.0,
+              "inchannel_delta_tl_dB": 3.49,
+              "inchannel_z_s_eff": 800.0,
+              "surface10m_delta_tl_dB": -0.38,
+              "surface10m_tl_real_dB": 130.04
+            },
+            {
+              "z_sofar_m": 950.0,
+              "inchannel_delta_tl_dB": 6.15,
+              "inchannel_z_s_eff": 950.0,
+              "surface10m_delta_tl_dB": 1.13,
+              "surface10m_tl_real_dB": 131.88
+            },
+            {
+              "z_sofar_m": 1100.0,
+              "inchannel_delta_tl_dB": 11.83,
+              "inchannel_z_s_eff": 1095.0,
+              "surface10m_delta_tl_dB": 4.11,
+              "surface10m_tl_real_dB": 135.48
+            },
+            {
+              "z_sofar_m": 1250.0,
+              "inchannel_delta_tl_dB": 16.97,
+              "inchannel_z_s_eff": 1095.0,
+              "surface10m_delta_tl_dB": 4.03,
+              "surface10m_tl_real_dB": 137.91
+            },
+            {
+              "z_sofar_m": 1400.0,
+              "inchannel_delta_tl_dB": 19.11,
+              "inchannel_z_s_eff": 1095.0,
+              "surface10m_delta_tl_dB": 5.99,
+              "surface10m_tl_real_dB": 145.84
+            }
+          ]
+        }
+      },
+      {
+        "id": "31.9S_p10NM",
+        "lat": -32.0049,
+        "lon": 96.3803,
+        "sweep": {
+          "HA01": [
+            {
+              "z_sofar_m": 800.0,
+              "inchannel_delta_tl_dB": 8.07,
+              "inchannel_z_s_eff": 800.0,
+              "surface10m_delta_tl_dB": -1.51,
+              "surface10m_tl_real_dB": 125.15
+            },
+            {
+              "z_sofar_m": 950.0,
+              "inchannel_delta_tl_dB": 8.89,
+              "inchannel_z_s_eff": 831.3,
+              "surface10m_delta_tl_dB": 1.07,
+              "surface10m_tl_real_dB": 127.37
+            },
+            {
+              "z_sofar_m": 1100.0,
+              "inchannel_delta_tl_dB": 10.37,
+              "inchannel_z_s_eff": 831.3,
+              "surface10m_delta_tl_dB": 2.52,
+              "surface10m_tl_real_dB": 129.25
+            },
+            {
+              "z_sofar_m": 1250.0,
+              "inchannel_delta_tl_dB": 10.85,
+              "inchannel_z_s_eff": 831.3,
+              "surface10m_delta_tl_dB": 4.05,
+              "surface10m_tl_real_dB": 133.1
+            },
+            {
+              "z_sofar_m": 1400.0,
+              "inchannel_delta_tl_dB": 14.75,
+              "inchannel_z_s_eff": 831.3,
+              "surface10m_delta_tl_dB": 2.61,
+              "surface10m_tl_real_dB": 136.75
+            }
+          ],
+          "HA08s": [
+            {
+              "z_sofar_m": 800.0,
+              "inchannel_delta_tl_dB": 6.18,
+              "inchannel_z_s_eff": 800.0,
+              "surface10m_delta_tl_dB": -2.58,
+              "surface10m_tl_real_dB": 128.59
+            },
+            {
+              "z_sofar_m": 950.0,
+              "inchannel_delta_tl_dB": 8.23,
+              "inchannel_z_s_eff": 831.3,
+              "surface10m_delta_tl_dB": 0.24,
+              "surface10m_tl_real_dB": 131.48
+            },
+            {
+              "z_sofar_m": 1100.0,
+              "inchannel_delta_tl_dB": 10.72,
+              "inchannel_z_s_eff": 831.3,
+              "surface10m_delta_tl_dB": 3.47,
+              "surface10m_tl_real_dB": 134.93
+            },
+            {
+              "z_sofar_m": 1250.0,
+              "inchannel_delta_tl_dB": 13.96,
+              "inchannel_z_s_eff": 831.3,
+              "surface10m_delta_tl_dB": 8.64,
+              "surface10m_tl_real_dB": 142.51
+            },
+            {
+              "z_sofar_m": 1400.0,
+              "inchannel_delta_tl_dB": 18.98,
+              "inchannel_z_s_eff": 831.3,
+              "surface10m_delta_tl_dB": 7.51,
+              "surface10m_tl_real_dB": 147.41
+            }
+          ]
+        }
+      },
+      {
+        "id": "32.0S_0NM",
+        "lat": -32.0,
+        "lon": 96.1324,
+        "sweep": {
+          "HA01": [
+            {
+              "z_sofar_m": 800.0,
+              "inchannel_delta_tl_dB": 12.1,
+              "inchannel_z_s_eff": 800.0,
+              "surface10m_delta_tl_dB": 15.32,
+              "surface10m_tl_real_dB": 143.19
+            },
+            {
+              "z_sofar_m": 950.0,
+              "inchannel_delta_tl_dB": 12.52,
+              "inchannel_z_s_eff": 950.0,
+              "surface10m_delta_tl_dB": 14.15,
+              "surface10m_tl_real_dB": 140.95
+            },
+            {
+              "z_sofar_m": 1100.0,
+              "inchannel_delta_tl_dB": 14.11,
+              "inchannel_z_s_eff": 1100.0,
+              "surface10m_delta_tl_dB": 23.81,
+              "surface10m_tl_real_dB": 151.79
+            },
+            {
+              "z_sofar_m": 1250.0,
+              "inchannel_delta_tl_dB": 17.16,
+              "inchannel_z_s_eff": 1250.0,
+              "surface10m_delta_tl_dB": 20.89,
+              "surface10m_tl_real_dB": 149.83
+            },
+            {
+              "z_sofar_m": 1400.0,
+              "inchannel_delta_tl_dB": 19.3,
+              "inchannel_z_s_eff": 1400.0,
+              "surface10m_delta_tl_dB": 15.36,
+              "surface10m_tl_real_dB": 151.15
+            }
+          ],
+          "HA08s": [
+            {
+              "z_sofar_m": 800.0,
+              "inchannel_delta_tl_dB": 8.43,
+              "inchannel_z_s_eff": 800.0,
+              "surface10m_delta_tl_dB": 7.46,
+              "surface10m_tl_real_dB": 138.04
+            },
+            {
+              "z_sofar_m": 950.0,
+              "inchannel_delta_tl_dB": 11.68,
+              "inchannel_z_s_eff": 950.0,
+              "surface10m_delta_tl_dB": 10.61,
+              "surface10m_tl_real_dB": 141.44
+            },
+            {
+              "z_sofar_m": 1100.0,
+              "inchannel_delta_tl_dB": 15.84,
+              "inchannel_z_s_eff": 1100.0,
+              "surface10m_delta_tl_dB": 14.25,
+              "surface10m_tl_real_dB": 145.62
+            },
+            {
+              "z_sofar_m": 1250.0,
+              "inchannel_delta_tl_dB": 22.58,
+              "inchannel_z_s_eff": 1250.0,
+              "surface10m_delta_tl_dB": 16.87,
+              "surface10m_tl_real_dB": 150.87
+            },
+            {
+              "z_sofar_m": 1400.0,
+              "inchannel_delta_tl_dB": 27.57,
+              "inchannel_z_s_eff": 1400.0,
+              "surface10m_delta_tl_dB": 17.61,
+              "surface10m_tl_real_dB": 157.43
+            }
+          ]
+        }
+      },
+      {
+        "id": "32.1S_m30NM",
+        "lat": -31.7817,
+        "lon": 95.5823,
+        "sweep": {
+          "HA01": [
+            {
+              "z_sofar_m": 800.0,
+              "inchannel_delta_tl_dB": 9.59,
+              "inchannel_z_s_eff": 800.0,
+              "surface10m_delta_tl_dB": 6.83,
+              "surface10m_tl_real_dB": 134.59
+            },
+            {
+              "z_sofar_m": 950.0,
+              "inchannel_delta_tl_dB": 14.12,
+              "inchannel_z_s_eff": 918.6,
+              "surface10m_delta_tl_dB": 9.57,
+              "surface10m_tl_real_dB": 136.93
+            },
+            {
+              "z_sofar_m": 1100.0,
+              "inchannel_delta_tl_dB": 16.53,
+              "inchannel_z_s_eff": 918.6,
+              "surface10m_delta_tl_dB": 12.21,
+              "surface10m_tl_real_dB": 140.28
+            },
+            {
+              "z_sofar_m": 1250.0,
+              "inchannel_delta_tl_dB": 19.54,
+              "inchannel_z_s_eff": 918.6,
+              "surface10m_delta_tl_dB": 17.88,
+              "surface10m_tl_real_dB": 147.25
+            },
+            {
+              "z_sofar_m": 1400.0,
+              "inchannel_delta_tl_dB": 24.28,
+              "inchannel_z_s_eff": 918.6,
+              "surface10m_delta_tl_dB": 18.62,
+              "surface10m_tl_real_dB": 154.59
+            }
+          ],
+          "HA08s": [
+            {
+              "z_sofar_m": 800.0,
+              "inchannel_delta_tl_dB": 7.03,
+              "inchannel_z_s_eff": 800.0,
+              "surface10m_delta_tl_dB": 4.42,
+              "surface10m_tl_real_dB": 134.84
+            },
+            {
+              "z_sofar_m": 950.0,
+              "inchannel_delta_tl_dB": 11.58,
+              "inchannel_z_s_eff": 918.6,
+              "surface10m_delta_tl_dB": 4.7,
+              "surface10m_tl_real_dB": 135.74
+            },
+            {
+              "z_sofar_m": 1100.0,
+              "inchannel_delta_tl_dB": 13.74,
+              "inchannel_z_s_eff": 918.6,
+              "surface10m_delta_tl_dB": 7.88,
+              "surface10m_tl_real_dB": 139.22
+            },
+            {
+              "z_sofar_m": 1250.0,
+              "inchannel_delta_tl_dB": 13.9,
+              "inchannel_z_s_eff": 918.6,
+              "surface10m_delta_tl_dB": 10.19,
+              "surface10m_tl_real_dB": 144.05
+            },
+            {
+              "z_sofar_m": 1400.0,
+              "inchannel_delta_tl_dB": 14.46,
+              "inchannel_z_s_eff": 918.6,
+              "surface10m_delta_tl_dB": 9.75,
+              "surface10m_tl_real_dB": 149.68
+            }
+          ]
+        }
+      },
+      {
+        "id": "32.2S_0NM",
+        "lat": -32.2,
+        "lon": 95.9393,
+        "sweep": {
+          "HA01": [
+            {
+              "z_sofar_m": 800.0,
+              "inchannel_delta_tl_dB": 0.74,
+              "inchannel_z_s_eff": 800.0,
+              "surface10m_delta_tl_dB": 3.18,
+              "surface10m_tl_real_dB": 129.52
+            },
+            {
+              "z_sofar_m": 950.0,
+              "inchannel_delta_tl_dB": 0.65,
+              "inchannel_z_s_eff": 950.0,
+              "surface10m_delta_tl_dB": 5.27,
+              "surface10m_tl_real_dB": 132.16
+            },
+            {
+              "z_sofar_m": 1100.0,
+              "inchannel_delta_tl_dB": 1.12,
+              "inchannel_z_s_eff": 1100.0,
+              "surface10m_delta_tl_dB": 8.93,
+              "surface10m_tl_real_dB": 135.55
+            },
+            {
+              "z_sofar_m": 1250.0,
+              "inchannel_delta_tl_dB": 1.97,
+              "inchannel_z_s_eff": 1250.0,
+              "surface10m_delta_tl_dB": 9.76,
+              "surface10m_tl_real_dB": 138.46
+            },
+            {
+              "z_sofar_m": 1400.0,
+              "inchannel_delta_tl_dB": 2.07,
+              "inchannel_z_s_eff": 1400.0,
+              "surface10m_delta_tl_dB": 9.23,
+              "surface10m_tl_real_dB": 142.77
+            }
+          ],
+          "HA08s": [
+            {
+              "z_sofar_m": 800.0,
+              "inchannel_delta_tl_dB": 14.38,
+              "inchannel_z_s_eff": 800.0,
+              "surface10m_delta_tl_dB": 16.52,
+              "surface10m_tl_real_dB": 146.2
+            },
+            {
+              "z_sofar_m": 950.0,
+              "inchannel_delta_tl_dB": 17.66,
+              "inchannel_z_s_eff": 950.0,
+              "surface10m_delta_tl_dB": 22.47,
+              "surface10m_tl_real_dB": 152.83
+            },
+            {
+              "z_sofar_m": 1100.0,
+              "inchannel_delta_tl_dB": 23.23,
+              "inchannel_z_s_eff": 1100.0,
+              "surface10m_delta_tl_dB": 27.93,
+              "surface10m_tl_real_dB": 158.91
+            },
+            {
+              "z_sofar_m": 1250.0,
+              "inchannel_delta_tl_dB": 27.52,
+              "inchannel_z_s_eff": 1250.0,
+              "surface10m_delta_tl_dB": 33.6,
+              "surface10m_tl_real_dB": 166.81
+            },
+            {
+              "z_sofar_m": 1400.0,
+              "inchannel_delta_tl_dB": 30.93,
+              "inchannel_z_s_eff": 1400.0,
+              "surface10m_delta_tl_dB": 32.58,
+              "surface10m_tl_real_dB": 170.67
+            }
+          ]
+        }
+      }
+    ],
+    "test3_3d_azimuthal_refraction_diffraction": [
+      {
+        "id": "31.9S_0NM",
+        "lat": -31.9,
+        "lon": 96.2278,
+        "stations": {
+          "HA01": {
+            "range_km": 1694.7,
+            "fresnel_W_F_km": 5.17,
+            "gc_inchan_dB": 11.98,
+            "min_inchan_pure_refrac_pm3deg_dB": 8.5,
+            "min_inchan_with_diffrac_pm3deg_dB": 11.98,
+            "gc_surf10m_dB": 9.0,
+            "min_surf10m_pure_refrac_pm3deg_dB": 3.19,
+            "min_surf10m_with_diffrac_pm3deg_dB": 9.0,
+            "az_scans": [
+              {
+                "delta_az_deg": -3.0,
+                "y_max_km": -28.3,
+                "min_depth_m": 1197.7,
+                "inchan_pure_refrac_dB": 8.94,
+                "inchan_with_diffrac_dB": 24.97,
+                "surf10m_pure_refrac_dB": 3.19,
+                "surf10m_with_diffrac_dB": 19.22
+              },
+              {
+                "delta_az_deg": -2.0,
+                "y_max_km": -18.8,
+                "min_depth_m": 1206.0,
+                "inchan_pure_refrac_dB": 8.5,
+                "inchan_with_diffrac_dB": 21.78,
+                "surf10m_pure_refrac_dB": 3.48,
+                "surf10m_with_diffrac_dB": 16.76
+              },
+              {
+                "delta_az_deg": -1.0,
+                "y_max_km": -9.4,
+                "min_depth_m": 1194.9,
+                "inchan_pure_refrac_dB": 16.66,
+                "inchan_with_diffrac_dB": 26.55,
+                "surf10m_pure_refrac_dB": 16.78,
+                "surf10m_with_diffrac_dB": 26.67
+              },
+              {
+                "delta_az_deg": 0.0,
+                "y_max_km": 0.0,
+                "min_depth_m": 1213.6,
+                "inchan_pure_refrac_dB": 11.98,
+                "inchan_with_diffrac_dB": 11.98,
+                "surf10m_pure_refrac_dB": 9.0,
+                "surf10m_with_diffrac_dB": 9.0
+              },
+              {
+                "delta_az_deg": 1.0,
+                "y_max_km": 9.4,
+                "min_depth_m": 1230.9,
+                "inchan_pure_refrac_dB": 13.65,
+                "inchan_with_diffrac_dB": 23.54,
+                "surf10m_pure_refrac_dB": 10.59,
+                "surf10m_with_diffrac_dB": 20.48
+              },
+              {
+                "delta_az_deg": 2.0,
+                "y_max_km": 18.8,
+                "min_depth_m": 1076.3,
+                "inchan_pure_refrac_dB": 12.34,
+                "inchan_with_diffrac_dB": 25.62,
+                "surf10m_pure_refrac_dB": 14.69,
+                "surf10m_with_diffrac_dB": 27.97
+              },
+              {
+                "delta_az_deg": 3.0,
+                "y_max_km": 28.3,
+                "min_depth_m": 1212.7,
+                "inchan_pure_refrac_dB": 11.43,
+                "inchan_with_diffrac_dB": 27.46,
+                "surf10m_pure_refrac_dB": 15.06,
+                "surf10m_with_diffrac_dB": 31.09
+              }
+            ]
+          },
+          "HA08s": {
+            "range_km": 3648.6,
+            "fresnel_W_F_km": 1.72,
+            "gc_inchan_dB": 12.53,
+            "min_inchan_pure_refrac_pm3deg_dB": 7.85,
+            "min_inchan_with_diffrac_pm3deg_dB": 12.53,
+            "gc_surf10m_dB": 5.81,
+            "min_surf10m_pure_refrac_pm3deg_dB": 2.12,
+            "min_surf10m_with_diffrac_pm3deg_dB": 5.81,
+            "az_scans": [
+              {
+                "delta_az_deg": -3.0,
+                "y_max_km": -60.9,
+                "min_depth_m": 1292.0,
+                "inchan_pure_refrac_dB": 7.85,
+                "inchan_with_diffrac_dB": 17.57,
+                "surf10m_pure_refrac_dB": 2.12,
+                "surf10m_with_diffrac_dB": 11.84
+              },
+              {
+                "delta_az_deg": -2.0,
+                "y_max_km": -40.6,
+                "min_depth_m": 1290.1,
+                "inchan_pure_refrac_dB": 8.21,
+                "inchan_with_diffrac_dB": 16.72,
+                "surf10m_pure_refrac_dB": 4.04,
+                "surf10m_with_diffrac_dB": 12.55
+              },
+              {
+                "delta_az_deg": -1.0,
+                "y_max_km": -20.3,
+                "min_depth_m": 1288.7,
+                "inchan_pure_refrac_dB": 9.67,
+                "inchan_with_diffrac_dB": 16.95,
+                "surf10m_pure_refrac_dB": 5.08,
+                "surf10m_with_diffrac_dB": 12.36
+              },
+              {
+                "delta_az_deg": 0.0,
+                "y_max_km": 0.0,
+                "min_depth_m": 1287.3,
+                "inchan_pure_refrac_dB": 12.53,
+                "inchan_with_diffrac_dB": 12.53,
+                "surf10m_pure_refrac_dB": 5.81,
+                "surf10m_with_diffrac_dB": 5.81
+              },
+              {
+                "delta_az_deg": 1.0,
+                "y_max_km": 20.3,
+                "min_depth_m": 1285.9,
+                "inchan_pure_refrac_dB": 12.85,
+                "inchan_with_diffrac_dB": 20.13,
+                "surf10m_pure_refrac_dB": 4.9,
+                "surf10m_with_diffrac_dB": 12.18
+              },
+              {
+                "delta_az_deg": 2.0,
+                "y_max_km": 40.6,
+                "min_depth_m": 1284.2,
+                "inchan_pure_refrac_dB": 18.97,
+                "inchan_with_diffrac_dB": 27.48,
+                "surf10m_pure_refrac_dB": 10.41,
+                "surf10m_with_diffrac_dB": 18.92
+              },
+              {
+                "delta_az_deg": 3.0,
+                "y_max_km": 60.9,
+                "min_depth_m": 1282.4,
+                "inchan_pure_refrac_dB": 15.88,
+                "inchan_with_diffrac_dB": 25.6,
+                "surf10m_pure_refrac_dB": 9.48,
+                "surf10m_with_diffrac_dB": 19.2
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "31.9S_p10NM",
+        "lat": -32.0049,
+        "lon": 96.3803,
+        "stations": {
+          "HA01": {
+            "range_km": 1677.6,
+            "fresnel_W_F_km": 1.72,
+            "gc_inchan_dB": 11.5,
+            "min_inchan_pure_refrac_pm3deg_dB": 7.37,
+            "min_inchan_with_diffrac_pm3deg_dB": 11.5,
+            "gc_surf10m_dB": 2.2,
+            "min_surf10m_pure_refrac_pm3deg_dB": 0.15,
+            "min_surf10m_with_diffrac_pm3deg_dB": 2.2,
+            "az_scans": [
+              {
+                "delta_az_deg": -3.0,
+                "y_max_km": -28.0,
+                "min_depth_m": 1031.3,
+                "inchan_pure_refrac_dB": 7.37,
+                "inchan_with_diffrac_dB": 17.09,
+                "surf10m_pure_refrac_dB": 1.34,
+                "surf10m_with_diffrac_dB": 11.06
+              },
+              {
+                "delta_az_deg": -2.0,
+                "y_max_km": -18.6,
+                "min_depth_m": 1031.3,
+                "inchan_pure_refrac_dB": 9.73,
+                "inchan_with_diffrac_dB": 18.25,
+                "surf10m_pure_refrac_dB": 0.15,
+                "surf10m_with_diffrac_dB": 8.67
+              },
+              {
+                "delta_az_deg": -1.0,
+                "y_max_km": -9.3,
+                "min_depth_m": 1031.3,
+                "inchan_pure_refrac_dB": 21.71,
+                "inchan_with_diffrac_dB": 28.99,
+                "surf10m_pure_refrac_dB": 0.31,
+                "surf10m_with_diffrac_dB": 7.59
+              },
+              {
+                "delta_az_deg": 0.0,
+                "y_max_km": 0.0,
+                "min_depth_m": 1031.3,
+                "inchan_pure_refrac_dB": 11.5,
+                "inchan_with_diffrac_dB": 11.5,
+                "surf10m_pure_refrac_dB": 2.2,
+                "surf10m_with_diffrac_dB": 2.2
+              },
+              {
+                "delta_az_deg": 1.0,
+                "y_max_km": 9.3,
+                "min_depth_m": 1031.3,
+                "inchan_pure_refrac_dB": 9.45,
+                "inchan_with_diffrac_dB": 16.73,
+                "surf10m_pure_refrac_dB": 1.74,
+                "surf10m_with_diffrac_dB": 9.02
+              },
+              {
+                "delta_az_deg": 2.0,
+                "y_max_km": 18.6,
+                "min_depth_m": 1031.3,
+                "inchan_pure_refrac_dB": 9.03,
+                "inchan_with_diffrac_dB": 17.55,
+                "surf10m_pure_refrac_dB": 3.34,
+                "surf10m_with_diffrac_dB": 11.86
+              },
+              {
+                "delta_az_deg": 3.0,
+                "y_max_km": 28.0,
+                "min_depth_m": 1031.3,
+                "inchan_pure_refrac_dB": 10.92,
+                "inchan_with_diffrac_dB": 20.64,
+                "surf10m_pure_refrac_dB": 7.8,
+                "surf10m_with_diffrac_dB": 17.52
+              }
+            ]
+          },
+          "HA08s": {
+            "range_km": 3667.1,
+            "fresnel_W_F_km": 1.72,
+            "gc_inchan_dB": 11.67,
+            "min_inchan_pure_refrac_pm3deg_dB": 4.71,
+            "min_inchan_with_diffrac_pm3deg_dB": 11.67,
+            "gc_surf10m_dB": 4.82,
+            "min_surf10m_pure_refrac_pm3deg_dB": 2.7,
+            "min_surf10m_with_diffrac_pm3deg_dB": 4.82,
+            "az_scans": [
+              {
+                "delta_az_deg": -3.0,
+                "y_max_km": -61.2,
+                "min_depth_m": 1029.7,
+                "inchan_pure_refrac_dB": 4.71,
+                "inchan_with_diffrac_dB": 14.43,
+                "surf10m_pure_refrac_dB": 9.98,
+                "surf10m_with_diffrac_dB": 19.7
+              },
+              {
+                "delta_az_deg": -2.0,
+                "y_max_km": -40.8,
+                "min_depth_m": 1023.4,
+                "inchan_pure_refrac_dB": 5.42,
+                "inchan_with_diffrac_dB": 13.93,
+                "surf10m_pure_refrac_dB": 4.99,
+                "surf10m_with_diffrac_dB": 13.5
+              },
+              {
+                "delta_az_deg": -1.0,
+                "y_max_km": -20.4,
+                "min_depth_m": 1017.5,
+                "inchan_pure_refrac_dB": 7.55,
+                "inchan_with_diffrac_dB": 14.83,
+                "surf10m_pure_refrac_dB": 2.7,
+                "surf10m_with_diffrac_dB": 9.98
+              },
+              {
+                "delta_az_deg": 0.0,
+                "y_max_km": 0.0,
+                "min_depth_m": 1012.1,
+                "inchan_pure_refrac_dB": 11.67,
+                "inchan_with_diffrac_dB": 11.67,
+                "surf10m_pure_refrac_dB": 4.82,
+                "surf10m_with_diffrac_dB": 4.82
+              },
+              {
+                "delta_az_deg": 1.0,
+                "y_max_km": 20.4,
+                "min_depth_m": 1008.0,
+                "inchan_pure_refrac_dB": 9.57,
+                "inchan_with_diffrac_dB": 16.85,
+                "surf10m_pure_refrac_dB": 5.26,
+                "surf10m_with_diffrac_dB": 12.54
+              },
+              {
+                "delta_az_deg": 2.0,
+                "y_max_km": 40.8,
+                "min_depth_m": 1004.7,
+                "inchan_pure_refrac_dB": 14.24,
+                "inchan_with_diffrac_dB": 22.75,
+                "surf10m_pure_refrac_dB": 11.99,
+                "surf10m_with_diffrac_dB": 20.5
+              },
+              {
+                "delta_az_deg": 3.0,
+                "y_max_km": 61.2,
+                "min_depth_m": 1001.5,
+                "inchan_pure_refrac_dB": 12.56,
+                "inchan_with_diffrac_dB": 22.28,
+                "surf10m_pure_refrac_dB": 11.42,
+                "surf10m_with_diffrac_dB": 21.14
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "32.0S_0NM",
+        "lat": -32.0,
+        "lon": 96.1324,
+        "stations": {
+          "HA01": {
+            "range_km": 1700.3,
+            "fresnel_W_F_km": 2.11,
+            "gc_inchan_dB": 14.38,
+            "min_inchan_pure_refrac_pm3deg_dB": 9.59,
+            "min_inchan_with_diffrac_pm3deg_dB": 14.38,
+            "gc_surf10m_dB": 21.94,
+            "min_surf10m_pure_refrac_pm3deg_dB": 6.53,
+            "min_surf10m_with_diffrac_pm3deg_dB": 15.6,
+            "az_scans": [
+              {
+                "delta_az_deg": -3.0,
+                "y_max_km": -28.4,
+                "min_depth_m": 1081.7,
+                "inchan_pure_refrac_dB": 16.02,
+                "inchan_with_diffrac_dB": 26.54,
+                "surf10m_pure_refrac_dB": 12.61,
+                "surf10m_with_diffrac_dB": 23.13
+              },
+              {
+                "delta_az_deg": -2.0,
+                "y_max_km": -18.9,
+                "min_depth_m": 1038.0,
+                "inchan_pure_refrac_dB": 13.87,
+                "inchan_with_diffrac_dB": 22.94,
+                "surf10m_pure_refrac_dB": 6.53,
+                "surf10m_with_diffrac_dB": 15.6
+              },
+              {
+                "delta_az_deg": -1.0,
+                "y_max_km": -9.4,
+                "min_depth_m": 997.5,
+                "inchan_pure_refrac_dB": 9.78,
+                "inchan_with_diffrac_dB": 17.34,
+                "surf10m_pure_refrac_dB": 12.97,
+                "surf10m_with_diffrac_dB": 20.53
+              },
+              {
+                "delta_az_deg": 0.0,
+                "y_max_km": 0.0,
+                "min_depth_m": 947.0,
+                "inchan_pure_refrac_dB": 14.38,
+                "inchan_with_diffrac_dB": 14.38,
+                "surf10m_pure_refrac_dB": 21.94,
+                "surf10m_with_diffrac_dB": 21.94
+              },
+              {
+                "delta_az_deg": 1.0,
+                "y_max_km": 9.4,
+                "min_depth_m": 871.5,
+                "inchan_pure_refrac_dB": 9.59,
+                "inchan_with_diffrac_dB": 17.15,
+                "surf10m_pure_refrac_dB": 14.07,
+                "surf10m_with_diffrac_dB": 21.63
+              },
+              {
+                "delta_az_deg": 2.0,
+                "y_max_km": 18.9,
+                "min_depth_m": 835.5,
+                "inchan_pure_refrac_dB": 9.82,
+                "inchan_with_diffrac_dB": 18.89,
+                "surf10m_pure_refrac_dB": 12.38,
+                "surf10m_with_diffrac_dB": 21.45
+              },
+              {
+                "delta_az_deg": 3.0,
+                "y_max_km": 28.4,
+                "min_depth_m": 818.5,
+                "inchan_pure_refrac_dB": 12.26,
+                "inchan_with_diffrac_dB": 22.78,
+                "surf10m_pure_refrac_dB": 16.03,
+                "surf10m_with_diffrac_dB": 26.55
+              }
+            ]
+          },
+          "HA08s": {
+            "range_km": 3649.5,
+            "fresnel_W_F_km": 2.85,
+            "gc_inchan_dB": 16.73,
+            "min_inchan_pure_refrac_pm3deg_dB": 11.57,
+            "min_inchan_with_diffrac_pm3deg_dB": 16.73,
+            "gc_surf10m_dB": 15.32,
+            "min_surf10m_pure_refrac_pm3deg_dB": 12.01,
+            "min_surf10m_with_diffrac_pm3deg_dB": 15.32,
+            "az_scans": [
+              {
+                "delta_az_deg": -3.0,
+                "y_max_km": -60.9,
+                "min_depth_m": 1256.3,
+                "inchan_pure_refrac_dB": 11.57,
+                "inchan_with_diffrac_dB": 23.52,
+                "surf10m_pure_refrac_dB": 15.05,
+                "surf10m_with_diffrac_dB": 27.0
+              },
+              {
+                "delta_az_deg": -2.0,
+                "y_max_km": -40.6,
+                "min_depth_m": 1233.4,
+                "inchan_pure_refrac_dB": 12.17,
+                "inchan_with_diffrac_dB": 22.27,
+                "surf10m_pure_refrac_dB": 12.33,
+                "surf10m_with_diffrac_dB": 22.43
+              },
+              {
+                "delta_az_deg": -1.0,
+                "y_max_km": -20.3,
+                "min_depth_m": 1216.9,
+                "inchan_pure_refrac_dB": 14.77,
+                "inchan_with_diffrac_dB": 22.87,
+                "surf10m_pure_refrac_dB": 12.01,
+                "surf10m_with_diffrac_dB": 20.11
+              },
+              {
+                "delta_az_deg": 0.0,
+                "y_max_km": 0.0,
+                "min_depth_m": 1206.3,
+                "inchan_pure_refrac_dB": 16.73,
+                "inchan_with_diffrac_dB": 16.73,
+                "surf10m_pure_refrac_dB": 15.32,
+                "surf10m_with_diffrac_dB": 15.32
+              },
+              {
+                "delta_az_deg": 1.0,
+                "y_max_km": 20.3,
+                "min_depth_m": 1194.9,
+                "inchan_pure_refrac_dB": 17.84,
+                "inchan_with_diffrac_dB": 25.94,
+                "surf10m_pure_refrac_dB": 15.06,
+                "surf10m_with_diffrac_dB": 23.16
+              },
+              {
+                "delta_az_deg": 2.0,
+                "y_max_km": 40.6,
+                "min_depth_m": 1184.5,
+                "inchan_pure_refrac_dB": 17.54,
+                "inchan_with_diffrac_dB": 27.64,
+                "surf10m_pure_refrac_dB": 14.58,
+                "surf10m_with_diffrac_dB": 24.68
+              },
+              {
+                "delta_az_deg": 3.0,
+                "y_max_km": 60.9,
+                "min_depth_m": 1175.8,
+                "inchan_pure_refrac_dB": 16.62,
+                "inchan_with_diffrac_dB": 28.57,
+                "surf10m_pure_refrac_dB": 13.92,
+                "surf10m_with_diffrac_dB": 25.87
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "32.1S_m30NM",
+        "lat": -31.7817,
+        "lon": 95.5823,
+        "stations": {
+          "HA01": {
+            "range_km": 1756.9,
+            "fresnel_W_F_km": 4.47,
+            "gc_inchan_dB": 16.66,
+            "min_inchan_pure_refrac_pm3deg_dB": 10.81,
+            "min_inchan_with_diffrac_pm3deg_dB": 16.66,
+            "gc_surf10m_dB": 12.75,
+            "min_surf10m_pure_refrac_pm3deg_dB": 4.32,
+            "min_surf10m_with_diffrac_pm3deg_dB": 12.75,
+            "az_scans": [
+              {
+                "delta_az_deg": -3.0,
+                "y_max_km": -29.3,
+                "min_depth_m": 814.8,
+                "inchan_pure_refrac_dB": 12.19,
+                "inchan_with_diffrac_dB": 27.09,
+                "surf10m_pure_refrac_dB": 7.25,
+                "surf10m_with_diffrac_dB": 22.15
+              },
+              {
+                "delta_az_deg": -2.0,
+                "y_max_km": -19.5,
+                "min_depth_m": 925.4,
+                "inchan_pure_refrac_dB": 10.81,
+                "inchan_with_diffrac_dB": 23.17,
+                "surf10m_pure_refrac_dB": 6.79,
+                "surf10m_with_diffrac_dB": 19.15
+              },
+              {
+                "delta_az_deg": -1.0,
+                "y_max_km": -9.8,
+                "min_depth_m": 1029.3,
+                "inchan_pure_refrac_dB": 15.05,
+                "inchan_with_diffrac_dB": 24.39,
+                "surf10m_pure_refrac_dB": 13.75,
+                "surf10m_with_diffrac_dB": 23.09
+              },
+              {
+                "delta_az_deg": 0.0,
+                "y_max_km": 0.0,
+                "min_depth_m": 1074.8,
+                "inchan_pure_refrac_dB": 16.66,
+                "inchan_with_diffrac_dB": 16.66,
+                "surf10m_pure_refrac_dB": 12.75,
+                "surf10m_with_diffrac_dB": 12.75
+              },
+              {
+                "delta_az_deg": 1.0,
+                "y_max_km": 9.8,
+                "min_depth_m": 1110.1,
+                "inchan_pure_refrac_dB": 20.88,
+                "inchan_with_diffrac_dB": 30.22,
+                "surf10m_pure_refrac_dB": 7.54,
+                "surf10m_with_diffrac_dB": 16.88
+              },
+              {
+                "delta_az_deg": 2.0,
+                "y_max_km": 19.5,
+                "min_depth_m": 1109.1,
+                "inchan_pure_refrac_dB": 21.72,
+                "inchan_with_diffrac_dB": 34.08,
+                "surf10m_pure_refrac_dB": 8.53,
+                "surf10m_with_diffrac_dB": 20.89
+              },
+              {
+                "delta_az_deg": 3.0,
+                "y_max_km": 29.3,
+                "min_depth_m": 1108.1,
+                "inchan_pure_refrac_dB": 24.45,
+                "inchan_with_diffrac_dB": 39.35,
+                "surf10m_pure_refrac_dB": 4.32,
+                "surf10m_with_diffrac_dB": 19.22
+              }
+            ]
+          },
+          "HA08s": {
+            "range_km": 3595.0,
+            "fresnel_W_F_km": 2.11,
+            "gc_inchan_dB": 14.12,
+            "min_inchan_pure_refrac_pm3deg_dB": 11.78,
+            "min_inchan_with_diffrac_pm3deg_dB": 14.12,
+            "gc_surf10m_dB": 8.91,
+            "min_surf10m_pure_refrac_pm3deg_dB": 5.35,
+            "min_surf10m_with_diffrac_pm3deg_dB": 8.91,
+            "az_scans": [
+              {
+                "delta_az_deg": -3.0,
+                "y_max_km": -60.0,
+                "min_depth_m": 1034.1,
+                "inchan_pure_refrac_dB": 11.78,
+                "inchan_with_diffrac_dB": 22.29,
+                "surf10m_pure_refrac_dB": 5.35,
+                "surf10m_with_diffrac_dB": 15.86
+              },
+              {
+                "delta_az_deg": -2.0,
+                "y_max_km": -40.0,
+                "min_depth_m": 1032.3,
+                "inchan_pure_refrac_dB": 13.22,
+                "inchan_with_diffrac_dB": 22.28,
+                "surf10m_pure_refrac_dB": 5.66,
+                "surf10m_with_diffrac_dB": 14.72
+              },
+              {
+                "delta_az_deg": -1.0,
+                "y_max_km": -20.0,
+                "min_depth_m": 1031.9,
+                "inchan_pure_refrac_dB": 15.02,
+                "inchan_with_diffrac_dB": 22.58,
+                "surf10m_pure_refrac_dB": 6.29,
+                "surf10m_with_diffrac_dB": 13.85
+              },
+              {
+                "delta_az_deg": 0.0,
+                "y_max_km": 0.0,
+                "min_depth_m": 1032.8,
+                "inchan_pure_refrac_dB": 14.12,
+                "inchan_with_diffrac_dB": 14.12,
+                "surf10m_pure_refrac_dB": 8.91,
+                "surf10m_with_diffrac_dB": 8.91
+              },
+              {
+                "delta_az_deg": 1.0,
+                "y_max_km": 20.0,
+                "min_depth_m": 1033.6,
+                "inchan_pure_refrac_dB": 16.46,
+                "inchan_with_diffrac_dB": 24.02,
+                "surf10m_pure_refrac_dB": 10.23,
+                "surf10m_with_diffrac_dB": 17.79
+              },
+              {
+                "delta_az_deg": 2.0,
+                "y_max_km": 40.0,
+                "min_depth_m": 1034.0,
+                "inchan_pure_refrac_dB": 14.23,
+                "inchan_with_diffrac_dB": 23.29,
+                "surf10m_pure_refrac_dB": 7.93,
+                "surf10m_with_diffrac_dB": 16.99
+              },
+              {
+                "delta_az_deg": 3.0,
+                "y_max_km": 60.0,
+                "min_depth_m": 1034.5,
+                "inchan_pure_refrac_dB": 16.53,
+                "inchan_with_diffrac_dB": 27.04,
+                "surf10m_pure_refrac_dB": 9.64,
+                "surf10m_with_diffrac_dB": 20.15
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "32.2S_0NM",
+        "lat": -32.2,
+        "lon": 95.9393,
+        "stations": {
+          "HA01": {
+            "range_km": 1711.9,
+            "fresnel_W_F_km": 1.72,
+            "gc_inchan_dB": 0.7,
+            "min_inchan_pure_refrac_pm3deg_dB": 0.47,
+            "min_inchan_with_diffrac_pm3deg_dB": 0.7,
+            "gc_surf10m_dB": 8.09,
+            "min_surf10m_pure_refrac_pm3deg_dB": 1.93,
+            "min_surf10m_with_diffrac_pm3deg_dB": 7.96,
+            "az_scans": [
+              {
+                "delta_az_deg": -3.0,
+                "y_max_km": -28.6,
+                "min_depth_m": 1645.5,
+                "inchan_pure_refrac_dB": 0.47,
+                "inchan_with_diffrac_dB": 6.51,
+                "surf10m_pure_refrac_dB": 9.51,
+                "surf10m_with_diffrac_dB": 15.55
+              },
+              {
+                "delta_az_deg": -2.0,
+                "y_max_km": -19.0,
+                "min_depth_m": 1645.5,
+                "inchan_pure_refrac_dB": 0.76,
+                "inchan_with_diffrac_dB": 6.79,
+                "surf10m_pure_refrac_dB": 11.27,
+                "surf10m_with_diffrac_dB": 17.3
+              },
+              {
+                "delta_az_deg": -1.0,
+                "y_max_km": -9.5,
+                "min_depth_m": 1645.5,
+                "inchan_pure_refrac_dB": 0.89,
+                "inchan_with_diffrac_dB": 6.92,
+                "surf10m_pure_refrac_dB": 12.06,
+                "surf10m_with_diffrac_dB": 18.09
+              },
+              {
+                "delta_az_deg": 0.0,
+                "y_max_km": 0.0,
+                "min_depth_m": 1645.5,
+                "inchan_pure_refrac_dB": 0.7,
+                "inchan_with_diffrac_dB": 0.7,
+                "surf10m_pure_refrac_dB": 8.09,
+                "surf10m_with_diffrac_dB": 8.09
+              },
+              {
+                "delta_az_deg": 1.0,
+                "y_max_km": 9.5,
+                "min_depth_m": 1645.5,
+                "inchan_pure_refrac_dB": 1.33,
+                "inchan_with_diffrac_dB": 7.36,
+                "surf10m_pure_refrac_dB": 4.58,
+                "surf10m_with_diffrac_dB": 10.61
+              },
+              {
+                "delta_az_deg": 2.0,
+                "y_max_km": 19.0,
+                "min_depth_m": 1645.5,
+                "inchan_pure_refrac_dB": 3.39,
+                "inchan_with_diffrac_dB": 9.42,
+                "surf10m_pure_refrac_dB": 1.93,
+                "surf10m_with_diffrac_dB": 7.96
+              },
+              {
+                "delta_az_deg": 3.0,
+                "y_max_km": 28.6,
+                "min_depth_m": 1643.7,
+                "inchan_pure_refrac_dB": 2.68,
+                "inchan_with_diffrac_dB": 8.72,
+                "surf10m_pure_refrac_dB": 11.91,
+                "surf10m_with_diffrac_dB": 17.95
+              }
+            ]
+          },
+          "HA08s": {
+            "range_km": 3651.4,
+            "fresnel_W_F_km": 4.68,
+            "gc_inchan_dB": 25.7,
+            "min_inchan_pure_refrac_pm3deg_dB": 15.82,
+            "min_inchan_with_diffrac_pm3deg_dB": 25.7,
+            "gc_surf10m_dB": 30.91,
+            "min_surf10m_pure_refrac_pm3deg_dB": 18.61,
+            "min_surf10m_with_diffrac_pm3deg_dB": 30.91,
+            "az_scans": [
+              {
+                "delta_az_deg": -3.0,
+                "y_max_km": -60.9,
+                "min_depth_m": 963.6,
+                "inchan_pure_refrac_dB": 15.82,
+                "inchan_with_diffrac_dB": 30.9,
+                "surf10m_pure_refrac_dB": 18.87,
+                "surf10m_with_diffrac_dB": 33.95
+              },
+              {
+                "delta_az_deg": -2.0,
+                "y_max_km": -40.6,
+                "min_depth_m": 967.1,
+                "inchan_pure_refrac_dB": 16.07,
+                "inchan_with_diffrac_dB": 28.58,
+                "surf10m_pure_refrac_dB": 18.61,
+                "surf10m_with_diffrac_dB": 31.12
+              },
+              {
+                "delta_az_deg": -1.0,
+                "y_max_km": -20.3,
+                "min_depth_m": 973.1,
+                "inchan_pure_refrac_dB": 20.32,
+                "inchan_with_diffrac_dB": 29.75,
+                "surf10m_pure_refrac_dB": 22.77,
+                "surf10m_with_diffrac_dB": 32.2
+              },
+              {
+                "delta_az_deg": 0.0,
+                "y_max_km": 0.0,
+                "min_depth_m": 978.9,
+                "inchan_pure_refrac_dB": 25.7,
+                "inchan_with_diffrac_dB": 25.7,
+                "surf10m_pure_refrac_dB": 30.91,
+                "surf10m_with_diffrac_dB": 30.91
+              },
+              {
+                "delta_az_deg": 1.0,
+                "y_max_km": 20.3,
+                "min_depth_m": 987.8,
+                "inchan_pure_refrac_dB": 20.57,
+                "inchan_with_diffrac_dB": 30.0,
+                "surf10m_pure_refrac_dB": 29.13,
+                "surf10m_with_diffrac_dB": 38.56
+              },
+              {
+                "delta_az_deg": 2.0,
+                "y_max_km": 40.6,
+                "min_depth_m": 997.1,
+                "inchan_pure_refrac_dB": 19.1,
+                "inchan_with_diffrac_dB": 31.61,
+                "surf10m_pure_refrac_dB": 25.79,
+                "surf10m_with_diffrac_dB": 38.3
+              },
+              {
+                "delta_az_deg": 3.0,
+                "y_max_km": 60.9,
+                "min_depth_m": 959.5,
+                "inchan_pure_refrac_dB": 20.9,
+                "inchan_with_diffrac_dB": 35.98,
+                "surf10m_pure_refrac_dB": 28.15,
+                "surf10m_with_diffrac_dB": 43.23
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "test4_ha01_bottom_bounce_and_surface_duct": [
+      {
+        "id": "31.9S_0NM",
+        "lat": -31.9,
+        "lon": 96.2278,
+        "basalt_bottom_bounce": [
+          {
+            "alpha_bot_dB_per_lam": 0.5,
+            "c_bot_m_s": 2800.0,
+            "inchan_delta_tl_dB": 10.8,
+            "surf10m_delta_tl_dB": 8.7,
+            "surf10m_tl_real_dB": 136.6
+          },
+          {
+            "alpha_bot_dB_per_lam": 0.1,
+            "c_bot_m_s": 2800.0,
+            "inchan_delta_tl_dB": 10.64,
+            "surf10m_delta_tl_dB": 8.4,
+            "surf10m_tl_real_dB": 136.26
+          },
+          {
+            "alpha_bot_dB_per_lam": 0.05,
+            "c_bot_m_s": 2800.0,
+            "inchan_delta_tl_dB": 10.63,
+            "surf10m_delta_tl_dB": 8.35,
+            "surf10m_tl_real_dB": 136.21
+          },
+          {
+            "alpha_bot_dB_per_lam": 0.05,
+            "c_bot_m_s": 3500.0,
+            "inchan_delta_tl_dB": 13.75,
+            "surf10m_delta_tl_dB": 15.71,
+            "surf10m_tl_real_dB": 143.57
+          }
+        ],
+        "surface_mixed_layer_duct": [
+          {
+            "h_mix_m": 60.0,
+            "theoretical_duct_cutoff_hz": 174.4,
+            "pe5_surf10m_delta_tl_dB": 8.7,
+            "pe5_surf10m_tl_real_dB": 136.6,
+            "pe15_surf10m_delta_tl_dB": 15.2,
+            "pe15_surf10m_tl_real_dB": 144.72
+          },
+          {
+            "h_mix_m": 100.0,
+            "theoretical_duct_cutoff_hz": 81.1,
+            "pe5_surf10m_delta_tl_dB": 9.48,
+            "pe5_surf10m_tl_real_dB": 137.96,
+            "pe15_surf10m_delta_tl_dB": 11.43,
+            "pe15_surf10m_tl_real_dB": 145.03
+          }
+        ]
+      },
+      {
+        "id": "31.9S_p10NM",
+        "lat": -32.0049,
+        "lon": 96.3803,
+        "basalt_bottom_bounce": [
+          {
+            "alpha_bot_dB_per_lam": 0.5,
+            "c_bot_m_s": 2800.0,
+            "inchan_delta_tl_dB": 11.91,
+            "surf10m_delta_tl_dB": 3.37,
+            "surf10m_tl_real_dB": 132.79
+          },
+          {
+            "alpha_bot_dB_per_lam": 0.1,
+            "c_bot_m_s": 2800.0,
+            "inchan_delta_tl_dB": 11.6,
+            "surf10m_delta_tl_dB": 3.16,
+            "surf10m_tl_real_dB": 132.35
+          },
+          {
+            "alpha_bot_dB_per_lam": 0.05,
+            "c_bot_m_s": 2800.0,
+            "inchan_delta_tl_dB": 11.56,
+            "surf10m_delta_tl_dB": 3.33,
+            "surf10m_tl_real_dB": 132.28
+          },
+          {
+            "alpha_bot_dB_per_lam": 0.05,
+            "c_bot_m_s": 3500.0,
+            "inchan_delta_tl_dB": 14.92,
+            "surf10m_delta_tl_dB": 8.88,
+            "surf10m_tl_real_dB": 137.83
+          }
+        ],
+        "surface_mixed_layer_duct": [
+          {
+            "h_mix_m": 60.0,
+            "theoretical_duct_cutoff_hz": 174.4,
+            "pe5_surf10m_delta_tl_dB": 3.36,
+            "pe5_surf10m_tl_real_dB": 132.8,
+            "pe15_surf10m_delta_tl_dB": 7.14,
+            "pe15_surf10m_tl_real_dB": 136.58
+          },
+          {
+            "h_mix_m": 100.0,
+            "theoretical_duct_cutoff_hz": 81.1,
+            "pe5_surf10m_delta_tl_dB": 2.57,
+            "pe5_surf10m_tl_real_dB": 133.22,
+            "pe15_surf10m_delta_tl_dB": 4.52,
+            "pe15_surf10m_tl_real_dB": 138.12
+          }
+        ]
+      },
+      {
+        "id": "32.0S_0NM",
+        "lat": -32.0,
+        "lon": 96.1324,
+        "basalt_bottom_bounce": [
+          {
+            "alpha_bot_dB_per_lam": 0.5,
+            "c_bot_m_s": 2800.0,
+            "inchan_delta_tl_dB": 13.81,
+            "surf10m_delta_tl_dB": 19.09,
+            "surf10m_tl_real_dB": 146.95
+          },
+          {
+            "alpha_bot_dB_per_lam": 0.1,
+            "c_bot_m_s": 2800.0,
+            "inchan_delta_tl_dB": 13.66,
+            "surf10m_delta_tl_dB": 18.34,
+            "surf10m_tl_real_dB": 146.15
+          },
+          {
+            "alpha_bot_dB_per_lam": 0.05,
+            "c_bot_m_s": 2800.0,
+            "inchan_delta_tl_dB": 13.64,
+            "surf10m_delta_tl_dB": 18.13,
+            "surf10m_tl_real_dB": 145.93
+          },
+          {
+            "alpha_bot_dB_per_lam": 0.05,
+            "c_bot_m_s": 3500.0,
+            "inchan_delta_tl_dB": 16.6,
+            "surf10m_delta_tl_dB": 21.87,
+            "surf10m_tl_real_dB": 149.68
+          }
+        ],
+        "surface_mixed_layer_duct": [
+          {
+            "h_mix_m": 60.0,
+            "theoretical_duct_cutoff_hz": 174.4,
+            "pe5_surf10m_delta_tl_dB": 19.09,
+            "pe5_surf10m_tl_real_dB": 146.95,
+            "pe15_surf10m_delta_tl_dB": 24.94,
+            "pe15_surf10m_tl_real_dB": 154.07
+          },
+          {
+            "h_mix_m": 100.0,
+            "theoretical_duct_cutoff_hz": 81.1,
+            "pe5_surf10m_delta_tl_dB": 18.99,
+            "pe5_surf10m_tl_real_dB": 147.44,
+            "pe15_surf10m_delta_tl_dB": 17.81,
+            "pe15_surf10m_tl_real_dB": 150.98
+          }
+        ]
+      }
+    ]
+  }
+}

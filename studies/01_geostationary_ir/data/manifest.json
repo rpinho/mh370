@@ -1,0 +1,138 @@
+[
+  {
+    "filename": "GRIDSAT-B1.2014.03.01.00.v02r01.nc",
+    "url": "https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/2014/GRIDSAT-B1.2014.03.01.00.v02r01.nc",
+    "http_status": 200,
+    "bytes": 33273249,
+    "sha256": "4fae09bd458484d3e5018dfea79c43ff3fffdbbf1ced8d844862695b5cad3ede",
+    "cached": false
+  },
+  {
+    "filename": "GRIDSAT-B1.2014.03.01.03.v02r01.nc",
+    "url": "https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/2014/GRIDSAT-B1.2014.03.01.03.v02r01.nc",
+    "http_status": 200,
+    "bytes": 31218277,
+    "sha256": "ee99afd5fe116f935c61321c39a1c09161ea4f5e0e6ffe26eaf0bbd2b558f459",
+    "cached": false
+  },
+  {
+    "filename": "GRIDSAT-B1.2014.03.02.00.v02r01.nc",
+    "url": "https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/2014/GRIDSAT-B1.2014.03.02.00.v02r01.nc",
+    "http_status": 200,
+    "bytes": 33650289,
+    "sha256": "8de6339dae1f3d95e449e079630886e6bfb27753f88a68aa88551cf14987a012",
+    "cached": false
+  },
+  {
+    "filename": "GRIDSAT-B1.2014.03.02.03.v02r01.nc",
+    "url": "https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/2014/GRIDSAT-B1.2014.03.02.03.v02r01.nc",
+    "http_status": 200,
+    "bytes": 41641692,
+    "sha256": "9a6ca469146b8e5bac6881d60a5b7fed8c08b1103c9880b63dc8ba85b8ca8c8c",
+    "cached": false
+  },
+  {
+    "filename": "GRIDSAT-B1.2014.03.03.00.v02r01.nc",
+    "url": "https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/2014/GRIDSAT-B1.2014.03.03.00.v02r01.nc",
+    "http_status": 200,
+    "bytes": 33713519,
+    "sha256": "45bef55e8e232e768bec1f040fe5b2277732905223f4d3e06916320342063289",
+    "cached": false
+  },
+  {
+    "filename": "GRIDSAT-B1.2014.03.03.03.v02r01.nc",
+    "url": "https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/2014/GRIDSAT-B1.2014.03.03.03.v02r01.nc",
+    "http_status": 200,
+    "bytes": 41622013,
+    "sha256": "94909a4ad7c12bc4c1ef99313cebf5b242d01bdc642bedbfaae3b79637612d92",
+    "cached": false
+  },
+  {
+    "filename": "GRIDSAT-B1.2014.03.04.00.v02r01.nc",
+    "url": "https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/2014/GRIDSAT-B1.2014.03.04.00.v02r01.nc",
+    "http_status": 200,
+    "bytes": 33667125,
+    "sha256": "97fec235968d80aad0dab697487d72564e3f0012573be79240d017565bd2f415",
+    "cached": false
+  },
+  {
+    "filename": "GRIDSAT-B1.2014.03.04.03.v02r01.nc",
+    "url": "https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/2014/GRIDSAT-B1.2014.03.04.03.v02r01.nc",
+    "http_status": 200,
+    "bytes": 41449782,
+    "sha256": "23a75daead9eb554ca58ecfc0ea92b44d4c4b3f719a568aa607cf708eee63cc7",
+    "cached": false
+  },
+  {
+    "filename": "GRIDSAT-B1.2014.03.05.00.v02r01.nc",
+    "url": "https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/2014/GRIDSAT-B1.2014.03.05.00.v02r01.nc",
+    "http_status": 200,
+    "bytes": 33640134,
+    "sha256": "4171e9d76264094c2a3560ab1da46ea76bc2e35fd10676f6e1b900796db47903",
+    "cached": false
+  },
+  {
+    "filename": "GRIDSAT-B1.2014.03.05.03.v02r01.nc",
+    "url": "https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/2014/GRIDSAT-B1.2014.03.05.03.v02r01.nc",
+    "http_status": 200,
+    "bytes": 41441886,
+    "sha256": "9fc02f9f9f9ce5bb4df8b324d99c1648f41a4f521a1823e5d616c9f96e69f4b7",
+    "cached": false
+  },
+  {
+    "filename": "GRIDSAT-B1.2014.03.06.00.v02r01.nc",
+    "url": "https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/2014/GRIDSAT-B1.2014.03.06.00.v02r01.nc",
+    "http_status": 200,
+    "bytes": 33653051,
+    "sha256": "7f4420a7634461fe151db73bc2b2bf1bf317fda434ba9c49ff96c072bc59c63f",
+    "cached": false
+  },
+  {
+    "filename": "GRIDSAT-B1.2014.03.06.03.v02r01.nc",
+    "url": "https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/2014/GRIDSAT-B1.2014.03.06.03.v02r01.nc",
+    "http_status": 200,
+    "bytes": 41475822,
+    "sha256": "8c37421e954e5a7912b116bb7e225f4eb7cc4a254d996d925f6da886ff1c09eb",
+    "cached": false
+  },
+  {
+    "filename": "GRIDSAT-B1.2014.03.07.00.v02r01.nc",
+    "url": "https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/2014/GRIDSAT-B1.2014.03.07.00.v02r01.nc",
+    "http_status": 200,
+    "bytes": 33735305,
+    "sha256": "8d956b56dfda570d1b11a5f7cc8844b515c294ce51d1934b6fcfded16e644ab4",
+    "cached": false
+  },
+  {
+    "filename": "GRIDSAT-B1.2014.03.07.03.v02r01.nc",
+    "url": "https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/2014/GRIDSAT-B1.2014.03.07.03.v02r01.nc",
+    "http_status": 200,
+    "bytes": 41812503,
+    "sha256": "4e54a8085054e6ce15197546213874e4aa6f2fc206b1637024fff89610630ea2",
+    "cached": false
+  },
+  {
+    "filename": "GRIDSAT-B1.2014.03.07.21.v02r01.nc",
+    "url": "https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/2014/GRIDSAT-B1.2014.03.07.21.v02r01.nc",
+    "http_status": 200,
+    "bytes": 30549092,
+    "sha256": "79375472bb8e6edac54b961c0635e0922b5da5cd20e951a3c75acc43740aff17",
+    "cached": false
+  },
+  {
+    "filename": "GRIDSAT-B1.2014.03.08.00.v02r01.nc",
+    "url": "https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/2014/GRIDSAT-B1.2014.03.08.00.v02r01.nc",
+    "http_status": 200,
+    "bytes": 33737542,
+    "sha256": "e89274daa40d7365de3ca3124ee1724611c6b4d0fde28b89498adbb7a5abfde8",
+    "cached": false
+  },
+  {
+    "filename": "GRIDSAT-B1.2014.03.08.03.v02r01.nc",
+    "url": "https://www.ncei.noaa.gov/data/geostationary-ir-channel-brightness-temperature-gridsat-b1/access/2014/GRIDSAT-B1.2014.03.08.03.v02r01.nc",
+    "http_status": 200,
+    "bytes": 41374861,
+    "sha256": "5158c6e9daf759e26d7f14b3f769bb1bf82d9069579820b102e4db72d550b37c",
+    "cached": false
+  }
+]

@@ -1,0 +1,9 @@
+[project]
+name = "mh370-debris-impact-forensics"
+version = "1.0.0"
+description = "Structural Impact-Energy Forensics and Multi-Evidence Bayesian Model for Recovered MH370 Debris"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

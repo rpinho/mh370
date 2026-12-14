@@ -1,0 +1,144 @@
+# MH370 Open-Science Forensic Checks, Verified Nulls & Audits
+
+This repository is the central hub for **62 reproducible open-science checks** on Malaysia Airlines Flight 370 (28 new studies inside [`studies/`](studies/) plus 34 earlier standalone public repositories indexed below).
+
+Most of this work rules out dead ends, logs our own self-falsifications and bug fixes, and narrows the remaining sonar blind spots and open technical checks along the 7th Arc. **We make no wreckage discovery claim.** All seabed coordinates listed here are sonar coverage blanks, steep-slope acoustic shadow zones, or historical records-check targets.
+
+If you are part of MH370-IG, or if you are Bobby Ulich, Fredrik Bodin, Victor Iannello, Oleg Nesterov, or an oceanographer or sonar specialist working on these datasets, feedback, corrections, and pull requests are very welcome.
+
+Full cross-study synthesis: [`docs/SYNTHESIS_2026_12_14.md`](docs/SYNTHESIS_2026_12_14.md).
+
+---
+
+## Section 1 — Verified Nulls & Closed Dead Ends
+
+Every row below ran on public archival data with explicit controls or placebo baselines.
+
+| Channel / Claim | Dataset & Sample | Verdict | Key Number | Study |
+|---|---|---|---|---|
+| **WSPRnet aircraft-scatter tracking** | `wspr.live` (`873,362` real spots, 8 nights) | **Falsified (null)** | `0/4` tracks reach `p < 0.05` (`50–500 km`); `2014-03-08` `\|ΔSNR\| ≥ 3 dB` (`33.9%`) was lower than `6/7` placebo nights (`40.9%`); Godfrey track `p = 0.475` (`0.911` at `500 km`). | [`13_wspr_placebo_audit`](studies/13_wspr_placebo_audit/REPORT.md) |
+| **MODIS 250 m oil-slick scan** | 24 NASA Terra/Aqua scenes (`2014-03-08..10`) | **Clean null** | `0` dark slicks and `0` elongated sheen slicks across `148,299 km²` of clear ocean (`33.5°S–38.5°S`). | [`09_misr_modis_oil_slick`](studies/09_misr_modis_oil_slick/REPORT.md) |
+| **Geostationary IR / WV cloud-top audit** | NOAA GridSat-B1 (`593 MB`, Mar 1–8, 2014) | **Clean null** | `0/40` tests pass; central 7th Arc (`29°S–37.6°S`) was `81%–100%` overcast (`T_B ≈ 282 K`) at `00:19 UTC`, blocking sea-surface flash visibility. | [`01_geostationary_ir`](studies/01_geostationary_ir/REPORT.md) |
+| **Cloud-penetrating Ka/Ku radar altimetry** | `SARAL/AltiKa` (17 passes) & `Jason-2` (22 passes) | **Clean null** | `0/273` AltiKa (`p = 1.000`) and `0/347` Jason-2 (`p = 1.000`) backscatter spikes survived Mar 1–7 placebo controls. | [`23_altika_jason2_slick_scan`](studies/23_altika_jason2_slick_scan/REPORT.md) |
+| **Indian Ocean seismic & T-phase search** | IRIS/FDSN 14 broadband channels (`00:00–01:30Z`) | **Clean null** | `0` coherent multi-station arrivals; `5σ` island T-phase limits (`G.RER`/`G.PAF`) rule out `≥ 245–278 kg` submerged TNT or `≥ 12.2–13.9 t` surface impact. | [`03_iris_tphase_audit`](studies/03_iris_tphase_audit/REPORT.md) |
+| **Public microbarograph infrasound & GPS-TEC** | IRIS 9 microbarograph channels + GA/IGS GPS-TEC | **Clean null** | No event-window infrasound or ionospheric TEC anomaly survived same-UTC placebo controls. | [`26_infrasound_gpstec_audit`](studies/26_infrasound_gpstec_audit/REPORT.md) |
+| **SITA `Current AES Ant Gain (dBi)`** | Unredacted SITA `Telephony.csv` + `80` C-channel bursts | **Dead lead** | All 4 public SITA telephony rows are blank for `AES Ant Gain (dBi)` / `EIRP`; unread `Rx Power` / `C/No` bursts cannot separate Fork A from Zero-Loiter. | [`27_sita_antgain_fsx_audit`](studies/27_sita_antgain_fsx_audit/REPORT.md) |
+| **Northern Route** | Inmarsat Arcs 2–7 BTO/BFO + drift/barnacles | **Falsified** | `30.2σ` BFO/BTO failure; incompatible with Southern Indian Ocean debris finds. | [`22_hypothesis_elimination_matrix`](studies/22_hypothesis_elimination_matrix/REPORT.md) |
+| **Lyne Penang Hole (`33.0°S, 100.3°E`)** | Inmarsat BTO/BFO + kinematics | **Falsified** | `+50.9σ` BTO residual off the 7th Arc. | [`22_hypothesis_elimination_matrix`](studies/22_hypothesis_elimination_matrix/REPORT.md) |
+| **Controlled ditching / extended glide** | OCXO-calibrated `00:19Z` BFO + recovered debris fracture modes | **Falsified** | Steep accelerating dive beats controlled glide by `log10 BF = +428.4`; recovered flaperon/flap/interior fractures independently require high-energy impact even if `00:19:37Z` BFO is discarded. | [`05_bfo_ocxo_bayesian`](studies/05_bfo_ocxo_bayesian/REPORT.md), [`18_debris_impact_forensics`](studies/18_debris_impact_forensics/REPORT.md) |
+
+---
+
+## Section 2 — Corrections & Self-Falsifications
+
+When a follow-up check broke one of our own earlier findings or caught a bug in a script or upstream table, we logged it directly instead of burying it:
+
+1. **`31.8°S` SOFAR dual-blackout self-falsification ([`02_sofar_318s_deepdive`](studies/02_sofar_318s_deepdive/REPORT.md)):** Re-running our earlier hydroacoustic blockage check on `104 m` GMRT v4.5.1 bathymetry with a corrected parabolic-equation starter showed the earlier ETOPO1-based dual-station blackout was an artifact (`0/9` ≥20 dB dual-station shadow). Single-station `HA08s` shadowing (`25–26.5 dB`) and steep scarps (`38.9°–48.2°`) still exist at `32.1°S–32.2°S`.
+2. **May 2014 zero-wind ASCAT bug ([`19_windage_leeway_sweep`](studies/19_windage_leeway_sweep/REPORT.md)):** Cross-auditing caught a missing May 2014 ASCAT wind month in an earlier drift script. Fixing it and sweeping all `100/100` physically measured CSIRO Griffin et al. (2017) windage × leeway pairs confirmed Fork A (`34.5°S–35.6°S`) still beats Zero-Loiter (`37.36°S`) across all 100 parameter pairs.
+3. **Wave 2 `53.4°` over-bank bug ([`15_radar_igogu_hold_audit`](studies/15_radar_igogu_hold_audit/REPORT.md)):** Our initial Wave 2 holding-loop fit used a 5-minute racetrack that exceeded the B777 autopilot bank limit (`25°`). Replacing it with smooth `≤25°`-bank kinematics (`R ≈ 7.45 NM`, zero instantaneous heading jumps) still passes all 7 BTOs, 7 BFOs, and `00:19 UTC` fuel exhaustion at `35.0°S` and `35.6°S`.
+4. **Geoscience Australia Record 2017/13 errata ([`25_pleiades_40obj_backdrift`](studies/25_pleiades_40obj_backdrift/REPORT.md)):** Extracting every row directly from the official GA 2017/13 PDF showed the Rating-4/5 count is `12 + 27 = 39` (not `40`; `70` objects total across Tables 1–4) and caught a printed lat/lon column swap on Table 2 (`PHR_2`) Point `12^`.
+
+---
+
+## Section 3 — Open Technical Checks & Remaining Sonar Blind Spots
+
+These nine studies hold the open questions, kinematic constraints, and remaining steep-slope seabed blind spots worth checking next:
+
+- [`15_radar_igogu_hold_audit`](studies/15_radar_igogu_hold_audit/REPORT.md) — 2014 military primary radar visibility, smooth `≤25°`-bank holding-loop kinematics, and dead-center intercept check on the `18:55:37 UTC` VIIRS DNB pixel `(5.357°N, 94.208°E)`.
+- [`16_phone_call_bfo_forensics`](studies/16_phone_call_bfo_forensics/REPORT.md) — Millisecond-resolved audit of all `80` C-channel RX bursts across the `18:39:55Z` and `23:14:00Z` unanswered phone calls (showing wings-level straight flight during Call 1).
+- [`17_armada_2025_2026_post_posterior`](studies/17_armada_2025_2026_post_posterior/REPORT.md) — 960-cell residual Bayesian posterior updated with Ocean Infinity *Armada 78 06* / *86 05* 2025–2026 Phases 1–4 sustained AUV-dwell tracks.
+- [`18_debris_impact_forensics`](studies/18_debris_impact_forensics/REPORT.md) — Structural fracture-energy analysis of recovered ATSB-cataloged debris independent of the `00:19:37 UTC` BFO burst.
+- [`19_windage_leeway_sweep`](studies/19_windage_leeway_sweep/REPORT.md) — 100-point CSIRO windage × leeway sweep combining WIO arrival times, WA zero-find effort, and NOAA OISST v2.1 barnacle temperatures.
+- [`20_fork_a_sonar_raytrace`](studies/20_fork_a_sonar_raytrace/REPORT.md) — 3D geometric side-scan sonar LOS ray-tracing over `50 m` GMRT and `150 m` AusSeabed micro-relief in `MH370-H01..H04`, identifying persistent dual-look blind pockets.
+- [`24_ohasisbio_kerguelen_hydro`](studies/24_ohasisbio_kerguelen_hydro/REPORT.md) — Acoustic propagation audit of the active March 8, 2014 French OHASISBIO `SWAMS 1/2/3` hydrophone triad (`798–991 km` closer than `HA01` to Diamantina); raw waveforms are a clean remaining data request.
+- [`25_pleiades_40obj_backdrift`](studies/25_pleiades_40obj_backdrift/REPORT.md) — 15-day back-drift of all 39 Rating-4/5 (70 total) March 23, 2014 Pléiades 1A floating objects from GA Record 2017/13 against Fork A and Diamantina.
+- [`28_unified_fork_a_targets`](studies/28_unified_fork_a_targets/REPORT.md) — Master unification of 45 sonar-blank and acoustic-shadow targets across three independent pipelines into 26 deduplicated clusters (`U-01`..`U-26`) plus a positive control and verifier ready for a pending NCI `iy57` raw sonar data request.
+
+---
+
+## Section 4 — Full Index of All 28 Studies in This Repo
+
+Large raw downloads (`.nc`, `.tif`, `.mseed`, `.pdf`, raw satellite PNGs) are excluded to keep the repository lightweight; each study's scripts fetch or reference the public archival datasets directly.
+
+| # | Directory | Verdict | Summary |
+|---|---|---|---|
+| 01 | [`studies/01_geostationary_ir`](studies/01_geostationary_ir/REPORT.md) | Clean null | NOAA GridSat-B1 IR/WV audit; `81%–100%` stratocumulus overcast along central 7th Arc at `00:19 UTC`. |
+| 02 | [`studies/02_sofar_318s_deepdive`](studies/02_sofar_318s_deepdive/REPORT.md) | Self-falsified | `104 m` GMRT PE re-check rules out `31.8°S` dual-station blackout (`0/9`); `HA08s`-only shadow remains at `32.1°S–32.2°S`. |
+| 03 | [`studies/03_iris_tphase_audit`](studies/03_iris_tphase_audit/REPORT.md) | Clean null | IRIS/FDSN 14-channel broadband seismic & T-phase search (`0` coherent arrivals; `5σ` TNT/KE upper limits). |
+| 04 | [`studies/04_oi2018_holidays`](studies/04_oi2018_holidays/REPORT.md) | Confirmed gap | 2018 *Seabed Constructor* AIS vs AUV coverage audit (`3,794 km²` internal gaps; steep holiday density by latitude). |
+| 05 | [`studies/05_bfo_ocxo_bayesian`](studies/05_bfo_ocxo_bayesian/REPORT.md) | Steep dive | Calibration of all 7 `9M-MRO` SDU OCXO reboots + Bayesian `00:19 UTC` descent inversion (`log10 BF = +428.4`). |
+| 06 | [`studies/06_barnacle_sst_drift`](studies/06_barnacle_sst_drift/REPORT.md) | Narrows to `33.5°S–35.6°S` | Joint debris drift + *Lepas* barnacle SST calibration on NOAA OISST v2.1 (`34.5°S` MAP). |
+| 07 | [`studies/07_satellite_catalog_audit`](studies/07_satellite_catalog_audit/REPORT.md) | `0` `<50 m` scenes | NASA CMR/STAC archive audit for March 8–26, 2014 (`0` Landsat-8/ASTER/SAR; 450 MISR granules cataloged). |
+| 08 | [`studies/08_fuel_wind_envelope`](studies/08_fuel_wind_envelope/REPORT.md) | Straight cruise `37.2°S–39.5°S` | Real NOAA/NCEP `250 hPa` winds + B777-200ER fuel envelope (`37.36°S` zero-loiter; Fork A needs `21–30 min` delay). |
+| 09 | [`studies/09_misr_modis_oil_slick`](studies/09_misr_modis_oil_slick/REPORT.md) | Clean null | 24 NASA MODIS 250 m scenes (`148,299 km²` clear ocean, Mar 8–10, 2014); `0` oil slicks with injection-recovery limits. |
+| 10 | [`studies/10_fork_a_late_fmt_kinematics`](studies/10_fork_a_late_fmt_kinematics/REPORT.md) | Solved (`Family 2`) | Holding/loiter loop NW of Banda Aceh reconciles `34.5°S–35.6°S` with all 7 BTO, 7 BFO, and fuel; late NW continuation killed at `14–16σ`. |
+| 11 | [`studies/11_top10_holiday_pinpoint`](studies/11_top10_holiday_pinpoint/REPORT.md) | 10 targets ranked | Top-10 steep-slope sonar holidays (`±20 NM` of 7th Arc), including unsearched OI pocket `MH370-H04`. |
+| 12 | [`studies/12_diamantina_3765s_deepdive`](studies/12_diamantina_3765s_deepdive/REPORT.md) | Partial survival | Deep-dive on Diamantina `#1` scarp (`-37.650, 88.529`, `388 km²`, `61.2°`); penalized `4.3×–6.6×` on barnacle SST+drift. |
+| 13 | [`studies/13_wspr_placebo_audit`](studies/13_wspr_placebo_audit/REPORT.md) | Falsified (null) | Blind placebo audit of `873,362` real `wspr.live` spots across 8 nights (`0/4` tracks reach `p < 0.05`). |
+| 14 | [`studies/14_master_bayesian_posterior`](studies/14_master_bayesian_posterior/REPORT.md) | 2-regime map | 960-cell (`0.25° × 5 NM`) 2D Bayesian posterior for Delay-Allowed (`34°S–36°S = 60.3%`) and Zero-Loiter (`37°S–38°S = 69.3%`). |
+| 15 | [`studies/15_radar_igogu_hold_audit`](studies/15_radar_igogu_hold_audit/REPORT.md) | Feasible (fixed) | 2014 military radar visibility + fixed smooth `≤25°`-bank autopilot hold + `18:55:37Z` VIIRS DNB intercept check. |
+| 16 | [`studies/16_phone_call_bfo_forensics`](studies/16_phone_call_bfo_forensics/REPORT.md) | Straight & level | 80 millisecond-resolved C-channel bursts from the `18:39Z` and `23:14Z` phone calls (flat `87.82 ± 1.26 Hz` in Call 1). |
+| 17 | [`studies/17_armada_2025_2026_post_posterior`](studies/17_armada_2025_2026_post_posterior/REPORT.md) | Updated posterior | Residual 960-cell posterior conditioned on 2025–2026 Ocean Infinity *Armada* Phases 1–4 AUV-dwell tracks. |
+| 18 | [`studies/18_debris_impact_forensics`](studies/18_debris_impact_forensics/REPORT.md) | High-energy impact | Structural fracture forensics on recovered ATSB debris independently ruling out gentle controlled ditching. |
+| 19 | [`studies/19_windage_leeway_sweep`](studies/19_windage_leeway_sweep/REPORT.md) | Fork A `100/100` | Fixes May 2014 ASCAT zero-wind bug; Fork A beats Zero-Loiter across all `100/100` CSIRO windage × leeway pairs. |
+| 20 | [`studies/20_fork_a_sonar_raytrace`](studies/20_fork_a_sonar_raytrace/REPORT.md) | Dual-look shadows | 3D geometric side-scan sonar LOS ray-tracing on `50 m` GMRT micro-relief (`MH370-H01..H04`). |
+| 21 | [`studies/21_ctbto_ha01_snr_physics`](studies/21_ctbto_ha01_snr_physics/REPORT.md) | Silence expected | Calibrated PE propagation + ERA5 Beaufort 5–6 winds at Cape Leeuwin explain `HA01`/`HA08s` non-detection of surface impact. |
+| 22 | [`studies/22_hypothesis_elimination_matrix`](studies/22_hypothesis_elimination_matrix/REPORT.md) | 9×9 matrix | Quantitative pass/fail falsification matrix across 9 competing MH370 hypotheses and 9 physical constraints. |
+| 23 | [`studies/23_altika_jason2_slick_scan`](studies/23_altika_jason2_slick_scan/REPORT.md) | Clean null | Cloud-penetrating `SARAL/AltiKa` (Ka-band) & `Jason-2` (Ku-band) oil-slick scan (`0` spikes surviving placebo control). |
+| 24 | [`studies/24_ohasisbio_kerguelen_hydro`](studies/24_ohasisbio_kerguelen_hydro/REPORT.md) | Open data lead | Propagation audit of active March 8, 2014 French OHASISBIO `SWAMS 1/2/3` triad (closer and higher SNR than `HA01`). |
+| 25 | [`studies/25_pleiades_40obj_backdrift`](studies/25_pleiades_40obj_backdrift/REPORT.md) | GA errata + drift | Direct extraction of GA Record 2017/13 (`39` vs `40` fix, Table 2 lat/lon swap fix) + 15-day back-drift test. |
+| 26 | [`studies/26_infrasound_gpstec_audit`](studies/26_infrasound_gpstec_audit/REPORT.md) | Clean null | Public IRIS 1 Hz microbarograph infrasound + GA/IGS GPS-TEC audit + 2014-03-08 NCEP stratospheric ducting map. |
+| 27 | [`studies/27_sita_antgain_fsx_audit`](studies/27_sita_antgain_fsx_audit/REPORT.md) | Dead `dBi` / FSX | Proves public SITA `AES Ant Gain (dBi)` is blank; audits 80 C-channel power bursts and deleted FSX 6-waypoint track. |
+| 28 | [`studies/28_unified_fork_a_targets`](studies/28_unified_fork_a_targets/REPORT.md) | 26 clusters ready | Unifies 45 sonar-blank/shadow targets from 3 independent pipelines into 26 clusters + positive control for NCI `iy57` check. |
+
+---
+
+## Section 5 — Earlier Standalone `rpinho/mh370-*` Public Repositories (34)
+
+These 34 earlier standalone public repositories remain live at their original URLs so existing links and DOIs stay intact. Going forward, all new MH370 studies will be added as subfolders inside this hub repository.
+
+| # | Repository | Description |
+|---|---|---|
+| 1 | [mh370-100m-mc-master-grid-2026](https://github.com/rpinho/mh370-100m-mc-master-grid-2026) | 100-Million-Sample Vectorized MH370 Bayesian Master Grid & Exact Negative-Evidence Search Conditioning (R2 VERDICT: ACCEPT) |
+| 2 | [mh370-argo-sst-isoscape-2026](https://github.com/rpinho/mh370-argo-sst-isoscape-2026) | Pre-registered validation of NOAA OISST v2.1 and seawater d18O_sw isoscapes against 2014-2015 SIO Argo/MEOP profiles for MH370 barnacle paleothermometry (R1 ACCEPT) |
+| 3 | [mh370-armada-residual-map-2026](https://github.com/rpinho/mh370-armada-residual-map-2026) | Terrain-aware Bayesian residual probability map of the MH370 7th-arc seabed search through Ocean Infinity Armada 78-06 / 86-05 Phases 1-4 (2026-12-13). |
+| 4 | [mh370-ausseabed-sonar-audit-2026](https://github.com/rpinho/mh370-ausseabed-sonar-audit-2026) | Pre-registered terrain-aware coverage and detection-completeness audit of Geoscience Australia's 4-layer 5 m MH370 Phase-2 sonar mosaic and GMRT bathymetry (32S-39S) |
+| 5 | [mh370-barnacle-oisst-2026](https://github.com/rpinho/mh370-barnacle-oisst-2026) | Blind clean-room Bayesian inversion of MH370 Réunion flaperon barnacle d18O profiles using daily NOAA OISST v2.1 and NASA GISS seawater d18O (R2 ACCEPT) |
+| 6 | [mh370-bfo-descent-2026](https://github.com/rpinho/mh370-bfo-descent-2026) | Blind clean-room BFO physics & 3-estimator Bayesian inversion of the MH370 18:25 OCXO transient and 00:19 final descent |
+| 7 | [mh370-bto-bfo-end-point-2026](https://github.com/rpinho/mh370-bto-bfo-end-point-2026) | MH370 7th-arc end point from the Inmarsat BTO/BFO data under five autopilot modes; open, reproducible, blind AI referee |
+| 8 | [mh370-contrail-split-window-2026](https://github.com/rpinho/mh370-contrail-split-window-2026) | MH370 final turn: pre-registered MODIS/VIIRS split-window contrail search (null; not sensitive to a single contrail) |
+| 9 | [mh370-crlb-arc-map-2026](https://github.com/rpinho/mh370-crlb-arc-map-2026) | Exact 7th-arc Cramér-Rao Information Map (25°S-40°S) & AR(1) spatial-autocorrelation-controlled AusSeabed Phase-2 overlap audit for MH370 (R2 VERDICT: ACCEPT) |
+| 10 | [mh370-debris-forensics-2026](https://github.com/rpinho/mh370-debris-forensics-2026) | Pre-registered blind tests of what the MH370 debris finds can say about the 7th-arc latitude: search effort, absence, drift class |
+| 11 | [mh370-debris-pair-dispersion-2026](https://github.com/rpinho/mh370-debris-pair-dispersion-2026) | Blind clean-room test of MH370 debris pair-dispersion clock and observer-clustering bias in the South Indian Ocean (R2 VERDICT: ACCEPT) |
+| 12 | [mh370-end-of-flight-energy-2026](https://github.com/rpinho/mh370-end-of-flight-energy-2026) | Pre-registered three-model flight-dynamics and work-energy bounding study of MH370 post-fuel-exhaustion 7th-arc cross-arc distance (R1-ACCEPTED) |
+| 13 | [mh370-final-descent-bfo-2026](https://github.com/rpinho/mh370-final-descent-bfo-2026) | MH370 final-descent BFOs (00:19:29, 00:19:37): conditional posteriors on vertical speed; frozen controls; three blind referee rounds |
+| 14 | [mh370-fragment-powerlaw-2026](https://github.com/rpinho/mh370-fragment-powerlaw-2026) | Selection-corrected Bayesian and power-law analysis of the official 27-item MH370 floating debris catalog (R1 VERDICT: ACCEPT) |
+| 15 | [mh370-global-bto-bfo-2026](https://github.com/rpinho/mh370-global-bto-bfo-2026) | Pre-registered, blinded global 7-arc Inmarsat BTO+BFO trajectory inversion for MH370 with Tempered SMC posteriors and 4,250 pre-unblinding controls |
+| 16 | [mh370-island-seismic-tphase-2026](https://github.com/rpinho/mh370-island-seismic-tphase-2026) | Pre-registered blind multi-station Indian Ocean island seismic & T-phase search for MH370 (2014-03-08) — R2 VERDICT: ACCEPT |
+| 17 | [mh370-joint-target-pinpoint-2026](https://github.com/rpinho/mh370-joint-target-pinpoint-2026) | Pre-registered, pixel-streamed Bayesian target pinpointing map for MH370 fusing 7 physical, oceanographic, geochemical, acoustic-search, and bathymetric constraints (R1 VERDICT: ACCEPT) |
+| 18 | [mh370-logon-1825-2026](https://github.com/rpinho/mh370-logon-1825-2026) | MH370 18:25-18:28 UTC SATCOM log-on: which hypotheses the BTOs and BFOs can and cannot tell apart; frozen controls, two blind referee rounds |
+| 19 | [mh370-longliner-negative-evidence-2026](https://github.com/rpinho/mh370-longliner-negative-evidence-2026) | Pre-registered Bayesian negative-evidence audit of Mar-Jun 2014 pelagic longline effort along the MH370 7th arc (IOTC + SODA/ASCAT + NOAA GDP drifters; R1 VERDICT: ACCEPT) |
+| 20 | [mh370-mesoscale-eddy-trap-2026](https://github.com/rpinho/mh370-mesoscale-eddy-trap-2026) | Pre-registered, blinded audit of 2014 Southern Indian Ocean mesoscale eddy trapping along the MH370 7th arc (NOAA DT altimetry, SODA 2014, NOAA GDP drifters, Bayesian WIO arrival spread; R1 VERDICT: ACCEPT, HONEST NULL) |
+| 21 | [mh370-modis-viirs-contrails-2026](https://github.com/rpinho/mh370-modis-viirs-contrails-2026) | Blind clean-room MODIS/VIIRS split-window contrail & Schmidt-Appleman thermodynamic audit for MH370 (2014-03-07 18:48-19:15 UTC) |
+| 22 | [mh370-multi-observable-fusion-2026](https://github.com/rpinho/mh370-multi-observable-fusion-2026) | Synthetic WGS84 multi-observable Bayesian fusion & identifiability benchmark for MH370 7th-arc localization (R2 CLEAN_ROOM ACCEPT) |
+| 23 | [mh370-piloted-maneuver-escape-2026](https://github.com/rpinho/mh370-piloted-maneuver-escape-2026) | Pre-registered 800,000-trajectory 4D NCEP-wind analysis of MH370 piloted maneuvers, holding patterns, and post-Arc-7 controlled glide escape zones (R2 VERDICT: ACCEPT) |
+| 24 | [mh370-radar-consistency-2026](https://github.com/rpinho/mh370-radar-consistency-2026) | MH370 radar records (SIR 2018, DSTG 2016): reproducible screen against stated Boeing 777 assumptions; three blind referee rounds |
+| 25 | [mh370-radar-fuel-burn-2026](https://github.com/rpinho/mh370-radar-fuel-burn-2026) | Pre-registered 3-model Boeing 777 primary radar & fuel-range consistency study for MH370 (R2 CLEAN_ROOM VERDICT: ACCEPT) |
+| 26 | [mh370-sas-swath-pod-map-2026](https://github.com/rpinho/mh370-sas-swath-pod-map-2026) | MH370 Phase-2 5 m SAS/SSS pixel-level swath footprint reconciliation and terrain-degraded POD map (R2 VERDICT: ACCEPT) |
+| 27 | [mh370-satellite-archive-audit-2026](https://github.com/rpinho/mh370-satellite-archive-audit-2026) | Pre-registered audit of public March 8–23, 2014 NASA MODIS/VIIRS, Landsat-8 STAC, and GA 2017 Pleiades 1A archives over the MH370 7th arc (R2 VERDICT: ACCEPT) |
+| 28 | [mh370-seismic-7th-arc-2026](https://github.com/rpinho/mh370-seismic-7th-arc-2026) | MH370: a pre-registered search of 17 public land seismometers for an impulsive signal on the 7th arc, 00:19-00:35 UTC, 8 March 2014. Null (p = 0.81), with controls and two blind referee rounds. |
+| 29 | [mh370-sunrise-ditching-2026](https://github.com/rpinho/mh370-sunrise-ditching-2026) | Physical and Bayesian test of the MH370 Sunrise Ditching hypothesis along the 20S-40S 7th arc (R1 ACCEPT, CC-BY-4.0) |
+| 30 | [mh370-ulich-viirs-dnb-audit-2026](https://github.com/rpinho/mh370-ulich-viirs-dnb-audit-2026) | Independent pre-registered 3-model forensic audit of the Ulich & Bodin (2026) MH370 Suomi-NPP VIIRS DNB point-of-light claim (R2 VERDICT: ACCEPT) |
+| 31 | [mh370-wa-beach-effort-2026](https://github.com/rpinho/mh370-wa-beach-effort-2026) | Pre-registered hierarchical Bayesian audit of zero MH370 debris in Western Australia using 1,894 real NOAA GDP drifter crossings (R2 VERDICT: ACCEPT) |
+| 32 | [mh370-weather-jetstream-2026](https://github.com/rpinho/mh370-weather-jetstream-2026) | Blind clean-room atmospheric reanalysis & 7th-arc wind-sensitivity study for MH370 (March 8, 2014 Southern Indian Ocean) |
+| 33 | [mh370-windage-class-backtrack-2026](https://github.com/rpinho/mh370-windage-class-backtrack-2026) | Pre-registered per-item windage-class agreement test for MH370 7th-arc drift inversion (R1 VERDICT: ACCEPT) |
+| 34 | [mh370-wspr-physics-bound-2026](https://github.com/rpinho/mh370-wspr-physics-bound-2026) | First-principles electromagnetic, coherent WSPR-2 baseband, and empirical quiet-ionosphere bounds on commercial aircraft detectability in long-range HF WSPR links |
+
+---
+
+## AI-Assistance & Verification Disclosure
+
+- **Direction & responsibility:** Directed and published by Ricardo Pinho.
+- **AI assistance:** Pipeline implementation, independent verification runs, unit tests, and cross-audits were performed with AI assistance (Gemini, Claude, and Codex).
+- **Reproducibility & limits:** All results are reproducible from public NOAA, NASA, Geoscience Australia / AusSeabed, GMRT, IRIS/EarthScope, WSPRnet, Inmarsat/SITA, and ATSB archives. These analyses are **not externally peer-reviewed** and make **no claim of locating wreckage**.
+- **License:** MIT ([`LICENSE`](LICENSE)).

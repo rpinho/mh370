@@ -1,0 +1,332 @@
+{
+  "S25_26": {
+    "sector": "S25_26",
+    "url": "https://www.gmrt.org/services/GridServer?west=100.101&east=103.042&south=-26.0&north=-25.0&format=geotiff&resolution=med&layer=topo",
+    "path": "data/bathy/bathy_S25_26.tif",
+    "bytes": 2718598,
+    "sha256": "19668fcf0cf34b0126ff8f46b0c2c81227c6fe0d41b638b78f35e24f547b33d1",
+    "shape": [
+      506,
+      1341
+    ],
+    "bounds": [
+      100.09753335981226,
+      -26.00446810207073,
+      103.04626546831273,
+      -24.999005064027582
+    ],
+    "res_deg": [
+      0.002198905375466418,
+      0.001987081102852071
+    ],
+    "source": "gmrt_gridserver_med_fresh"
+  },
+  "S26_27": {
+    "sector": "S26_27",
+    "url": "https://www.gmrt.org/services/GridServer?west=99.414&east=102.401&south=-27.0&north=-26.0&format=geotiff&resolution=med&layer=topo",
+    "path": "data/bathy/bathy_S26_27.tif",
+    "bytes": 2773398,
+    "sha256": "c58c13d2b6da292424aab4d5e180cba55e5bdc9f57be947379b0a913c04aa2c3",
+    "shape": [
+      509,
+      1360
+    ],
+    "bounds": [
+      99.41198649627484,
+      -27.001393124752163,
+      102.40246662872516,
+      -25.998539712191437
+    ],
+    "res_deg": [
+      0.0021988824503311258,
+      0.0019702424608265753
+    ],
+    "source": "gmrt_gridserver_med_fresh"
+  },
+  "S27_28": {
+    "sector": "S27_28",
+    "url": "https://www.gmrt.org/services/GridServer?west=98.679&east=101.714&south=-28.0&north=-27.0&format=geotiff&resolution=med&layer=topo",
+    "path": "data/bathy/bathy_S27_28.tif",
+    "bytes": 2859006,
+    "sha256": "4ccfbcebcdbf87aa08097b0f6e958ecef5b05d5b676cb4db19cc8c831444efb4",
+    "shape": [
+      516,
+      1383
+    ],
+    "bounds": [
+      98.67590252535388,
+      -28.00313819444303,
+      101.71691974027112,
+      -26.99551601546435
+    ],
+    "res_deg": [
+      0.002198855542239508,
+      0.0019527561608113924
+    ],
+    "source": "gmrt_gridserver_med_fresh"
+  },
+  "S28_29": {
+    "sector": "S28_29",
+    "url": "https://www.gmrt.org/services/GridServer?west=97.891&east=100.979&south=-29.0&north=-28.0&format=geotiff&resolution=med&layer=topo",
+    "path": "data/bathy/bathy_S28_29.tif",
+    "bytes": 2929006,
+    "sha256": "4986c484e7247a4c75a7497967c121155adeda29b00705a4a8941127c86e55ba",
+    "shape": [
+      520,
+      1406
+    ],
+    "bounds": [
+      97.88928144461744,
+      -29.003342675749316,
+      100.98083574288256,
+      -27.997314348629736
+    ],
+    "res_deg": [
+      0.0021988295151245552,
+      0.0019346698598453446
+    ],
+    "source": "gmrt_gridserver_med_fresh"
+  },
+  "S29_30": {
+    "sector": "S29_30",
+    "url": "https://www.gmrt.org/services/GridServer?west=97.046&east=100.191&south=-30.0&north=-29.0&format=geotiff&resolution=med&layer=topo",
+    "path": "data/bathy/bathy_S29_30.tif",
+    "bytes": 3008126,
+    "sha256": "eb70aa7e202ce3193acc3a118bfc16a9a02fa8cbf57472d818f776278c6af79b",
+    "shape": [
+      524,
+      1433
+    ],
+    "bounds": [
+      97.04333419373582,
+      -30.00157209437899,
+      100.19421463438918,
+      -28.997573800412514
+    ],
+    "res_deg": [
+      0.0021988000283694135,
+      0.0019160272785619774
+    ],
+    "source": "gmrt_gridserver_med_fresh"
+  },
+  "S30_31": {
+    "sector": "S30_31",
+    "url": "https://www.gmrt.org/services/GridServer?west=96.137&east=99.346&south=-31.0&north=-30.0&format=geotiff&resolution=med&layer=topo",
+    "path": "data/bathy/bathy_S30_31.tif",
+    "bytes": 3109902,
+    "sha256": "3e687690e0a8c86fa3906bebed9fc27449c22a8a8910d6297fe2065b29704bcc",
+    "shape": [
+      531,
+      1462
+    ],
+    "bounds": [
+      96.13586350583932,
+      -31.00304459821505,
+      99.35046461916068,
+      -29.995859870749733
+    ],
+    "res_deg": [
+      0.0021987695713552363,
+      0.001896769731573105
+    ],
+    "source": "gmrt_gridserver_med_fresh"
+  },
+  "S31_32": {
+    "sector": "S31_32",
+    "url": "https://www.gmrt.org/services/GridServer?west=95.158&east=98.437&south=-32.0&north=-31.0&format=geotiff&resolution=med&layer=topo",
+    "path": "data/bathy/bathy_S31_32.tif",
+    "bytes": 3213774,
+    "sha256": "6767ccc792ac25b41585a4c3f5c39ba5cc6b3e2cfcce2fb0f83e9cc12fe49288",
+    "shape": [
+      537,
+      1494
+    ],
+    "bounds": [
+      95.15368578758164,
+      -32.00342459085223,
+      98.43859936866838,
+      -30.995507427069033
+    ],
+    "res_deg": [
+      0.002198737336738111,
+      0.0018769407146800624
+    ],
+    "source": "gmrt_gridserver_med_fresh"
+  },
+  "S32_33": {
+    "sector": "S32_33",
+    "url": "https://www.gmrt.org/services/GridServer?west=94.098&east=97.458&south=-33.0&north=-32.0&format=geotiff&resolution=med&layer=topo",
+    "path": "data/bathy/bathy_S32_33.tif",
+    "bytes": 3332214,
+    "sha256": "ca7bb35da12e594030ffe7344f2f96fa257500585b7cfde2f7b3d2fff2c1ebf7",
+    "shape": [
+      543,
+      1532
+    ],
+    "bounds": [
+      94.09460377459585,
+      -33.00406378353537,
+      97.46301341290415,
+      -31.995967675579298
+    ],
+    "res_deg": [
+      0.002198700808295232,
+      0.001856530585554462
+    ],
+    "source": "gmrt_gridserver_med_fresh"
+  },
+  "S33_34": {
+    "sector": "S33_34",
+    "url": "https://www.gmrt.org/services/GridServer?west=92.949&east=96.399&south=-34.0&north=-33.0&format=geotiff&resolution=med&layer=topo",
+    "path": "data/bathy/bathy_S33_34.tif",
+    "bytes": 3459066,
+    "sha256": "fa6c0fb0d007ac9ff9c6fec06ab63de0c493645c6cb881a9d7927787857ba25d",
+    "shape": [
+      549,
+      1573
+    ],
+    "bounds": [
+      92.94543387143666,
+      -34.00440983891379,
+      96.40393136293834,
+      -32.99668941732519
+    ],
+    "res_deg": [
+      0.0021986633766698472,
+      0.0018355563234764899
+    ],
+    "source": "gmrt_gridserver_med_fresh"
+  },
+  "S34_35": {
+    "sector": "S34_35",
+    "url": "https://www.gmrt.org/services/GridServer?west=91.683&east=95.263&south=-35.0&north=-34.0&format=geotiff&resolution=med&layer=topo",
+    "path": "data/bathy/bathy_S34_35.tif",
+    "bytes": 3621310,
+    "sha256": "7b71939b1248cde0832c05bbc49d2947e052347f858f3eb92c895aa6554e62c6",
+    "shape": [
+      554,
+      1632
+    ],
+    "bounds": [
+      91.67761163109289,
+      -35.00391040657363,
+      95.26574774390711,
+      -33.998941889584
+    ],
+    "res_deg": [
+      0.0021986128142244023,
+      0.001814022593844099
+    ],
+    "source": "gmrt_gridserver_med_fresh"
+  },
+  "S35_36": {
+    "sector": "S35_36",
+    "url": "https://www.gmrt.org/services/GridServer?west=90.299&east=94.025&south=-36.0&north=-35.0&format=geotiff&resolution=med&layer=topo",
+    "path": "data/bathy/bathy_S35_36.tif",
+    "bytes": 3808366,
+    "sha256": "cb8bca19049776c3b23b1450db090476fbc7ba5ee71f9181da04e2ea367b4a11",
+    "shape": [
+      560,
+      1698
+    ],
+    "bounds": [
+      90.29553157916544,
+      -36.00201435491059,
+      94.02868717083456,
+      -34.99850767085726
+    ],
+    "res_deg": [
+      0.0021985604191219798,
+      0.0017919762215238084
+    ],
+    "source": "gmrt_gridserver_med_fresh"
+  },
+  "S36_37": {
+    "sector": "S36_37",
+    "url": "https://www.gmrt.org/services/GridServer?west=88.771&east=92.669&south=-37.0&north=-36.0&format=geotiff&resolution=med&layer=topo",
+    "path": "data/bathy/bathy_S36_37.tif",
+    "bytes": 4042254,
+    "sha256": "3f936865284831a9be49760931e98fc80a3f0ccafdab69a0f9f2eda4c293072e",
+    "shape": [
+      568,
+      1777
+    ],
+    "bounds": [
+      88.76623473296294,
+      -37.00343733876044,
+      92.67297425141206,
+      -35.99845608014181
+    ],
+    "res_deg": [
+      0.002198502824113176,
+      0.0017693332017933723
+    ],
+    "source": "gmrt_gridserver_med_fresh"
+  },
+  "S37_38": {
+    "sector": "S37_38",
+    "url": "https://www.gmrt.org/services/GridServer?west=87.069&east=91.172&south=-38.0&north=-37.0&format=geotiff&resolution=med&layer=topo",
+    "path": "data/bathy/bathy_S37_38.tif",
+    "bytes": 4311150,
+    "sha256": "948039b456b37b762167ebf75c9d98d318d438b3bffdf5e64c53118a33ef0fa4",
+    "shape": [
+      576,
+      1869
+    ],
+    "bounds": [
+      87.0677484353043,
+      -38.002230277817084,
+      91.17663633032069,
+      -36.996415120160606
+    ],
+    "res_deg": [
+      0.0021984418913945395,
+      0.001746206870931382
+    ],
+    "source": "gmrt_gridserver_med_fresh"
+  },
+  "S38_39": {
+    "sector": "S38_39",
+    "url": "https://www.gmrt.org/services/GridServer?west=85.152&east=89.502&south=-39.0&north=-38.0&format=geotiff&resolution=med&layer=topo",
+    "path": "data/bathy/bathy_S38_39.tif",
+    "bytes": 4627054,
+    "sha256": "aa911148180bf7667c86239e8d91d1f41d6b1b90e8f0099c9fc6675516adc12b",
+    "shape": [
+      583,
+      1982
+    ],
+    "bounds": [
+      85.14953557822754,
+      -39.00297154027513,
+      89.50671442177247,
+      -37.99876447599401
+    ],
+    "res_deg": [
+      0.002198374794926805,
+      0.0017224820999676184
+    ],
+    "source": "gmrt_gridserver_med_fresh"
+  },
+  "S39_40": {
+    "sector": "S39_40",
+    "url": "https://www.gmrt.org/services/GridServer?west=82.952&east=87.618&south=-40.0&north=-39.0&format=geotiff&resolution=med&layer=topo",
+    "path": "data/bathy/bathy_S39_40.tif",
+    "bytes": 1268654,
+    "sha256": "bf5f3ce6a84754b3cd407221c9718271237ab56da816d2cd08018d8af3a4d41e",
+    "shape": [
+      298,
+      1062
+    ],
+    "bounds": [
+      82.94897253843662,
+      -40.00575620961543,
+      87.6203633990634,
+      -38.99187090837514
+    ],
+    "res_deg": [
+      0.0043986731267672005,
+      0.003402299668591558
+    ],
+    "source": "gmrt_gridserver_med_fresh"
+  }
+}

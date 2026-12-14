@@ -1,0 +1,1703 @@
+{
+  "metadata": {
+    "study": "MH370 Wave 3 Worker 6 \u2014 3D Geometric SSS Line-of-Sight Ray-Tracing (Top-4 Fork A Targets)",
+    "social_embargo": true,
+    "embargo_notice": "
+    "crs": "EPSG:32746",
+    "sonar_config": {
+      "altitude_m": 100.0,
+      "cable_smooth_m": 400.0,
+      "min_clearance_m": 25.0,
+      "swath_half_width_m": 1000.0,
+      "nadir_blind_half_width_m": 60.0,
+      "line_spacing_m": 1400.0,
+      "ray_step_m": 25.0,
+      "azimuth_parallel_deg": 40.0,
+      "azimuth_orthogonal_deg": 130.0
+    },
+    "primary_dem": "GMRT v4.5.1 max-resolution multibeam (~50 m native, plus 100 m resampled check)",
+    "cross_verify_dem": "AusSeabed Phase 1 local GeoTIFFs (~150-200 m, bathy_S34_35.tif & bathy_S35_36.tif)"
+  },
+  "targets": {
+    "MH370-H01": {
+      "target_id": "MH370-H01",
+      "centroid_lat": -34.5151,
+      "centroid_lon": 93.8486,
+      "arc_offset_label": "13.1 NM E",
+      "wave2_area_km2": 55.67,
+      "wave2_pod_post_armada": 0.1008,
+      "provenance": "ATSB Phase 2 only (no Armada 2025/26)",
+      "gmrt_50m_terrain": {
+        "depth_shallowest_m": -3481.3,
+        "depth_deepest_m": -4925.3,
+        "relief_m": 1444.0,
+        "mean_slope_deg": 26.75,
+        "p95_slope_deg": 48.42,
+        "max_slope_deg": 69.21
+      },
+      "gmrt_100m_terrain": {
+        "depth_shallowest_m": -3488.6,
+        "depth_deepest_m": -4920.3,
+        "relief_m": 1431.7,
+        "mean_slope_deg": 26.33,
+        "p95_slope_deg": 44.81,
+        "max_slope_deg": 61.09
+      },
+      "ausseabed_150m_terrain": {
+        "depth_shallowest_m": -3520.1,
+        "depth_deepest_m": -4904.5,
+        "relief_m": 1384.5,
+        "mean_slope_deg": 25.19,
+        "p95_slope_deg": 39.6,
+        "max_slope_deg": 51.29
+      },
+      "gmrt_vs_ausseabed_elevation_xcheck": {
+        "gmrt_minus_ausseabed_mean_m": -9.0,
+        "gmrt_minus_ausseabed_rmse_m": 35.18,
+        "gmrt_minus_ausseabed_p95_abs_m": 68.54,
+        "pearson_r": 0.99303
+      },
+      "gmrt_50m_raytrace": {
+        "n_target_pixels": 22246,
+        "pixel_res_m": 50.0,
+        "total_area_km2": 55.615,
+        "single_pass_parallel_040T": {
+          "blind_pct_mean": 14.88,
+          "blind_pct_std": 0.93,
+          "blind_area_km2_mean": 8.277,
+          "terrain_shadow_pct_mean": 6.29,
+          "terrain_shadow_km2_mean": 3.496,
+          "nadir_blind_pct_mean": 8.6,
+          "nadir_blind_km2_mean": 4.781,
+          "by_phase_pct": [
+            14.0,
+            15.9,
+            15.72,
+            13.91
+          ]
+        },
+        "unidirectional_asymmetry": {
+          "look_SE_130T_only_blind_pct": 21.27,
+          "look_SE_130T_only_blind_km2": 11.828,
+          "look_NW_310T_only_blind_pct": 12.12,
+          "look_NW_310T_only_blind_km2": 6.742
+        },
+        "dual_look_parallel_040T": {
+          "surviving_blind_pct_mean": 2.09,
+          "surviving_blind_pct_std": 0.05,
+          "surviving_blind_km2_mean": 1.163,
+          "by_phase_pair_pct": [
+            2.14,
+            2.04
+          ],
+          "phase_invariant_blind_pct": 0.47,
+          "phase_invariant_blind_km2": 0.26
+        },
+        "downward_transducer_horizon_040T": {
+          "single_pass_blind_pct_mean": 33.59,
+          "single_pass_blind_km2_mean": 18.681,
+          "dual_look_surviving_blind_pct_mean": 13.26,
+          "dual_look_surviving_blind_km2_mean": 7.375
+        },
+        "orthogonal_infill_130T": {
+          "standalone_single_pass_blind_pct": 15.46,
+          "standalone_single_pass_blind_km2": 8.598,
+          "standalone_dual_look_blind_pct": 2.08,
+          "standalone_dual_look_blind_km2": 1.155,
+          "dual_040T_plus_single_130T_blind_pct": 0.64,
+          "dual_040T_plus_single_130T_blind_km2": 0.355,
+          "quad_look_blind_pct": 0.22,
+          "quad_look_blind_km2": 0.123,
+          "orthogonal_shadow_reduction_pct": 89.5
+        },
+        "pockets_single_pass_040T_terrain_only": [
+          {
+            "rank": 1,
+            "n_pixels": 106,
+            "area_m2": 265000.0,
+            "area_km2": 0.265,
+            "centroid_lat": -34.51313,
+            "centroid_lon": 93.88513,
+            "bbox": [
+              -34.51665,
+              -34.5094,
+              93.88018,
+              93.88941
+            ],
+            "depth_shallowest_m": -3494.8,
+            "depth_deepest_m": -3972.3,
+            "local_relief_m": 477.5,
+            "survives_orthogonal_pct": 22.6,
+            "survives_orthogonal_km2": 0.06
+          },
+          {
+            "rank": 2,
+            "n_pixels": 81,
+            "area_m2": 202500.0,
+            "area_km2": 0.2025,
+            "centroid_lat": -34.52616,
+            "centroid_lon": 93.82249,
+            "bbox": [
+              -34.53154,
+              -34.52067,
+              93.81717,
+              93.8269
+            ],
+            "depth_shallowest_m": -3889.0,
+            "depth_deepest_m": -4201.3,
+            "local_relief_m": 312.3,
+            "survives_orthogonal_pct": 6.2,
+            "survives_orthogonal_km2": 0.0125
+          },
+          {
+            "rank": 3,
+            "n_pixels": 56,
+            "area_m2": 140000.0,
+            "area_km2": 0.14,
+            "centroid_lat": -34.52079,
+            "centroid_lon": 93.8357,
+            "bbox": [
+              -34.52334,
+              -34.51966,
+              93.8307,
+              93.84159
+            ],
+            "depth_shallowest_m": -3817.2,
+            "depth_deepest_m": -4223.3,
+            "local_relief_m": 406.1,
+            "survives_orthogonal_pct": 3.6,
+            "survives_orthogonal_km2": 0.005
+          },
+          {
+            "rank": 4,
+            "n_pixels": 55,
+            "area_m2": 137500.0,
+            "area_km2": 0.1375,
+            "centroid_lat": -34.52835,
+            "centroid_lon": 93.80825,
+            "bbox": [
+              -34.53024,
+              -34.52665,
+              93.80515,
+              93.81169
+            ],
+            "depth_shallowest_m": -3896.6,
+            "depth_deepest_m": -4070.9,
+            "local_relief_m": 174.3,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 5,
+            "n_pixels": 52,
+            "area_m2": 130000.0,
+            "area_km2": 0.13,
+            "centroid_lat": -34.47134,
+            "centroid_lon": 94.0398,
+            "bbox": [
+              -34.47396,
+              -34.46898,
+              94.03817,
+              94.04093
+            ],
+            "depth_shallowest_m": -3818.5,
+            "depth_deepest_m": -4094.9,
+            "local_relief_m": 276.3,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          }
+        ],
+        "pockets_dual_look_040T_surviving": [
+          {
+            "rank": 1,
+            "n_pixels": 34,
+            "area_m2": 85000.0,
+            "area_km2": 0.085,
+            "centroid_lat": -34.5247,
+            "centroid_lon": 93.81942,
+            "bbox": [
+              -34.52749,
+              -34.5216,
+              93.81713,
+              93.822
+            ],
+            "depth_shallowest_m": -3779.9,
+            "depth_deepest_m": -3937.8,
+            "local_relief_m": 157.9,
+            "survives_orthogonal_pct": 20.6,
+            "survives_orthogonal_km2": 0.0175
+          },
+          {
+            "rank": 2,
+            "n_pixels": 32,
+            "area_m2": 80000.0,
+            "area_km2": 0.08,
+            "centroid_lat": -34.51328,
+            "centroid_lon": 93.88479,
+            "bbox": [
+              -34.51439,
+              -34.51169,
+              93.88237,
+              93.88619
+            ],
+            "depth_shallowest_m": -3566.4,
+            "depth_deepest_m": -3779.3,
+            "local_relief_m": 212.8,
+            "survives_orthogonal_pct": 9.4,
+            "survives_orthogonal_km2": 0.0075
+          },
+          {
+            "rank": 3,
+            "n_pixels": 24,
+            "area_m2": 60000.0,
+            "area_km2": 0.06,
+            "centroid_lat": -34.53039,
+            "centroid_lon": 93.81377,
+            "bbox": [
+              -34.53249,
+              -34.52885,
+              93.81174,
+              93.81607
+            ],
+            "depth_shallowest_m": -3918.7,
+            "depth_deepest_m": -4211.1,
+            "local_relief_m": 292.4,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 4,
+            "n_pixels": 23,
+            "area_m2": 57500.0,
+            "area_km2": 0.0575,
+            "centroid_lat": -34.52147,
+            "centroid_lon": 93.8325,
+            "bbox": [
+              -34.52334,
+              -34.5197,
+              93.83072,
+              93.83504
+            ],
+            "depth_shallowest_m": -3823.1,
+            "depth_deepest_m": -4223.3,
+            "local_relief_m": 400.1,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 5,
+            "n_pixels": 20,
+            "area_m2": 50000.0,
+            "area_km2": 0.05,
+            "centroid_lat": -34.47208,
+            "centroid_lon": 94.03966,
+            "bbox": [
+              -34.47396,
+              -34.47033,
+              94.03821,
+              94.0409
+            ],
+            "depth_shallowest_m": -3880.5,
+            "depth_deepest_m": -4094.9,
+            "local_relief_m": 214.4,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          }
+        ],
+        "pockets_phase_invariant_dual_040T": [
+          {
+            "rank": 1,
+            "n_pixels": 14,
+            "area_m2": 35000.0,
+            "area_km2": 0.035,
+            "centroid_lat": -34.51317,
+            "centroid_lon": 93.88521,
+            "bbox": [
+              -34.51395,
+              -34.51213,
+              93.88401,
+              93.88618
+            ],
+            "depth_shallowest_m": -3594.9,
+            "depth_deepest_m": -3766.4,
+            "local_relief_m": 171.5,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 2,
+            "n_pixels": 12,
+            "area_m2": 30000.0,
+            "area_km2": 0.03,
+            "centroid_lat": -34.52367,
+            "centroid_lon": 93.82056,
+            "bbox": [
+              -34.52477,
+              -34.5225,
+              93.81983,
+              93.82146
+            ],
+            "depth_shallowest_m": -3779.9,
+            "depth_deepest_m": -3846.2,
+            "local_relief_m": 66.2,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 3,
+            "n_pixels": 10,
+            "area_m2": 25000.0,
+            "area_km2": 0.025,
+            "centroid_lat": -34.52773,
+            "centroid_lon": 93.80151,
+            "bbox": [
+              -34.5285,
+              -34.52714,
+              93.8008,
+              93.80243
+            ],
+            "depth_shallowest_m": -3919.2,
+            "depth_deepest_m": -4068.4,
+            "local_relief_m": 149.2,
+            "survives_orthogonal_pct": 30.0,
+            "survives_orthogonal_km2": 0.0075
+          },
+          {
+            "rank": 4,
+            "n_pixels": 5,
+            "area_m2": 12500.0,
+            "area_km2": 0.0125,
+            "centroid_lat": -34.54067,
+            "centroid_lon": 93.72955,
+            "bbox": [
+              -34.54112,
+              -34.54022,
+              93.729,
+              93.73009
+            ],
+            "depth_shallowest_m": -3928.8,
+            "depth_deepest_m": -4028.8,
+            "local_relief_m": 100.0,
+            "survives_orthogonal_pct": 40.0,
+            "survives_orthogonal_km2": 0.005
+          },
+          {
+            "rank": 5,
+            "n_pixels": 5,
+            "area_m2": 12500.0,
+            "area_km2": 0.0125,
+            "centroid_lat": -34.52167,
+            "centroid_lon": 93.83735,
+            "bbox": [
+              -34.52194,
+              -34.52149,
+              93.8367,
+              93.83779
+            ],
+            "depth_shallowest_m": -3974.3,
+            "depth_deepest_m": -4067.6,
+            "local_relief_m": 93.3,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          }
+        ],
+        "pockets_quad_look_surviving": [
+          {
+            "rank": 1,
+            "n_pixels": 7,
+            "area_m2": 17500.0,
+            "area_km2": 0.0175,
+            "centroid_lat": -34.54086,
+            "centroid_lon": 93.7304,
+            "bbox": [
+              -34.54157,
+              -34.54022,
+              93.72954,
+              93.73119
+            ],
+            "depth_shallowest_m": -3928.8,
+            "depth_deepest_m": -4010.7,
+            "local_relief_m": 81.9
+          },
+          {
+            "rank": 2,
+            "n_pixels": 7,
+            "area_m2": 17500.0,
+            "area_km2": 0.0175,
+            "centroid_lat": -34.52659,
+            "centroid_lon": 93.81752,
+            "bbox": [
+              -34.52704,
+              -34.52613,
+              93.81713,
+              93.81822
+            ],
+            "depth_shallowest_m": -3851.6,
+            "depth_deepest_m": -3917.8,
+            "local_relief_m": 66.2
+          },
+          {
+            "rank": 3,
+            "n_pixels": 4,
+            "area_m2": 10000.0,
+            "area_km2": 0.01,
+            "centroid_lat": -34.51837,
+            "centroid_lon": 93.86526,
+            "bbox": [
+              -34.51859,
+              -34.51814,
+              93.86499,
+              93.86554
+            ],
+            "depth_shallowest_m": -3859.0,
+            "depth_deepest_m": -3885.2,
+            "local_relief_m": 26.2
+          }
+        ]
+      },
+      "gmrt_100m_raytrace": {
+        "n_target_pixels": 5556,
+        "pixel_res_m": 100.0,
+        "total_area_km2": 55.56,
+        "single_pass_parallel_040T": {
+          "blind_pct_mean": 11.96,
+          "blind_pct_std": 0.82,
+          "blind_area_km2_mean": 6.647,
+          "terrain_shadow_pct_mean": 3.31,
+          "terrain_shadow_km2_mean": 1.84,
+          "nadir_blind_pct_mean": 8.65,
+          "nadir_blind_km2_mean": 4.808,
+          "by_phase_pct": [
+            11.14,
+            12.8,
+            12.78,
+            11.14
+          ]
+        },
+        "unidirectional_asymmetry": {
+          "look_SE_130T_only_blind_pct": 16.25,
+          "look_SE_130T_only_blind_km2": 9.03,
+          "look_NW_310T_only_blind_pct": 7.92,
+          "look_NW_310T_only_blind_km2": 4.4
+        },
+        "dual_look_parallel_040T": {
+          "surviving_blind_pct_mean": 0.85,
+          "surviving_blind_pct_std": 0.13,
+          "surviving_blind_km2_mean": 0.47,
+          "by_phase_pair_pct": [
+            0.97,
+            0.72
+          ],
+          "phase_invariant_blind_pct": 0.09,
+          "phase_invariant_blind_km2": 0.05
+        },
+        "downward_transducer_horizon_040T": {
+          "single_pass_blind_pct_mean": 30.61,
+          "single_pass_blind_km2_mean": 17.008,
+          "dual_look_surviving_blind_pct_mean": 10.39,
+          "dual_look_surviving_blind_km2_mean": 5.775
+        },
+        "orthogonal_infill_130T": {
+          "standalone_single_pass_blind_pct": 12.07,
+          "standalone_single_pass_blind_km2": 6.705,
+          "standalone_dual_look_blind_pct": 0.72,
+          "standalone_dual_look_blind_km2": 0.4,
+          "dual_040T_plus_single_130T_blind_pct": 0.23,
+          "dual_040T_plus_single_130T_blind_km2": 0.13,
+          "quad_look_blind_pct": 0.04,
+          "quad_look_blind_km2": 0.02,
+          "orthogonal_shadow_reduction_pct": 95.7
+        }
+      },
+      "ausseabed_150m_raytrace": {
+        "n_target_pixels": 2463,
+        "pixel_res_m": 150.0,
+        "total_area_km2": 55.417,
+        "single_pass_parallel_040T": {
+          "blind_pct_mean": 9.4,
+          "blind_pct_std": 0.34,
+          "blind_area_km2_mean": 5.209,
+          "terrain_shadow_pct_mean": 0.75,
+          "terrain_shadow_km2_mean": 0.416,
+          "nadir_blind_pct_mean": 8.65,
+          "nadir_blind_km2_mean": 4.793,
+          "by_phase_pct": [
+            8.89,
+            9.83,
+            9.5,
+            9.38
+          ]
+        },
+        "unidirectional_asymmetry": {
+          "look_SE_130T_only_blind_pct": 10.96,
+          "look_SE_130T_only_blind_km2": 6.075,
+          "look_NW_310T_only_blind_pct": 3.13,
+          "look_NW_310T_only_blind_km2": 1.732
+        },
+        "dual_look_parallel_040T": {
+          "surviving_blind_pct_mean": 0.22,
+          "surviving_blind_pct_std": 0.06,
+          "surviving_blind_km2_mean": 0.124,
+          "by_phase_pair_pct": [
+            0.16,
+            0.28
+          ],
+          "phase_invariant_blind_pct": 0.0,
+          "phase_invariant_blind_km2": 0.0
+        },
+        "downward_transducer_horizon_040T": {
+          "single_pass_blind_pct_mean": 27.26,
+          "single_pass_blind_km2_mean": 15.109,
+          "dual_look_surviving_blind_pct_mean": 7.35,
+          "dual_look_surviving_blind_km2_mean": 4.072
+        },
+        "orthogonal_infill_130T": {
+          "standalone_single_pass_blind_pct": 9.28,
+          "standalone_single_pass_blind_km2": 5.141,
+          "standalone_dual_look_blind_pct": 0.32,
+          "standalone_dual_look_blind_km2": 0.18,
+          "dual_040T_plus_single_130T_blind_pct": 0.0,
+          "dual_040T_plus_single_130T_blind_km2": 0.0,
+          "quad_look_blind_pct": 0.0,
+          "quad_look_blind_km2": 0.0,
+          "orthogonal_shadow_reduction_pct": 100.0
+        }
+      },
+      "cable_smoothing_sensitivity": {
+        "cable_300m": {
+          "single_pass_blind_pct": 13.73,
+          "dual_look_blind_pct": 2.11
+        },
+        "cable_400m": {
+          "single_pass_blind_pct": 14.0,
+          "dual_look_blind_pct": 2.14
+        },
+        "cable_500m": {
+          "single_pass_blind_pct": 14.31,
+          "dual_look_blind_pct": 2.23
+        }
+      }
+    },
+    "MH370-H02": {
+      "target_id": "MH370-H02",
+      "centroid_lat": -35.2504,
+      "centroid_lon": 92.3898,
+      "arc_offset_label": "4.2 NM W",
+      "wave2_area_km2": 37.12,
+      "wave2_pod_post_armada": 0.1228,
+      "provenance": "ATSB Phase 2 only (no Armada 2025/26)",
+      "gmrt_50m_terrain": {
+        "depth_shallowest_m": -3123.7,
+        "depth_deepest_m": -4200.1,
+        "relief_m": 1076.4,
+        "mean_slope_deg": 22.28,
+        "p95_slope_deg": 35.37,
+        "max_slope_deg": 57.04
+      },
+      "gmrt_100m_terrain": {
+        "depth_shallowest_m": -3134.3,
+        "depth_deepest_m": -4197.7,
+        "relief_m": 1063.4,
+        "mean_slope_deg": 21.67,
+        "p95_slope_deg": 32.72,
+        "max_slope_deg": 40.62
+      },
+      "ausseabed_150m_terrain": {
+        "depth_shallowest_m": -3179.3,
+        "depth_deepest_m": -4158.7,
+        "relief_m": 979.3,
+        "mean_slope_deg": 20.91,
+        "p95_slope_deg": 30.66,
+        "max_slope_deg": 34.84
+      },
+      "gmrt_vs_ausseabed_elevation_xcheck": {
+        "gmrt_minus_ausseabed_mean_m": 2.48,
+        "gmrt_minus_ausseabed_rmse_m": 35.24,
+        "gmrt_minus_ausseabed_p95_abs_m": 64.38,
+        "pearson_r": 0.98943
+      },
+      "gmrt_50m_raytrace": {
+        "n_target_pixels": 14809,
+        "pixel_res_m": 50.0,
+        "total_area_km2": 37.023,
+        "single_pass_parallel_040T": {
+          "blind_pct_mean": 11.74,
+          "blind_pct_std": 0.54,
+          "blind_area_km2_mean": 4.347,
+          "terrain_shadow_pct_mean": 3.18,
+          "terrain_shadow_km2_mean": 1.176,
+          "nadir_blind_pct_mean": 8.57,
+          "nadir_blind_km2_mean": 3.171,
+          "by_phase_pct": [
+            11.9,
+            12.34,
+            11.86,
+            10.87
+          ]
+        },
+        "unidirectional_asymmetry": {
+          "look_SE_130T_only_blind_pct": 13.38,
+          "look_SE_130T_only_blind_km2": 4.955,
+          "look_NW_310T_only_blind_pct": 10.78,
+          "look_NW_310T_only_blind_km2": 3.993
+        },
+        "dual_look_parallel_040T": {
+          "surviving_blind_pct_mean": 1.04,
+          "surviving_blind_pct_std": 0.07,
+          "surviving_blind_km2_mean": 0.385,
+          "by_phase_pair_pct": [
+            1.11,
+            0.97
+          ],
+          "phase_invariant_blind_pct": 0.05,
+          "phase_invariant_blind_km2": 0.02
+        },
+        "downward_transducer_horizon_040T": {
+          "single_pass_blind_pct_mean": 24.31,
+          "single_pass_blind_km2_mean": 8.999,
+          "dual_look_surviving_blind_pct_mean": 6.31,
+          "dual_look_surviving_blind_km2_mean": 2.337
+        },
+        "orthogonal_infill_130T": {
+          "standalone_single_pass_blind_pct": 12.57,
+          "standalone_single_pass_blind_km2": 4.653,
+          "standalone_dual_look_blind_pct": 1.59,
+          "standalone_dual_look_blind_km2": 0.588,
+          "dual_040T_plus_single_130T_blind_pct": 0.24,
+          "dual_040T_plus_single_130T_blind_km2": 0.09,
+          "quad_look_blind_pct": 0.09,
+          "quad_look_blind_km2": 0.033,
+          "orthogonal_shadow_reduction_pct": 91.6
+        },
+        "pockets_single_pass_040T_terrain_only": [
+          {
+            "rank": 1,
+            "n_pixels": 147,
+            "area_m2": 367500.0,
+            "area_km2": 0.3675,
+            "centroid_lat": -35.24219,
+            "centroid_lon": 92.36939,
+            "bbox": [
+              -35.24679,
+              -35.23777,
+              92.36529,
+              92.37302
+            ],
+            "depth_shallowest_m": -3202.4,
+            "depth_deepest_m": -3532.0,
+            "local_relief_m": 329.7,
+            "survives_orthogonal_pct": 4.1,
+            "survives_orthogonal_km2": 0.015
+          },
+          {
+            "rank": 2,
+            "n_pixels": 34,
+            "area_m2": 85000.0,
+            "area_km2": 0.085,
+            "centroid_lat": -35.28141,
+            "centroid_lon": 92.38847,
+            "bbox": [
+              -35.28296,
+              -35.28025,
+              92.38533,
+              92.39084
+            ],
+            "depth_shallowest_m": -3323.7,
+            "depth_deepest_m": -3454.4,
+            "local_relief_m": 130.6,
+            "survives_orthogonal_pct": 26.5,
+            "survives_orthogonal_km2": 0.0225
+          },
+          {
+            "rank": 3,
+            "n_pixels": 23,
+            "area_m2": 57500.0,
+            "area_km2": 0.0575,
+            "centroid_lat": -35.27767,
+            "centroid_lon": 92.37133,
+            "bbox": [
+              -35.28015,
+              -35.27566,
+              92.36942,
+              92.37327
+            ],
+            "depth_shallowest_m": -3498.5,
+            "depth_deepest_m": -3748.6,
+            "local_relief_m": 250.1,
+            "survives_orthogonal_pct": 4.3,
+            "survives_orthogonal_km2": 0.0025
+          },
+          {
+            "rank": 4,
+            "n_pixels": 23,
+            "area_m2": 57500.0,
+            "area_km2": 0.0575,
+            "centroid_lat": -35.25029,
+            "centroid_lon": 92.4033,
+            "bbox": [
+              -35.25146,
+              -35.24966,
+              92.40205,
+              92.40536
+            ],
+            "depth_shallowest_m": -3261.9,
+            "depth_deepest_m": -3304.3,
+            "local_relief_m": 42.5,
+            "survives_orthogonal_pct": 4.3,
+            "survives_orthogonal_km2": 0.0025
+          },
+          {
+            "rank": 5,
+            "n_pixels": 14,
+            "area_m2": 35000.0,
+            "area_km2": 0.035,
+            "centroid_lat": -35.23208,
+            "centroid_lon": 92.40329,
+            "bbox": [
+              -35.23298,
+              -35.23073,
+              92.40219,
+              92.4044
+            ],
+            "depth_shallowest_m": -3227.8,
+            "depth_deepest_m": -3358.0,
+            "local_relief_m": 130.3,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          }
+        ],
+        "pockets_dual_look_040T_surviving": [
+          {
+            "rank": 1,
+            "n_pixels": 34,
+            "area_m2": 85000.0,
+            "area_km2": 0.085,
+            "centroid_lat": -35.24139,
+            "centroid_lon": 92.36907,
+            "bbox": [
+              -35.24452,
+              -35.23868,
+              92.36584,
+              92.37247
+            ],
+            "depth_shallowest_m": -3205.0,
+            "depth_deepest_m": -3509.4,
+            "local_relief_m": 304.4,
+            "survives_orthogonal_pct": 2.9,
+            "survives_orthogonal_km2": 0.0025
+          },
+          {
+            "rank": 2,
+            "n_pixels": 11,
+            "area_m2": 27500.0,
+            "area_km2": 0.0275,
+            "centroid_lat": -35.28123,
+            "centroid_lon": 92.38844,
+            "bbox": [
+              -35.28205,
+              -35.28025,
+              92.38698,
+              92.38974
+            ],
+            "depth_shallowest_m": -3323.7,
+            "depth_deepest_m": -3448.9,
+            "local_relief_m": 125.2,
+            "survives_orthogonal_pct": 36.4,
+            "survives_orthogonal_km2": 0.01
+          },
+          {
+            "rank": 3,
+            "n_pixels": 9,
+            "area_m2": 22500.0,
+            "area_km2": 0.0225,
+            "centroid_lat": -35.27721,
+            "centroid_lon": 92.37217,
+            "bbox": [
+              -35.27836,
+              -35.27611,
+              92.37161,
+              92.37327
+            ],
+            "depth_shallowest_m": -3508.6,
+            "depth_deepest_m": -3644.0,
+            "local_relief_m": 135.5,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 4,
+            "n_pixels": 9,
+            "area_m2": 22500.0,
+            "area_km2": 0.0225,
+            "centroid_lat": -35.23315,
+            "centroid_lon": 92.36745,
+            "bbox": [
+              -35.23415,
+              -35.23235,
+              92.36646,
+              92.36812
+            ],
+            "depth_shallowest_m": -3264.2,
+            "depth_deepest_m": -3310.6,
+            "local_relief_m": 46.4,
+            "survives_orthogonal_pct": 11.1,
+            "survives_orthogonal_km2": 0.0025
+          },
+          {
+            "rank": 5,
+            "n_pixels": 8,
+            "area_m2": 20000.0,
+            "area_km2": 0.02,
+            "centroid_lat": -35.28125,
+            "centroid_lon": 92.3984,
+            "bbox": [
+              -35.28165,
+              -35.28075,
+              92.39743,
+              92.39909
+            ],
+            "depth_shallowest_m": -3465.5,
+            "depth_deepest_m": -3489.0,
+            "local_relief_m": 23.5,
+            "survives_orthogonal_pct": 37.5,
+            "survives_orthogonal_km2": 0.0075
+          }
+        ],
+        "pockets_phase_invariant_dual_040T": [],
+        "pockets_quad_look_surviving": [
+          {
+            "rank": 1,
+            "n_pixels": 4,
+            "area_m2": 10000.0,
+            "area_km2": 0.01,
+            "centroid_lat": -35.28193,
+            "centroid_lon": 92.38753,
+            "bbox": [
+              -35.28205,
+              -35.28159,
+              92.38698,
+              92.38808
+            ],
+            "depth_shallowest_m": -3418.4,
+            "depth_deepest_m": -3448.9,
+            "local_relief_m": 30.6
+          }
+        ]
+      },
+      "gmrt_100m_raytrace": {
+        "n_target_pixels": 3729,
+        "pixel_res_m": 100.0,
+        "total_area_km2": 37.29,
+        "single_pass_parallel_040T": {
+          "blind_pct_mean": 9.61,
+          "blind_pct_std": 0.48,
+          "blind_area_km2_mean": 3.583,
+          "terrain_shadow_pct_mean": 1.03,
+          "terrain_shadow_km2_mean": 0.383,
+          "nadir_blind_pct_mean": 8.58,
+          "nadir_blind_km2_mean": 3.2,
+          "by_phase_pct": [
+            10.35,
+            9.71,
+            9.17,
+            9.2
+          ]
+        },
+        "unidirectional_asymmetry": {
+          "look_SE_130T_only_blind_pct": 8.23,
+          "look_SE_130T_only_blind_km2": 3.07,
+          "look_NW_310T_only_blind_pct": 6.89,
+          "look_NW_310T_only_blind_km2": 2.57
+        },
+        "dual_look_parallel_040T": {
+          "surviving_blind_pct_mean": 0.39,
+          "surviving_blind_pct_std": 0.12,
+          "surviving_blind_km2_mean": 0.145,
+          "by_phase_pair_pct": [
+            0.51,
+            0.27
+          ],
+          "phase_invariant_blind_pct": 0.0,
+          "phase_invariant_blind_km2": 0.0
+        },
+        "downward_transducer_horizon_040T": {
+          "single_pass_blind_pct_mean": 21.01,
+          "single_pass_blind_km2_mean": 7.835,
+          "dual_look_surviving_blind_pct_mean": 4.32,
+          "dual_look_surviving_blind_km2_mean": 1.61
+        },
+        "orthogonal_infill_130T": {
+          "standalone_single_pass_blind_pct": 9.84,
+          "standalone_single_pass_blind_km2": 3.67,
+          "standalone_dual_look_blind_pct": 0.75,
+          "standalone_dual_look_blind_km2": 0.28,
+          "dual_040T_plus_single_130T_blind_pct": 0.05,
+          "dual_040T_plus_single_130T_blind_km2": 0.02,
+          "quad_look_blind_pct": 0.05,
+          "quad_look_blind_km2": 0.02,
+          "orthogonal_shadow_reduction_pct": 86.2
+        }
+      },
+      "ausseabed_150m_raytrace": {
+        "n_target_pixels": 1641,
+        "pixel_res_m": 150.0,
+        "total_area_km2": 36.922,
+        "single_pass_parallel_040T": {
+          "blind_pct_mean": 8.61,
+          "blind_pct_std": 0.32,
+          "blind_area_km2_mean": 3.178,
+          "terrain_shadow_pct_mean": 0.11,
+          "terrain_shadow_km2_mean": 0.039,
+          "nadir_blind_pct_mean": 8.5,
+          "nadir_blind_km2_mean": 3.139,
+          "by_phase_pct": [
+            8.1,
+            8.59,
+            8.96,
+            8.78
+          ]
+        },
+        "unidirectional_asymmetry": {
+          "look_SE_130T_only_blind_pct": 3.41,
+          "look_SE_130T_only_blind_km2": 1.26,
+          "look_NW_310T_only_blind_pct": 4.08,
+          "look_NW_310T_only_blind_km2": 1.508
+        },
+        "dual_look_parallel_040T": {
+          "surviving_blind_pct_mean": 0.03,
+          "surviving_blind_pct_std": 0.03,
+          "surviving_blind_km2_mean": 0.011,
+          "by_phase_pair_pct": [
+            0.0,
+            0.06
+          ],
+          "phase_invariant_blind_pct": 0.0,
+          "phase_invariant_blind_km2": 0.0
+        },
+        "downward_transducer_horizon_040T": {
+          "single_pass_blind_pct_mean": 18.21,
+          "single_pass_blind_km2_mean": 6.722,
+          "dual_look_surviving_blind_pct_mean": 2.65,
+          "dual_look_surviving_blind_km2_mean": 0.979
+        },
+        "orthogonal_infill_130T": {
+          "standalone_single_pass_blind_pct": 8.56,
+          "standalone_single_pass_blind_km2": 3.161,
+          "standalone_dual_look_blind_pct": 0.06,
+          "standalone_dual_look_blind_km2": 0.022,
+          "dual_040T_plus_single_130T_blind_pct": 0.0,
+          "dual_040T_plus_single_130T_blind_km2": 0.0,
+          "quad_look_blind_pct": 0.0,
+          "quad_look_blind_km2": 0.0,
+          "orthogonal_shadow_reduction_pct": 100.0
+        }
+      },
+      "cable_smoothing_sensitivity": {
+        "cable_300m": {
+          "single_pass_blind_pct": 11.82,
+          "dual_look_blind_pct": 1.09
+        },
+        "cable_400m": {
+          "single_pass_blind_pct": 11.9,
+          "dual_look_blind_pct": 1.11
+        },
+        "cable_500m": {
+          "single_pass_blind_pct": 11.97,
+          "dual_look_blind_pct": 1.13
+        }
+      }
+    },
+    "MH370-H03": {
+      "target_id": "MH370-H03",
+      "centroid_lat": -35.4356,
+      "centroid_lon": 91.7039,
+      "arc_offset_label": "18.3 NM W",
+      "wave2_area_km2": 246.95,
+      "wave2_pod_post_armada": 0.3838,
+      "provenance": "Unsearched OI 2018 Site-Box Gap (ATSB Phase 1 bathy only) + Armada 2025/26 overlap (45%)",
+      "gmrt_50m_terrain": {
+        "depth_shallowest_m": -3648.3,
+        "depth_deepest_m": -4500.4,
+        "relief_m": 852.2,
+        "mean_slope_deg": 5.5,
+        "p95_slope_deg": 16.9,
+        "max_slope_deg": 59.96
+      },
+      "gmrt_100m_terrain": {
+        "depth_shallowest_m": -3649.7,
+        "depth_deepest_m": -4492.7,
+        "relief_m": 843.0,
+        "mean_slope_deg": 4.86,
+        "p95_slope_deg": 15.28,
+        "max_slope_deg": 47.16
+      },
+      "ausseabed_150m_terrain": {
+        "depth_shallowest_m": -3650.4,
+        "depth_deepest_m": -4484.4,
+        "relief_m": 834.0,
+        "mean_slope_deg": 4.26,
+        "p95_slope_deg": 13.04,
+        "max_slope_deg": 33.7
+      },
+      "gmrt_vs_ausseabed_elevation_xcheck": {
+        "gmrt_minus_ausseabed_mean_m": -0.42,
+        "gmrt_minus_ausseabed_rmse_m": 5.83,
+        "gmrt_minus_ausseabed_p95_abs_m": 12.25,
+        "pearson_r": 0.99966
+      },
+      "gmrt_50m_raytrace": {
+        "n_target_pixels": 98735,
+        "pixel_res_m": 50.0,
+        "total_area_km2": 246.838,
+        "single_pass_parallel_040T": {
+          "blind_pct_mean": 8.86,
+          "blind_pct_std": 0.21,
+          "blind_area_km2_mean": 21.871,
+          "terrain_shadow_pct_mean": 0.27,
+          "terrain_shadow_km2_mean": 0.664,
+          "nadir_blind_pct_mean": 8.59,
+          "nadir_blind_km2_mean": 21.207,
+          "by_phase_pct": [
+            8.74,
+            9.17,
+            8.92,
+            8.61
+          ]
+        },
+        "unidirectional_asymmetry": {
+          "look_SE_130T_only_blind_pct": 1.46,
+          "look_SE_130T_only_blind_km2": 3.592,
+          "look_NW_310T_only_blind_pct": 1.6,
+          "look_NW_310T_only_blind_km2": 3.948
+        },
+        "dual_look_parallel_040T": {
+          "surviving_blind_pct_mean": 0.1,
+          "surviving_blind_pct_std": 0.0,
+          "surviving_blind_km2_mean": 0.235,
+          "by_phase_pair_pct": [
+            0.09,
+            0.1
+          ],
+          "phase_invariant_blind_pct": 0.01,
+          "phase_invariant_blind_km2": 0.025
+        },
+        "downward_transducer_horizon_040T": {
+          "single_pass_blind_pct_mean": 9.15,
+          "single_pass_blind_km2_mean": 22.576,
+          "dual_look_surviving_blind_pct_mean": 0.22,
+          "dual_look_surviving_blind_km2_mean": 0.544
+        },
+        "orthogonal_infill_130T": {
+          "standalone_single_pass_blind_pct": 9.1,
+          "standalone_single_pass_blind_km2": 22.474,
+          "standalone_dual_look_blind_pct": 0.15,
+          "standalone_dual_look_blind_km2": 0.367,
+          "dual_040T_plus_single_130T_blind_pct": 0.02,
+          "dual_040T_plus_single_130T_blind_km2": 0.055,
+          "quad_look_blind_pct": 0.0,
+          "quad_look_blind_km2": 0.005,
+          "orthogonal_shadow_reduction_pct": 97.9
+        },
+        "pockets_single_pass_040T_terrain_only": [
+          {
+            "rank": 1,
+            "n_pixels": 52,
+            "area_m2": 130000.0,
+            "area_km2": 0.13,
+            "centroid_lat": -35.0945,
+            "centroid_lon": 92.18971,
+            "bbox": [
+              -35.09906,
+              -35.09099,
+              92.18591,
+              92.19203
+            ],
+            "depth_shallowest_m": -4161.0,
+            "depth_deepest_m": -4260.6,
+            "local_relief_m": 99.6,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 2,
+            "n_pixels": 21,
+            "area_m2": 52500.0,
+            "area_km2": 0.0525,
+            "centroid_lat": -35.10256,
+            "centroid_lon": 92.18298,
+            "bbox": [
+              -35.104,
+              -35.10085,
+              92.18149,
+              92.18425
+            ],
+            "depth_shallowest_m": -4120.0,
+            "depth_deepest_m": -4181.9,
+            "local_relief_m": 61.8,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 3,
+            "n_pixels": 12,
+            "area_m2": 30000.0,
+            "area_km2": 0.03,
+            "centroid_lat": -35.10606,
+            "centroid_lon": 92.1761,
+            "bbox": [
+              -35.10666,
+              -35.10531,
+              92.17486,
+              92.17762
+            ],
+            "depth_shallowest_m": -4182.3,
+            "depth_deepest_m": -4312.0,
+            "local_relief_m": 129.7,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 4,
+            "n_pixels": 6,
+            "area_m2": 15000.0,
+            "area_km2": 0.015,
+            "centroid_lat": -35.4989,
+            "centroid_lon": 91.6321,
+            "bbox": [
+              -35.49935,
+              -35.49846,
+              91.63118,
+              91.63284
+            ],
+            "depth_shallowest_m": -3907.0,
+            "depth_deepest_m": -3971.4,
+            "local_relief_m": 64.4,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 5,
+            "n_pixels": 6,
+            "area_m2": 15000.0,
+            "area_km2": 0.015,
+            "centroid_lat": -35.49683,
+            "centroid_lon": 91.63526,
+            "bbox": [
+              -35.49714,
+              -35.49623,
+              91.63452,
+              91.63617
+            ],
+            "depth_shallowest_m": -3789.3,
+            "depth_deepest_m": -3812.1,
+            "local_relief_m": 22.8,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          }
+        ],
+        "pockets_dual_look_040T_surviving": [
+          {
+            "rank": 1,
+            "n_pixels": 11,
+            "area_m2": 27500.0,
+            "area_km2": 0.0275,
+            "centroid_lat": -35.10353,
+            "centroid_lon": 92.17395,
+            "bbox": [
+              -35.10483,
+              -35.10259,
+              92.17324,
+              92.1749
+            ],
+            "depth_shallowest_m": -4144.8,
+            "depth_deepest_m": -4190.1,
+            "local_relief_m": 45.2,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          }
+        ],
+        "pockets_phase_invariant_dual_040T": [],
+        "pockets_quad_look_surviving": []
+      },
+      "gmrt_100m_raytrace": {
+        "n_target_pixels": 24659,
+        "pixel_res_m": 100.0,
+        "total_area_km2": 246.59,
+        "single_pass_parallel_040T": {
+          "blind_pct_mean": 8.63,
+          "blind_pct_std": 0.21,
+          "blind_area_km2_mean": 21.29,
+          "terrain_shadow_pct_mean": 0.05,
+          "terrain_shadow_km2_mean": 0.135,
+          "nadir_blind_pct_mean": 8.58,
+          "nadir_blind_km2_mean": 21.155,
+          "by_phase_pct": [
+            8.48,
+            8.95,
+            8.71,
+            8.4
+          ]
+        },
+        "unidirectional_asymmetry": {
+          "look_SE_130T_only_blind_pct": 0.73,
+          "look_SE_130T_only_blind_km2": 1.8,
+          "look_NW_310T_only_blind_pct": 0.77,
+          "look_NW_310T_only_blind_km2": 1.89
+        },
+        "dual_look_parallel_040T": {
+          "surviving_blind_pct_mean": 0.02,
+          "surviving_blind_pct_std": 0.0,
+          "surviving_blind_km2_mean": 0.04,
+          "by_phase_pair_pct": [
+            0.01,
+            0.02
+          ],
+          "phase_invariant_blind_pct": 0.0,
+          "phase_invariant_blind_km2": 0.0
+        },
+        "downward_transducer_horizon_040T": {
+          "single_pass_blind_pct_mean": 8.85,
+          "single_pass_blind_km2_mean": 21.83,
+          "dual_look_surviving_blind_pct_mean": 0.1,
+          "dual_look_surviving_blind_km2_mean": 0.255
+        },
+        "orthogonal_infill_130T": {
+          "standalone_single_pass_blind_pct": 8.65,
+          "standalone_single_pass_blind_km2": 21.32,
+          "standalone_dual_look_blind_pct": 0.03,
+          "standalone_dual_look_blind_km2": 0.08,
+          "dual_040T_plus_single_130T_blind_pct": 0.0,
+          "dual_040T_plus_single_130T_blind_km2": 0.01,
+          "quad_look_blind_pct": 0.0,
+          "quad_look_blind_km2": 0.0,
+          "orthogonal_shadow_reduction_pct": 100.0
+        }
+      },
+      "ausseabed_150m_raytrace": {
+        "n_target_pixels": 10968,
+        "pixel_res_m": 150.0,
+        "total_area_km2": 246.78,
+        "single_pass_parallel_040T": {
+          "blind_pct_mean": 8.58,
+          "blind_pct_std": 0.21,
+          "blind_area_km2_mean": 21.184,
+          "terrain_shadow_pct_mean": 0.0,
+          "terrain_shadow_km2_mean": 0.006,
+          "nadir_blind_pct_mean": 8.58,
+          "nadir_blind_km2_mean": 21.178,
+          "by_phase_pct": [
+            8.46,
+            8.9,
+            8.64,
+            8.33
+          ]
+        },
+        "unidirectional_asymmetry": {
+          "look_SE_130T_only_blind_pct": 0.07,
+          "look_SE_130T_only_blind_km2": 0.18,
+          "look_NW_310T_only_blind_pct": 0.2,
+          "look_NW_310T_only_blind_km2": 0.495
+        },
+        "dual_look_parallel_040T": {
+          "surviving_blind_pct_mean": 0.0,
+          "surviving_blind_pct_std": 0.0,
+          "surviving_blind_km2_mean": 0.011,
+          "by_phase_pair_pct": [
+            0.01,
+            0.0
+          ],
+          "phase_invariant_blind_pct": 0.0,
+          "phase_invariant_blind_km2": 0.0
+        },
+        "downward_transducer_horizon_040T": {
+          "single_pass_blind_pct_mean": 8.66,
+          "single_pass_blind_km2_mean": 21.381,
+          "dual_look_surviving_blind_pct_mean": 0.02,
+          "dual_look_surviving_blind_km2_mean": 0.045
+        },
+        "orthogonal_infill_130T": {
+          "standalone_single_pass_blind_pct": 8.47,
+          "standalone_single_pass_blind_km2": 20.914,
+          "standalone_dual_look_blind_pct": 0.0,
+          "standalone_dual_look_blind_km2": 0.0,
+          "dual_040T_plus_single_130T_blind_pct": 0.0,
+          "dual_040T_plus_single_130T_blind_km2": 0.0,
+          "quad_look_blind_pct": 0.0,
+          "quad_look_blind_km2": 0.0,
+          "orthogonal_shadow_reduction_pct": 100.0
+        }
+      },
+      "cable_smoothing_sensitivity": {}
+    },
+    "MH370-H04": {
+      "target_id": "MH370-H04",
+      "centroid_lat": -34.8554,
+      "centroid_lon": 92.5,
+      "arc_offset_label": "18.0 NM W",
+      "wave2_area_km2": 84.13,
+      "wave2_pod_post_armada": 0.0,
+      "provenance": "Unsearched OI 2018 Site-Box Gap (ATSB Phase 1 bathy only) (no Armada 2025/26)",
+      "gmrt_50m_terrain": {
+        "depth_shallowest_m": -3706.5,
+        "depth_deepest_m": -4474.1,
+        "relief_m": 767.6,
+        "mean_slope_deg": 7.28,
+        "p95_slope_deg": 21.06,
+        "max_slope_deg": 50.43
+      },
+      "gmrt_100m_terrain": {
+        "depth_shallowest_m": -3700.4,
+        "depth_deepest_m": -4469.4,
+        "relief_m": 769.0,
+        "mean_slope_deg": 5.91,
+        "p95_slope_deg": 18.72,
+        "max_slope_deg": 40.89
+      },
+      "ausseabed_150m_terrain": {
+        "depth_shallowest_m": -3738.2,
+        "depth_deepest_m": -4469.6,
+        "relief_m": 731.5,
+        "mean_slope_deg": 5.06,
+        "p95_slope_deg": 15.77,
+        "max_slope_deg": 33.67
+      },
+      "gmrt_vs_ausseabed_elevation_xcheck": {
+        "gmrt_minus_ausseabed_mean_m": -0.01,
+        "gmrt_minus_ausseabed_rmse_m": 5.97,
+        "gmrt_minus_ausseabed_p95_abs_m": 12.38,
+        "pearson_r": 0.99906
+      },
+      "gmrt_50m_raytrace": {
+        "n_target_pixels": 33536,
+        "pixel_res_m": 50.0,
+        "total_area_km2": 83.84,
+        "single_pass_parallel_040T": {
+          "blind_pct_mean": 9.25,
+          "blind_pct_std": 0.07,
+          "blind_area_km2_mean": 7.755,
+          "terrain_shadow_pct_mean": 0.65,
+          "terrain_shadow_km2_mean": 0.546,
+          "nadir_blind_pct_mean": 8.6,
+          "nadir_blind_km2_mean": 7.209,
+          "by_phase_pct": [
+            9.19,
+            9.23,
+            9.37,
+            9.21
+          ]
+        },
+        "unidirectional_asymmetry": {
+          "look_SE_130T_only_blind_pct": 2.77,
+          "look_SE_130T_only_blind_km2": 2.32,
+          "look_NW_310T_only_blind_pct": 2.69,
+          "look_NW_310T_only_blind_km2": 2.255
+        },
+        "dual_look_parallel_040T": {
+          "surviving_blind_pct_mean": 0.23,
+          "surviving_blind_pct_std": 0.03,
+          "surviving_blind_km2_mean": 0.196,
+          "by_phase_pair_pct": [
+            0.26,
+            0.21
+          ],
+          "phase_invariant_blind_pct": 0.02,
+          "phase_invariant_blind_km2": 0.015
+        },
+        "downward_transducer_horizon_040T": {
+          "single_pass_blind_pct_mean": 10.01,
+          "single_pass_blind_km2_mean": 8.394,
+          "dual_look_surviving_blind_pct_mean": 0.67,
+          "dual_look_surviving_blind_km2_mean": 0.565
+        },
+        "orthogonal_infill_130T": {
+          "standalone_single_pass_blind_pct": 9.72,
+          "standalone_single_pass_blind_km2": 8.151,
+          "standalone_dual_look_blind_pct": 0.33,
+          "standalone_dual_look_blind_km2": 0.28,
+          "dual_040T_plus_single_130T_blind_pct": 0.09,
+          "dual_040T_plus_single_130T_blind_km2": 0.077,
+          "quad_look_blind_pct": 0.02,
+          "quad_look_blind_km2": 0.02,
+          "orthogonal_shadow_reduction_pct": 89.8
+        },
+        "pockets_single_pass_040T_terrain_only": [
+          {
+            "rank": 1,
+            "n_pixels": 33,
+            "area_m2": 82500.0,
+            "area_km2": 0.0825,
+            "centroid_lat": -34.93191,
+            "centroid_lon": 92.37377,
+            "bbox": [
+              -34.9331,
+              -34.93084,
+              92.37115,
+              92.37663
+            ],
+            "depth_shallowest_m": -3732.8,
+            "depth_deepest_m": -3857.1,
+            "local_relief_m": 124.3,
+            "survives_orthogonal_pct": 3.0,
+            "survives_orthogonal_km2": 0.0025
+          },
+          {
+            "rank": 2,
+            "n_pixels": 27,
+            "area_m2": 67500.0,
+            "area_km2": 0.0675,
+            "centroid_lat": -34.93428,
+            "centroid_lon": 92.38912,
+            "bbox": [
+              -34.93544,
+              -34.93272,
+              92.38702,
+              92.39084
+            ],
+            "depth_shallowest_m": -3848.4,
+            "depth_deepest_m": -3897.9,
+            "local_relief_m": 49.5,
+            "survives_orthogonal_pct": 11.1,
+            "survives_orthogonal_km2": 0.0075
+          },
+          {
+            "rank": 3,
+            "n_pixels": 22,
+            "area_m2": 55000.0,
+            "area_km2": 0.055,
+            "centroid_lat": -34.93461,
+            "centroid_lon": 92.3677,
+            "bbox": [
+              -34.93623,
+              -34.93352,
+              92.36621,
+              92.36894
+            ],
+            "depth_shallowest_m": -3709.4,
+            "depth_deepest_m": -3896.9,
+            "local_relief_m": 187.4,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 4,
+            "n_pixels": 19,
+            "area_m2": 47500.0,
+            "area_km2": 0.0475,
+            "centroid_lat": -34.90473,
+            "centroid_lon": 92.40483,
+            "bbox": [
+              -34.90575,
+              -34.9035,
+              92.40365,
+              92.40584
+            ],
+            "depth_shallowest_m": -3941.4,
+            "depth_deepest_m": -4045.4,
+            "local_relief_m": 104.0,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 5,
+            "n_pixels": 16,
+            "area_m2": 40000.0,
+            "area_km2": 0.04,
+            "centroid_lat": -34.98562,
+            "centroid_lon": 92.36139,
+            "bbox": [
+              -34.98624,
+              -34.98489,
+              92.35978,
+              92.36253
+            ],
+            "depth_shallowest_m": -4211.8,
+            "depth_deepest_m": -4282.9,
+            "local_relief_m": 71.0,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          }
+        ],
+        "pockets_dual_look_040T_surviving": [
+          {
+            "rank": 1,
+            "n_pixels": 11,
+            "area_m2": 27500.0,
+            "area_km2": 0.0275,
+            "centroid_lat": -34.935,
+            "centroid_lon": 92.36804,
+            "bbox": [
+              -34.93622,
+              -34.93398,
+              92.36729,
+              92.36894
+            ],
+            "depth_shallowest_m": -3735.8,
+            "depth_deepest_m": -3896.9,
+            "local_relief_m": 161.1,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 2,
+            "n_pixels": 7,
+            "area_m2": 17500.0,
+            "area_km2": 0.0175,
+            "centroid_lat": -34.93427,
+            "centroid_lon": 92.38904,
+            "bbox": [
+              -34.93498,
+              -34.93363,
+              92.38865,
+              92.38975
+            ],
+            "depth_shallowest_m": -3858.9,
+            "depth_deepest_m": -3890.7,
+            "local_relief_m": 31.8,
+            "survives_orthogonal_pct": 14.3,
+            "survives_orthogonal_km2": 0.0025
+          },
+          {
+            "rank": 3,
+            "n_pixels": 5,
+            "area_m2": 12500.0,
+            "area_km2": 0.0125,
+            "centroid_lat": -34.93192,
+            "centroid_lon": 92.37159,
+            "bbox": [
+              -34.93219,
+              -34.93174,
+              92.37115,
+              92.37225
+            ],
+            "depth_shallowest_m": -3732.8,
+            "depth_deepest_m": -3769.2,
+            "local_relief_m": 36.4,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          }
+        ],
+        "pockets_phase_invariant_dual_040T": [],
+        "pockets_quad_look_surviving": []
+      },
+      "gmrt_100m_raytrace": {
+        "n_target_pixels": 8378,
+        "pixel_res_m": 100.0,
+        "total_area_km2": 83.78,
+        "single_pass_parallel_040T": {
+          "blind_pct_mean": 8.71,
+          "blind_pct_std": 0.1,
+          "blind_area_km2_mean": 7.295,
+          "terrain_shadow_pct_mean": 0.13,
+          "terrain_shadow_km2_mean": 0.11,
+          "nadir_blind_pct_mean": 8.58,
+          "nadir_blind_km2_mean": 7.185,
+          "by_phase_pct": [
+            8.67,
+            8.61,
+            8.88,
+            8.68
+          ]
+        },
+        "unidirectional_asymmetry": {
+          "look_SE_130T_only_blind_pct": 1.24,
+          "look_SE_130T_only_blind_km2": 1.04,
+          "look_NW_310T_only_blind_pct": 0.91,
+          "look_NW_310T_only_blind_km2": 0.76
+        },
+        "dual_look_parallel_040T": {
+          "surviving_blind_pct_mean": 0.04,
+          "surviving_blind_pct_std": 0.02,
+          "surviving_blind_km2_mean": 0.03,
+          "by_phase_pair_pct": [
+            0.06,
+            0.01
+          ],
+          "phase_invariant_blind_pct": 0.0,
+          "phase_invariant_blind_km2": 0.0
+        },
+        "downward_transducer_horizon_040T": {
+          "single_pass_blind_pct_mean": 9.41,
+          "single_pass_blind_km2_mean": 7.888,
+          "dual_look_surviving_blind_pct_mean": 0.4,
+          "dual_look_surviving_blind_km2_mean": 0.335
+        },
+        "orthogonal_infill_130T": {
+          "standalone_single_pass_blind_pct": 8.81,
+          "standalone_single_pass_blind_km2": 7.385,
+          "standalone_dual_look_blind_pct": 0.05,
+          "standalone_dual_look_blind_km2": 0.04,
+          "dual_040T_plus_single_130T_blind_pct": 0.01,
+          "dual_040T_plus_single_130T_blind_km2": 0.01,
+          "quad_look_blind_pct": 0.0,
+          "quad_look_blind_km2": 0.0,
+          "orthogonal_shadow_reduction_pct": 100.0
+        }
+      },
+      "ausseabed_150m_raytrace": {
+        "n_target_pixels": 3727,
+        "pixel_res_m": 150.0,
+        "total_area_km2": 83.858,
+        "single_pass_parallel_040T": {
+          "blind_pct_mean": 8.61,
+          "blind_pct_std": 0.25,
+          "blind_area_km2_mean": 7.223,
+          "terrain_shadow_pct_mean": 0.0,
+          "terrain_shadow_km2_mean": 0.0,
+          "nadir_blind_pct_mean": 8.61,
+          "nadir_blind_km2_mean": 7.223,
+          "by_phase_pct": [
+            8.34,
+            8.75,
+            8.96,
+            8.4
+          ]
+        },
+        "unidirectional_asymmetry": {
+          "look_SE_130T_only_blind_pct": 0.48,
+          "look_SE_130T_only_blind_km2": 0.405,
+          "look_NW_310T_only_blind_pct": 0.11,
+          "look_NW_310T_only_blind_km2": 0.09
+        },
+        "dual_look_parallel_040T": {
+          "surviving_blind_pct_mean": 0.0,
+          "surviving_blind_pct_std": 0.0,
+          "surviving_blind_km2_mean": 0.0,
+          "by_phase_pair_pct": [
+            0.0,
+            0.0
+          ],
+          "phase_invariant_blind_pct": 0.0,
+          "phase_invariant_blind_km2": 0.0
+        },
+        "downward_transducer_horizon_040T": {
+          "single_pass_blind_pct_mean": 9.04,
+          "single_pass_blind_km2_mean": 7.583,
+          "dual_look_surviving_blind_pct_mean": 0.16,
+          "dual_look_surviving_blind_km2_mean": 0.135
+        },
+        "orthogonal_infill_130T": {
+          "standalone_single_pass_blind_pct": 8.59,
+          "standalone_single_pass_blind_km2": 7.2,
+          "standalone_dual_look_blind_pct": 0.0,
+          "standalone_dual_look_blind_km2": 0.0,
+          "dual_040T_plus_single_130T_blind_pct": 0.0,
+          "dual_040T_plus_single_130T_blind_km2": 0.0,
+          "quad_look_blind_pct": 0.0,
+          "quad_look_blind_km2": 0.0,
+          "orthogonal_shadow_reduction_pct": 100.0
+        }
+      },
+      "cable_smoothing_sensitivity": {}
+    }
+  },
+  "summary_totals_gmrt_50m": {
+    "total_target_area_km2": 423.316,
+    "single_pass_040T_blind_km2": 42.25,
+    "single_pass_040T_blind_pct": 9.98,
+    "dual_look_040T_surviving_blind_km2": 1.979,
+    "dual_look_040T_surviving_blind_pct": 0.47,
+    "quad_look_surviving_blind_km2": 0.181,
+    "quad_look_surviving_blind_pct": 0.04,
+    "runtime_sec": 11.07
+  }
+}

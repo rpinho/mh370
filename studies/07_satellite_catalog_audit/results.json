@@ -1,0 +1,2566 @@
+{
+  "metadata": {
+    "audit_timestamp_utc": "2026-12-14T15:47:41Z",
+    "study_bbox": [
+      84.0,
+      -40.0,
+      106.0,
+      -25.0
+    ],
+    "study_window_utc": [
+      "2014-03-08T00:00:00Z",
+      "2014-03-26T23:59:59Z"
+    ],
+    "seventh_arc_model": {
+      "inmarsat_3f1_subsat_lat_deg": -1.64,
+      "inmarsat_3f1_subsat_lon_deg": 64.51,
+      "central_angle_deg": 42.68,
+      "corridor_half_width_km": 150.0,
+      "sample_waypoints": [
+        {
+          "lat": -25.0,
+          "lon": 101.558
+        },
+        {
+          "lat": -28.0,
+          "lon": 99.652
+        },
+        {
+          "lat": -30.0,
+          "lon": 98.133
+        },
+        {
+          "lat": -32.0,
+          "lon": 96.37
+        },
+        {
+          "lat": -34.5,
+          "lon": 93.733
+        },
+        {
+          "lat": -35.6,
+          "lon": 92.381
+        },
+        {
+          "lat": -38.0,
+          "lon": 88.875
+        },
+        {
+          "lat": -40.0,
+          "lon": 85.113
+        }
+      ]
+    },
+    "cloud_cover_threshold_pct": 40.0
+  },
+  "high_res_optical_stac_audit": {
+    "usgs_landsat_c2l1": {
+      "endpoint": "https://landsatlook.usgs.gov/stac-server/search",
+      "collections": [
+        "landsat-c2l1"
+      ],
+      "bbox": [
+        84.0,
+        -40.0,
+        106.0,
+        -25.0
+      ],
+      "datetime": "2014-03-08T00:00:00Z/2014-03-26T23:59:59Z",
+      "matched": 0,
+      "returned": 0,
+      "sample_ids": []
+    },
+    "usgs_landsat_c2l2_sr": {
+      "endpoint": "https://landsatlook.usgs.gov/stac-server/search",
+      "collections": [
+        "landsat-c2l2-sr"
+      ],
+      "bbox": [
+        84.0,
+        -40.0,
+        106.0,
+        -25.0
+      ],
+      "datetime": "2014-03-08T00:00:00Z/2014-03-26T23:59:59Z",
+      "matched": 0,
+      "returned": 0,
+      "sample_ids": []
+    },
+    "pc_landsat_c2_l1": {
+      "endpoint": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
+      "collections": [
+        "landsat-c2-l1"
+      ],
+      "bbox": [
+        84.0,
+        -40.0,
+        106.0,
+        -25.0
+      ],
+      "datetime": "2014-03-08T00:00:00Z/2014-03-26T23:59:59Z",
+      "matched": 0,
+      "returned": 0,
+      "sample_ids": []
+    },
+    "pc_landsat_c2_l2": {
+      "endpoint": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
+      "collections": [
+        "landsat-c2-l2"
+      ],
+      "bbox": [
+        84.0,
+        -40.0,
+        106.0,
+        -25.0
+      ],
+      "datetime": "2014-03-08T00:00:00Z/2014-03-26T23:59:59Z",
+      "matched": 0,
+      "returned": 0,
+      "sample_ids": []
+    },
+    "pc_aster_l1t": {
+      "endpoint": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
+      "collections": [
+        "aster-l1t"
+      ],
+      "bbox": [
+        84.0,
+        -40.0,
+        106.0,
+        -25.0
+      ],
+      "datetime": "2014-03-08T00:00:00Z/2014-03-26T23:59:59Z",
+      "matched": 0,
+      "returned": 0,
+      "sample_ids": []
+    },
+    "e84_landsat_c2_l2": {
+      "endpoint": "https://earth-search.aws.element84.com/v1/search",
+      "collections": [
+        "landsat-c2-l2"
+      ],
+      "bbox": [
+        84.0,
+        -40.0,
+        106.0,
+        -25.0
+      ],
+      "datetime": "2014-03-08T00:00:00Z/2014-03-26T23:59:59Z",
+      "matched": 0,
+      "returned": 0,
+      "sample_ids": []
+    },
+    "usgs_landsat_c2l1_extended_apr30": {
+      "endpoint": "https://landsatlook.usgs.gov/stac-server/search",
+      "collections": [
+        "landsat-c2l1"
+      ],
+      "bbox": [
+        84.0,
+        -40.0,
+        106.0,
+        -25.0
+      ],
+      "datetime": "2014-03-08T00:00:00Z/2014-04-30T23:59:59Z",
+      "matched": 0,
+      "returned": 0,
+      "sample_ids": []
+    },
+    "positive_control_usgs_wa_land": {
+      "endpoint": "https://landsatlook.usgs.gov/stac-server/search",
+      "collections": [
+        "landsat-c2l1"
+      ],
+      "bbox": [
+        112.0,
+        -35.0,
+        116.0,
+        -30.0
+      ],
+      "datetime": "2014-03-08T00:00:00Z/2014-03-26T23:59:59Z",
+      "matched": 18,
+      "returned": 18,
+      "sample_ids": [
+        "LE07_L1TP_112084_20140323_20200906_02_T1",
+        "LE07_L1TP_112083_20140323_20200906_02_T1",
+        "LE07_L1TP_112082_20140323_20200906_02_T1",
+        "LE07_L1TP_112081_20140323_20200906_02_T1",
+        "LC08_L1TP_113084_20140322_20200911_02_T1"
+      ]
+    }
+  },
+  "high_res_cmr_counts": {
+    "AST_L1T": 0,
+    "AST_L1B": 0,
+    "AST_L1A": 0,
+    "LANDSAT_8_C1": 0,
+    "EO1_ALI": 0,
+    "EO1_HYP": 0,
+    "MI1B2T": 450
+  },
+  "public_sar_audit": {
+    "asf_endpoint": "https://api.daac.asf.alaska.edu/services/search/param?bbox=84,-40,106,-25&start=2014-03-08T00:00:00Z&end=2014-03-26T23:59:59Z&output=json",
+    "asf_granule_count": 0,
+    "mission_timeline_notes": {
+      "Sentinel-1A": "Launched 2014-04-03 (26 days AFTER MH370; not in orbit during March 8-26, 2014).",
+      "Sentinel-2A": "Launched 2015-06-23 (not in orbit in 2014).",
+      "ALOS-2_PALSAR-2": "Launched 2014-05-24 (not in orbit in March 2014).",
+      "ALOS-1_PALSAR": "Mission ended April 2011.",
+      "ENVISAT_ASAR": "Mission ended April 2012.",
+      "ERS-2_SAR": "Mission ended July 2011.",
+      "Commercial_SAR": "RADARSAT-2, TerraSAR-X, COSMO-SkyMed were active in March 2014 (some tasked via International Charter), but remain commercial/restricted and are absent from public STAC/CMR/ASF catalogs."
+    }
+  },
+  "medium_res_summary": {
+    "MOD02QKM": {
+      "cmr_hits_bbox": 75,
+      "corridor_total": 56,
+      "corridor_day": 56,
+      "corridor_day_cloud_lt_40": 1
+    },
+    "MYD02QKM": {
+      "cmr_hits_bbox": 74,
+      "corridor_total": 57,
+      "corridor_day": 57,
+      "corridor_day_cloud_lt_40": 1
+    },
+    "VNP02IMG": {
+      "cmr_hits_bbox": 157,
+      "corridor_total": 121,
+      "corridor_day": 59,
+      "corridor_day_proxy_cloud_lt_40": 1
+    },
+    "VNP02DNB": {
+      "cmr_hits_bbox": 157,
+      "corridor_total": 121,
+      "corridor_day": 59,
+      "corridor_night": 62
+    },
+    "MI1B2T_MISR_275m": {
+      "cmr_hits_bbox": 450,
+      "note": "Multi-angle 275m red-band + 9-camera sun-glint geometry on Terra; shares Terra 10:30 LT overpass with MOD02QKM."
+    }
+  },
+  "priority_windows": {
+    "march_8_first_daylight_passes": [
+      {
+        "short_name": "MOD02QKM",
+        "sensor": "MODIS Terra 250m",
+        "resolution_m": 250,
+        "granule_ur": "LAADS:2864678864",
+        "filename": "MOD02QKM.A2014067.0300.061.2017309030445.hdf",
+        "date": "2014-03-08",
+        "start_utc": "2014-03-08T03:00:00.000Z",
+        "end_utc": "2014-03-08T03:05:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          95.403,
+          -28.753,
+          121.836,
+          -7.52
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -25.1793,
+            95.4028
+          ],
+          [
+            -28.7535,
+            118.8095
+          ],
+          [
+            -10.6333,
+            121.8361
+          ],
+          [
+            -7.5201,
+            100.6347
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -26.0,
+          -25.0
+        ],
+        "intersects_mar16_target_150km": false,
+        "intersects_mar23_target_150km": false,
+        "in_mar8_12_window": true,
+        "cloud_cover_pct": 47.61,
+        "clear_pct": 52.39,
+        "cloud_source": "native_250m_cloud_mask",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014067.0300.061.2017309030445.hdf",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/067/MOD02QKM.A2014067.0300.061.2017309030445.hdf.html"
+      },
+      {
+        "short_name": "MOD02QKM",
+        "sensor": "MODIS Terra 250m",
+        "resolution_m": 250,
+        "granule_ur": "LAADS:2864678865",
+        "filename": "MOD02QKM.A2014067.0305.061.2017309030449.hdf",
+        "date": "2014-03-08",
+        "start_utc": "2014-03-08T03:05:00.000Z",
+        "end_utc": "2014-03-08T03:10:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          87.363,
+          -46.758,
+          119.212,
+          -25.09
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -42.1714,
+            87.363
+          ],
+          [
+            -46.7584,
+            116.8739
+          ],
+          [
+            -28.5429,
+            119.2122
+          ],
+          [
+            -25.0896,
+            95.4296
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -39.0,
+          -26.0
+        ],
+        "intersects_mar16_target_150km": true,
+        "intersects_mar23_target_150km": true,
+        "in_mar8_12_window": true,
+        "cloud_cover_pct": 85.95,
+        "clear_pct": 14.05,
+        "cloud_source": "native_250m_cloud_mask",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014067.0305.061.2017309030449.hdf",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/067/MOD02QKM.A2014067.0305.061.2017309030449.hdf.html"
+      },
+      {
+        "short_name": "MOD02QKM",
+        "sensor": "MODIS Terra 250m",
+        "resolution_m": 250,
+        "granule_ur": "LAADS:2864676358",
+        "filename": "MOD02QKM.A2014067.0440.061.2017309025731.hdf",
+        "date": "2014-03-08",
+        "start_utc": "2014-03-08T04:40:00.000Z",
+        "end_utc": "2014-03-08T04:45:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          69.207,
+          -32.793,
+          96.468,
+          -11.487
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -29.0511,
+            69.2068
+          ],
+          [
+            -32.793,
+            93.5854
+          ],
+          [
+            -14.6463,
+            96.4684
+          ],
+          [
+            -11.4873,
+            74.9052
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 141.14,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -34.0,
+          -33.5
+        ],
+        "intersects_mar16_target_150km": false,
+        "intersects_mar23_target_150km": false,
+        "in_mar8_12_window": true,
+        "cloud_cover_pct": 59.15,
+        "clear_pct": 40.85,
+        "cloud_source": "native_250m_cloud_mask",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014067.0440.061.2017309025731.hdf",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/067/MOD02QKM.A2014067.0440.061.2017309025731.hdf.html"
+      },
+      {
+        "short_name": "MOD02QKM",
+        "sensor": "MODIS Terra 250m",
+        "resolution_m": 250,
+        "granule_ur": "LAADS:2864677214",
+        "filename": "MOD02QKM.A2014067.0445.061.2017309025939.hdf",
+        "date": "2014-03-08",
+        "start_utc": "2014-03-08T04:45:00.000Z",
+        "end_utc": "2014-03-08T04:50:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          60.157,
+          -50.777,
+          94.024,
+          -28.964
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -45.8362,
+            60.1575
+          ],
+          [
+            -50.7771,
+            91.8941
+          ],
+          [
+            -32.5496,
+            94.0237
+          ],
+          [
+            -28.9637,
+            69.2365
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -40.0,
+          -33.0
+        ],
+        "intersects_mar16_target_150km": false,
+        "intersects_mar23_target_150km": true,
+        "in_mar8_12_window": true,
+        "cloud_cover_pct": 90.86,
+        "clear_pct": 9.14,
+        "cloud_source": "native_250m_cloud_mask",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014067.0445.061.2017309025939.hdf",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/067/MOD02QKM.A2014067.0445.061.2017309025939.hdf.html"
+      },
+      {
+        "short_name": "MYD02QKM",
+        "sensor": "MODIS Aqua 250m",
+        "resolution_m": 250,
+        "granule_ur": "LAADS:3068922041",
+        "filename": "MYD02QKM.A2014067.0720.061.2018052111646.hdf",
+        "date": "2014-03-08",
+        "start_utc": "2014-03-08T07:20:00.000Z",
+        "end_utc": "2014-03-08T07:25:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          85.259,
+          -48.484,
+          117.653,
+          -26.989
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -26.9893,
+            109.6328
+          ],
+          [
+            -30.2592,
+            85.2595
+          ],
+          [
+            -48.4838,
+            86.8875
+          ],
+          [
+            -44.0831,
+            117.653
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -40.0,
+          -28.5
+        ],
+        "intersects_mar16_target_150km": true,
+        "intersects_mar23_target_150km": true,
+        "in_mar8_12_window": true,
+        "cloud_cover_pct": 84.32,
+        "clear_pct": 15.68,
+        "cloud_source": "native_250m_cloud_mask",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014067.0720.061.2018052111646.hdf",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD02QKM/2014/067/MYD02QKM.A2014067.0720.061.2018052111646.hdf.html"
+      },
+      {
+        "short_name": "VNP02IMG",
+        "sensor": "VIIRS SNPP 375m I-bands",
+        "resolution_m": 375,
+        "granule_ur": "LAADS:5850828649",
+        "filename": "VNP02IMG.A2014067.0724.002.2021021045408.nc",
+        "date": "2014-03-08",
+        "start_utc": "2014-03-08T07:24:00.000Z",
+        "end_utc": "2014-03-08T07:30:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          78.608,
+          -51.172,
+          121.237,
+          -25.601
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -51.1722,
+            79.5327
+          ],
+          [
+            -44.8321,
+            121.2366
+          ],
+          [
+            -25.6009,
+            109.8034
+          ],
+          [
+            -30.3481,
+            78.6083
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -40.0,
+          -26.5
+        ],
+        "intersects_mar16_target_150km": true,
+        "intersects_mar23_target_150km": true,
+        "in_mar8_12_window": true,
+        "cloud_cover_pct": 56.72,
+        "clear_pct": 43.28,
+        "cloud_source": "aqua_myd35_proxy_dt_1m",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02IMG/VNP02IMG.A2014067.0724.002.2021021045408.nc",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/5200/VNP02IMG/2014/067/VNP02IMG.A2014067.0724.002.2021021045408.nc.html"
+      },
+      {
+        "short_name": "VNP02DNB",
+        "sensor": "VIIRS SNPP 750m DNB",
+        "resolution_m": 750,
+        "granule_ur": "LAADS:5850828631",
+        "filename": "VNP02DNB.A2014067.0724.002.2021021045408.nc",
+        "date": "2014-03-08",
+        "start_utc": "2014-03-08T07:24:00.000Z",
+        "end_utc": "2014-03-08T07:30:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          78.645,
+          -51.111,
+          121.273,
+          -25.642
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -51.111,
+            79.5882
+          ],
+          [
+            -44.7466,
+            121.2732
+          ],
+          [
+            -25.6422,
+            109.8876
+          ],
+          [
+            -30.4091,
+            78.6452
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -40.0,
+          -26.5
+        ],
+        "intersects_mar16_target_150km": true,
+        "intersects_mar23_target_150km": true,
+        "in_mar8_12_window": true,
+        "cloud_cover_pct": 56.72,
+        "clear_pct": 43.28,
+        "cloud_source": "aqua_myd35_proxy_dt_1m",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014067.0724.002.2021021045408.nc",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/5200/VNP02DNB/2014/067/VNP02DNB.A2014067.0724.002.2021021045408.nc.html"
+      },
+      {
+        "short_name": "MYD02QKM",
+        "sensor": "MODIS Aqua 250m",
+        "resolution_m": 250,
+        "granule_ur": "LAADS:3068922240",
+        "filename": "MYD02QKM.A2014067.0725.061.2018052111650.hdf",
+        "date": "2014-03-08",
+        "start_utc": "2014-03-08T07:25:00.000Z",
+        "end_utc": "2014-03-08T07:30:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          82.52,
+          -30.618,
+          109.204,
+          -9.437
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -9.4374,
+            103.993
+          ],
+          [
+            -12.3909,
+            82.5204
+          ],
+          [
+            -30.6182,
+            85.2019
+          ],
+          [
+            -27.1642,
+            109.204
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -29.75,
+          -25.0
+        ],
+        "intersects_mar16_target_150km": false,
+        "intersects_mar23_target_150km": false,
+        "in_mar8_12_window": true,
+        "cloud_cover_pct": 56.72,
+        "clear_pct": 43.28,
+        "cloud_source": "native_250m_cloud_mask",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014067.0725.061.2018052111650.hdf",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD02QKM/2014/067/MYD02QKM.A2014067.0725.061.2018052111650.hdf.html"
+      },
+      {
+        "short_name": "VNP02IMG",
+        "sensor": "VIIRS SNPP 375m I-bands",
+        "resolution_m": 375,
+        "granule_ur": "LAADS:5850829479",
+        "filename": "VNP02IMG.A2014067.0730.002.2021021045630.nc",
+        "date": "2014-03-08",
+        "start_utc": "2014-03-08T07:30:00.000Z",
+        "end_utc": "2014-03-08T07:36:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          75.575,
+          -30.476,
+          109.839,
+          -5.508
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -30.4761,
+            78.6093
+          ],
+          [
+            -25.7238,
+            109.8386
+          ],
+          [
+            -5.5083,
+            103.0998
+          ],
+          [
+            -9.6975,
+            75.5746
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -28.5,
+          -25.0
+        ],
+        "intersects_mar16_target_150km": false,
+        "intersects_mar23_target_150km": false,
+        "in_mar8_12_window": true,
+        "cloud_cover_pct": 56.72,
+        "clear_pct": 43.28,
+        "cloud_source": "aqua_myd35_proxy_dt_5m",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02IMG/VNP02IMG.A2014067.0730.002.2021021045630.nc",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/5200/VNP02IMG/2014/067/VNP02IMG.A2014067.0730.002.2021021045630.nc.html"
+      },
+      {
+        "short_name": "VNP02DNB",
+        "sensor": "VIIRS SNPP 750m DNB",
+        "resolution_m": 750,
+        "granule_ur": "LAADS:5850829452",
+        "filename": "VNP02DNB.A2014067.0730.002.2021021045630.nc",
+        "date": "2014-03-08",
+        "start_utc": "2014-03-08T07:30:00.000Z",
+        "end_utc": "2014-03-08T07:36:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          75.611,
+          -30.412,
+          109.884,
+          -5.558
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -30.4124,
+            78.6419
+          ],
+          [
+            -25.6458,
+            109.8838
+          ],
+          [
+            -5.5578,
+            103.1697
+          ],
+          [
+            -9.7552,
+            75.6113
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -28.5,
+          -25.0
+        ],
+        "intersects_mar16_target_150km": false,
+        "intersects_mar23_target_150km": false,
+        "in_mar8_12_window": true,
+        "cloud_cover_pct": 56.72,
+        "clear_pct": 43.28,
+        "cloud_source": "aqua_myd35_proxy_dt_5m",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014067.0730.002.2021021045630.nc",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/5200/VNP02DNB/2014/067/VNP02DNB.A2014067.0730.002.2021021045630.nc.html"
+      },
+      {
+        "short_name": "MYD02QKM",
+        "sensor": "MODIS Aqua 250m",
+        "resolution_m": 250,
+        "granule_ur": "LAADS:3068924325",
+        "filename": "MYD02QKM.A2014067.0900.061.2018052111830.hdf",
+        "date": "2014-03-08",
+        "start_utc": "2014-03-08T09:00:00.000Z",
+        "end_utc": "2014-03-08T09:05:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          60.001,
+          -44.515,
+          90.646,
+          -23.141
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -23.1405,
+            83.4776
+          ],
+          [
+            -26.3004,
+            60.0009
+          ],
+          [
+            -44.5146,
+            61.9021
+          ],
+          [
+            -40.3979,
+            90.6457
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -40.0,
+          -36.75
+        ],
+        "intersects_mar16_target_150km": false,
+        "intersects_mar23_target_150km": false,
+        "in_mar8_12_window": true,
+        "cloud_cover_pct": 70.95,
+        "clear_pct": 29.05,
+        "cloud_source": "native_250m_cloud_mask",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014067.0900.061.2018052111830.hdf",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD02QKM/2014/067/MYD02QKM.A2014067.0900.061.2018052111830.hdf.html"
+      },
+      {
+        "short_name": "VNP02IMG",
+        "sensor": "VIIRS SNPP 375m I-bands",
+        "resolution_m": 375,
+        "granule_ur": "LAADS:5850828973",
+        "filename": "VNP02IMG.A2014067.0906.002.2021021045420.nc",
+        "date": "2014-03-08",
+        "start_utc": "2014-03-08T09:06:00.000Z",
+        "end_utc": "2014-03-08T09:12:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          53.055,
+          -49.422,
+          94.589,
+          -24.012
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -49.4218,
+            54.2116
+          ],
+          [
+            -43.282,
+            94.5891
+          ],
+          [
+            -24.0116,
+            83.7703
+          ],
+          [
+            -28.6864,
+            53.0554
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -40.0,
+          -36.0
+        ],
+        "intersects_mar16_target_150km": false,
+        "intersects_mar23_target_150km": false,
+        "in_mar8_12_window": true,
+        "cloud_cover_pct": 70.95,
+        "clear_pct": 29.05,
+        "cloud_source": "aqua_myd35_proxy_dt_6m",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02IMG/VNP02IMG.A2014067.0906.002.2021021045420.nc",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/5200/VNP02IMG/2014/067/VNP02IMG.A2014067.0906.002.2021021045420.nc.html"
+      },
+      {
+        "short_name": "VNP02DNB",
+        "sensor": "VIIRS SNPP 750m DNB",
+        "resolution_m": 750,
+        "granule_ur": "LAADS:5850828948",
+        "filename": "VNP02DNB.A2014067.0906.002.2021021045420.nc",
+        "date": "2014-03-08",
+        "start_utc": "2014-03-08T09:06:00.000Z",
+        "end_utc": "2014-03-08T09:12:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          53.092,
+          -49.36,
+          94.627,
+          -24.054
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -49.3603,
+            54.264
+          ],
+          [
+            -43.1971,
+            94.6272
+          ],
+          [
+            -24.0538,
+            83.8529
+          ],
+          [
+            -28.747,
+            53.0921
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -40.0,
+          -36.0
+        ],
+        "intersects_mar16_target_150km": false,
+        "intersects_mar23_target_150km": false,
+        "in_mar8_12_window": true,
+        "cloud_cover_pct": 70.95,
+        "clear_pct": 29.05,
+        "cloud_source": "aqua_myd35_proxy_dt_6m",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014067.0906.002.2021021045420.nc",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/5200/VNP02DNB/2014/067/VNP02DNB.A2014067.0906.002.2021021045420.nc.html"
+      }
+    ],
+    "march_8_12_modis_250m_corridor_day_count": 30,
+    "march_8_12_modis_250m_low_cloud_lt40": [
+      {
+        "short_name": "MOD02QKM",
+        "sensor": "MODIS Terra 250m",
+        "resolution_m": 250,
+        "granule_ur": "LAADS:2864730084",
+        "filename": "MOD02QKM.A2014071.0235.061.2017309053208.hdf",
+        "date": "2014-03-12",
+        "start_utc": "2014-03-12T02:35:00.000Z",
+        "end_utc": "2014-03-12T02:40:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          101.834,
+          -28.124,
+          128.155,
+          -6.901
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -24.5718,
+            101.8337
+          ],
+          [
+            -28.1238,
+            125.1059
+          ],
+          [
+            -10.0068,
+            128.1551
+          ],
+          [
+            -6.9009,
+            106.9983
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 55.15,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -25.75,
+          -25.0
+        ],
+        "intersects_mar16_target_150km": false,
+        "intersects_mar23_target_150km": false,
+        "in_mar8_12_window": true,
+        "cloud_cover_pct": 33.88,
+        "clear_pct": 66.12,
+        "cloud_source": "native_250m_cloud_mask",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014071.0235.061.2017309053208.hdf",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/071/MOD02QKM.A2014071.0235.061.2017309053208.hdf.html"
+      },
+      {
+        "short_name": "MYD02QKM",
+        "sensor": "MODIS Aqua 250m",
+        "resolution_m": 250,
+        "granule_ur": "LAADS:3069163476",
+        "filename": "MYD02QKM.A2014070.0615.061.2018052141559.hdf",
+        "date": "2014-03-11",
+        "start_utc": "2014-03-11T06:15:00.000Z",
+        "end_utc": "2014-03-11T06:20:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          100.748,
+          -38.065,
+          129.196,
+          -16.845
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -16.8445,
+            123.1016
+          ],
+          [
+            -19.8787,
+            100.7478
+          ],
+          [
+            -38.0654,
+            103.03
+          ],
+          [
+            -34.3086,
+            129.1958
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -26.75,
+          -25.0
+        ],
+        "intersects_mar16_target_150km": false,
+        "intersects_mar23_target_150km": false,
+        "in_mar8_12_window": true,
+        "cloud_cover_pct": 38.51,
+        "clear_pct": 61.49,
+        "cloud_source": "native_250m_cloud_mask",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014070.0615.061.2018052141559.hdf",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD02QKM/2014/070/MYD02QKM.A2014070.0615.061.2018052141559.hdf.html"
+      }
+    ],
+    "march_16_31p8S_32p2S_day_hits": [
+      {
+        "short_name": "VNP02IMG",
+        "sensor": "VIIRS SNPP 375m I-bands",
+        "resolution_m": 375,
+        "granule_ur": "LAADS:5850963592",
+        "filename": "VNP02IMG.A2014075.0636.002.2021021072719.nc",
+        "date": "2014-03-16",
+        "start_utc": "2014-03-16T06:36:00.000Z",
+        "end_utc": "2014-03-16T06:42:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          90.209,
+          -42.4,
+          128.228,
+          -17.203
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -42.3998,
+            92.1783
+          ],
+          [
+            -36.9149,
+            128.228
+          ],
+          [
+            -17.2027,
+            119.2963
+          ],
+          [
+            -21.631,
+            90.2086
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -36.5,
+          -25.0
+        ],
+        "intersects_mar16_target_150km": true,
+        "intersects_mar23_target_150km": true,
+        "in_mar8_12_window": false,
+        "cloud_cover_pct": 59.27,
+        "clear_pct": 40.73,
+        "cloud_source": "aqua_myd35_proxy_dt_1m",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02IMG/VNP02IMG.A2014075.0636.002.2021021072719.nc",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/5200/VNP02IMG/2014/075/VNP02IMG.A2014075.0636.002.2021021072719.nc.html"
+      },
+      {
+        "short_name": "VNP02DNB",
+        "sensor": "VIIRS SNPP 750m DNB",
+        "resolution_m": 750,
+        "granule_ur": "LAADS:5850963580",
+        "filename": "VNP02DNB.A2014075.0636.002.2021021072719.nc",
+        "date": "2014-03-16",
+        "start_utc": "2014-03-16T06:36:00.000Z",
+        "end_utc": "2014-03-16T06:42:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          90.245,
+          -42.337,
+          128.27,
+          -17.248
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -42.3372,
+            92.2212
+          ],
+          [
+            -36.8327,
+            128.2701
+          ],
+          [
+            -17.248,
+            119.3728
+          ],
+          [
+            -21.6906,
+            90.2448
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -36.5,
+          -25.0
+        ],
+        "intersects_mar16_target_150km": true,
+        "intersects_mar23_target_150km": true,
+        "in_mar8_12_window": false,
+        "cloud_cover_pct": 59.27,
+        "clear_pct": 40.73,
+        "cloud_source": "aqua_myd35_proxy_dt_1m",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014075.0636.002.2021021072719.nc",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/5200/VNP02DNB/2014/075/VNP02DNB.A2014075.0636.002.2021021072719.nc.html"
+      },
+      {
+        "short_name": "MYD02QKM",
+        "sensor": "MODIS Aqua 250m",
+        "resolution_m": 250,
+        "granule_ur": "LAADS:3069007263",
+        "filename": "MYD02QKM.A2014075.0810.061.2018052122339.hdf",
+        "date": "2014-03-16",
+        "start_utc": "2014-03-16T08:10:00.000Z",
+        "end_utc": "2014-03-16T08:15:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          72.7,
+          -47.419,
+          104.591,
+          -25.96
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -25.9597,
+            96.8187
+          ],
+          [
+            -29.1953,
+            72.6999
+          ],
+          [
+            -47.4188,
+            74.4002
+          ],
+          [
+            -43.1027,
+            104.5906
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -40.0,
+          -28.25
+        ],
+        "intersects_mar16_target_150km": true,
+        "intersects_mar23_target_150km": true,
+        "in_mar8_12_window": false,
+        "cloud_cover_pct": 68.6,
+        "clear_pct": 31.4,
+        "cloud_source": "native_250m_cloud_mask",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014075.0810.061.2018052122339.hdf",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD02QKM/2014/075/MYD02QKM.A2014075.0810.061.2018052122339.hdf.html"
+      },
+      {
+        "short_name": "VNP02IMG",
+        "sensor": "VIIRS SNPP 375m I-bands",
+        "resolution_m": 375,
+        "granule_ur": "LAADS:5850968500",
+        "filename": "VNP02IMG.A2014075.0818.002.2021021073830.nc",
+        "date": "2014-03-16",
+        "start_utc": "2014-03-16T08:18:00.000Z",
+        "end_utc": "2014-03-16T08:24:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          64.581,
+          -40.651,
+          101.893,
+          -15.497
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -40.6508,
+            66.7244
+          ],
+          [
+            -35.2999,
+            101.8928
+          ],
+          [
+            -15.4965,
+            93.3513
+          ],
+          [
+            -19.8765,
+            64.5809
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -37.75,
+          -27.75
+        ],
+        "intersects_mar16_target_150km": true,
+        "intersects_mar23_target_150km": true,
+        "in_mar8_12_window": false,
+        "cloud_cover_pct": 76.59,
+        "clear_pct": 23.41,
+        "cloud_source": "aqua_myd35_proxy_dt_3m",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02IMG/VNP02IMG.A2014075.0818.002.2021021073830.nc",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/5200/VNP02IMG/2014/075/VNP02IMG.A2014075.0818.002.2021021073830.nc.html"
+      },
+      {
+        "short_name": "VNP02DNB",
+        "sensor": "VIIRS SNPP 750m DNB",
+        "resolution_m": 750,
+        "granule_ur": "LAADS:5850968473",
+        "filename": "VNP02DNB.A2014075.0818.002.2021021073830.nc",
+        "date": "2014-03-16",
+        "start_utc": "2014-03-16T08:18:00.000Z",
+        "end_utc": "2014-03-16T08:24:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          64.617,
+          -40.588,
+          101.936,
+          -15.543
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -40.588,
+            66.7654
+          ],
+          [
+            -35.2183,
+            101.9356
+          ],
+          [
+            -15.5425,
+            93.4267
+          ],
+          [
+            -19.9358,
+            64.6171
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -37.75,
+          -27.75
+        ],
+        "intersects_mar16_target_150km": true,
+        "intersects_mar23_target_150km": true,
+        "in_mar8_12_window": false,
+        "cloud_cover_pct": 76.59,
+        "clear_pct": 23.41,
+        "cloud_source": "aqua_myd35_proxy_dt_3m",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014075.0818.002.2021021073830.nc",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/5200/VNP02DNB/2014/075/VNP02DNB.A2014075.0818.002.2021021073830.nc.html"
+      },
+      {
+        "short_name": "MOD02QKM",
+        "sensor": "MODIS Terra 250m",
+        "resolution_m": 250,
+        "granule_ur": "LAADS:2864871889",
+        "filename": "MOD02QKM.A2014075.0355.061.2017309113346.hdf",
+        "date": "2014-03-16",
+        "start_utc": "2014-03-16T03:55:00.000Z",
+        "end_utc": "2014-03-16T04:00:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          73.541,
+          -49.252,
+          106.602,
+          -27.495
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -44.4508,
+            73.5413
+          ],
+          [
+            -49.2518,
+            104.3897
+          ],
+          [
+            -31.0285,
+            106.6024
+          ],
+          [
+            -27.4953,
+            82.2127
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -40.0,
+          -28.75
+        ],
+        "intersects_mar16_target_150km": true,
+        "intersects_mar23_target_150km": true,
+        "in_mar8_12_window": false,
+        "cloud_cover_pct": 88.83,
+        "clear_pct": 11.17,
+        "cloud_source": "native_250m_cloud_mask",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014075.0355.061.2017309113346.hdf",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/075/MOD02QKM.A2014075.0355.061.2017309113346.hdf.html"
+      }
+    ],
+    "march_23_34p5S_35p6S_day_hits": [
+      {
+        "short_name": "MOD02QKM",
+        "sensor": "MODIS Terra 250m",
+        "resolution_m": 250,
+        "granule_ur": "LAADS:2864858474",
+        "filename": "MOD02QKM.A2014082.0400.061.2017309101608.hdf",
+        "date": "2014-03-23",
+        "start_utc": "2014-03-23T04:00:00.000Z",
+        "end_utc": "2014-03-23T04:05:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          74.803,
+          -44.34,
+          105.624,
+          -22.75
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -39.9364,
+            74.8028
+          ],
+          [
+            -44.3405,
+            103.1789
+          ],
+          [
+            -26.1337,
+            105.6237
+          ],
+          [
+            -22.7501,
+            82.3468
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -40.0,
+          -25.0
+        ],
+        "intersects_mar16_target_150km": true,
+        "intersects_mar23_target_150km": true,
+        "in_mar8_12_window": false,
+        "cloud_cover_pct": 60.09,
+        "clear_pct": 39.91,
+        "cloud_source": "native_250m_cloud_mask",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014082.0400.061.2017309101608.hdf",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/082/MOD02QKM.A2014082.0400.061.2017309101608.hdf.html"
+      },
+      {
+        "short_name": "VNP02IMG",
+        "sensor": "VIIRS SNPP 375m I-bands",
+        "resolution_m": 375,
+        "granule_ur": "LAADS:5851056603",
+        "filename": "VNP02IMG.A2014082.0742.002.2021021095011.nc",
+        "date": "2014-03-23",
+        "start_utc": "2014-03-23T07:42:00.000Z",
+        "end_utc": "2014-03-23T07:48:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          74.306,
+          -56.452,
+          120.801,
+          -30.748
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -56.4523,
+            74.3382
+          ],
+          [
+            -49.3918,
+            120.801
+          ],
+          [
+            -30.7475,
+            107.3708
+          ],
+          [
+            -35.7801,
+            74.3058
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -40.0,
+          -31.25
+        ],
+        "intersects_mar16_target_150km": true,
+        "intersects_mar23_target_150km": true,
+        "in_mar8_12_window": false,
+        "cloud_cover_pct": 75.01,
+        "clear_pct": 24.99,
+        "cloud_source": "aqua_myd35_proxy_dt_33m",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02IMG/VNP02IMG.A2014082.0742.002.2021021095011.nc",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/5200/VNP02IMG/2014/082/VNP02IMG.A2014082.0742.002.2021021095011.nc.html"
+      },
+      {
+        "short_name": "VNP02DNB",
+        "sensor": "VIIRS SNPP 750m DNB",
+        "resolution_m": 750,
+        "granule_ur": "LAADS:5851056591",
+        "filename": "VNP02DNB.A2014082.0742.002.2021021095011.nc",
+        "date": "2014-03-23",
+        "start_utc": "2014-03-23T07:42:00.000Z",
+        "end_utc": "2014-03-23T07:48:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          74.344,
+          -56.392,
+          120.831,
+          -30.786
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -56.3921,
+            74.4051
+          ],
+          [
+            -49.3043,
+            120.8314
+          ],
+          [
+            -30.7858,
+            107.4615
+          ],
+          [
+            -35.8419,
+            74.3436
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -40.0,
+          -31.25
+        ],
+        "intersects_mar16_target_150km": true,
+        "intersects_mar23_target_150km": true,
+        "in_mar8_12_window": false,
+        "cloud_cover_pct": 75.01,
+        "clear_pct": 24.99,
+        "cloud_source": "aqua_myd35_proxy_dt_33m",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/VNP02DNB/VNP02DNB.A2014082.0742.002.2021021095011.nc",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/5200/VNP02DNB/2014/082/VNP02DNB.A2014082.0742.002.2021021095011.nc.html"
+      },
+      {
+        "short_name": "MYD02QKM",
+        "sensor": "MODIS Aqua 250m",
+        "resolution_m": 250,
+        "granule_ur": "LAADS:3068795843",
+        "filename": "MYD02QKM.A2014082.0815.061.2018052095557.hdf",
+        "date": "2014-03-23",
+        "start_utc": "2014-03-23T08:15:00.000Z",
+        "end_utc": "2014-03-23T08:20:00.000Z",
+        "day_night": "Day",
+        "bbox": [
+          71.719,
+          -52.18,
+          106.071,
+          -30.558
+        ],
+        "footprint_polygon_latlon": [
+          [
+            -30.5584,
+            97.0887
+          ],
+          [
+            -33.9484,
+            71.7188
+          ],
+          [
+            -52.1798,
+            73.0397
+          ],
+          [
+            -47.4706,
+            106.071
+          ]
+        ],
+        "min_dist_to_7th_arc_km": 0.0,
+        "intersects_7th_arc_150km": true,
+        "covered_arc_lat_range": [
+          -40.0,
+          -29.75
+        ],
+        "intersects_mar16_target_150km": true,
+        "intersects_mar23_target_150km": true,
+        "in_mar8_12_window": false,
+        "cloud_cover_pct": 75.01,
+        "clear_pct": 24.99,
+        "cloud_source": "native_250m_cloud_mask",
+        "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014082.0815.061.2018052095557.hdf",
+        "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD02QKM/2014/082/MYD02QKM.A2014082.0815.061.2018052095557.hdf.html"
+      }
+    ]
+  },
+  "low_cloud_lt40_modis_250m_7th_arc": [
+    {
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:2864730084",
+      "filename": "MOD02QKM.A2014071.0235.061.2017309053208.hdf",
+      "date": "2014-03-12",
+      "start_utc": "2014-03-12T02:35:00.000Z",
+      "end_utc": "2014-03-12T02:40:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        101.834,
+        -28.124,
+        128.155,
+        -6.901
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -24.5718,
+          101.8337
+        ],
+        [
+          -28.1238,
+          125.1059
+        ],
+        [
+          -10.0068,
+          128.1551
+        ],
+        [
+          -6.9009,
+          106.9983
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 55.15,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -25.75,
+        -25.0
+      ],
+      "intersects_mar16_target_150km": false,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": true,
+      "cloud_cover_pct": 33.88,
+      "clear_pct": 66.12,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014071.0235.061.2017309053208.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/071/MOD02QKM.A2014071.0235.061.2017309053208.hdf.html"
+    },
+    {
+      "short_name": "MYD02QKM",
+      "sensor": "MODIS Aqua 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:3069163476",
+      "filename": "MYD02QKM.A2014070.0615.061.2018052141559.hdf",
+      "date": "2014-03-11",
+      "start_utc": "2014-03-11T06:15:00.000Z",
+      "end_utc": "2014-03-11T06:20:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        100.748,
+        -38.065,
+        129.196,
+        -16.845
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -16.8445,
+          123.1016
+        ],
+        [
+          -19.8787,
+          100.7478
+        ],
+        [
+          -38.0654,
+          103.03
+        ],
+        [
+          -34.3086,
+          129.1958
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 0.0,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -26.75,
+        -25.0
+      ],
+      "intersects_mar16_target_150km": false,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": true,
+      "cloud_cover_pct": 38.51,
+      "clear_pct": 61.49,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014070.0615.061.2018052141559.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD02QKM/2014/070/MYD02QKM.A2014070.0615.061.2018052141559.hdf.html"
+    }
+  ],
+  "top_10_clearest_modis_250m_7th_arc": [
+    {
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:2864730084",
+      "filename": "MOD02QKM.A2014071.0235.061.2017309053208.hdf",
+      "date": "2014-03-12",
+      "start_utc": "2014-03-12T02:35:00.000Z",
+      "end_utc": "2014-03-12T02:40:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        101.834,
+        -28.124,
+        128.155,
+        -6.901
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -24.5718,
+          101.8337
+        ],
+        [
+          -28.1238,
+          125.1059
+        ],
+        [
+          -10.0068,
+          128.1551
+        ],
+        [
+          -6.9009,
+          106.9983
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 55.15,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -25.75,
+        -25.0
+      ],
+      "intersects_mar16_target_150km": false,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": true,
+      "cloud_cover_pct": 33.88,
+      "clear_pct": 66.12,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014071.0235.061.2017309053208.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/071/MOD02QKM.A2014071.0235.061.2017309053208.hdf.html"
+    },
+    {
+      "short_name": "MYD02QKM",
+      "sensor": "MODIS Aqua 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:3069163476",
+      "filename": "MYD02QKM.A2014070.0615.061.2018052141559.hdf",
+      "date": "2014-03-11",
+      "start_utc": "2014-03-11T06:15:00.000Z",
+      "end_utc": "2014-03-11T06:20:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        100.748,
+        -38.065,
+        129.196,
+        -16.845
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -16.8445,
+          123.1016
+        ],
+        [
+          -19.8787,
+          100.7478
+        ],
+        [
+          -38.0654,
+          103.03
+        ],
+        [
+          -34.3086,
+          129.1958
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 0.0,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -26.75,
+        -25.0
+      ],
+      "intersects_mar16_target_150km": false,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": true,
+      "cloud_cover_pct": 38.51,
+      "clear_pct": 61.49,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014070.0615.061.2018052141559.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD02QKM/2014/070/MYD02QKM.A2014070.0615.061.2018052141559.hdf.html"
+    },
+    {
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:2864941374",
+      "filename": "MOD02QKM.A2014080.0230.061.2017309173041.hdf",
+      "date": "2014-03-21",
+      "start_utc": "2014-03-21T02:30:00.000Z",
+      "end_utc": "2014-03-21T02:35:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        101.981,
+        -31.967,
+        129.055,
+        -10.677
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -28.2619,
+          101.9808
+        ],
+        [
+          -31.9671,
+          126.1417
+        ],
+        [
+          -13.8249,
+          129.0546
+        ],
+        [
+          -10.6766,
+          107.5783
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 141.31,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -25.0,
+        -25.0
+      ],
+      "intersects_mar16_target_150km": false,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": false,
+      "cloud_cover_pct": 42.15,
+      "clear_pct": 57.85,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014080.0230.061.2017309173041.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/080/MOD02QKM.A2014080.0230.061.2017309173041.hdf.html"
+    },
+    {
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:2864678864",
+      "filename": "MOD02QKM.A2014067.0300.061.2017309030445.hdf",
+      "date": "2014-03-08",
+      "start_utc": "2014-03-08T03:00:00.000Z",
+      "end_utc": "2014-03-08T03:05:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        95.403,
+        -28.753,
+        121.836,
+        -7.52
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -25.1793,
+          95.4028
+        ],
+        [
+          -28.7535,
+          118.8095
+        ],
+        [
+          -10.6333,
+          121.8361
+        ],
+        [
+          -7.5201,
+          100.6347
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 0.0,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -26.0,
+        -25.0
+      ],
+      "intersects_mar16_target_150km": false,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": true,
+      "cloud_cover_pct": 47.61,
+      "clear_pct": 52.39,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014067.0300.061.2017309030445.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/067/MOD02QKM.A2014067.0300.061.2017309030445.hdf.html"
+    },
+    {
+      "short_name": "MYD02QKM",
+      "sensor": "MODIS Aqua 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:3068950180",
+      "filename": "MYD02QKM.A2014068.0630.061.2018052113904.hdf",
+      "date": "2014-03-09",
+      "start_utc": "2014-03-09T06:30:00.000Z",
+      "end_utc": "2014-03-09T06:35:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        96.052,
+        -28.445,
+        122.316,
+        -7.38
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -7.3799,
+          117.3427
+        ],
+        [
+          -10.3197,
+          96.0516
+        ],
+        [
+          -28.4446,
+          98.8324
+        ],
+        [
+          -25.0631,
+          122.3156
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 0.0,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -29.5,
+        -25.0
+      ],
+      "intersects_mar16_target_150km": false,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": true,
+      "cloud_cover_pct": 51.3,
+      "clear_pct": 48.7,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014068.0630.061.2018052113904.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD02QKM/2014/068/MYD02QKM.A2014068.0630.061.2018052113904.hdf.html"
+    },
+    {
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:2864892650",
+      "filename": "MOD02QKM.A2014084.0345.061.2017309135308.hdf",
+      "date": "2014-03-25",
+      "start_utc": "2014-03-25T03:45:00.000Z",
+      "end_utc": "2014-03-25T03:50:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        82.39,
+        -34.622,
+        110.08,
+        -13.279
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -30.7957,
+          82.3897
+        ],
+        [
+          -34.6216,
+          107.2618
+        ],
+        [
+          -16.463,
+          110.0803
+        ],
+        [
+          -13.2791,
+          88.3244
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 0.0,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -33.75,
+        -25.0
+      ],
+      "intersects_mar16_target_150km": true,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": false,
+      "cloud_cover_pct": 53.09,
+      "clear_pct": 46.91,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014084.0345.061.2017309135308.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/084/MOD02QKM.A2014084.0345.061.2017309135308.hdf.html"
+    },
+    {
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:2864642054",
+      "filename": "MOD02QKM.A2014069.0250.061.2017309021204.hdf",
+      "date": "2014-03-10",
+      "start_utc": "2014-03-10T02:50:00.000Z",
+      "end_utc": "2014-03-10T02:55:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        95.122,
+        -37.486,
+        123.571,
+        -16.079
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -33.5145,
+          95.1218
+        ],
+        [
+          -37.4858,
+          120.8528
+        ],
+        [
+          -19.3101,
+          123.5709
+        ],
+        [
+          -16.0793,
+          101.4641
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 0.0,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -34.25,
+        -25.0
+      ],
+      "intersects_mar16_target_150km": true,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": true,
+      "cloud_cover_pct": 53.59,
+      "clear_pct": 46.41,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014069.0250.061.2017309021204.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/069/MOD02QKM.A2014069.0250.061.2017309021204.hdf.html"
+    },
+    {
+      "short_name": "MYD02QKM",
+      "sensor": "MODIS Aqua 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:3069163857",
+      "filename": "MYD02QKM.A2014070.0755.061.2018052141633.hdf",
+      "date": "2014-03-11",
+      "start_utc": "2014-03-11T07:55:00.000Z",
+      "end_utc": "2014-03-11T08:00:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        75.384,
+        -34.081,
+        102.792,
+        -12.934
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -12.9339,
+          97.2186
+        ],
+        [
+          -15.9167,
+          75.3841
+        ],
+        [
+          -34.0808,
+          77.8776
+        ],
+        [
+          -30.5,
+          102.7916
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 0.0,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -31.25,
+        -25.0
+      ],
+      "intersects_mar16_target_150km": false,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": true,
+      "cloud_cover_pct": 53.7,
+      "clear_pct": 46.3,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014070.0755.061.2018052141633.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD02QKM/2014/070/MYD02QKM.A2014070.0755.061.2018052141633.hdf.html"
+    },
+    {
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:2864879723",
+      "filename": "MOD02QKM.A2014076.0435.061.2017309124600.hdf",
+      "date": "2014-03-17",
+      "start_utc": "2014-03-17T04:35:00.000Z",
+      "end_utc": "2014-03-17T04:40:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        68.913,
+        -37.391,
+        97.35,
+        -15.988
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -33.4228,
+          68.9125
+        ],
+        [
+          -37.3913,
+          94.6311
+        ],
+        [
+          -19.2178,
+          97.3501
+        ],
+        [
+          -15.9876,
+          75.2403
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 0.0,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -37.75,
+        -31.25
+      ],
+      "intersects_mar16_target_150km": true,
+      "intersects_mar23_target_150km": true,
+      "in_mar8_12_window": false,
+      "cloud_cover_pct": 53.83,
+      "clear_pct": 46.17,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014076.0435.061.2017309124600.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/076/MOD02QKM.A2014076.0435.061.2017309124600.hdf.html"
+    },
+    {
+      "short_name": "MYD02QKM",
+      "sensor": "MODIS Aqua 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:3069058847",
+      "filename": "MYD02QKM.A2014083.0725.061.2018052130106.hdf",
+      "date": "2014-03-24",
+      "start_utc": "2014-03-24T07:25:00.000Z",
+      "end_utc": "2014-03-24T07:30:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        82.696,
+        -32.178,
+        109.69,
+        -10.982
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -10.9818,
+          104.3178
+        ],
+        [
+          -13.9404,
+          82.6957
+        ],
+        [
+          -32.1783,
+          85.291
+        ],
+        [
+          -28.676,
+          109.6903
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 0.0,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -31.5,
+        -25.0
+      ],
+      "intersects_mar16_target_150km": false,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": false,
+      "cloud_cover_pct": 55.08,
+      "clear_pct": 44.92,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014083.0725.061.2018052130106.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD02QKM/2014/083/MYD02QKM.A2014083.0725.061.2018052130106.hdf.html"
+    }
+  ],
+  "top_10_clearest_modis_250m_south_of_30S": [
+    {
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:2864892650",
+      "filename": "MOD02QKM.A2014084.0345.061.2017309135308.hdf",
+      "date": "2014-03-25",
+      "start_utc": "2014-03-25T03:45:00.000Z",
+      "end_utc": "2014-03-25T03:50:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        82.39,
+        -34.622,
+        110.08,
+        -13.279
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -30.7957,
+          82.3897
+        ],
+        [
+          -34.6216,
+          107.2618
+        ],
+        [
+          -16.463,
+          110.0803
+        ],
+        [
+          -13.2791,
+          88.3244
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 0.0,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -33.75,
+        -25.0
+      ],
+      "intersects_mar16_target_150km": true,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": false,
+      "cloud_cover_pct": 53.09,
+      "clear_pct": 46.91,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014084.0345.061.2017309135308.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/084/MOD02QKM.A2014084.0345.061.2017309135308.hdf.html"
+    },
+    {
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:2864642054",
+      "filename": "MOD02QKM.A2014069.0250.061.2017309021204.hdf",
+      "date": "2014-03-10",
+      "start_utc": "2014-03-10T02:50:00.000Z",
+      "end_utc": "2014-03-10T02:55:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        95.122,
+        -37.486,
+        123.571,
+        -16.079
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -33.5145,
+          95.1218
+        ],
+        [
+          -37.4858,
+          120.8528
+        ],
+        [
+          -19.3101,
+          123.5709
+        ],
+        [
+          -16.0793,
+          101.4641
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 0.0,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -34.25,
+        -25.0
+      ],
+      "intersects_mar16_target_150km": true,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": true,
+      "cloud_cover_pct": 53.59,
+      "clear_pct": 46.41,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014069.0250.061.2017309021204.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/069/MOD02QKM.A2014069.0250.061.2017309021204.hdf.html"
+    },
+    {
+      "short_name": "MYD02QKM",
+      "sensor": "MODIS Aqua 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:3069163857",
+      "filename": "MYD02QKM.A2014070.0755.061.2018052141633.hdf",
+      "date": "2014-03-11",
+      "start_utc": "2014-03-11T07:55:00.000Z",
+      "end_utc": "2014-03-11T08:00:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        75.384,
+        -34.081,
+        102.792,
+        -12.934
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -12.9339,
+          97.2186
+        ],
+        [
+          -15.9167,
+          75.3841
+        ],
+        [
+          -34.0808,
+          77.8776
+        ],
+        [
+          -30.5,
+          102.7916
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 0.0,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -31.25,
+        -25.0
+      ],
+      "intersects_mar16_target_150km": false,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": true,
+      "cloud_cover_pct": 53.7,
+      "clear_pct": 46.3,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014070.0755.061.2018052141633.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD02QKM/2014/070/MYD02QKM.A2014070.0755.061.2018052141633.hdf.html"
+    },
+    {
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:2864879723",
+      "filename": "MOD02QKM.A2014076.0435.061.2017309124600.hdf",
+      "date": "2014-03-17",
+      "start_utc": "2014-03-17T04:35:00.000Z",
+      "end_utc": "2014-03-17T04:40:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        68.913,
+        -37.391,
+        97.35,
+        -15.988
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -33.4228,
+          68.9125
+        ],
+        [
+          -37.3913,
+          94.6311
+        ],
+        [
+          -19.2178,
+          97.3501
+        ],
+        [
+          -15.9876,
+          75.2403
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 0.0,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -37.75,
+        -31.25
+      ],
+      "intersects_mar16_target_150km": true,
+      "intersects_mar23_target_150km": true,
+      "in_mar8_12_window": false,
+      "cloud_cover_pct": 53.83,
+      "clear_pct": 46.17,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014076.0435.061.2017309124600.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/076/MOD02QKM.A2014076.0435.061.2017309124600.hdf.html"
+    },
+    {
+      "short_name": "MYD02QKM",
+      "sensor": "MODIS Aqua 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:3069058847",
+      "filename": "MYD02QKM.A2014083.0725.061.2018052130106.hdf",
+      "date": "2014-03-24",
+      "start_utc": "2014-03-24T07:25:00.000Z",
+      "end_utc": "2014-03-24T07:30:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        82.696,
+        -32.178,
+        109.69,
+        -10.982
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -10.9818,
+          104.3178
+        ],
+        [
+          -13.9404,
+          82.6957
+        ],
+        [
+          -32.1783,
+          85.291
+        ],
+        [
+          -28.676,
+          109.6903
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 0.0,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -31.5,
+        -25.0
+      ],
+      "intersects_mar16_target_150km": false,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": false,
+      "cloud_cover_pct": 55.08,
+      "clear_pct": 44.92,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014083.0725.061.2018052130106.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD02QKM/2014/083/MYD02QKM.A2014083.0725.061.2018052130106.hdf.html"
+    },
+    {
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:2864716761",
+      "filename": "MOD02QKM.A2014072.0500.061.2017309045222.hdf",
+      "date": "2014-03-13",
+      "start_utc": "2014-03-13T05:00:00.000Z",
+      "end_utc": "2014-03-13T05:05:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        62.239,
+        -38.521,
+        91.008,
+        -17.09
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -34.4899,
+          62.2392
+        ],
+        [
+          -38.5211,
+          88.3293
+        ],
+        [
+          -20.3411,
+          91.0076
+        ],
+        [
+          -17.0897,
+          68.7407
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 26.77,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -39.0,
+        -37.75
+      ],
+      "intersects_mar16_target_150km": false,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": false,
+      "cloud_cover_pct": 56.43,
+      "clear_pct": 43.57,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014072.0500.061.2017309045222.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/072/MOD02QKM.A2014072.0500.061.2017309045222.hdf.html"
+    },
+    {
+      "short_name": "MYD02QKM",
+      "sensor": "MODIS Aqua 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:3068677832",
+      "filename": "MYD02QKM.A2014073.0825.061.2018052085506.hdf",
+      "date": "2014-03-14",
+      "start_utc": "2014-03-14T08:25:00.000Z",
+      "end_utc": "2014-03-14T08:30:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        68.218,
+        -37.709,
+        96.563,
+        -16.499
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -16.4989,
+          90.5222
+        ],
+        [
+          -19.5242,
+          68.218
+        ],
+        [
+          -37.7094,
+          70.5154
+        ],
+        [
+          -33.9739,
+          96.5628
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 0.0,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -35.75,
+        -31.25
+      ],
+      "intersects_mar16_target_150km": true,
+      "intersects_mar23_target_150km": true,
+      "in_mar8_12_window": false,
+      "cloud_cover_pct": 58.66,
+      "clear_pct": 41.34,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014073.0825.061.2018052085506.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD02QKM/2014/073/MYD02QKM.A2014073.0825.061.2018052085506.hdf.html"
+    },
+    {
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:2864676358",
+      "filename": "MOD02QKM.A2014067.0440.061.2017309025731.hdf",
+      "date": "2014-03-08",
+      "start_utc": "2014-03-08T04:40:00.000Z",
+      "end_utc": "2014-03-08T04:45:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        69.207,
+        -32.793,
+        96.468,
+        -11.487
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -29.0511,
+          69.2068
+        ],
+        [
+          -32.793,
+          93.5854
+        ],
+        [
+          -14.6463,
+          96.4684
+        ],
+        [
+          -11.4873,
+          74.9052
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 141.14,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -34.0,
+        -33.5
+      ],
+      "intersects_mar16_target_150km": false,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": true,
+      "cloud_cover_pct": 59.15,
+      "clear_pct": 40.85,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014067.0440.061.2017309025731.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/067/MOD02QKM.A2014067.0440.061.2017309025731.hdf.html"
+    },
+    {
+      "short_name": "MYD02QKM",
+      "sensor": "MODIS Aqua 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:3069006084",
+      "filename": "MYD02QKM.A2014075.0635.061.2018052122246.hdf",
+      "date": "2014-03-16",
+      "start_utc": "2014-03-16T06:35:00.000Z",
+      "end_utc": "2014-03-16T06:40:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        95.325,
+        -33.535,
+        122.616,
+        -12.312
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -12.3122,
+          117.086
+        ],
+        [
+          -15.284,
+          95.3252
+        ],
+        [
+          -33.5353,
+          97.8545
+        ],
+        [
+          -29.979,
+          122.6164
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 0.0,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -31.5,
+        -25.0
+      ],
+      "intersects_mar16_target_150km": false,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": false,
+      "cloud_cover_pct": 59.27,
+      "clear_pct": 40.73,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014075.0635.061.2018052122246.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MYD02QKM/2014/075/MYD02QKM.A2014075.0635.061.2018052122246.hdf.html"
+    },
+    {
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "resolution_m": 250,
+      "granule_ur": "LAADS:2864896305",
+      "filename": "MOD02QKM.A2014077.0520.061.2017309143012.hdf",
+      "date": "2014-03-18",
+      "start_utc": "2014-03-18T05:20:00.000Z",
+      "end_utc": "2014-03-18T05:25:00.000Z",
+      "day_night": "Day",
+      "bbox": [
+        55.129,
+        -43.608,
+        85.681,
+        -21.952
+      ],
+      "footprint_polygon_latlon": [
+        [
+          -39.2533,
+          55.1293
+        ],
+        [
+          -43.6077,
+          83.1869
+        ],
+        [
+          -25.3159,
+          85.681
+        ],
+        [
+          -21.9518,
+          62.5537
+        ]
+      ],
+      "min_dist_to_7th_arc_km": 142.42,
+      "intersects_7th_arc_150km": true,
+      "covered_arc_lat_range": [
+        -40.0,
+        -40.0
+      ],
+      "intersects_mar16_target_150km": false,
+      "intersects_mar23_target_150km": false,
+      "in_mar8_12_window": false,
+      "cloud_cover_pct": 59.87,
+      "clear_pct": 40.13,
+      "cloud_source": "native_250m_cloud_mask",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014077.0520.061.2017309143012.hdf",
+      "opendap_url": "https://ladsweb.modaps.eosdis.nasa.gov/opendap/RemoteResources/laads/allData/61/MOD02QKM/2014/077/MOD02QKM.A2014077.0520.061.2017309143012.hdf.html"
+    }
+  ],
+  "all_low_cloud_modis_250m_count": 2,
+  "csv_catalog_path": "catalog_modis_viirs_7th_arc.csv"
+}

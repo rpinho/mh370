@@ -1,0 +1,33 @@
+{
+  "downloaded_utc": "2026-12-14T15:45:48.504718+00:00",
+  "source": "NOAA/NCEI 1/4 Degree Daily/Monthly Optimum Interpolation Sea Surface Temperature (OISST) v2.1 via NOAA PSL THREDDS",
+  "urls": {
+    "monthly": "https://psl.noaa.gov/thredds/dodsC/Datasets/noaa.oisst.v2.highres/sst.mon.mean.nc",
+    "daily_2014": "https://psl.noaa.gov/thredds/dodsC/Datasets/noaa.oisst.v2.highres/sst.day.mean.2014.nc",
+    "daily_2015": "https://psl.noaa.gov/thredds/dodsC/Datasets/noaa.oisst.v2.highres/sst.day.mean.2015.nc"
+  },
+  "domain": {
+    "lat_range": [
+      -45.0,
+      -10.0
+    ],
+    "lon_range": [
+      40.0,
+      115.0
+    ],
+    "time_range": [
+      "2014-03-01",
+      "2015-07-31"
+    ]
+  },
+  "files": {
+    "oisst_v21_io_monthly_201403_201507.nc": {
+      "size_bytes": 2875054,
+      "sha256": "0813035578d9e1d9e203183fd4f5a7b5257440ecca8c14f3ca5bb7463939860d"
+    },
+    "oisst_v21_io_daily_201403_201507.nc": {
+      "size_bytes": 87047604,
+      "sha256": "bb5828f4154bacd2d6c581b18c1065381ca1d6f02ad208cc3aa250da949f1a59"
+    }
+  }
+}

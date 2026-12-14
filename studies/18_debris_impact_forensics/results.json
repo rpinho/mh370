@@ -1,0 +1,770 @@
+{
+  "policy": "
+  "worker": "MH370 Wave 3 Worker 4: Structural Impact-Energy Forensics",
+  "official_mh370_debris_inventory": [
+    {
+      "item_id": "Item 1",
+      "component": "Right wing flaperon (~2.0 m x 1.0 m composite honeycomb)",
+      "location": "Saint-Andr\u00e9, R\u00e9union Island",
+      "recovery_date": "2015-07-29",
+      "certainty": "confirmed",
+      "zone": "wing_control_surface",
+      "forensic_channel": "E3_flaperon_failure",
+      "primary_source": "BEA/DGA-TA Appendix 1.12A-2 (MH370/01/2018)",
+      "key_forensic_finding": "Both inboard and outboard hinge fittings fractured cleanly at leading-edge and lower-surface locations; serrated progressive trailing-edge delamination/fracture; major upper-surface crack; localized dents on relatively intact leading edge; absence of uniform lower-surface ditching crush. DGA-TA noted likely deflected water entry while acknowledging Boeing FEM limitations."
+    },
+    {
+      "item_id": "Item 20 (ATSB Part 5)",
+      "component": "Right outboard flap (inboard section + seal pan housing)",
+      "location": "Kojani / Pemba Island, Tanzania",
+      "recovery_date": "2016-06-20",
+      "certainty": "confirmed",
+      "zone": "wing_control_surface",
+      "forensic_channel": "E1_flap_position",
+      "primary_source": "ATSB Debris Update (2 Nov 2016); ATSB Final Report (2017); MH370/01/2018",
+      "key_forensic_finding": "Definitive witness marks, indentations, and localized fractures on two internal aluminum stiffeners inside the seal pan cavity match the auxiliary support track geometry ONLY when fully inserted \u2014 proving the right outboard flap was FULLY RETRACTED (0 deg, stowed against wing) at breakup."
+    },
+    {
+      "item_id": "Item 8",
+      "component": "Left outboard flap (trailing-edge section)",
+      "location": "\u00cele aux Cerfs, Mauritius",
+      "recovery_date": "2016-05-10",
+      "certainty": "confirmed",
+      "zone": "wing_control_surface",
+      "forensic_channel": "E1_flap_position",
+      "primary_source": "ATSB Final Report (2017); MH370/01/2018 Sec. 1.12",
+      "key_forensic_finding": "Positively matched to 9M-MRO via part/build numbers; fractured trailing-edge segment consistent with high-energy wing breakup without deployed-flap lower-skin scooping."
+    },
+    {
+      "item_id": "Item 3",
+      "component": "Right horizontal stabilizer panel ('NO STEP' stencil)",
+      "location": "Vilankulo, Mozambique",
+      "recovery_date": "2016-02-27",
+      "certainty": "almost_certain",
+      "zone": "empennage",
+      "forensic_channel": "supporting_structural",
+      "primary_source": "ATSB (Mar 2016); MH370/01/2018 Sec. 1.12",
+      "key_forensic_finding": "Triangular composite honeycomb skin from right tailplane with MAS-specific 'NO STEP' stencil; high-energy empennage skin separation."
+    },
+    {
+      "item_id": "Item 2",
+      "component": "Right flap track fairing (No. 7)",
+      "location": "Morrumbene, Mozambique",
+      "recovery_date": "2015-12-27",
+      "certainty": "almost_certain",
+      "zone": "fuselage_fairing",
+      "forensic_channel": "supporting_structural",
+      "primary_source": "ATSB (Mar 2016); MH370/01/2018 Sec. 1.12",
+      "key_forensic_finding": "Composite fairing from underwing flap track assembly torn free during high-energy wing breakup."
+    },
+    {
+      "item_id": "Item 4",
+      "component": "Engine cowling segment (Rolls-Royce Trent 892 stencil)",
+      "location": "Mossel Bay, South Africa",
+      "recovery_date": "2016-03-21",
+      "certainty": "almost_certain",
+      "zone": "engine_nacelle",
+      "forensic_channel": "supporting_structural",
+      "primary_source": "ATSB (May 2016); MH370/01/2018 Sec. 1.12",
+      "key_forensic_finding": "Partial Rolls-Royce Trent 892 engine inlet/fan cowling panel matching MAS maintenance stencil."
+    },
+    {
+      "item_id": "Item 5",
+      "component": "Cabin interior Door R1 stowage closet panel",
+      "location": "Rodrigues Island, Mauritius",
+      "recovery_date": "2016-03-30",
+      "certainty": "almost_certain",
+      "zone": "cabin_interior",
+      "forensic_channel": "E2_cabin_fragmentation",
+      "primary_source": "ATSB (May 2016); MH370/01/2018 Sec. 1.12",
+      "key_forensic_finding": "Interior passenger-cabin laminate/honeycomb partition from Door R1 stowage closet. Liberation of interior cabin bulkheads requires catastrophic rupture of the pressure hull at surface/breakup."
+    },
+    {
+      "item_id": "Item 6",
+      "component": "Right engine fan cowling / flap support fairing panel",
+      "location": "Mozambique / South Africa coast",
+      "recovery_date": "2016-04-22",
+      "certainty": "almost_certain",
+      "zone": "engine_nacelle",
+      "forensic_channel": "supporting_structural",
+      "primary_source": "MH370/01/2018 Sec. 1.12",
+      "key_forensic_finding": "Composite nacelle/fairing panel fractured during violent hydrodynamic impact."
+    },
+    {
+      "item_id": "Item 11",
+      "component": "Cabin interior seatback IFE monitor bezel / trim panel",
+      "location": "Sainte Marie, Madagascar",
+      "recovery_date": "2016-06-06",
+      "certainty": "highly_likely",
+      "zone": "cabin_interior",
+      "forensic_channel": "E2_cabin_fragmentation",
+      "primary_source": "MH370/01/2018 Appendix 1.12I",
+      "key_forensic_finding": "Interior passenger-cabin in-flight entertainment (IFE) monitor housing/trim fragment; reinforces violent fuselage cabin disintegration inconsistent with intact ditching."
+    }
+  ],
+  "historical_water_impact_comparators": [
+    {
+      "case_id": "US1549",
+      "flight": "US Airways Flight 1549",
+      "year": 2009,
+      "aircraft": "Airbus A320-214",
+      "regime": "H2a_controlled_ditching",
+      "impact_speed_kt": 130.0,
+      "descent_rate_fpm": -780.0,
+      "flaps_retracted_0deg": false,
+      "cabin_interior_fragmentation": false,
+      "control_surface_high_energy_shear": false,
+      "fuselage_outcome": "Intact hull (lower aft belly breach only); 155/155 survived; zero interior shards liberated",
+      "official_report": "NTSB AAR-10/03"
+    },
+    {
+      "case_id": "ALM980",
+      "flight": "ALM Flight 980",
+      "year": 1970,
+      "aircraft": "McDonnell Douglas DC-9-33CF",
+      "regime": "H2a_controlled_ditching",
+      "impact_speed_kt": 125.0,
+      "descent_rate_fpm": -600.0,
+      "flaps_retracted_0deg": false,
+      "cabin_interior_fragmentation": false,
+      "control_surface_high_energy_shear": false,
+      "fuselage_outcome": "Intact fuselage floated ~10 min before sinking in deep water",
+      "official_report": "NTSB AAR-71/08"
+    },
+    {
+      "case_id": "GA421",
+      "flight": "Garuda Indonesia Flight 421",
+      "year": 2002,
+      "aircraft": "Boeing 737-300",
+      "regime": "H2a_controlled_ditching",
+      "impact_speed_kt": 135.0,
+      "descent_rate_fpm": -700.0,
+      "flaps_retracted_0deg": false,
+      "cabin_interior_fragmentation": false,
+      "control_surface_high_energy_shear": false,
+      "fuselage_outcome": "Intact fuselage in Bengawan Solo River; 59/60 survived",
+      "official_report": "NTSC Indonesia Final Report"
+    },
+    {
+      "case_id": "SU_NEVA63",
+      "flight": "Aeroflot Neva River Ditching",
+      "year": 1963,
+      "aircraft": "Tupolev Tu-124",
+      "regime": "H2a_controlled_ditching",
+      "impact_speed_kt": 130.0,
+      "descent_rate_fpm": -650.0,
+      "flaps_retracted_0deg": false,
+      "cabin_interior_fragmentation": false,
+      "control_surface_high_energy_shear": false,
+      "fuselage_outcome": "Intact fuselage floated and towed to riverbank; 52/52 survived",
+      "official_report": "Soviet Civil Aviation Investigation (1963)"
+    },
+    {
+      "case_id": "JAL002",
+      "flight": "Japan Air Lines Flight 2",
+      "year": 1968,
+      "aircraft": "Douglas DC-8-62",
+      "regime": "H2a_controlled_ditching",
+      "impact_speed_kt": 140.0,
+      "descent_rate_fpm": -600.0,
+      "flaps_retracted_0deg": false,
+      "cabin_interior_fragmentation": false,
+      "control_surface_high_energy_shear": false,
+      "fuselage_outcome": "Intact hull in San Francisco Bay; 107/107 survived; aircraft repaired",
+      "official_report": "NTSB AAR-69/05"
+    },
+    {
+      "case_id": "ET961",
+      "flight": "Ethiopian Airlines Flight 961",
+      "year": 1996,
+      "aircraft": "Boeing 767-260ER",
+      "regime": "H2b_unconfigured_ditching",
+      "impact_speed_kt": 175.0,
+      "descent_rate_fpm": -1500.0,
+      "flaps_retracted_0deg": true,
+      "cabin_interior_fragmentation": true,
+      "control_surface_high_energy_shear": false,
+      "fuselage_outcome": "Left wingtip/engine catch at 10 deg bank broke hull into 3-4 large sections; 50/175 survived",
+      "official_report": "Ethiopian CAA Final Report (1998)"
+    },
+    {
+      "case_id": "JT904",
+      "flight": "Lion Air Flight 904",
+      "year": 2013,
+      "aircraft": "Boeing 737-800",
+      "regime": "H2b_unconfigured_ditching",
+      "impact_speed_kt": 145.0,
+      "descent_rate_fpm": -1200.0,
+      "flaps_retracted_0deg": false,
+      "cabin_interior_fragmentation": false,
+      "control_surface_high_energy_shear": false,
+      "fuselage_outcome": "Fuselage split into two major sections; 108/108 survived",
+      "official_report": "NTSC KNKT.13.04.09.04"
+    },
+    {
+      "case_id": "PX073",
+      "flight": "Air Niugini Flight 73",
+      "year": 2018,
+      "aircraft": "Boeing 737-800",
+      "regime": "H2b_unconfigured_ditching",
+      "impact_speed_kt": 155.0,
+      "descent_rate_fpm": -1400.0,
+      "flaps_retracted_0deg": false,
+      "cabin_interior_fragmentation": false,
+      "control_surface_high_energy_shear": false,
+      "fuselage_outcome": "Single-piece hull settled in lagoon; 46/47 survived",
+      "official_report": "PNG AIC 18-1001"
+    },
+    {
+      "case_id": "SR111",
+      "flight": "Swissair Flight 111",
+      "year": 1998,
+      "aircraft": "McDonnell Douglas MD-11",
+      "regime": "H1_high_speed_impact",
+      "impact_speed_kt": 300.0,
+      "descent_rate_fpm": -15000.0,
+      "flaps_retracted_0deg": true,
+      "cabin_interior_fragmentation": true,
+      "control_surface_high_energy_shear": true,
+      "fuselage_outcome": "Catastrophic pulverization (>2 million fragments); 20 deg nose-down, >60 deg right bank",
+      "official_report": "TSB Canada A98H0003"
+    },
+    {
+      "case_id": "MS990",
+      "flight": "EgyptAir Flight 990",
+      "year": 1999,
+      "aircraft": "Boeing 767-366ER",
+      "regime": "H1_high_speed_impact",
+      "impact_speed_kt": 450.0,
+      "descent_rate_fpm": -25000.0,
+      "flaps_retracted_0deg": true,
+      "cabin_interior_fragmentation": true,
+      "control_surface_high_energy_shear": true,
+      "fuselage_outcome": "Total high-energy disintegration into two dense debris fields",
+      "official_report": "NTSB AAB-02/01"
+    },
+    {
+      "case_id": "AF447",
+      "flight": "Air France Flight 447",
+      "year": 2009,
+      "aircraft": "Airbus A330-203",
+      "regime": "H1_high_speed_impact",
+      "impact_speed_kt": 152.0,
+      "descent_rate_fpm": -10900.0,
+      "flaps_retracted_0deg": true,
+      "cabin_interior_fragmentation": true,
+      "control_surface_high_energy_shear": true,
+      "fuselage_outcome": "Instantaneous catastrophic hull breakup; vertical stabilizer and cabin interior panels floated",
+      "official_report": "BEA Final Report (2012)"
+    },
+    {
+      "case_id": "MI185",
+      "flight": "SilkAir Flight 185",
+      "year": 1997,
+      "aircraft": "Boeing 737-36N",
+      "regime": "H1_high_speed_impact",
+      "impact_speed_kt": 500.0,
+      "descent_rate_fpm": -30000.0,
+      "flaps_retracted_0deg": true,
+      "cabin_interior_fragmentation": true,
+      "control_surface_high_energy_shear": true,
+      "fuselage_outcome": "Transonic/supersonic steep dive; total pulverization and in-flight tail separation",
+      "official_report": "NTSC Indonesia / NTSB"
+    },
+    {
+      "case_id": "JT610",
+      "flight": "Lion Air Flight 610",
+      "year": 2018,
+      "aircraft": "Boeing 737 MAX 8",
+      "regime": "H1_high_speed_impact",
+      "impact_speed_kt": 390.0,
+      "descent_rate_fpm": -22000.0,
+      "flaps_retracted_0deg": true,
+      "cabin_interior_fragmentation": true,
+      "control_surface_high_energy_shear": true,
+      "fuselage_outcome": "High-speed nose-down ocean impact; total fragmentation into small shards",
+      "official_report": "KNKT.18.10.35.04"
+    },
+    {
+      "case_id": "FSH604",
+      "flight": "Flash Airlines Flight 604",
+      "year": 2004,
+      "aircraft": "Boeing 737-3Q8",
+      "regime": "H1_high_speed_impact",
+      "impact_speed_kt": 416.0,
+      "descent_rate_fpm": -24000.0,
+      "flaps_retracted_0deg": true,
+      "cabin_interior_fragmentation": true,
+      "control_surface_high_energy_shear": true,
+      "fuselage_outcome": "Steep right spiral dive into Red Sea; total fragmentation",
+      "official_report": "ECAA / BEA Final Report (2006)"
+    }
+  ],
+  "impact_physics_b777": {
+    "aircraft_mass_kg": 174700.0,
+    "seawater_density_kg_m3": 1025.0,
+    "hull_rupture_reference_mpa": 0.3,
+    "flap_retraction_ke_penalty_175_vs_135_pct": 68.0,
+    "flap_deployment_ke_reduction_180_to_135_pct": 43.8,
+    "regimes": [
+      {
+        "name": "H2a_controlled_ditching_flaps20_30",
+        "description": "Controlled ditching (US1549-like: Flaps 20-30, 135 kt, -780 fpm, wings level)",
+        "total_speed_kt": 135.0,
+        "vertical_speed_fpm": -780.0,
+        "total_speed_m_s": 69.45,
+        "vertical_speed_m_s": 3.96,
+        "flight_path_angle_deg": 3.27,
+        "total_ke_gj": 0.4213,
+        "total_ke_kg_tnt": 100.7,
+        "vertical_ke_gj": 0.0014,
+        "stagnation_q_total_mpa": 2.4719,
+        "stagnation_q_vertical_mpa": 0.008,
+        "water_hammer_vertical_mpa": 6.09,
+        "vertical_q_ratio_vs_us1549": 1.0,
+        "total_ke_ratio_vs_us1549": 1.0,
+        "exceeds_hull_rupture_factor": 0.03
+      },
+      {
+        "name": "H2b_unconfigured_ditching_flaps0",
+        "description": "Unconfigured/failed-flap ditching (ET961-like: Flaps 0, 175 kt, -1,500 fpm, 10 deg bank)",
+        "total_speed_kt": 175.0,
+        "vertical_speed_fpm": -1500.0,
+        "total_speed_m_s": 90.03,
+        "vertical_speed_m_s": 7.62,
+        "flight_path_angle_deg": 4.86,
+        "total_ke_gj": 0.708,
+        "total_ke_kg_tnt": 169.2,
+        "vertical_ke_gj": 0.0051,
+        "stagnation_q_total_mpa": 4.1538,
+        "stagnation_q_vertical_mpa": 0.0298,
+        "water_hammer_vertical_mpa": 11.72,
+        "vertical_q_ratio_vs_us1549": 3.7,
+        "total_ke_ratio_vs_us1549": 1.68,
+        "exceeds_hull_rupture_factor": 0.1
+      },
+      {
+        "name": "H1_stall_af447_like",
+        "description": "High-sink-rate deep stall (AF447-like: Flaps 0, 152 kt total, -10,900 fpm)",
+        "total_speed_kt": 152.0,
+        "vertical_speed_fpm": -10900.0,
+        "total_speed_m_s": 78.2,
+        "vertical_speed_m_s": 55.37,
+        "flight_path_angle_deg": 45.08,
+        "total_ke_gj": 0.5341,
+        "total_ke_kg_tnt": 127.7,
+        "vertical_ke_gj": 0.2678,
+        "stagnation_q_total_mpa": 3.1337,
+        "stagnation_q_vertical_mpa": 1.5714,
+        "water_hammer_vertical_mpa": 85.13,
+        "vertical_q_ratio_vs_us1549": 196.4,
+        "total_ke_ratio_vs_us1549": 1.27,
+        "exceeds_hull_rupture_factor": 5.24
+      },
+      {
+        "name": "H1_steep_dive_worker5_low",
+        "description": "Steep accelerating dive lower bound (Worker 5 H1b at 00:19:37: Flaps 0, 320 kt, -14,916 fpm)",
+        "total_speed_kt": 320.0,
+        "vertical_speed_fpm": -14916.0,
+        "total_speed_m_s": 164.62,
+        "vertical_speed_m_s": 75.77,
+        "flight_path_angle_deg": 27.41,
+        "total_ke_gj": 2.3672,
+        "total_ke_kg_tnt": 565.8,
+        "vertical_ke_gj": 0.5015,
+        "stagnation_q_total_mpa": 13.889,
+        "stagnation_q_vertical_mpa": 2.9426,
+        "water_hammer_vertical_mpa": 116.5,
+        "vertical_q_ratio_vs_us1549": 367.8,
+        "total_ke_ratio_vs_us1549": 5.62,
+        "exceeds_hull_rupture_factor": 9.81
+      },
+      {
+        "name": "H1_steep_dive_worker5_high",
+        "description": "Steep accelerating spiral dive (Worker 5 H3 at 00:19:37+: Flaps 0, 400 kt, -18,532 fpm)",
+        "total_speed_kt": 400.0,
+        "vertical_speed_fpm": -18532.0,
+        "total_speed_m_s": 205.78,
+        "vertical_speed_m_s": 94.14,
+        "flight_path_angle_deg": 27.23,
+        "total_ke_gj": 3.6988,
+        "total_ke_kg_tnt": 884.0,
+        "vertical_ke_gj": 0.7742,
+        "stagnation_q_total_mpa": 21.7016,
+        "stagnation_q_vertical_mpa": 4.5422,
+        "water_hammer_vertical_mpa": 144.74,
+        "vertical_q_ratio_vs_us1549": 567.8,
+        "total_ke_ratio_vs_us1549": 8.78,
+        "exceeds_hull_rupture_factor": 15.14
+      },
+      {
+        "name": "H1_extreme_dive_ms990_like",
+        "description": "Terminal high-speed dive (MS990/SR111-like: Flaps 0, 450 kt, -25,000 fpm)",
+        "total_speed_kt": 450.0,
+        "vertical_speed_fpm": -25000.0,
+        "total_speed_m_s": 231.5,
+        "vertical_speed_m_s": 127.0,
+        "flight_path_angle_deg": 33.27,
+        "total_ke_gj": 4.6813,
+        "total_ke_kg_tnt": 1118.9,
+        "vertical_ke_gj": 1.4089,
+        "stagnation_q_total_mpa": 27.466,
+        "stagnation_q_vertical_mpa": 8.2661,
+        "water_hammer_vertical_mpa": 195.26,
+        "vertical_q_ratio_vs_us1549": 1033.3,
+        "total_ke_ratio_vs_us1549": 11.11,
+        "exceeds_hull_rupture_factor": 27.55
+      }
+    ]
+  },
+  "structural_bayes_factors": {
+    "empirical_counts": {
+      "H1_high_speed_impact": {
+        "n": 6,
+        "k_E1_flaps_0deg": 6,
+        "k_E2_cabin_frag": 6,
+        "k_E3_control_shear": 6
+      },
+      "H2a_controlled_ditching": {
+        "n": 5,
+        "k_E1_flaps_0deg": 0,
+        "k_E2_cabin_frag": 0,
+        "k_E3_control_shear": 0
+      },
+      "H2b_unconfigured_ditching": {
+        "n": 3,
+        "k_E1_flaps_0deg": 1,
+        "k_E2_cabin_frag": 1,
+        "k_E3_control_shear": 0
+      }
+    },
+    "jeffreys_full_E1_E2_E3": {
+      "channel_probabilities": {
+        "H1_high_speed_impact": {
+          "E1_flaps_0deg": 0.9286,
+          "E2_cabin_frag": 0.9286,
+          "E3_flaperon_shear": 0.9286
+        },
+        "H2a_controlled_ditching": {
+          "E1_flaps_0deg": 0.0833,
+          "E2_cabin_frag": 0.0833,
+          "E3_flaperon_shear": 0.0833
+        },
+        "H2b_unconfigured_ditching": {
+          "E1_flaps_0deg": 0.375,
+          "E2_cabin_frag": 0.375,
+          "E3_flaperon_shear": 0.125
+        }
+      },
+      "H1_vs_H2a_controlled_ditching": {
+        "bf_E1_flaps_0deg": 11.143,
+        "bf_E2_cabin_frag": 11.143,
+        "bf_E3_flaperon_shear": 11.143,
+        "bf_total": 1383.53,
+        "log10_bf_E1": 1.047,
+        "log10_bf_E2": 1.047,
+        "log10_bf_E3": 1.047,
+        "log10_bf_total": 3.141,
+        "posterior_H1_equal_priors": 0.999278
+      },
+      "H1_vs_H2b_unconfigured_ditching": {
+        "bf_E1_flaps_0deg": 2.476,
+        "bf_E2_cabin_frag": 2.476,
+        "bf_E3_flaperon_shear": 7.429,
+        "bf_total": 45.55,
+        "log10_bf_E1": 0.394,
+        "log10_bf_E2": 0.394,
+        "log10_bf_E3": 0.871,
+        "log10_bf_total": 1.658,
+        "posterior_H1_equal_priors": 0.978517
+      }
+    },
+    "jeffreys_dampened_E3_0p5": {
+      "channel_probabilities": {
+        "H1_high_speed_impact": {
+          "E1_flaps_0deg": 0.9286,
+          "E2_cabin_frag": 0.9286,
+          "E3_flaperon_shear": 0.9286
+        },
+        "H2a_controlled_ditching": {
+          "E1_flaps_0deg": 0.0833,
+          "E2_cabin_frag": 0.0833,
+          "E3_flaperon_shear": 0.0833
+        },
+        "H2b_unconfigured_ditching": {
+          "E1_flaps_0deg": 0.375,
+          "E2_cabin_frag": 0.375,
+          "E3_flaperon_shear": 0.125
+        }
+      },
+      "H1_vs_H2a_controlled_ditching": {
+        "bf_E1_flaps_0deg": 11.143,
+        "bf_E2_cabin_frag": 11.143,
+        "bf_E3_flaperon_shear": 3.338,
+        "bf_total": 414.47,
+        "log10_bf_E1": 1.047,
+        "log10_bf_E2": 1.047,
+        "log10_bf_E3": 0.523,
+        "log10_bf_total": 2.617,
+        "posterior_H1_equal_priors": 0.997593
+      },
+      "H1_vs_H2b_unconfigured_ditching": {
+        "bf_E1_flaps_0deg": 2.476,
+        "bf_E2_cabin_frag": 2.476,
+        "bf_E3_flaperon_shear": 2.726,
+        "bf_total": 16.71,
+        "log10_bf_E1": 0.394,
+        "log10_bf_E2": 0.394,
+        "log10_bf_E3": 0.435,
+        "log10_bf_total": 1.223,
+        "posterior_H1_equal_priors": 0.94354
+      }
+    },
+    "jeffreys_no_flaperon_E1_E2_only": {
+      "channel_probabilities": {
+        "H1_high_speed_impact": {
+          "E1_flaps_0deg": 0.9286,
+          "E2_cabin_frag": 0.9286,
+          "E3_flaperon_shear": 0.9286
+        },
+        "H2a_controlled_ditching": {
+          "E1_flaps_0deg": 0.0833,
+          "E2_cabin_frag": 0.0833,
+          "E3_flaperon_shear": 0.0833
+        },
+        "H2b_unconfigured_ditching": {
+          "E1_flaps_0deg": 0.375,
+          "E2_cabin_frag": 0.375,
+          "E3_flaperon_shear": 0.125
+        }
+      },
+      "H1_vs_H2a_controlled_ditching": {
+        "bf_E1_flaps_0deg": 11.143,
+        "bf_E2_cabin_frag": 11.143,
+        "bf_E3_flaperon_shear": 1.0,
+        "bf_total": 124.16,
+        "log10_bf_E1": 1.047,
+        "log10_bf_E2": 1.047,
+        "log10_bf_E3": 0.0,
+        "log10_bf_total": 2.094,
+        "posterior_H1_equal_priors": 0.99201
+      },
+      "H1_vs_H2b_unconfigured_ditching": {
+        "bf_E1_flaps_0deg": 2.476,
+        "bf_E2_cabin_frag": 2.476,
+        "bf_E3_flaperon_shear": 1.0,
+        "bf_total": 6.13,
+        "log10_bf_E1": 0.394,
+        "log10_bf_E2": 0.394,
+        "log10_bf_E3": 0.0,
+        "log10_bf_total": 0.788,
+        "posterior_H1_equal_priors": 0.859777
+      }
+    },
+    "laplace_full_E1_E2_E3": {
+      "channel_probabilities": {
+        "H1_high_speed_impact": {
+          "E1_flaps_0deg": 0.875,
+          "E2_cabin_frag": 0.875,
+          "E3_flaperon_shear": 0.875
+        },
+        "H2a_controlled_ditching": {
+          "E1_flaps_0deg": 0.1429,
+          "E2_cabin_frag": 0.1429,
+          "E3_flaperon_shear": 0.1429
+        },
+        "H2b_unconfigured_ditching": {
+          "E1_flaps_0deg": 0.4,
+          "E2_cabin_frag": 0.4,
+          "E3_flaperon_shear": 0.2
+        }
+      },
+      "H1_vs_H2a_controlled_ditching": {
+        "bf_E1_flaps_0deg": 6.125,
+        "bf_E2_cabin_frag": 6.125,
+        "bf_E3_flaperon_shear": 6.125,
+        "bf_total": 229.78,
+        "log10_bf_E1": 0.787,
+        "log10_bf_E2": 0.787,
+        "log10_bf_E3": 0.787,
+        "log10_bf_total": 2.361,
+        "posterior_H1_equal_priors": 0.995667
+      },
+      "H1_vs_H2b_unconfigured_ditching": {
+        "bf_E1_flaps_0deg": 2.188,
+        "bf_E2_cabin_frag": 2.188,
+        "bf_E3_flaperon_shear": 4.375,
+        "bf_total": 20.94,
+        "log10_bf_E1": 0.34,
+        "log10_bf_E2": 0.34,
+        "log10_bf_E3": 0.641,
+        "log10_bf_total": 1.321,
+        "posterior_H1_equal_priors": 0.954411
+      }
+    },
+    "laplace_no_flaperon_E1_E2_only": {
+      "channel_probabilities": {
+        "H1_high_speed_impact": {
+          "E1_flaps_0deg": 0.875,
+          "E2_cabin_frag": 0.875,
+          "E3_flaperon_shear": 0.875
+        },
+        "H2a_controlled_ditching": {
+          "E1_flaps_0deg": 0.1429,
+          "E2_cabin_frag": 0.1429,
+          "E3_flaperon_shear": 0.1429
+        },
+        "H2b_unconfigured_ditching": {
+          "E1_flaps_0deg": 0.4,
+          "E2_cabin_frag": 0.4,
+          "E3_flaperon_shear": 0.2
+        }
+      },
+      "H1_vs_H2a_controlled_ditching": {
+        "bf_E1_flaps_0deg": 6.125,
+        "bf_E2_cabin_frag": 6.125,
+        "bf_E3_flaperon_shear": 1.0,
+        "bf_total": 37.52,
+        "log10_bf_E1": 0.787,
+        "log10_bf_E2": 0.787,
+        "log10_bf_E3": 0.0,
+        "log10_bf_total": 1.574,
+        "posterior_H1_equal_priors": 0.974037
+      },
+      "H1_vs_H2b_unconfigured_ditching": {
+        "bf_E1_flaps_0deg": 2.188,
+        "bf_E2_cabin_frag": 2.188,
+        "bf_E3_flaperon_shear": 1.0,
+        "bf_total": 4.79,
+        "log10_bf_E1": 0.34,
+        "log10_bf_E2": 0.34,
+        "log10_bf_E3": 0.0,
+        "log10_bf_total": 0.68,
+        "posterior_H1_equal_priors": 0.827144
+      }
+    },
+    "mc_uncertainty": {
+      "H1_vs_H2a_full_E1_E2_E3": {
+        "median_log10_bf": 4.432,
+        "ci95_log10_bf": [
+          2.161,
+          8.557
+        ],
+        "p_gt_1_strong": 1.0,
+        "p_gt_2_decisive": 0.9858
+      },
+      "H1_vs_H2a_dampened_E3_0p5": {
+        "median_log10_bf": 3.672,
+        "ci95_log10_bf": [
+          1.772,
+          7.352
+        ],
+        "p_gt_1_strong": 0.9996,
+        "p_gt_2_decisive": 0.9478
+      },
+      "H1_vs_H2a_no_flaperon_E1_E2_only": {
+        "median_log10_bf": 2.874,
+        "ci95_log10_bf": [
+          1.206,
+          6.436
+        ],
+        "p_gt_1_strong": 0.9925,
+        "p_gt_2_decisive": 0.8009
+      },
+      "H1_vs_H2b_full_E1_E2_E3": {
+        "median_log10_bf": 2.176,
+        "ci95_log10_bf": [
+          0.843,
+          5.028
+        ],
+        "p_gt_1_strong": 0.9504,
+        "p_gt_2_decisive": 0.5775
+      },
+      "H1_vs_H2b_no_flaperon_E1_E2_only": {
+        "median_log10_bf": 0.912,
+        "ci95_log10_bf": [
+          0.243,
+          2.18
+        ],
+        "p_gt_1_strong": 0.4329,
+        "p_gt_2_decisive": 0.0421
+      }
+    },
+    "correlated_conservative_sensitivity": {
+      "assumptions": {
+        "P_E1_E2_given_H1": 0.912,
+        "P_E1_given_H2a": 0.05,
+        "P_E2_given_E1_H2a": 0.4,
+        "P_E1_E2_given_H2a": 0.02,
+        "P_E1_given_H2b": 0.6,
+        "P_E2_given_E1_H2b": 0.6,
+        "P_E1_E2_given_H2b": 0.36,
+        "BF_E3_flaperon_conservative": 2.0
+      },
+      "H1_vs_H2a_correlated_no_E3": {
+        "bf": 45.6,
+        "log10_bf": 1.659,
+        "posterior_H1_equal_priors": 0.97854
+      },
+      "H1_vs_H2a_correlated_with_conservative_E3": {
+        "bf": 91.2,
+        "log10_bf": 1.96,
+        "posterior_H1_equal_priors": 0.98915
+      },
+      "H1_vs_H2b_correlated_no_E3": {
+        "bf": 2.53,
+        "log10_bf": 0.404,
+        "posterior_H1_equal_priors": 0.71698
+      },
+      "H1_vs_H2b_correlated_with_conservative_E3": {
+        "bf": 5.07,
+        "log10_bf": 0.705,
+        "posterior_H1_equal_priors": 0.83516
+      }
+    }
+  },
+  "bfo_001929_only_001937_discarded": {
+    "y1_obs_hz": 182.0,
+    "sigma_total_hz": 4.5608,
+    "bfo_pred_glide_2000fpm_zero_ocxo_hz": 224.23,
+    "bfo_pred_glide_3000fpm_zero_ocxo_hz": 206.72,
+    "z_deficit_vs_2000fpm_zero_ocxo": -9.26,
+    "z_deficit_vs_3000fpm_zero_ocxo": -5.42,
+    "log_z": {
+      "H1b_minimal_ocxo": -5.493,
+      "H3_calibrated_ocxo": -5.757,
+      "H2_zero_ocxo_charitable": -21.027,
+      "H2_minimal_ocxo": -24.554,
+      "H2_calibrated_ocxo": -486.896
+    },
+    "log10_bf_001929_only": {
+      "H1b_vs_H2_zero_ocxo_charitable": 6.746,
+      "H1b_vs_H2_minimal_ocxo": 8.278,
+      "H3_vs_H2_calibrated_ocxo": 208.956
+    }
+  },
+  "joint_evidence_synthesis": {
+    "scenario_A_pure_debris_zero_bfo": {
+      "H1_vs_H2a_jeffreys_full": 3.141,
+      "H1_vs_H2a_jeffreys_dampened_E3": 2.617,
+      "H1_vs_H2a_jeffreys_no_flaperon": 2.094,
+      "H1_vs_H2a_correlated_conservative": 1.96,
+      "H1_vs_H2b_jeffreys_full": 1.658,
+      "H1_vs_H2b_correlated_conservative": 0.705
+    },
+    "scenario_B_debris_plus_001929_only_001937_discarded": {
+      "bfo_001929_only_charitable_zero_ocxo": 6.746,
+      "bfo_001929_only_minimal_ocxo": 8.278,
+      "joint_H1_vs_H2a_jeffreys_dampened_E3_charitable_bfo": 9.363,
+      "joint_H1_vs_H2a_correlated_conservative_charitable_bfo": 8.706,
+      "joint_H1_vs_H2a_jeffreys_full_min_ocxo_bfo": 11.419,
+      "joint_H1_vs_H2b_correlated_conservative_charitable_bfo": 7.451
+    },
+    "scenario_C_debris_plus_full_worker5_0019_bfo": {
+      "worker5_full_bfo_log10_bf": 428.44,
+      "joint_H1_vs_H2a_jeffreys_dampened_E3": 431.057,
+      "joint_H1_vs_H2a_correlated_conservative": 430.4,
+      "joint_H1_vs_H2a_sigma30_df0": 149.57
+    }
+  }
+}

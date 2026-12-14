@@ -1,0 +1,1178 @@
+{
+  "stratospheric_winds_20140308_00Z": {
+    "source": "NOAA/NCEP Reanalysis 1 (OPeNDAP, 2014-03-08T00:00:00Z)",
+    "time_index": 264,
+    "profile_35S_95E_and_regional": [
+      {
+        "pressure_hpa": 1000.0,
+        "approx_alt_km": 0.11,
+        "u_35S_95E_ms": 5.5,
+        "v_35S_95E_ms": 6.5,
+        "temp_K_35S_95E": 287.9,
+        "sound_speed_ms": 340.14,
+        "u_regional_25S_40S_ms": 2.8,
+        "v_regional_25S_40S_ms": 5.6,
+        "c_eff_east_ms": 342.94,
+        "c_eff_west_ms": 337.35
+      },
+      {
+        "pressure_hpa": 925.0,
+        "approx_alt_km": 0.76,
+        "u_35S_95E_ms": 4.9,
+        "v_35S_95E_ms": 6.5,
+        "temp_K_35S_95E": 281.8,
+        "sound_speed_ms": 336.52,
+        "u_regional_25S_40S_ms": 3.17,
+        "v_regional_25S_40S_ms": 6.2,
+        "c_eff_east_ms": 339.69,
+        "c_eff_west_ms": 333.35
+      },
+      {
+        "pressure_hpa": 850.0,
+        "approx_alt_km": 1.46,
+        "u_35S_95E_ms": 5.5,
+        "v_35S_95E_ms": 7.8,
+        "temp_K_35S_95E": 284.1,
+        "sound_speed_ms": 337.89,
+        "u_regional_25S_40S_ms": 4.31,
+        "v_regional_25S_40S_ms": 6.23,
+        "c_eff_east_ms": 342.2,
+        "c_eff_west_ms": 333.58
+      },
+      {
+        "pressure_hpa": 700.0,
+        "approx_alt_km": 3.01,
+        "u_35S_95E_ms": 11.5,
+        "v_35S_95E_ms": 9.9,
+        "temp_K_35S_95E": 275.4,
+        "sound_speed_ms": 332.68,
+        "u_regional_25S_40S_ms": 9.48,
+        "v_regional_25S_40S_ms": 4.35,
+        "c_eff_east_ms": 342.15,
+        "c_eff_west_ms": 323.2
+      },
+      {
+        "pressure_hpa": 600.0,
+        "approx_alt_km": 4.21,
+        "u_35S_95E_ms": 12.8,
+        "v_35S_95E_ms": 11.7,
+        "temp_K_35S_95E": 269.1,
+        "sound_speed_ms": 328.85,
+        "u_regional_25S_40S_ms": 13.32,
+        "v_regional_25S_40S_ms": 3.77,
+        "c_eff_east_ms": 342.17,
+        "c_eff_west_ms": 315.53
+      },
+      {
+        "pressure_hpa": 500.0,
+        "approx_alt_km": 5.58,
+        "u_35S_95E_ms": 12.0,
+        "v_35S_95E_ms": 11.7,
+        "temp_K_35S_95E": 260.1,
+        "sound_speed_ms": 323.31,
+        "u_regional_25S_40S_ms": 16.84,
+        "v_regional_25S_40S_ms": 4.22,
+        "c_eff_east_ms": 340.15,
+        "c_eff_west_ms": 306.46
+      },
+      {
+        "pressure_hpa": 400.0,
+        "approx_alt_km": 7.19,
+        "u_35S_95E_ms": 14.8,
+        "v_35S_95E_ms": 11.7,
+        "temp_K_35S_95E": 248.9,
+        "sound_speed_ms": 316.27,
+        "u_regional_25S_40S_ms": 21.17,
+        "v_regional_25S_40S_ms": 3.85,
+        "c_eff_east_ms": 337.44,
+        "c_eff_west_ms": 295.09
+      },
+      {
+        "pressure_hpa": 300.0,
+        "approx_alt_km": 9.17,
+        "u_35S_95E_ms": 22.1,
+        "v_35S_95E_ms": 11.5,
+        "temp_K_35S_95E": 234.2,
+        "sound_speed_ms": 306.79,
+        "u_regional_25S_40S_ms": 26.64,
+        "v_regional_25S_40S_ms": 3.78,
+        "c_eff_east_ms": 333.42,
+        "c_eff_west_ms": 280.15
+      },
+      {
+        "pressure_hpa": 250.0,
+        "approx_alt_km": 10.36,
+        "u_35S_95E_ms": 23.4,
+        "v_35S_95E_ms": 9.2,
+        "temp_K_35S_95E": 225.3,
+        "sound_speed_ms": 300.9,
+        "u_regional_25S_40S_ms": 28.62,
+        "v_regional_25S_40S_ms": 3.36,
+        "c_eff_east_ms": 329.52,
+        "c_eff_west_ms": 272.28
+      },
+      {
+        "pressure_hpa": 200.0,
+        "approx_alt_km": 11.78,
+        "u_35S_95E_ms": 23.8,
+        "v_35S_95E_ms": 9.1,
+        "temp_K_35S_95E": 219.0,
+        "sound_speed_ms": 296.66,
+        "u_regional_25S_40S_ms": 29.63,
+        "v_regional_25S_40S_ms": 2.75,
+        "c_eff_east_ms": 326.29,
+        "c_eff_west_ms": 267.04
+      },
+      {
+        "pressure_hpa": 150.0,
+        "approx_alt_km": 13.61,
+        "u_35S_95E_ms": 26.0,
+        "v_35S_95E_ms": 8.9,
+        "temp_K_35S_95E": 213.6,
+        "sound_speed_ms": 292.98,
+        "u_regional_25S_40S_ms": 28.25,
+        "v_regional_25S_40S_ms": 2.74,
+        "c_eff_east_ms": 321.24,
+        "c_eff_west_ms": 264.73
+      },
+      {
+        "pressure_hpa": 100.0,
+        "approx_alt_km": 16.18,
+        "u_35S_95E_ms": 16.6,
+        "v_35S_95E_ms": 7.3,
+        "temp_K_35S_95E": 207.5,
+        "sound_speed_ms": 288.77,
+        "u_regional_25S_40S_ms": 18.5,
+        "v_regional_25S_40S_ms": 3.98,
+        "c_eff_east_ms": 307.27,
+        "c_eff_west_ms": 270.27
+      },
+      {
+        "pressure_hpa": 70.0,
+        "approx_alt_km": 18.44,
+        "u_35S_95E_ms": 10.6,
+        "v_35S_95E_ms": 5.5,
+        "temp_K_35S_95E": 208.3,
+        "sound_speed_ms": 289.33,
+        "u_regional_25S_40S_ms": 7.71,
+        "v_regional_25S_40S_ms": 3.83,
+        "c_eff_east_ms": 297.04,
+        "c_eff_west_ms": 281.61
+      },
+      {
+        "pressure_hpa": 50.0,
+        "approx_alt_km": 20.57,
+        "u_35S_95E_ms": 3.6,
+        "v_35S_95E_ms": 4.0,
+        "temp_K_35S_95E": 213.1,
+        "sound_speed_ms": 292.64,
+        "u_regional_25S_40S_ms": -0.39,
+        "v_regional_25S_40S_ms": 2.31,
+        "c_eff_east_ms": 292.25,
+        "c_eff_west_ms": 293.03
+      },
+      {
+        "pressure_hpa": 30.0,
+        "approx_alt_km": 23.81,
+        "u_35S_95E_ms": -8.7,
+        "v_35S_95E_ms": 3.3,
+        "temp_K_35S_95E": 218.8,
+        "sound_speed_ms": 296.53,
+        "u_regional_25S_40S_ms": -10.87,
+        "v_regional_25S_40S_ms": 1.71,
+        "c_eff_east_ms": 285.66,
+        "c_eff_west_ms": 307.4
+      },
+      {
+        "pressure_hpa": 20.0,
+        "approx_alt_km": 26.38,
+        "u_35S_95E_ms": -12.2,
+        "v_35S_95E_ms": 0.6,
+        "temp_K_35S_95E": 224.1,
+        "sound_speed_ms": 300.1,
+        "u_regional_25S_40S_ms": -14.59,
+        "v_regional_25S_40S_ms": -0.52,
+        "c_eff_east_ms": 285.51,
+        "c_eff_west_ms": 314.69
+      },
+      {
+        "pressure_hpa": 10.0,
+        "approx_alt_km": 30.78,
+        "u_35S_95E_ms": -7.9,
+        "v_35S_95E_ms": -2.6,
+        "temp_K_35S_95E": 232.6,
+        "sound_speed_ms": 305.74,
+        "u_regional_25S_40S_ms": -14.95,
+        "v_regional_25S_40S_ms": 0.08,
+        "c_eff_east_ms": 290.79,
+        "c_eff_west_ms": 320.69
+      }
+    ],
+    "stratosphere_10hpa_summary": {
+      "u_10hpa_35S_95E_ms": -7.9,
+      "u_10hpa_regional_25S_40S_ms": -14.95,
+      "u_10hpa_tropics_10S_20S_ms": -32.73,
+      "u_10hpa_highlat_40S_50S_ms": 0.36,
+      "ducting_verdict": "WESTWARD (easterly jet u < 0 -> favorable ducting toward Kerguelen/Reunion/Diego Garcia)"
+    }
+  },
+  "public_microbarograph_channels": [
+    {
+      "channel_id": "IU.NWAO.31.LDO",
+      "description": "Narrogin, WA (CI/PAS 1 Hz)",
+      "lat": -32.9277,
+      "lon": 117.239,
+      "dist_km_from_34.4S_93.8E": 2170.6,
+      "azimuth_from_arc_deg": 92.3,
+      "scale_counts_per_pa": 1.0,
+      "event_downloaded": true,
+      "placebo_downloaded": true,
+      "event_20140308": {
+        "sampling_rate_hz": 1.0,
+        "n_samples_total": 27000,
+        "band_hz": [
+          0.02,
+          0.25
+        ],
+        "dist_km_from_34.4S_93.8E": 2170.6,
+        "strat_window_utc": [
+          "02:12:32Z",
+          "02:33:28Z"
+        ],
+        "therm_window_utc": [
+          "02:33:28Z",
+          "03:11:45Z"
+        ],
+        "baseline_stats": {
+          "n_samples": 3540,
+          "rms": 117.11905645000017,
+          "peak_abs": 673.7889221129697,
+          "peak_t_rel_s": -126.029,
+          "peak_utc": "2014-03-08T00:17:22Z"
+        },
+        "strat_stats": {
+          "n_samples": 1256,
+          "rms": 174.3338582565796,
+          "peak_abs": 828.3035824979838,
+          "peak_t_rel_s": 7093.971,
+          "peak_utc": "2014-03-08T02:17:42Z"
+        },
+        "therm_stats": {
+          "n_samples": 2297,
+          "rms": 144.30531260401784,
+          "peak_abs": 1132.4550621594872,
+          "peak_t_rel_s": 9064.971,
+          "peak_utc": "2014-03-08T02:50:33Z"
+        },
+        "strat_60s_rms_max_z": 5.21,
+        "strat_60s_rms_peak_utc": "2014-03-08T02:32:55Z",
+        "therm_60s_rms_max_z": 8.77,
+        "therm_60s_rms_peak_utc": "2014-03-08T02:50:40Z",
+        "calibrated_pa": false,
+        "whitaker_5sigma_yield_upper_limit_t_tnt": null
+      },
+      "placebo_20140307": {
+        "sampling_rate_hz": 1.0,
+        "n_samples_total": 27000,
+        "band_hz": [
+          0.02,
+          0.25
+        ],
+        "dist_km_from_34.4S_93.8E": 2170.6,
+        "strat_window_utc": [
+          "02:12:32Z",
+          "02:33:28Z"
+        ],
+        "therm_window_utc": [
+          "02:33:28Z",
+          "03:11:45Z"
+        ],
+        "baseline_stats": {
+          "n_samples": 3540,
+          "rms": 233.90386868456224,
+          "peak_abs": 1523.0449936483465,
+          "peak_t_rel_s": -977.0290020000002,
+          "peak_utc": "2014-03-07T00:03:11Z"
+        },
+        "strat_stats": {
+          "n_samples": 1256,
+          "rms": 282.1177254498071,
+          "peak_abs": 1045.295537703595,
+          "peak_t_rel_s": 7996.970998,
+          "peak_utc": "2014-03-07T02:32:45Z"
+        },
+        "therm_stats": {
+          "n_samples": 2297,
+          "rms": 292.517796431344,
+          "peak_abs": 1408.3774276128959,
+          "peak_t_rel_s": 10272.970998,
+          "peak_utc": "2014-03-07T03:10:41Z"
+        },
+        "strat_60s_rms_max_z": 3.25,
+        "strat_60s_rms_peak_utc": "2014-03-07T02:32:28Z",
+        "therm_60s_rms_max_z": 3.59,
+        "therm_60s_rms_peak_utc": "2014-03-07T03:11:04Z",
+        "calibrated_pa": false,
+        "whitaker_5sigma_yield_upper_limit_t_tnt": null
+      }
+    },
+    {
+      "channel_id": "IU.NWAO.30.LDO",
+      "description": "Narrogin, WA (Setra 1 Hz)",
+      "lat": -32.9277,
+      "lon": 117.239,
+      "dist_km_from_34.4S_93.8E": 2170.6,
+      "azimuth_from_arc_deg": 92.3,
+      "scale_counts_per_pa": 1.0,
+      "event_downloaded": true,
+      "placebo_downloaded": true,
+      "event_20140308": {
+        "sampling_rate_hz": 1.0,
+        "n_samples_total": 27000,
+        "band_hz": [
+          0.02,
+          0.25
+        ],
+        "dist_km_from_34.4S_93.8E": 2170.6,
+        "strat_window_utc": [
+          "02:12:32Z",
+          "02:33:28Z"
+        ],
+        "therm_window_utc": [
+          "02:33:28Z",
+          "03:11:45Z"
+        ],
+        "baseline_stats": {
+          "n_samples": 3540,
+          "rms": 10.062036061440493,
+          "peak_abs": 53.59025179187151,
+          "peak_t_rel_s": -126.33332000000019,
+          "peak_utc": "2014-03-08T00:17:22Z"
+        },
+        "strat_stats": {
+          "n_samples": 1256,
+          "rms": 14.295775503450272,
+          "peak_abs": 63.31085946951019,
+          "peak_t_rel_s": 7093.66668,
+          "peak_utc": "2014-03-08T02:17:42Z"
+        },
+        "therm_stats": {
+          "n_samples": 2297,
+          "rms": 11.741862891308639,
+          "peak_abs": 85.81056183113014,
+          "peak_t_rel_s": 9065.66668,
+          "peak_utc": "2014-03-08T02:50:34Z"
+        },
+        "strat_60s_rms_max_z": 5.22,
+        "strat_60s_rms_peak_utc": "2014-03-08T02:32:51Z",
+        "therm_60s_rms_max_z": 10.47,
+        "therm_60s_rms_peak_utc": "2014-03-08T02:50:40Z",
+        "calibrated_pa": false,
+        "whitaker_5sigma_yield_upper_limit_t_tnt": null
+      },
+      "placebo_20140307": {
+        "sampling_rate_hz": 1.0,
+        "n_samples_total": 27000,
+        "band_hz": [
+          0.02,
+          0.25
+        ],
+        "dist_km_from_34.4S_93.8E": 2170.6,
+        "strat_window_utc": [
+          "02:12:32Z",
+          "02:33:28Z"
+        ],
+        "therm_window_utc": [
+          "02:33:28Z",
+          "03:11:45Z"
+        ],
+        "baseline_stats": {
+          "n_samples": 3540,
+          "rms": 17.65442581764557,
+          "peak_abs": 110.25601289173343,
+          "peak_t_rel_s": -977.3333200000002,
+          "peak_utc": "2014-03-07T00:03:11Z"
+        },
+        "strat_stats": {
+          "n_samples": 1256,
+          "rms": 21.137233464952946,
+          "peak_abs": 81.80086423203237,
+          "peak_t_rel_s": 7044.66668,
+          "peak_utc": "2014-03-07T02:16:53Z"
+        },
+        "therm_stats": {
+          "n_samples": 2297,
+          "rms": 21.868392091408197,
+          "peak_abs": 108.67508505410504,
+          "peak_t_rel_s": 10272.66668,
+          "peak_utc": "2014-03-07T03:10:41Z"
+        },
+        "strat_60s_rms_max_z": 3.2,
+        "strat_60s_rms_peak_utc": "2014-03-07T02:32:28Z",
+        "therm_60s_rms_max_z": 3.56,
+        "therm_60s_rms_peak_utc": "2014-03-07T03:11:04Z",
+        "calibrated_pa": false,
+        "whitaker_5sigma_yield_upper_limit_t_tnt": null
+      }
+    },
+    {
+      "channel_id": "IU.MBWA.31.LDO",
+      "description": "Marble Bar, WA (1 Hz)",
+      "lat": -21.159,
+      "lon": 119.7313,
+      "dist_km_from_34.4S_93.8E": 2932.2,
+      "azimuth_from_arc_deg": 66.7,
+      "scale_counts_per_pa": 1.0,
+      "event_downloaded": true,
+      "placebo_downloaded": true,
+      "event_20140308": {
+        "sampling_rate_hz": 1.0,
+        "n_samples_total": 27000,
+        "band_hz": [
+          0.02,
+          0.25
+        ],
+        "dist_km_from_34.4S_93.8E": 2932.2,
+        "strat_window_utc": [
+          "02:52:12Z",
+          "03:20:29Z"
+        ],
+        "therm_window_utc": [
+          "03:20:29Z",
+          "04:12:12Z"
+        ],
+        "baseline_stats": {
+          "n_samples": 3540,
+          "rms": 8.988109706472367,
+          "peak_abs": 38.36149622571621,
+          "peak_t_rel_s": -2977.029,
+          "peak_utc": "2014-03-07T23:29:51Z"
+        },
+        "strat_stats": {
+          "n_samples": 1697,
+          "rms": 28.630877986664768,
+          "peak_abs": 129.5830235817955,
+          "peak_t_rel_s": 9628.971,
+          "peak_utc": "2014-03-08T02:59:57Z"
+        },
+        "therm_stats": {
+          "n_samples": 3103,
+          "rms": 46.02789027175916,
+          "peak_abs": 291.56608961985876,
+          "peak_t_rel_s": 12989.971,
+          "peak_utc": "2014-03-08T03:55:58Z"
+        },
+        "strat_60s_rms_max_z": 24.84,
+        "strat_60s_rms_peak_utc": "2014-03-08T03:18:04Z",
+        "therm_60s_rms_max_z": 50.65,
+        "therm_60s_rms_peak_utc": "2014-03-08T03:56:23Z",
+        "calibrated_pa": false,
+        "whitaker_5sigma_yield_upper_limit_t_tnt": null
+      },
+      "placebo_20140307": {
+        "sampling_rate_hz": 1.0,
+        "n_samples_total": 27000,
+        "band_hz": [
+          0.02,
+          0.25
+        ],
+        "dist_km_from_34.4S_93.8E": 2932.2,
+        "strat_window_utc": [
+          "02:52:12Z",
+          "03:20:29Z"
+        ],
+        "therm_window_utc": [
+          "03:20:29Z",
+          "04:12:12Z"
+        ],
+        "baseline_stats": {
+          "n_samples": 3540,
+          "rms": 41.70649356175825,
+          "peak_abs": 214.4006242718755,
+          "peak_t_rel_s": -1690.029,
+          "peak_utc": "2014-03-06T23:51:18Z"
+        },
+        "strat_stats": {
+          "n_samples": 1697,
+          "rms": 67.93115015053066,
+          "peak_abs": 370.8005099878111,
+          "peak_t_rel_s": 9247.971,
+          "peak_utc": "2014-03-07T02:53:36Z"
+        },
+        "therm_stats": {
+          "n_samples": 3103,
+          "rms": 85.4358452480651,
+          "peak_abs": 556.9823567552776,
+          "peak_t_rel_s": 13674.971,
+          "peak_utc": "2014-03-07T04:07:23Z"
+        },
+        "strat_60s_rms_max_z": 8.95,
+        "strat_60s_rms_peak_utc": "2014-03-07T02:53:45Z",
+        "therm_60s_rms_max_z": 15.56,
+        "therm_60s_rms_peak_utc": "2014-03-07T04:07:30Z",
+        "calibrated_pa": false,
+        "whitaker_5sigma_yield_upper_limit_t_tnt": null
+      }
+    },
+    {
+      "channel_id": "II.COCO.00.LDI",
+      "description": "Cocos Islands (Setra 270 1 Hz)",
+      "lat": -12.1901,
+      "lon": 96.8349,
+      "dist_km_from_34.4S_93.8E": 2488.6,
+      "azimuth_from_arc_deg": 7.8,
+      "scale_counts_per_pa": 69.9108,
+      "event_downloaded": true,
+      "placebo_downloaded": true,
+      "event_20140308": {
+        "sampling_rate_hz": 1.0,
+        "n_samples_total": 27000,
+        "band_hz": [
+          0.02,
+          0.25
+        ],
+        "dist_km_from_34.4S_93.8E": 2488.6,
+        "strat_window_utc": [
+          "02:29:05Z",
+          "02:53:06Z"
+        ],
+        "therm_window_utc": [
+          "02:53:06Z",
+          "03:36:59Z"
+        ],
+        "baseline_stats": {
+          "n_samples": 3540,
+          "rms": 1.4376538022092216,
+          "peak_abs": 9.023765935393424,
+          "peak_t_rel_s": -982.9304999999999,
+          "peak_utc": "2014-03-08T00:03:06Z"
+        },
+        "strat_stats": {
+          "n_samples": 1441,
+          "rms": 0.7143624997624155,
+          "peak_abs": 3.7615647632485896,
+          "peak_t_rel_s": 8020.0695,
+          "peak_utc": "2014-03-08T02:33:09Z"
+        },
+        "therm_stats": {
+          "n_samples": 2633,
+          "rms": 0.894077339089646,
+          "peak_abs": 4.578827135879234,
+          "peak_t_rel_s": 11481.0695,
+          "peak_utc": "2014-03-08T03:30:50Z"
+        },
+        "strat_60s_rms_max_z": 0.04,
+        "strat_60s_rms_peak_utc": "2014-03-08T02:33:33Z",
+        "therm_60s_rms_max_z": 0.7,
+        "therm_60s_rms_peak_utc": "2014-03-08T03:32:19Z",
+        "calibrated_pa": true,
+        "whitaker_5sigma_yield_upper_limit_t_tnt": 3455176.1
+      },
+      "placebo_20140307": {
+        "sampling_rate_hz": 1.0,
+        "n_samples_total": 27000,
+        "band_hz": [
+          0.02,
+          0.25
+        ],
+        "dist_km_from_34.4S_93.8E": 2488.6,
+        "strat_window_utc": [
+          "02:29:05Z",
+          "02:53:06Z"
+        ],
+        "therm_window_utc": [
+          "02:53:06Z",
+          "03:36:59Z"
+        ],
+        "baseline_stats": {
+          "n_samples": 3540,
+          "rms": 0.9497018098729866,
+          "peak_abs": 4.553078786715462,
+          "peak_t_rel_s": -1279.9305,
+          "peak_utc": "2014-03-06T23:58:09Z"
+        },
+        "strat_stats": {
+          "n_samples": 1441,
+          "rms": 1.4610601413270077,
+          "peak_abs": 6.271597612746115,
+          "peak_t_rel_s": 8724.0695,
+          "peak_utc": "2014-03-07T02:44:53Z"
+        },
+        "therm_stats": {
+          "n_samples": 2633,
+          "rms": 1.181033614284187,
+          "peak_abs": 5.368920706564967,
+          "peak_t_rel_s": 10840.0695,
+          "peak_utc": "2014-03-07T03:20:09Z"
+        },
+        "strat_60s_rms_max_z": 6.5,
+        "strat_60s_rms_peak_utc": "2014-03-07T02:44:31Z",
+        "therm_60s_rms_max_z": 3.95,
+        "therm_60s_rms_peak_utc": "2014-03-07T03:06:00Z",
+        "calibrated_pa": true,
+        "whitaker_5sigma_yield_upper_limit_t_tnt": 1877870.7
+      }
+    },
+    {
+      "channel_id": "II.DGAR.00.LDI",
+      "description": "Diego Garcia (Setra 270 1 Hz)",
+      "lat": -7.4121,
+      "lon": 72.4525,
+      "dist_km_from_34.4S_93.8E": 3712.6,
+      "azimuth_from_arc_deg": 319.0,
+      "scale_counts_per_pa": 0.433317,
+      "event_downloaded": true,
+      "placebo_downloaded": true,
+      "event_20140308": {
+        "sampling_rate_hz": 1.0,
+        "n_samples_total": 27001,
+        "band_hz": [
+          0.02,
+          0.25
+        ],
+        "dist_km_from_34.4S_93.8E": 3712.6,
+        "strat_window_utc": [
+          "03:32:50Z",
+          "04:08:39Z"
+        ],
+        "therm_window_utc": [
+          "04:08:39Z",
+          "05:14:07Z"
+        ],
+        "baseline_stats": {
+          "n_samples": 3541,
+          "rms": 0.502353802432572,
+          "peak_abs": 2.230337652952165,
+          "peak_t_rel_s": -1149.0,
+          "peak_utc": "2014-03-08T00:00:20Z"
+        },
+        "strat_stats": {
+          "n_samples": 2149,
+          "rms": 0.43064176560216666,
+          "peak_abs": 1.9253454816283155,
+          "peak_t_rel_s": 11982.0,
+          "peak_utc": "2014-03-08T03:39:11Z"
+        },
+        "therm_stats": {
+          "n_samples": 3928,
+          "rms": 0.4844109455440819,
+          "peak_abs": 2.543284049658558,
+          "peak_t_rel_s": 17221.0,
+          "peak_utc": "2014-03-08T05:06:30Z"
+        },
+        "strat_60s_rms_max_z": 1.49,
+        "strat_60s_rms_peak_utc": "2014-03-08T03:45:33Z",
+        "therm_60s_rms_max_z": 3.22,
+        "therm_60s_rms_peak_utc": "2014-03-08T05:06:48Z",
+        "calibrated_pa": true,
+        "whitaker_5sigma_yield_upper_limit_t_tnt": 1638186.5
+      },
+      "placebo_20140307": {
+        "sampling_rate_hz": 1.0,
+        "n_samples_total": 27001,
+        "band_hz": [
+          0.02,
+          0.25
+        ],
+        "dist_km_from_34.4S_93.8E": 3712.6,
+        "strat_window_utc": [
+          "03:32:50Z",
+          "04:08:39Z"
+        ],
+        "therm_window_utc": [
+          "04:08:39Z",
+          "05:14:07Z"
+        ],
+        "baseline_stats": {
+          "n_samples": 3541,
+          "rms": 0.45811433645666977,
+          "peak_abs": 1.9625867990708132,
+          "peak_t_rel_s": -3339.0,
+          "peak_utc": "2014-03-06T23:23:50Z"
+        },
+        "strat_stats": {
+          "n_samples": 2149,
+          "rms": 0.5842540449686843,
+          "peak_abs": 2.0537131184742528,
+          "peak_t_rel_s": 12537.0,
+          "peak_utc": "2014-03-07T03:48:26Z"
+        },
+        "therm_stats": {
+          "n_samples": 3928,
+          "rms": 0.5741625896190642,
+          "peak_abs": 2.7665669466185494,
+          "peak_t_rel_s": 17506.0,
+          "peak_utc": "2014-03-07T05:11:15Z"
+        },
+        "strat_60s_rms_max_z": 2.31,
+        "strat_60s_rms_peak_utc": "2014-03-07T03:44:39Z",
+        "therm_60s_rms_max_z": 3.13,
+        "therm_60s_rms_peak_utc": "2014-03-07T05:11:23Z",
+        "calibrated_pa": true,
+        "whitaker_5sigma_yield_upper_limit_t_tnt": 1430497.7
+      }
+    },
+    {
+      "channel_id": "G.RER.00.LDI",
+      "description": "La Reunion (Vaisala PTB110 1 Hz)",
+      "lat": -21.1712,
+      "lon": 55.7399,
+      "dist_km_from_34.4S_93.8E": 3993.9,
+      "azimuth_from_arc_deg": 281.5,
+      "scale_counts_per_pa": 1.0,
+      "event_downloaded": true,
+      "placebo_downloaded": true,
+      "event_20140308": {
+        "sampling_rate_hz": 1.0,
+        "n_samples_total": 27001,
+        "band_hz": [
+          0.02,
+          0.25
+        ],
+        "dist_km_from_34.4S_93.8E": 3993.9,
+        "strat_window_utc": [
+          "03:47:29Z",
+          "04:26:01Z"
+        ],
+        "therm_window_utc": [
+          "04:26:01Z",
+          "05:36:27Z"
+        ],
+        "baseline_stats": {
+          "n_samples": 3541,
+          "rms": 1.2460539842779308,
+          "peak_abs": 5.324624507396072,
+          "peak_t_rel_s": -1857.0,
+          "peak_utc": "2014-03-07T23:48:32Z"
+        },
+        "strat_stats": {
+          "n_samples": 2312,
+          "rms": 1.3299658518654842,
+          "peak_abs": 5.698946649089663,
+          "peak_t_rel_s": 14058.0,
+          "peak_utc": "2014-03-08T04:13:47Z"
+        },
+        "therm_stats": {
+          "n_samples": 4226,
+          "rms": 1.2545678619002893,
+          "peak_abs": 5.299968352842581,
+          "peak_t_rel_s": 17641.0,
+          "peak_utc": "2014-03-08T05:13:30Z"
+        },
+        "strat_60s_rms_max_z": 5.13,
+        "strat_60s_rms_peak_utc": "2014-03-08T03:51:33Z",
+        "therm_60s_rms_max_z": 3.9,
+        "therm_60s_rms_peak_utc": "2014-03-08T04:58:06Z",
+        "calibrated_pa": false,
+        "whitaker_5sigma_yield_upper_limit_t_tnt": null
+      },
+      "placebo_20140307": {
+        "sampling_rate_hz": 1.0,
+        "n_samples_total": 27001,
+        "band_hz": [
+          0.02,
+          0.25
+        ],
+        "dist_km_from_34.4S_93.8E": 3993.9,
+        "strat_window_utc": [
+          "03:47:29Z",
+          "04:26:01Z"
+        ],
+        "therm_window_utc": [
+          "04:26:01Z",
+          "05:36:27Z"
+        ],
+        "baseline_stats": {
+          "n_samples": 3541,
+          "rms": 1.3539834863977136,
+          "peak_abs": 5.364076693961999,
+          "peak_t_rel_s": -403.0,
+          "peak_utc": "2014-03-07T00:12:46Z"
+        },
+        "strat_stats": {
+          "n_samples": 2312,
+          "rms": 1.237732794589812,
+          "peak_abs": 4.487010010291088,
+          "peak_t_rel_s": 14698.0,
+          "peak_utc": "2014-03-07T04:24:27Z"
+        },
+        "therm_stats": {
+          "n_samples": 4226,
+          "rms": 1.2866597581831745,
+          "peak_abs": 4.8212823866791314,
+          "peak_t_rel_s": 17549.0,
+          "peak_utc": "2014-03-07T05:11:58Z"
+        },
+        "strat_60s_rms_max_z": 2.02,
+        "strat_60s_rms_peak_utc": "2014-03-07T04:24:39Z",
+        "therm_60s_rms_max_z": 3.19,
+        "therm_60s_rms_peak_utc": "2014-03-07T05:01:31Z",
+        "calibrated_pa": false,
+        "whitaker_5sigma_yield_upper_limit_t_tnt": null
+      }
+    },
+    {
+      "channel_id": "IU.CASY.31.LDO",
+      "description": "Casey, Antarctica (CI/PAS 1 Hz)",
+      "lat": -66.2792,
+      "lon": 110.5354,
+      "dist_km_from_34.4S_93.8E": 3710.9,
+      "azimuth_from_arc_deg": 167.8,
+      "scale_counts_per_pa": 1.0,
+      "event_downloaded": true,
+      "placebo_downloaded": true,
+      "event_20140308": {
+        "sampling_rate_hz": 1.0,
+        "n_samples_total": 27000,
+        "band_hz": [
+          0.02,
+          0.25
+        ],
+        "dist_km_from_34.4S_93.8E": 3710.9,
+        "strat_window_utc": [
+          "03:32:45Z",
+          "04:08:33Z"
+        ],
+        "therm_window_utc": [
+          "04:08:33Z",
+          "05:14:00Z"
+        ],
+        "baseline_stats": {
+          "n_samples": 3540,
+          "rms": 44.59753745468415,
+          "peak_abs": 310.03686670970217,
+          "peak_t_rel_s": -1455.0290020000002,
+          "peak_utc": "2014-03-07T23:55:13Z"
+        },
+        "strat_stats": {
+          "n_samples": 2148,
+          "rms": 11.388235598542668,
+          "peak_abs": 40.68566067221822,
+          "peak_t_rel_s": 11722.970998,
+          "peak_utc": "2014-03-08T03:34:51Z"
+        },
+        "therm_stats": {
+          "n_samples": 3927,
+          "rms": 14.524943575365416,
+          "peak_abs": 76.62399915007492,
+          "peak_t_rel_s": 15772.970998,
+          "peak_utc": "2014-03-08T04:42:21Z"
+        },
+        "strat_60s_rms_max_z": -0.89,
+        "strat_60s_rms_peak_utc": "2014-03-08T03:34:30Z",
+        "therm_60s_rms_max_z": -0.07,
+        "therm_60s_rms_peak_utc": "2014-03-08T04:42:41Z",
+        "calibrated_pa": false,
+        "whitaker_5sigma_yield_upper_limit_t_tnt": null
+      },
+      "placebo_20140307": {
+        "sampling_rate_hz": 1.0,
+        "n_samples_total": 27000,
+        "band_hz": [
+          0.02,
+          0.25
+        ],
+        "dist_km_from_34.4S_93.8E": 3710.9,
+        "strat_window_utc": [
+          "03:32:45Z",
+          "04:08:33Z"
+        ],
+        "therm_window_utc": [
+          "04:08:33Z",
+          "05:14:00Z"
+        ],
+        "baseline_stats": {
+          "n_samples": 3540,
+          "rms": 24.00293734139392,
+          "peak_abs": 116.08338790296324,
+          "peak_t_rel_s": -851.0290020000002,
+          "peak_utc": "2014-03-07T00:05:17Z"
+        },
+        "strat_stats": {
+          "n_samples": 2148,
+          "rms": 24.157630840064996,
+          "peak_abs": 99.57353784864995,
+          "peak_t_rel_s": 13300.970998,
+          "peak_utc": "2014-03-07T04:01:09Z"
+        },
+        "therm_stats": {
+          "n_samples": 3927,
+          "rms": 18.43727911932608,
+          "peak_abs": 78.59737713272688,
+          "peak_t_rel_s": 17287.970998,
+          "peak_utc": "2014-03-07T05:07:36Z"
+        },
+        "strat_60s_rms_max_z": 3.25,
+        "strat_60s_rms_peak_utc": "2014-03-07T03:36:43Z",
+        "therm_60s_rms_max_z": 1.46,
+        "therm_60s_rms_peak_utc": "2014-03-07T05:08:04Z",
+        "calibrated_pa": false,
+        "whitaker_5sigma_yield_upper_limit_t_tnt": null
+      }
+    },
+    {
+      "channel_id": "II.KAPI.00.LDI",
+      "description": "Kappang, Sulawesi (Setra 270 1 Hz)",
+      "lat": -5.0142,
+      "lon": 119.7517,
+      "dist_km_from_34.4S_93.8E": 4220.8,
+      "azimuth_from_arc_deg": 45.1,
+      "scale_counts_per_pa": 0.433317,
+      "event_downloaded": true,
+      "placebo_downloaded": true,
+      "event_20140308": {
+        "sampling_rate_hz": 1.0,
+        "n_samples_total": 27001,
+        "band_hz": [
+          0.02,
+          0.25
+        ],
+        "dist_km_from_34.4S_93.8E": 4220.8,
+        "strat_window_utc": [
+          "03:59:19Z",
+          "04:40:01Z"
+        ],
+        "therm_window_utc": [
+          "04:40:01Z",
+          "05:54:28Z"
+        ],
+        "baseline_stats": {
+          "n_samples": 3541,
+          "rms": 0.45772543906353214,
+          "peak_abs": 2.014736000247103,
+          "peak_t_rel_s": -431.0,
+          "peak_utc": "2014-03-08T00:12:18Z"
+        },
+        "strat_stats": {
+          "n_samples": 2442,
+          "rms": 0.6939071552562871,
+          "peak_abs": 2.8584363553734877,
+          "peak_t_rel_s": 13519.0,
+          "peak_utc": "2014-03-08T04:04:48Z"
+        },
+        "therm_stats": {
+          "n_samples": 4467,
+          "rms": 0.6259946389192652,
+          "peak_abs": 3.0052053067995477,
+          "peak_t_rel_s": 17133.0,
+          "peak_utc": "2014-03-08T05:05:02Z"
+        },
+        "strat_60s_rms_max_z": 6.09,
+        "strat_60s_rms_peak_utc": "2014-03-08T04:04:53Z",
+        "therm_60s_rms_max_z": 6.16,
+        "therm_60s_rms_peak_utc": "2014-03-08T05:04:48Z",
+        "calibrated_pa": true,
+        "whitaker_5sigma_yield_upper_limit_t_tnt": 1846690.9
+      },
+      "placebo_20140307": {
+        "sampling_rate_hz": 1.0,
+        "n_samples_total": 27001,
+        "band_hz": [
+          0.02,
+          0.25
+        ],
+        "dist_km_from_34.4S_93.8E": 4220.8,
+        "strat_window_utc": [
+          "03:59:19Z",
+          "04:40:01Z"
+        ],
+        "therm_window_utc": [
+          "04:40:01Z",
+          "05:54:28Z"
+        ],
+        "baseline_stats": {
+          "n_samples": 3541,
+          "rms": 0.46829079066725154,
+          "peak_abs": 2.0764879459964076,
+          "peak_t_rel_s": -760.0,
+          "peak_utc": "2014-03-07T00:06:49Z"
+        },
+        "strat_stats": {
+          "n_samples": 2442,
+          "rms": 0.7656773630391885,
+          "peak_abs": 4.348915936914917,
+          "peak_t_rel_s": 14363.0,
+          "peak_utc": "2014-03-07T04:18:52Z"
+        },
+        "therm_stats": {
+          "n_samples": 4467,
+          "rms": 0.7436057776809456,
+          "peak_abs": 3.794716596012259,
+          "peak_t_rel_s": 17527.0,
+          "peak_utc": "2014-03-07T05:11:36Z"
+        },
+        "strat_60s_rms_max_z": 11.18,
+        "strat_60s_rms_peak_utc": "2014-03-07T04:18:58Z",
+        "therm_60s_rms_max_z": 6.24,
+        "therm_60s_rms_peak_utc": "2014-03-07T05:11:18Z",
+        "calibrated_pa": true,
+        "whitaker_5sigma_yield_upper_limit_t_tnt": 1909715.0
+      }
+    },
+    {
+      "channel_id": "II.PALK.00.LDO",
+      "description": "Pallekele, Sri Lanka (Setra 270 1 Hz)",
+      "lat": 7.2728,
+      "lon": 80.7022,
+      "dist_km_from_34.4S_93.8E": 4834.3,
+      "azimuth_from_arc_deg": 340.9,
+      "scale_counts_per_pa": 69.9108,
+      "event_downloaded": true,
+      "placebo_downloaded": true,
+      "event_20140308": {
+        "sampling_rate_hz": 1.0,
+        "n_samples_total": 27000,
+        "band_hz": [
+          0.02,
+          0.25
+        ],
+        "dist_km_from_34.4S_93.8E": 4834.3,
+        "strat_window_utc": [
+          "04:31:16Z",
+          "05:17:53Z"
+        ],
+        "therm_window_utc": [
+          "05:17:53Z",
+          "06:43:09Z"
+        ],
+        "baseline_stats": {
+          "n_samples": 3540,
+          "rms": 0.8966688595868079,
+          "peak_abs": 4.336622953672327,
+          "peak_t_rel_s": -2286.9305,
+          "peak_utc": "2014-03-07T23:41:22Z"
+        },
+        "strat_stats": {
+          "n_samples": 2797,
+          "rms": 2.374341356691922,
+          "peak_abs": 11.327720298036873,
+          "peak_t_rel_s": 16027.0695,
+          "peak_utc": "2014-03-08T04:46:36Z"
+        },
+        "therm_stats": {
+          "n_samples": 5116,
+          "rms": 2.032826212398192,
+          "peak_abs": 8.790729423214724,
+          "peak_t_rel_s": 21062.0695,
+          "peak_utc": "2014-03-08T06:10:31Z"
+        },
+        "strat_60s_rms_max_z": 15.22,
+        "strat_60s_rms_peak_utc": "2014-03-08T05:15:47Z",
+        "therm_60s_rms_max_z": 13.29,
+        "therm_60s_rms_peak_utc": "2014-03-08T05:57:06Z",
+        "calibrated_pa": true,
+        "whitaker_5sigma_yield_upper_limit_t_tnt": 6512087.5
+      },
+      "placebo_20140307": {
+        "sampling_rate_hz": 1.0,
+        "n_samples_total": 27000,
+        "band_hz": [
+          0.02,
+          0.25
+        ],
+        "dist_km_from_34.4S_93.8E": 4834.3,
+        "strat_window_utc": [
+          "04:31:16Z",
+          "05:17:53Z"
+        ],
+        "therm_window_utc": [
+          "05:17:53Z",
+          "06:43:09Z"
+        ],
+        "baseline_stats": {
+          "n_samples": 3540,
+          "rms": 0.6213300424599498,
+          "peak_abs": 4.410516912537281,
+          "peak_t_rel_s": -2787.9305,
+          "peak_utc": "2014-03-06T23:33:01Z"
+        },
+        "strat_stats": {
+          "n_samples": 2797,
+          "rms": 1.5952955270557267,
+          "peak_abs": 7.36984857648969,
+          "peak_t_rel_s": 16125.0695,
+          "peak_utc": "2014-03-07T04:48:14Z"
+        },
+        "therm_stats": {
+          "n_samples": 5116,
+          "rms": 1.4743434758357938,
+          "peak_abs": 8.978785623815297,
+          "peak_t_rel_s": 18138.0695,
+          "peak_utc": "2014-03-07T05:21:47Z"
+        },
+        "strat_60s_rms_max_z": 8.55,
+        "strat_60s_rms_peak_utc": "2014-03-07T04:43:36Z",
+        "therm_60s_rms_max_z": 12.5,
+        "therm_60s_rms_peak_utc": "2014-03-07T05:21:30Z",
+        "calibrated_pa": true,
+        "whitaker_5sigma_yield_upper_limit_t_tnt": 3797005.3
+      }
+    }
+  ],
+  "restricted_ctbto_ims_arrays": [
+    {
+      "network": "AU/IM",
+      "station": "IS04 (I04H1-H8)",
+      "channel": "BDF",
+      "lat": -34.5976,
+      "lon": 116.3567,
+      "fs_hz": 20.0,
+      "description": "Shannon, WA (CTBTO IMS, 8-elem MB2005)",
+      "public_dataselect_status": "HTTP 204 (restricted CTBTO IMS data on EarthScope)",
+      "dist_km_from_34.4S_93.8E": 2062.9,
+      "azimuth_from_arc_deg": 97.0,
+      "strat_arrival_utc_0.27_0.32_kms": [
+        "02:06:55Z",
+        "02:26:49Z"
+      ]
+    },
+    {
+      "network": "AU/IM",
+      "station": "IS06 (I06H1-H8)",
+      "channel": "BDF",
+      "lat": -12.1465,
+      "lon": 96.8203,
+      "fs_hz": 20.0,
+      "description": "Cocos Islands (CTBTO IMS, 8-elem MB2005)",
+      "public_dataselect_status": "HTTP 204 (restricted CTBTO IMS data on EarthScope)",
+      "dist_km_from_34.4S_93.8E": 2493.3,
+      "azimuth_from_arc_deg": 7.8,
+      "strat_arrival_utc_0.27_0.32_kms": [
+        "02:29:20Z",
+        "02:53:23Z"
+      ]
+    },
+    {
+      "network": "AU/IM",
+      "station": "IS07 (I07H1-H8)",
+      "channel": "BDF",
+      "lat": -19.9349,
+      "lon": 134.3295,
+      "fs_hz": 20.0,
+      "description": "Warramunga, NT (CTBTO IMS, 8-elem MB2000)",
+      "public_dataselect_status": "HTTP 204 (restricted CTBTO IMS data on EarthScope)",
+      "dist_km_from_34.4S_93.8E": 4285.2,
+      "azimuth_from_arc_deg": 78.7,
+      "strat_arrival_utc_0.27_0.32_kms": [
+        "04:02:40Z",
+        "04:44:00Z"
+      ]
+    },
+    {
+      "network": "IM",
+      "station": "IS52 (I52H1-H7)",
+      "channel": "BDF",
+      "lat": -7.3778,
+      "lon": 72.4842,
+      "fs_hz": 20.0,
+      "description": "Diego Garcia (CTBTO IMS, 7-elem MB2000)",
+      "public_dataselect_status": "HTTP 204 (restricted CTBTO IMS data on EarthScope)",
+      "dist_km_from_34.4S_93.8E": 3713.9,
+      "azimuth_from_arc_deg": 319.1,
+      "strat_arrival_utc_0.27_0.32_kms": [
+        "03:32:54Z",
+        "04:08:44Z"
+      ]
+    }
+  ]
+}

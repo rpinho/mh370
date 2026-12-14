@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Large raw archival downloads (re-fetch via study scripts)
+*.nc
+*.tif
+*.tiff
+*.mseed
+*.grib
+*.grib2
+*.hdf
+*.h5
+*.zip
+*.tar.gz
+*.parquet
+
+# OS
+.DS_Store
+Thumbs.db

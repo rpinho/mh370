@@ -1,0 +1,75 @@
+{
+  "source": "NOAA PSL NCEP/NCAR Reanalysis 1 (4xDaily Pressure Levels)",
+  "fetched_utc": "2026-12-14T15:45:21.443430+00:00",
+  "variables": {
+    "uwnd": {
+      "url": "https://psl.noaa.gov/thredds/dodsC/Datasets/ncep.reanalysis/pressure/uwnd.2014.nc.ascii?uwnd[262:1:266][6:1:10][30:1:56][28:1:50]",
+      "sha256": "1b2aa19c69e2aec58d42e32afacd2c39c1b54d531c2d0e48ff42ff2b25127200",
+      "shape": [
+        5,
+        5,
+        27,
+        23
+      ],
+      "min": -30.299988,
+      "max": 54.0,
+      "mean": 9.811634882328752
+    },
+    "vwnd": {
+      "url": "https://psl.noaa.gov/thredds/dodsC/Datasets/ncep.reanalysis/pressure/vwnd.2014.nc.ascii?vwnd[262:1:266][6:1:10][30:1:56][28:1:50]",
+      "sha256": "a320a8fdadbedd5f34a646feb3301d15e0481265ee6665683b6eed5af16175b4",
+      "shape": [
+        5,
+        5,
+        27,
+        23
+      ],
+      "min": -50.799988,
+      "max": 41.300003,
+      "mean": 1.0069656153374495
+    },
+    "air": {
+      "url": "https://psl.noaa.gov/thredds/dodsC/Datasets/ncep.reanalysis/pressure/air.2014.nc.ascii?air[262:1:266][6:1:10][30:1:56][28:1:50]",
+      "sha256": "c42419541798345553c7e7b2bf5c794fce8a586f76f16cb251fe4bd836eab2a7",
+      "shape": [
+        5,
+        5,
+        27,
+        23
+      ],
+      "min": 203.1,
+      "max": 259.3,
+      "mean": 230.5272160025765
+    }
+  },
+  "timestamps_utc": [
+    "2014-03-07T12:00:00+00:00",
+    "2014-03-07T18:00:00+00:00",
+    "2014-03-08T00:00:00+00:00",
+    "2014-03-08T06:00:00+00:00",
+    "2014-03-08T12:00:00+00:00"
+  ],
+  "t_sec_from_2014_03_07_00Z": [
+    43200.0,
+    64800.0,
+    86400.0,
+    108000.0,
+    129600.0
+  ],
+  "levels_hpa": [
+    150.0,
+    200.0,
+    250.0,
+    300.0,
+    400.0
+  ],
+  "lat_range": [
+    -50.0,
+    15.0
+  ],
+  "lon_range": [
+    70.0,
+    125.0
+  ],
+  "npz_sha256": "250b2104dc74bec94547084e89c4d471501f09a725832ba5adb703861d8b5917"
+}

@@ -1,0 +1,9 @@
+[project]
+name = "mh370-bfo-ocxo-bayesian"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

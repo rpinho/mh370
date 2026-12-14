@@ -1,0 +1,683 @@
+{
+  "embargo": "
+  "part_a_sita_antgain": {
+    "lead59_audit": {
+      "telephony_row_count": 4,
+      "telephony_rows": [
+        {
+          "ref": "336006",
+          "start_utc": "2014-03-07 18:39:51.831000",
+          "end_utc": "2014-03-07 18:40:09.863000",
+          "antenna_gain_class": "High-gain",
+          "current_aes_ant_gain_dbi": "",
+          "initial_aes_ant_gain_dbi": "",
+          "current_aes_eirp_dbw": "",
+          "initial_aes_eirp_dbw": "",
+          "initial_c_ch_aes_eirp_dbw": 21.5,
+          "initial_c_ch_ges_eirp_dbw": 22.5,
+          "ges_measured_ber": null,
+          "aes_measured_ber": null,
+          "total_aes_adj_requested": null,
+          "total_ges_adj_applied": null,
+          "voiced_frames_rx": 199,
+          "errored_voice_frames_rx": 0,
+          "rx_freq_mhz": 1646.855,
+          "cause_code": "NORMAL_CLEARING"
+        },
+        {
+          "ref": "336005",
+          "start_utc": "2014-03-07 18:39:51.678000",
+          "end_utc": "2014-03-07 18:41:06.863000",
+          "antenna_gain_class": "High-gain",
+          "current_aes_ant_gain_dbi": "",
+          "initial_aes_ant_gain_dbi": "",
+          "current_aes_eirp_dbw": "",
+          "initial_aes_eirp_dbw": "",
+          "initial_c_ch_aes_eirp_dbw": 21.5,
+          "initial_c_ch_ges_eirp_dbw": 22.5,
+          "ges_measured_ber": 81,
+          "aes_measured_ber": 92,
+          "total_aes_adj_requested": 5,
+          "total_ges_adj_applied": 4,
+          "voiced_frames_rx": 3085,
+          "errored_voice_frames_rx": 15,
+          "rx_freq_mhz": 1646.82,
+          "cause_code": "NORMAL_CLEARING"
+        },
+        {
+          "ref": "336590",
+          "start_utc": "2014-03-07 23:13:57.346000",
+          "end_utc": "2014-03-07 23:14:26.864000",
+          "antenna_gain_class": "High-gain",
+          "current_aes_ant_gain_dbi": "",
+          "initial_aes_ant_gain_dbi": "",
+          "current_aes_eirp_dbw": "",
+          "initial_aes_eirp_dbw": "",
+          "initial_c_ch_aes_eirp_dbw": 21.5,
+          "initial_c_ch_ges_eirp_dbw": 22.5,
+          "ges_measured_ber": null,
+          "aes_measured_ber": null,
+          "total_aes_adj_requested": null,
+          "total_ges_adj_applied": null,
+          "voiced_frames_rx": 0,
+          "errored_voice_frames_rx": 0,
+          "rx_freq_mhz": 1646.8025,
+          "cause_code": "GES_CONTINUITY_TEST_FAILURE"
+        },
+        {
+          "ref": "336589",
+          "start_utc": "2014-03-07 23:13:57.243000",
+          "end_utc": "2014-03-07 23:15:12.862000",
+          "antenna_gain_class": "High-gain",
+          "current_aes_ant_gain_dbi": "",
+          "initial_aes_ant_gain_dbi": "",
+          "current_aes_eirp_dbw": "",
+          "initial_aes_eirp_dbw": "",
+          "initial_c_ch_aes_eirp_dbw": 21.5,
+          "initial_c_ch_ges_eirp_dbw": 22.5,
+          "ges_measured_ber": 75,
+          "aes_measured_ber": 74,
+          "total_aes_adj_requested": 6,
+          "total_ges_adj_applied": 6,
+          "voiced_frames_rx": 3092,
+          "errored_voice_frames_rx": 7,
+          "rx_freq_mhz": 1646.8375,
+          "cause_code": "NORMAL_CLEARING"
+        }
+      ],
+      "all_current_and_initial_ant_gain_dbi_blank": true,
+      "all_current_and_initial_aes_eirp_dbw_blank": true,
+      "unique_initial_c_channel_aes_eirp_dbw": [
+        21.5
+      ],
+      "aes_process_row_count": 95,
+      "aes_process_unique_r_ch_eirp_dbw": {
+        "High-gain": [
+          10.5
+        ],
+        "Low-gain": [
+          6.0,
+          9.0
+        ]
+      },
+      "atsb_47p_pdf_has_ant_gain_dbi": false,
+      "atsb_47p_pdf_has_call_rx_power_values": false
+    },
+    "c_channel_bursts": {
+      "call1_total_bursts": 51,
+      "call1_3730_count": 29,
+      "call1_373e_count": 22,
+      "call2_total_bursts": 29,
+      "call1_phases": {
+        "init_single_carrier": {
+          "n": 5,
+          "rx_mean_dbm": -41.264,
+          "rx_sd_db": 0.3573233829460375,
+          "cno_mean_dbhz": 56.01800000000001,
+          "cno_sd_db": 0.36819831612868836,
+          "bfo_mean_hz": 87.2,
+          "bfo_sd_hz": 0.4472135954999579
+        },
+        "init_pre_dip": {
+          "n": 12,
+          "rx_mean_dbm": -41.31583333333334,
+          "rx_sd_db": 0.23380093838109198,
+          "cno_mean_dbhz": 56.02,
+          "cno_sd_db": 0.2380603437633574,
+          "bfo_mean_hz": 87.83333333333333,
+          "bfo_sd_hz": 1.1934162828797101
+        },
+        "dual_carrier_overlap_dip": {
+          "n": 5,
+          "rx_mean_dbm": -42.028000000000006,
+          "rx_sd_db": 0.13103434664239624,
+          "cno_mean_dbhz": 55.24399999999999,
+          "cno_sd_db": 0.15436968614336086,
+          "bfo_mean_hz": 88.6,
+          "bfo_sd_hz": 0.5477225575051661
+        },
+        "final_steady_state": {
+          "n": 7,
+          "rx_mean_dbm": -51.3657142857143,
+          "rx_sd_db": 0.05711308748355875,
+          "cno_mean_dbhz": 46.51571428571429,
+          "cno_sd_db": 0.06294366339755567,
+          "bfo_mean_hz": 88.85714285714286,
+          "bfo_sd_hz": 1.0690449676496976
+        },
+        "status_report_rx_dbm": [
+          -42.7,
+          -44.88,
+          -46.79,
+          -49.95,
+          -52.06,
+          -51.41
+        ],
+        "status_report_deltas_db": [
+          -2.18,
+          -1.91,
+          -3.16,
+          -2.11,
+          0.65
+        ],
+        "total_ramp_drop_db": -10.05
+      },
+      "call2_phases": {
+        "init_plateau_1": {
+          "n": 7,
+          "rx_mean_dbm": -41.17714285714286,
+          "rx_sd_db": 0.07476948702830775,
+          "cno_mean_dbhz": 56.231428571428566,
+          "cno_sd_db": 0.12455635557564046,
+          "bfo_mean_hz": 216.14285714285714,
+          "bfo_sd_hz": 0.3779644730092272
+        },
+        "init_plateau_2": {
+          "n": 10,
+          "rx_mean_dbm": -41.897999999999996,
+          "rx_sd_db": 0.03705851229249924,
+          "cno_mean_dbhz": 55.575,
+          "cno_sd_db": 0.1369712054086963,
+          "bfo_mean_hz": 216.1,
+          "bfo_sd_hz": 0.31622776601683794
+        },
+        "final_steady_state": {
+          "n": 7,
+          "rx_mean_dbm": -52.410000000000004,
+          "rx_sd_db": 0.13638181696985946,
+          "cno_mean_dbhz": 45.65857142857143,
+          "cno_sd_db": 0.07967194642795555,
+          "bfo_mean_hz": 218.14285714285714,
+          "bfo_sd_hz": 0.8997354108424375
+        },
+        "status_report_rx_dbm": [
+          -43.72,
+          -45.88,
+          -47.65,
+          -49.84,
+          -51.63,
+          -52.56
+        ],
+        "first_step_from_p2_db": -1.822,
+        "status_report_deltas_db": [
+          -2.16,
+          -1.77,
+          -2.19,
+          -1.79,
+          -0.93
+        ],
+        "total_ramp_drop_db": -11.233
+      },
+      "initial_rx_diff_call2_minus_call1_db": 0.139,
+      "final_rx_diff_call2_minus_call1_db": -1.044
+    },
+    "link_geometry": {
+      "call1_igogu_hold_southbound": {
+        "el_deg": 55.155,
+        "az_deg": 262.012,
+        "range_km": 36786.07,
+        "fspl_db": 188.0944,
+        "body_az_deg": 52.01,
+        "body_el_deg": 55.16,
+        "active_array": "starboard_3R",
+        "off_boresight_deg": 26.01,
+        "side_hga_gain_dbi": 11.397,
+        "top_hga_gain_dbi": 10.884,
+        "link_budget_index_side_db": -176.6972
+      },
+      "call1_nw_n571": {
+        "el_deg": 54.627,
+        "az_deg": 259.869,
+        "range_km": 36815.66,
+        "fspl_db": 188.1014,
+        "body_az_deg": 319.87,
+        "body_el_deg": 54.63,
+        "active_array": "port_3L",
+        "off_boresight_deg": 32.82,
+        "side_hga_gain_dbi": 11.018,
+        "top_hga_gain_dbi": 10.848,
+        "link_budget_index_side_db": -177.083
+      },
+      "call2_fork_a_345s": {
+        "el_deg": 45.047,
+        "az_deg": 308.969,
+        "range_km": 37411.31,
+        "fspl_db": 188.2408,
+        "body_az_deg": 128.87,
+        "body_el_deg": 45.05,
+        "active_array": "starboard_3R",
+        "off_boresight_deg": 27.2,
+        "side_hga_gain_dbi": 11.338,
+        "top_hga_gain_dbi": 10.048,
+        "link_budget_index_side_db": -176.9027
+      },
+      "call2_fork_a_356s": {
+        "el_deg": 45.112,
+        "az_deg": 311.295,
+        "range_km": 37406.38,
+        "fspl_db": 188.2397,
+        "body_az_deg": 129.2,
+        "body_el_deg": 45.11,
+        "active_array": "starboard_3R",
+        "off_boresight_deg": 27.41,
+        "side_hga_gain_dbi": 11.328,
+        "top_hga_gain_dbi": 10.054,
+        "link_budget_index_side_db": -176.9121
+      },
+      "call2_zero_loiter_3736s": {
+        "el_deg": 45.16,
+        "az_deg": 315.609,
+        "range_km": 37402.71,
+        "fspl_db": 188.2388,
+        "body_az_deg": 129.71,
+        "body_el_deg": 45.16,
+        "active_array": "starboard_3R",
+        "off_boresight_deg": 27.75,
+        "side_hga_gain_dbi": 11.31,
+        "top_hga_gain_dbi": 10.059,
+        "link_budget_index_side_db": -176.9288
+      },
+      "delta_link_fork_a_345s_minus_zero_loiter_db": 0.0261,
+      "delta_fspl_call2_minus_call1_db": 0.1464
+    },
+    "call2_bank_angle_sensitivity": {
+      "-45deg": {
+        "side_hga_gain_dbi": 10.052,
+        "delta_gain_vs_level_db": -1.282,
+        "off_boresight_deg": 44.91,
+        "active_array": "starboard_3R"
+      },
+      "-35deg": {
+        "side_hga_gain_dbi": 10.689,
+        "delta_gain_vs_level_db": -0.645,
+        "off_boresight_deg": 37.56,
+        "active_array": "starboard_3R"
+      },
+      "-25deg": {
+        "side_hga_gain_dbi": 11.103,
+        "delta_gain_vs_level_db": -0.231,
+        "off_boresight_deg": 31.44,
+        "active_array": "starboard_3R"
+      },
+      "-15deg": {
+        "side_hga_gain_dbi": 11.327,
+        "delta_gain_vs_level_db": -0.007,
+        "off_boresight_deg": 27.42,
+        "active_array": "starboard_3R"
+      },
+      "+0deg": {
+        "side_hga_gain_dbi": 11.334,
+        "delta_gain_vs_level_db": 0.0,
+        "off_boresight_deg": 27.28,
+        "active_array": "starboard_3R"
+      },
+      "+15deg": {
+        "side_hga_gain_dbi": 10.943,
+        "delta_gain_vs_level_db": -0.391,
+        "off_boresight_deg": 33.98,
+        "active_array": "starboard_3R"
+      },
+      "+25deg": {
+        "side_hga_gain_dbi": 10.434,
+        "delta_gain_vs_level_db": -0.9,
+        "off_boresight_deg": 40.73,
+        "active_array": "starboard_3R"
+      },
+      "+35deg": {
+        "side_hga_gain_dbi": 9.683,
+        "delta_gain_vs_level_db": -1.651,
+        "off_boresight_deg": 48.45,
+        "active_array": "starboard_3R"
+      },
+      "+45deg": {
+        "side_hga_gain_dbi": 10.052,
+        "delta_gain_vs_level_db": -1.282,
+        "off_boresight_deg": 44.91,
+        "active_array": "port_3L"
+      }
+    },
+    "verdict": {
+      "lead59_current_aes_ant_gain_dbi": "DEAD_BLANK_IN_PUBLIC_SITA_RECORDS",
+      "fork_a_vs_zero_loiter_discriminability": "UNRESOLVABLE_DELTA_LT_0_15_DB",
+      "wings_level_confirmation_call2": "CONFIRMED_SD_0_03_TO_0_12_DB"
+    }
+  },
+  "part_b_fsx_audit": {
+    "fsx_waypoints": [
+      {
+        "id": "2N",
+        "coord_num": 6,
+        "lat": 2.748,
+        "lon": 101.7223,
+        "alt_ft": 70,
+        "agl_ft": 70,
+        "hdg_deg": 326.2,
+        "bank_deg": 0.0,
+        "pitch_deg": -0.1,
+        "gs_kt": 0.0,
+        "vs_fpm": 0,
+        "fuel_rem_kg": 68424,
+        "note": "KLIA Runway 32R (WMKK)"
+      },
+      {
+        "id": "3N",
+        "coord_num": 1,
+        "lat": 3.4151,
+        "lon": 100.8856,
+        "alt_ft": 23247,
+        "agl_ft": 23244,
+        "hdg_deg": 305.3,
+        "bank_deg": 0.034,
+        "pitch_deg": -4.91,
+        "gs_kt": 403.1,
+        "vs_fpm": 3507,
+        "fuel_rem_kg": 65129,
+        "note": "Malacca Strait airway R467 (AGOSA\u2013GUNIP)"
+      },
+      {
+        "id": "5N",
+        "coord_num": 2,
+        "lat": 5.1116,
+        "lon": 98.5879,
+        "alt_ft": 32246,
+        "agl_ft": 32245,
+        "hdg_deg": 314.8,
+        "bank_deg": 0.014,
+        "pitch_deg": -3.46,
+        "gs_kt": 433.6,
+        "vs_fpm": 1456,
+        "fuel_rem_kg": 64440,
+        "note": "Malacca Strait near B466/N571 toward VAMPI"
+      },
+      {
+        "id": "10N",
+        "coord_num": 3,
+        "lat": 10.1831,
+        "lon": 90.2245,
+        "alt_ft": 40003,
+        "agl_ft": 40003,
+        "hdg_deg": 255.5,
+        "bank_deg": 20.09,
+        "pitch_deg": -4.29,
+        "gs_kt": 469.5,
+        "vs_fpm": 3570,
+        "fuel_rem_kg": 62700,
+        "note": "West of Andaman Islands (N877 LAGOG\u2013DOTEN), 20 deg left bank turning south"
+      },
+      {
+        "id": "45S1",
+        "coord_num": 4,
+        "lat": -45.0852,
+        "lon": 104.1455,
+        "alt_ft": 37651,
+        "agl_ft": 37653,
+        "hdg_deg": 178.2,
+        "bank_deg": -10.92,
+        "pitch_deg": -1.03,
+        "gs_kt": 363.8,
+        "vs_fpm": 663,
+        "fuel_rem_kg": 0,
+        "note": "SIO fuel exhaustion (0% all tanks, engines flameout)"
+      },
+      {
+        "id": "45S2",
+        "coord_num": 5,
+        "lat": -45.1277,
+        "lon": 104.1408,
+        "alt_ft": 4000,
+        "agl_ft": 37654,
+        "hdg_deg": 193.0,
+        "bank_deg": -2.87,
+        "pitch_deg": -5.86,
+        "gs_kt": 195.1,
+        "vs_fpm": 2029,
+        "fuel_rem_kg": 0,
+        "note": "2.5 NM south of 45S1; manual Map-window altitude edit 37,654 -> 4,000 ft"
+      }
+    ],
+    "geometry_audit": {
+      "leg_distances_nm": {
+        "2N_to_3N": 64.2,
+        "3N_to_5N": 171.2,
+        "5N_to_10N": 583.3,
+        "10N_to_45S1": 3403.1
+      },
+      "total_klia_to_45s1_nm": 4221.7,
+      "dist_45s1_to_45s2_nm": 2.56,
+      "bearing_10n_to_45s1_deg": 168.271,
+      "bearing_10n_to_nzpg_deg": 168.218,
+      "bearing_diff_deg": 0.053,
+      "xt_45s1_from_10n_nzpg_nm": 2.66,
+      "xt_nzpg_from_10n_45s1_nm": -3.16,
+      "mc_random_south_bearing_p_value": 0.0011,
+      "fsx_fuel_load_klia_kg": 68424,
+      "fsx_fuel_at_10n_kg": 62700,
+      "real_mh370_usable_fuel_1825_kg": 37500.0,
+      "fsx_minus_real_fuel_excess_kg": 25200.0
+    },
+    "propagated_tracks_ncep_20140308": {
+      "fsx1_literal_10n_to_45s1": {
+        "lat_arc2": 7.1683,
+        "lon_arc2": 90.855,
+        "trk_arc2_deg": 168.37,
+        "lat_arc7": -29.3566,
+        "lon_arc7": 98.9216,
+        "trk_arc7_deg": 166.73,
+        "bto_arc7_res_us": 52.2,
+        "bto_rms_2_7_us": 597.3,
+        "bfo_rms_6_hz": 6.32,
+        "bfo_rms_7_hz": null,
+        "fuel_burned_kg": 36016.0,
+        "fuel_margin_kg": 1484.0,
+        "mean_gs_kt": 482.2,
+        "mean_tailwind_kt": -1.8,
+        "gnd_dist_nm": 2426.8,
+        "call2_pos": [
+          -20.763,
+          96.767,
+          167.644
+        ],
+        "leg1_radar_to_10n_nm": 433.4,
+        "t_arrive_10n_utc_min_after_1822": 55.3,
+        "bfo_1839_res_hz": 60.9,
+        "dist_to_fork_a_345s_nm": 410.1,
+        "dist_to_zero_loiter_3736s_nm": 674.6
+      },
+      "fsx2_arc2_to_45s1_lrc": {
+        "lat_arc2": 9.225,
+        "lon_arc2": 92.9107,
+        "trk_arc2_deg": 170.36,
+        "lat_arc7": -28.6217,
+        "lon_arc7": 99.7161,
+        "trk_arc7_deg": 169.15,
+        "bto_arc7_res_us": 135.8,
+        "bto_rms_2_7_us": 110.2,
+        "bfo_rms_6_hz": 8.32,
+        "bfo_rms_7_hz": null,
+        "fuel_burned_kg": 36820.0,
+        "fuel_margin_kg": 680.0,
+        "mean_gs_kt": 497.0,
+        "mean_tailwind_kt": 0.8,
+        "gnd_dist_nm": 2306.4,
+        "call2_pos": [
+          -19.739,
+          97.917,
+          169.889
+        ],
+        "fl_cmd": 350.0,
+        "speed_mode": "LRC",
+        "dist_to_fork_a_345s_nm": 470.7,
+        "dist_to_zero_loiter_3736s_nm": 735.3
+      },
+      "fsx2_arc2_to_45s1_free": {
+        "lat_arc2": 7.8348,
+        "lon_arc2": 93.1905,
+        "trk_arc2_deg": 170.43,
+        "lat_arc7": -28.3437,
+        "lon_arc7": 99.6727,
+        "trk_arc7_deg": 169.22,
+        "bto_arc7_res_us": 31.9,
+        "bto_rms_2_7_us": 44.1,
+        "bfo_rms_6_hz": 7.0,
+        "bfo_rms_7_hz": null,
+        "fuel_burned_kg": 37498.0,
+        "fuel_margin_kg": 2.0,
+        "mean_gs_kt": 475.0,
+        "mean_tailwind_kt": 2.4,
+        "gnd_dist_nm": 2204.5,
+        "call2_pos": [
+          -19.851,
+          97.962,
+          169.919
+        ],
+        "fl_cmd": 306.8,
+        "mach_cmd": 0.783,
+        "speed_mode": "const_mach",
+        "dist_to_fork_a_345s_nm": 482.2,
+        "dist_to_zero_loiter_3736s_nm": 746.3
+      },
+      "fsx3_arc2_to_nzpg_lrc": {
+        "lat_arc2": 10.35,
+        "lon_arc2": 92.6198,
+        "trk_arc2_deg": 168.36,
+        "lat_arc7": -27.2859,
+        "lon_arc7": 100.7359,
+        "trk_arc7_deg": 167.1,
+        "bto_arc7_res_us": 144.5,
+        "bto_rms_2_7_us": 122.2,
+        "bfo_rms_6_hz": 9.34,
+        "bfo_rms_7_hz": null,
+        "fuel_burned_kg": 36820.0,
+        "fuel_margin_kg": 680.0,
+        "mean_gs_kt": 497.5,
+        "mean_tailwind_kt": 1.2,
+        "gnd_dist_nm": 2308.6,
+        "call2_pos": [
+          -18.41,
+          98.605,
+          167.926
+        ],
+        "fl_cmd": 350.0,
+        "speed_mode": "LRC",
+        "dist_to_fork_a_345s_nm": 567.0,
+        "dist_to_zero_loiter_3736s_nm": 831.3
+      },
+      "fsx4_igogu_direct_to_45s1": {
+        "lat_arc2": -0.58,
+        "lon_arc2": 95.6565,
+        "trk_arc2_deg": 171.54,
+        "lat_arc7": -37.8805,
+        "lon_arc7": 102.2107,
+        "trk_arc7_deg": 169.26,
+        "bto_arc7_res_us": 4543.6,
+        "bto_rms_2_7_us": 3212.7,
+        "bfo_rms_6_hz": 4.22,
+        "bfo_rms_7_hz": 4.11,
+        "fuel_burned_kg": 37584.0,
+        "fuel_margin_kg": -84.0,
+        "mean_gs_kt": 488.9,
+        "mean_tailwind_kt": 2.6,
+        "gnd_dist_nm": 2770.7,
+        "call2_pos": [
+          -29.29,
+          100.353,
+          170.293
+        ],
+        "dist_to_fork_a_345s_nm": 462.8,
+        "dist_to_zero_loiter_3736s_nm": 606.8
+      },
+      "fsx5_arc2_to_nzsp_lrc": {
+        "lat_arc2": 3.5625,
+        "lon_arc2": 93.7225,
+        "trk_arc2_deg": 180.0,
+        "lat_arc7": -34.4991,
+        "lon_arc7": 93.7225,
+        "trk_arc7_deg": 180.0,
+        "bto_arc7_res_us": 58.8,
+        "bto_rms_2_7_us": 51.0,
+        "bfo_rms_6_hz": 4.44,
+        "bfo_rms_7_hz": null,
+        "fuel_burned_kg": 36789.0,
+        "fuel_margin_kg": 711.0,
+        "mean_gs_kt": 492.4,
+        "mean_tailwind_kt": -3.2,
+        "gnd_dist_nm": 2285.2,
+        "call2_pos": [
+          -25.765,
+          93.722,
+          180.0
+        ],
+        "fl_cmd": 350.0,
+        "speed_mode": "LRC",
+        "dist_to_fork_a_345s_nm": 5.0,
+        "dist_to_zero_loiter_3736s_nm": 269.1
+      },
+      "fsx5_arc2_to_nzsp_free": {
+        "lat_arc2": 2.9773,
+        "lon_arc2": 93.7371,
+        "trk_arc2_deg": 180.0,
+        "lat_arc7": -34.3896,
+        "lon_arc7": 93.737,
+        "trk_arc7_deg": 180.0,
+        "bto_arc7_res_us": 21.8,
+        "bto_rms_2_7_us": 30.1,
+        "bfo_rms_6_hz": 3.96,
+        "bfo_rms_7_hz": null,
+        "fuel_burned_kg": 37499.0,
+        "fuel_margin_kg": 1.0,
+        "mean_gs_kt": 483.5,
+        "mean_tailwind_kt": -3.1,
+        "gnd_dist_nm": 2243.5,
+        "call2_pos": [
+          -25.81,
+          93.737,
+          180.0
+        ],
+        "fl_cmd": 323.5,
+        "mach_cmd": 0.814,
+        "speed_mode": "const_mach",
+        "dist_to_fork_a_345s_nm": 8.7,
+        "dist_to_zero_loiter_3736s_nm": 274.0
+      }
+    },
+    "swarm_benchmarks": {
+      "fork_a_345s_igogu_hold": {
+        "lat_arc7": -34.5,
+        "lon_arc7": 93.622,
+        "bto_rms_2_7_us": 29.3,
+        "bfo_rms_7_hz": 4.4,
+        "fuel_margin_kg": -30,
+        "track_deg": 180.1
+      },
+      "fork_a_356s_igogu_hold": {
+        "lat_arc7": -35.6,
+        "lon_arc7": 92.164,
+        "bto_rms_2_7_us": 27.0,
+        "bfo_rms_7_hz": 3.7,
+        "fuel_margin_kg": 11,
+        "track_deg": 182.1
+      },
+      "zero_loiter_3736s": {
+        "lat_arc7": -37.36,
+        "lon_arc7": 89.459,
+        "bto_rms_2_7_us": 27.5,
+        "bfo_rms_7_hz": 4.6,
+        "fuel_margin_kg": 11,
+        "track_deg": 185.9
+      }
+    },
+    "terminal_descent_audit": {
+      "bfo_level_0019_hz": 255.8,
+      "bfo_sensitivity_hz_per_1000fpm_descent": -17.51,
+      "real_001929_bfo_hz": 182.0,
+      "real_001929_implied_vs_fpm": -4219.0,
+      "real_001937_bfo_hz": -2.0,
+      "real_001937_implied_vs_fpm": -14730.0,
+      "fsx_45s1_vs_fpm": 663,
+      "fsx_45s1_predicted_bfo_hz": 267.4,
+      "fsx_45s2_vs_fpm": 2029,
+      "fsx_45s2_predicted_bfo_hz": 291.4,
+      "fsx_45s2_manual_alt_edit": "37,654 ft AGL -> 4,000 ft MSL (manual FS9 Map-window edit, not a flown descent)"
+    }
+  }
+}

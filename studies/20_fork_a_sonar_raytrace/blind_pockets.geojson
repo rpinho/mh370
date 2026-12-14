@@ -1,0 +1,315 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "target_id": "MH370-H01",
+        "pocket_type": "dual_look_040T_surviving",
+        "rank": 1,
+        "n_pixels": 34,
+        "area_m2": 85000.0,
+        "area_km2": 0.085,
+        "centroid_lat": -34.5247,
+        "centroid_lon": 93.81942,
+        "bbox": [
+          -34.52749,
+          -34.5216,
+          93.81713,
+          93.822
+        ],
+        "depth_shallowest_m": -3779.9,
+        "depth_deepest_m": -3937.8,
+        "local_relief_m": 157.9,
+        "survives_orthogonal_pct": 20.6,
+        "survives_orthogonal_km2": 0.0175
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.81942,
+          -34.5247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "target_id": "MH370-H01",
+        "pocket_type": "dual_look_040T_surviving",
+        "rank": 2,
+        "n_pixels": 32,
+        "area_m2": 80000.0,
+        "area_km2": 0.08,
+        "centroid_lat": -34.51328,
+        "centroid_lon": 93.88479,
+        "bbox": [
+          -34.51439,
+          -34.51169,
+          93.88237,
+          93.88619
+        ],
+        "depth_shallowest_m": -3566.4,
+        "depth_deepest_m": -3779.3,
+        "local_relief_m": 212.8,
+        "survives_orthogonal_pct": 9.4,
+        "survives_orthogonal_km2": 0.0075
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.88479,
+          -34.51328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "target_id": "MH370-H01",
+        "pocket_type": "dual_look_040T_surviving",
+        "rank": 3,
+        "n_pixels": 24,
+        "area_m2": 60000.0,
+        "area_km2": 0.06,
+        "centroid_lat": -34.53039,
+        "centroid_lon": 93.81377,
+        "bbox": [
+          -34.53249,
+          -34.52885,
+          93.81174,
+          93.81607
+        ],
+        "depth_shallowest_m": -3918.7,
+        "depth_deepest_m": -4211.1,
+        "local_relief_m": 292.4,
+        "survives_orthogonal_pct": 0.0,
+        "survives_orthogonal_km2": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.81377,
+          -34.53039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "target_id": "MH370-H02",
+        "pocket_type": "dual_look_040T_surviving",
+        "rank": 1,
+        "n_pixels": 34,
+        "area_m2": 85000.0,
+        "area_km2": 0.085,
+        "centroid_lat": -35.24139,
+        "centroid_lon": 92.36907,
+        "bbox": [
+          -35.24452,
+          -35.23868,
+          92.36584,
+          92.37247
+        ],
+        "depth_shallowest_m": -3205.0,
+        "depth_deepest_m": -3509.4,
+        "local_relief_m": 304.4,
+        "survives_orthogonal_pct": 2.9,
+        "survives_orthogonal_km2": 0.0025
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.36907,
+          -35.24139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "target_id": "MH370-H02",
+        "pocket_type": "dual_look_040T_surviving",
+        "rank": 2,
+        "n_pixels": 11,
+        "area_m2": 27500.0,
+        "area_km2": 0.0275,
+        "centroid_lat": -35.28123,
+        "centroid_lon": 92.38844,
+        "bbox": [
+          -35.28205,
+          -35.28025,
+          92.38698,
+          92.38974
+        ],
+        "depth_shallowest_m": -3323.7,
+        "depth_deepest_m": -3448.9,
+        "local_relief_m": 125.2,
+        "survives_orthogonal_pct": 36.4,
+        "survives_orthogonal_km2": 0.01
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.38844,
+          -35.28123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "target_id": "MH370-H02",
+        "pocket_type": "dual_look_040T_surviving",
+        "rank": 3,
+        "n_pixels": 9,
+        "area_m2": 22500.0,
+        "area_km2": 0.0225,
+        "centroid_lat": -35.27721,
+        "centroid_lon": 92.37217,
+        "bbox": [
+          -35.27836,
+          -35.27611,
+          92.37161,
+          92.37327
+        ],
+        "depth_shallowest_m": -3508.6,
+        "depth_deepest_m": -3644.0,
+        "local_relief_m": 135.5,
+        "survives_orthogonal_pct": 0.0,
+        "survives_orthogonal_km2": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.37217,
+          -35.27721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "target_id": "MH370-H03",
+        "pocket_type": "dual_look_040T_surviving",
+        "rank": 1,
+        "n_pixels": 11,
+        "area_m2": 27500.0,
+        "area_km2": 0.0275,
+        "centroid_lat": -35.10353,
+        "centroid_lon": 92.17395,
+        "bbox": [
+          -35.10483,
+          -35.10259,
+          92.17324,
+          92.1749
+        ],
+        "depth_shallowest_m": -4144.8,
+        "depth_deepest_m": -4190.1,
+        "local_relief_m": 45.2,
+        "survives_orthogonal_pct": 0.0,
+        "survives_orthogonal_km2": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.17395,
+          -35.10353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "target_id": "MH370-H04",
+        "pocket_type": "dual_look_040T_surviving",
+        "rank": 1,
+        "n_pixels": 11,
+        "area_m2": 27500.0,
+        "area_km2": 0.0275,
+        "centroid_lat": -34.935,
+        "centroid_lon": 92.36804,
+        "bbox": [
+          -34.93622,
+          -34.93398,
+          92.36729,
+          92.36894
+        ],
+        "depth_shallowest_m": -3735.8,
+        "depth_deepest_m": -3896.9,
+        "local_relief_m": 161.1,
+        "survives_orthogonal_pct": 0.0,
+        "survives_orthogonal_km2": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.36804,
+          -34.935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "target_id": "MH370-H04",
+        "pocket_type": "dual_look_040T_surviving",
+        "rank": 2,
+        "n_pixels": 7,
+        "area_m2": 17500.0,
+        "area_km2": 0.0175,
+        "centroid_lat": -34.93427,
+        "centroid_lon": 92.38904,
+        "bbox": [
+          -34.93498,
+          -34.93363,
+          92.38865,
+          92.38975
+        ],
+        "depth_shallowest_m": -3858.9,
+        "depth_deepest_m": -3890.7,
+        "local_relief_m": 31.8,
+        "survives_orthogonal_pct": 14.3,
+        "survives_orthogonal_km2": 0.0025
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.38904,
+          -34.93427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "target_id": "MH370-H04",
+        "pocket_type": "dual_look_040T_surviving",
+        "rank": 3,
+        "n_pixels": 5,
+        "area_m2": 12500.0,
+        "area_km2": 0.0125,
+        "centroid_lat": -34.93192,
+        "centroid_lon": 92.37159,
+        "bbox": [
+          -34.93219,
+          -34.93174,
+          92.37115,
+          92.37225
+        ],
+        "depth_shallowest_m": -3732.8,
+        "depth_deepest_m": -3769.2,
+        "local_relief_m": 36.4,
+        "survives_orthogonal_pct": 0.0,
+        "survives_orthogonal_km2": 0.0
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.37159,
+          -34.93192
+        ]
+      }
+    }
+  ]
+}

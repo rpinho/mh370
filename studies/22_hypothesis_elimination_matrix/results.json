@@ -1,0 +1,975 @@
+{
+  "embargo": "
+  "generated_utc": "2026-12-14T19:30:08Z",
+  "upstream_sources_loaded": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "ulich"
+  ],
+  "auxiliary_context": {
+    "01_gridsat_cloud_overcast_central_arc_pct": [
+      81.0
+    ],
+    "07_high_res_public_sat_scenes": {
+      "AST_L1T": 0,
+      "AST_L1B": 0,
+      "AST_L1A": 0,
+      "LANDSAT_8_C1": 0,
+      "EO1_ALI": 0,
+      "EO1_HYP": 0,
+      "MI1B2T": 450
+    },
+    "09_modis_oil_slick_detections": {
+      "event_dates": [
+        "2014-03-08",
+        "2014-03-09",
+        "2014-03-10"
+      ],
+      "placebo_dates": [
+        "2014-03-05",
+        "2014-03-06",
+        "2014-03-07"
+      ],
+      "event_total_analyzed_clear_km2": 148298.5,
+      "placebo_total_analyzed_clear_km2": 177660.7,
+      "event_mean_clear_pct": 19.59,
+      "event_mean_analyzed_clear_pct": 13.06,
+      "placebo_mean_clear_pct": 25.44,
+      "placebo_mean_analyzed_clear_pct": 22.89,
+      "event_surviving_candidates": 547,
+      "placebo_surviving_candidates": 258,
+      "event_rate_per_1000km2": 3.689,
+      "placebo_rate_per_1000km2": 1.452,
+      "event_to_placebo_rate_ratio": 2.54
+    },
+    "11_top10_holiday_count": 10
+  },
+  "live_physics_verifications": {
+    "northern_route_H_H": {
+      "init_track_deg": 331.02,
+      "groundspeed_kt": 469.3,
+      "end_lat_deg": 45.14,
+      "end_lon_deg": 66.59,
+      "bto_rms_arcs2_7_us": 161.8,
+      "bto_chi2_arcs2_7": 173.41,
+      "obs_bfo_hz": [
+        88.0,
+        111.0,
+        141.0,
+        168.0,
+        204.0,
+        217.0,
+        252.0
+      ],
+      "pred_north_bfo_hz": [
+        163.9,
+        184.3,
+        204.7,
+        198.7,
+        190.9,
+        186.0,
+        176.2
+      ],
+      "obs_delta_bfo_1941_0011_hz": 141.0,
+      "pred_north_delta_bfo_1941_0011_hz": -8.1,
+      "bfo_rms_cruise6_fixed_hz": 53.6,
+      "bfo_rms_cruise6_freebias_hz": 53.0,
+      "bfo_chi2_cruise6_fixed": 932.9,
+      "bfo_chi2_cruise6_freebias": 912.4,
+      "bfo_chi2_all7_fixed": 1244.5,
+      "bfo_chi2_all7_freebias": 1126.4,
+      "sigma_equiv_cruise6_freebias": 30.2,
+      "sigma_equiv_all7_fixed": 35.3,
+      "log10_bf_cruise6_freebias": -196.8,
+      "log10_bf_all7_fixed": -268.9
+    },
+    "lyne_penang_hole_H_I": {
+      "target_lat_deg": -33.0,
+      "target_lon_deg": 101.0,
+      "arc7_lon_at_33S_deg": 95.302,
+      "east_west_dist_nm": 286.9,
+      "closest_arc7_lat_deg": -30.76,
+      "closest_arc7_lon_deg": 97.56,
+      "min_dist_to_arc7_nm": 221.0,
+      "bto_pred_at_site_us": 20588.0,
+      "bto_obs_arc7_us": 18400.0,
+      "bto_res_at_site_us": 2188.0,
+      "bto_res_sigma": 50.9,
+      "max_glide_fl350_ld19_still_nm": 109.4,
+      "max_glide_fl350_ld19_downwind_nm": 122.8,
+      "max_glide_fl390_ld19_downwind_nm": 136.8,
+      "min_dist_over_fl350_downwind_ratio": 1.8,
+      "ew_dist_over_fl350_downwind_ratio": 2.34
+    },
+    "christmas_island_H_F": {
+      "ref_lat_deg": -26.5,
+      "ref_arc7_lon_deg": 100.956,
+      "dist_from_mekar_nm": 1998.3,
+      "req_straight_gs_kt": 353.2,
+      "est_loiter_min_at_480kt": 89.7,
+      "straight_bto_rms_arcs2_7_us": 1354.2,
+      "straight_bto_chi2_arcs2_7": 13084.0
+    }
+  },
+  "constraints": [
+    {
+      "key": "C1_bto",
+      "label": "Arcs 2\u20137 BTO"
+    },
+    {
+      "key": "C2_bfo_cruise",
+      "label": "Arcs 2\u20136 + 18:39Z BFO"
+    },
+    {
+      "key": "C3_bfo_0019_dive",
+      "label": "00:19Z OCXO/Dive BFO"
+    },
+    {
+      "key": "C4_fuel_wind",
+      "label": "Real NCEP Fuel Endurance"
+    },
+    {
+      "key": "C5_debris_drift",
+      "label": "Multi-Item Debris Drift"
+    },
+    {
+      "key": "C6_barnacle_sst",
+      "label": "NOAA OISST Barnacle SST"
+    },
+    {
+      "key": "C7_wspr_placebo",
+      "label": "WSPR Placebo Test"
+    },
+    {
+      "key": "C8_seismic_sofar",
+      "label": "Seismic/SOFAR Acoustics"
+    },
+    {
+      "key": "C9_sonar_holidays",
+      "label": "Sonar Unsearched/Holidays"
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H-A",
+      "name": "Fork A (34.5\u00b0S\u201335.6\u00b0S) via IGOGU Hold + Steep-Slope Holiday",
+      "region": "34.5\u00b0S\u201335.6\u00b0S, \u00b120 NM of 7th Arc",
+      "verdict": "SURVIVOR #1",
+      "bayesian_posterior": "Regime 2: 37.4% (34\u201336\u00b0S = 60.3%)",
+      "scores": {
+        "C1_bto": {
+          "status": "PASS",
+          "metric": "RMS 27.0\u201329.3 \u00b5s",
+          "detail": "Family 2 hold near IGOGU fits all 7 BTO arcs (35.6\u00b0S GC: 27.0 \u00b5s; 35.0\u00b0S: 28.1 \u00b5s; 34.5\u00b0S: 29.3 \u00b5s).",
+          "sources": [
+            "10"
+          ]
+        },
+        "C2_bfo_cruise": {
+          "status": "PASS",
+          "metric": "RMS 3.72\u20134.36 Hz",
+          "detail": "Passes all 7 cruise BFOs incl. 18:39:58Z (-1.05 to +6.39 Hz), beating 37.36\u00b0S zero-loiter (4.59 Hz).",
+          "sources": [
+            "10"
+          ]
+        },
+        "C3_bfo_0019_dive": {
+          "status": "PASS",
+          "metric": "log10 BF = +428.5",
+          "detail": "Steep accelerating dive (-0.66g, -14.9k..-18.5k fpm) keeps impact within \u00b120 NM of 7th Arc (beats glide by +428.5, +147.5 at \u00b130 Hz).",
+          "sources": [
+            "05"
+          ]
+        },
+        "C4_fuel_wind": {
+          "status": "PASS",
+          "metric": "Margin -30 to +11 kg",
+          "detail": "Real NCEP R1 winds reconciled via 27.5\u201337.9 min IGOGU holding loop at FL326\u2013329 M0.81\u20130.82 (00:19Z exhaustion).",
+          "sources": [
+            "08",
+            "10"
+          ]
+        },
+        "C5_debris_drift": {
+          "status": "PASS",
+          "metric": "#1 MAP 34.5\u00b0S (P=24.0%)",
+          "detail": "Drift-only SODA P=17.3%; Joint SODA+SST MAP jumps to 34.5\u00b0S (P=24.0%).",
+          "sources": [
+            "06"
+          ]
+        },
+        "C6_barnacle_sst": {
+          "status": "PASS",
+          "metric": "SST 19.9\u201318.2\u00b0C",
+          "detail": "Exact match to Lepas 18\u201322\u00b0C larval thermal window at lag=0d (34.5\u00b0S Mar 2014 OISST = 19.91\u00b0C; SST-only MAP = -34.5\u00b0).",
+          "sources": [
+            "06"
+          ]
+        },
+        "C7_wspr_placebo": {
+          "status": "PASS",
+          "metric": "Null (p=1.00)",
+          "detail": "Does not rely on WSPR; blind placebo audit confirms WSPR is non-discriminating across all tracks (p > 0.05).",
+          "sources": [
+            "13"
+          ]
+        },
+        "C8_seismic_sofar": {
+          "status": "PASS",
+          "metric": "Null (<12.2 t TNT)",
+          "detail": "Consistent with IRIS 14-station null (P-stack 1.289, T-stack 1.225; 5\u03c3 island limit ~5\u201313\u00d7 B777 KE).",
+          "sources": [
+            "03"
+          ]
+        },
+        "C9_sonar_holidays": {
+          "status": "PASS",
+          "metric": "2236 km\u00b2 hol. + 6838 km\u00b2 uns.",
+          "detail": "Only 66.0% cleanly cleared; includes 100% unsearched OI box pocket MH370-H04 (84.1 km\u00b2).",
+          "sources": [
+            "04",
+            "11"
+          ]
+        }
+      },
+      "tally": {
+        "PASS": 9,
+        "CONDITIONAL": 0,
+        "FALSIFIED": 0
+      }
+    },
+    {
+      "id": "H-B",
+      "name": "Zero-Loiter Diamantina (37.18\u00b0S\u201337.75\u00b0S) + #1 Scarp Holiday",
+      "region": "37.18\u00b0S\u201337.75\u00b0S, incl. -37.650, 88.529",
+      "verdict": "SURVIVOR #2",
+      "bayesian_posterior": "Regime 1: 69.3% (Regime 2: 5.8%)",
+      "scores": {
+        "C1_bto": {
+          "status": "PASS",
+          "metric": "RMS 27.5 \u00b5s (\u03c7\u00b2=5.39)",
+          "detail": "Zero-loiter const_true_track from 18:40Z FMT hits 37.36\u00b0S with BTO RMS 27.5 \u00b5s across Arcs 2\u20137.",
+          "sources": [
+            "08",
+            "10"
+          ]
+        },
+        "C2_bfo_cruise": {
+          "status": "PASS",
+          "metric": "RMS 4.59 Hz (18:39Z -3.5 Hz)",
+          "detail": "Fits all 7 cruise BFOs (\u03c7\u00b2=7.97) with zero loiter or late-FMT maneuver.",
+          "sources": [
+            "08",
+            "10"
+          ]
+        },
+        "C3_bfo_0019_dive": {
+          "status": "PASS",
+          "metric": "log10 BF = +428.5",
+          "detail": "Steep uncontrolled dive (-0.66g) keeps wreckage near 7th Arc inside Diamantina scarp cluster.",
+          "sources": [
+            "05"
+          ]
+        },
+        "C4_fuel_wind": {
+          "status": "PASS",
+          "metric": "Margin +10.6 kg (FL325)",
+          "detail": "Northern edge of straight-cruise NCEP fuel envelope (37.18\u00b0S\u201339.55\u00b0S) with ~0 kg margin at 00:19Z.",
+          "sources": [
+            "08",
+            "10"
+          ]
+        },
+        "C5_debris_drift": {
+          "status": "CONDITIONAL",
+          "metric": "SODA P=9.1% (BF 0.35\u00d7)",
+          "detail": "Drift-only SODA P=9.1% (log10 BF vs 35\u00b0S = -0.46); plausible but disfavored vs 34.5\u00b0S.",
+          "sources": [
+            "06",
+            "12"
+          ]
+        },
+        "C6_barnacle_sst": {
+          "status": "CONDITIONAL",
+          "metric": "SST 17.0\u00b0C (LR 0.07\u00d7 @0d)",
+          "detail": "Mar 8 OISST is 16.5\u201317.0\u00b0C (<18\u00b0C floor); requires \u226514\u201321d colonization lag drifting north (lag=21d adv SST 18.3\u00b0C, joint penalty 4.3\u00d7\u20136.6\u00d7 vs Fork A).",
+          "sources": [
+            "06",
+            "12"
+          ]
+        },
+        "C7_wspr_placebo": {
+          "status": "PASS",
+          "metric": "Null (non-discriminating)",
+          "detail": "Does not rely on WSPR; WSPR placebo audit is null across all tracks.",
+          "sources": [
+            "13"
+          ]
+        },
+        "C8_seismic_sofar": {
+          "status": "PASS",
+          "metric": "Open to HA01/HA08s (\u0394TL 0.22 dB)",
+          "detail": "Consistent with IRIS 14-station null; wide open to HA01 (\u0394TL 0.22 dB) & HA08s (no bathymetric shadow needed since B777 impact is below detection floor).",
+          "sources": [
+            "03",
+            "12"
+          ]
+        },
+        "C9_sonar_holidays": {
+          "status": "PASS",
+          "metric": "388 km\u00b2 scarp (POD 0.186)",
+          "detail": "#1 Diamantina scarp (61.2\u00b0 max slope, Deep Tow POD=0.186, AUV infill only 0.10%); 37\u201338\u00b0S has 1961 km\u00b2 holidays.",
+          "sources": [
+            "04",
+            "11",
+            "12"
+          ]
+        }
+      },
+      "tally": {
+        "PASS": 7,
+        "CONDITIONAL": 2,
+        "FALSIFIED": 0
+      }
+    },
+    {
+      "id": "H-C",
+      "name": "Ulich & Bodin (2026) 18:55Z VIIRS Pixel \u2192 37.36\u00b0S",
+      "region": "5.357\u00b0N, 94.208\u00b0E (18:55Z) \u2192 37.36\u00b0S, 89.53\u00b0E",
+      "verdict": "CONDITIONAL (OVERLAPS H-B; LEE CAUTION)",
+      "bayesian_posterior": "Maps onto H-B (37.36\u00b0S); VIIRS P_LEE = 12.6%\u201348.9%",
+      "scores": {
+        "C1_bto": {
+          "status": "PASS",
+          "metric": "\u03c7\u00b2_BTO=6.47 (\u03c7\u00b2_red=1.11)",
+          "detail": "From 38k ft parallax fix (5.357\u00b0N, 94.208\u00b0E), TT=185.84\u00b0 M0.828 fits Arcs 2\u20137 BTO (\u03c7\u00b2_red=1.11, 8 DOF).",
+          "sources": [
+            "ulich"
+          ]
+        },
+        "C2_bfo_cruise": {
+          "status": "PASS",
+          "metric": "\u03c7\u00b2_BFO=2.38 (5 arcs)",
+          "detail": "Matches Arcs 2\u20136 BFO cleanly; 18:22\u219218:55Z leg requires ~14 min NW continuation + ~18:36Z FMT.",
+          "sources": [
+            "ulich"
+          ]
+        },
+        "C3_bfo_0019_dive": {
+          "status": "PASS",
+          "metric": "log10 BF = +428.5",
+          "detail": "Impacts near 37.36\u00b0S, 89.53\u00b0E on 7th Arc; compatible with steep 00:19Z dive.",
+          "sources": [
+            "05",
+            "ulich"
+          ]
+        },
+        "C4_fuel_wind": {
+          "status": "PASS",
+          "metric": "Burn 36496 kg (<41.5t)",
+          "detail": "4D NCEP R2 wind-coupled burn 36496 kg from 18:22Z; exact physical overlap with H-B (37.36\u00b0S).",
+          "sources": [
+            "08",
+            "ulich"
+          ]
+        },
+        "C5_debris_drift": {
+          "status": "CONDITIONAL",
+          "metric": "SODA P=9.1% (same as H-B)",
+          "detail": "Shares H-B's 37.36\u00b0S 7th-Arc endpoint: plausible but disfavored vs Fork A (34.5\u00b0S).",
+          "sources": [
+            "06",
+            "12"
+          ]
+        },
+        "C6_barnacle_sst": {
+          "status": "CONDITIONAL",
+          "metric": "SST 16.5\u00b0C (needs \u226514\u201321d lag)",
+          "detail": "Identical thermal tension to H-B (37.36\u00b0S Mar 8 OISST 16.5\u00b0C). Optical pixel itself has P_LEE=12.6%\u201348.9% (14 moonless nights, 92 optical-PSF background sources).",
+          "sources": [
+            "06",
+            "12",
+            "ulich"
+          ]
+        },
+        "C7_wspr_placebo": {
+          "status": "PASS",
+          "metric": "Null (non-discriminating)",
+          "detail": "Does not rely on WSPR; note VIIRS itself requires ADS-B/ATC traffic exclusion due to 12.6%\u201348.9% LEE.",
+          "sources": [
+            "13",
+            "ulich"
+          ]
+        },
+        "C8_seismic_sofar": {
+          "status": "PASS",
+          "metric": "Consistent with IRIS null",
+          "detail": "Consistent with IRIS 14-station null and open acoustic path from 37.36\u00b0S.",
+          "sources": [
+            "03",
+            "12"
+          ]
+        },
+        "C9_sonar_holidays": {
+          "status": "CONDITIONAL",
+          "metric": "Inside ATSB Ph1 (1961 km\u00b2 hol.)",
+          "detail": "37.36\u00b0S, 89.53\u00b0E lies inside ATSB Phase-1 sonar swath; requires hiding in nearby Diamantina scarp holidays (H-B) or steep-slope shadow.",
+          "sources": [
+            "04",
+            "12",
+            "ulich"
+          ]
+        }
+      },
+      "tally": {
+        "PASS": 6,
+        "CONDITIONAL": 3,
+        "FALSIFIED": 0
+      }
+    },
+    {
+      "id": "H-D",
+      "name": "Godfrey WSPRnet (29.1\u00b0S\u201330.0\u00b0S / 33.177\u00b0S)",
+      "region": "29.1\u00b0S\u201330.0\u00b0S & 33.177\u00b0S, 100.278\u00b0E",
+      "verdict": "FALSIFIED",
+      "bayesian_posterior": "29\u201330\u00b0S: 0.0% (R1 & R2); 33\u201334\u00b0S: 0.0% (R1), 12.8% (R2, non-WSPR)",
+      "scores": {
+        "C1_bto": {
+          "status": "FALSIFIED",
+          "metric": "29\u00b0S straight RMS 670 \u00b5s (\u03c7\u00b2=3189)",
+          "detail": "Direct flight to 29\u00b0S\u201330\u00b0S violates Arcs 2\u20137 BTO by 670 \u00b5s (56\u03c3) unless an ad-hoc 72 min loiter is invented.",
+          "sources": [
+            "08"
+          ]
+        },
+        "C2_bfo_cruise": {
+          "status": "FALSIFIED",
+          "metric": "29\u00b0S straight RMS 23.5 Hz (\u03c7\u00b2=210)",
+          "detail": "Straight-track BFO fails at 14.5\u03c3; 29\u00b0S\u201330\u00b0S GridSat IR anomaly also falsified by 21:00Z pre-event causality.",
+          "sources": [
+            "01",
+            "08"
+          ]
+        },
+        "C3_bfo_0019_dive": {
+          "status": "CONDITIONAL",
+          "metric": "Dive OK; 33.177\u00b0S off-arc glide FALSIFIED",
+          "detail": "If on 7th Arc, steep dive passes; Godfrey's piloted holding/glide claim is falsified by 00:19Z BFO (log10 BF = -428.5).",
+          "sources": [
+            "05"
+          ]
+        },
+        "C4_fuel_wind": {
+          "status": "FALSIFIED",
+          "metric": "Needs 72 min loiter (+5456 kg excess)",
+          "detail": "29\u00b0S requires M0.661 (below cruise envelope) or 72 min unmotivated loiter to burn +5456 kg excess fuel.",
+          "sources": [
+            "08"
+          ]
+        },
+        "C5_debris_drift": {
+          "status": "CONDITIONAL",
+          "metric": "29\u201330\u00b0S P=6.0% (33.5\u00b0S 14.9%)",
+          "detail": "29\u00b0S\u201330\u00b0S has low drift probability (6.0%, BF 0.24\u00d7 vs 35\u00b0S); 33.2\u00b0S is drift-compatible.",
+          "sources": [
+            "06"
+          ]
+        },
+        "C6_barnacle_sst": {
+          "status": "PASS",
+          "metric": "SST 22.0\u00b0C (29.5\u00b0S) / 20.6\u00b0C (33\u00b0S)",
+          "detail": "SST at 29.5\u00b0S\u201333.2\u00b0S (20.9\u201322.0\u00b0C) is near upper edge / inside 18\u201322\u00b0C barnacle range.",
+          "sources": [
+            "06"
+          ]
+        },
+        "C7_wspr_placebo": {
+          "status": "FALSIFIED",
+          "metric": "Box p=0.875; Track p=0.475",
+          "detail": "873,362 real spots (8 nights): Mar 8 |\u0394SNR|\u22653 dB (33.9%) LOWER than placebo (40.9%); Godfrey track scores BELOW random shifted null tracks (p=0.475, 0/4 tracks p<0.05).",
+          "sources": [
+            "13"
+          ]
+        },
+        "C8_seismic_sofar": {
+          "status": "PASS",
+          "metric": "Null (non-discriminating)",
+          "detail": "Consistent with IRIS 14-station null.",
+          "sources": [
+            "03"
+          ]
+        },
+        "C9_sonar_holidays": {
+          "status": "CONDITIONAL",
+          "metric": "29\u201330\u00b0S: 12 km\u00b2 hol.; 33\u201334\u00b0S: 747 km\u00b2",
+          "detail": "29\u00b0S\u201330\u00b0S is mostly flat (12 km\u00b2 holidays); 33.177\u00b0S is ~28 NM east of 7th Arc (outside steep dive footprint).",
+          "sources": [
+            "04",
+            "14"
+          ]
+        }
+      },
+      "tally": {
+        "PASS": 2,
+        "CONDITIONAL": 3,
+        "FALSIFIED": 4
+      }
+    },
+    {
+      "id": "H-E",
+      "name": "Broken Ridge 31.8\u00b0S\u201332.2\u00b0S SOFAR Corridor",
+      "region": "31.8\u00b0S\u201332.2\u00b0S, \u00b140 NM of 7th Arc",
+      "verdict": "FALSIFIED",
+      "bayesian_posterior": "R1: 0.0%; R2: 0.06% (<0.06%)",
+      "scores": {
+        "C1_bto": {
+          "status": "FALSIFIED",
+          "metric": "Straight RMS 473 \u00b5s (\u03c7\u00b2=1592)",
+          "detail": "Without a ~50 min loiter, straight cruise to 32.0\u00b0S fails Arcs 2\u20137 BTO by 473 \u00b5s (40\u03c3).",
+          "sources": [
+            "08"
+          ]
+        },
+        "C2_bfo_cruise": {
+          "status": "FALSIFIED",
+          "metric": "Straight RMS 23.4 Hz (\u03c7\u00b2=206)",
+          "detail": "Straight cruise BFO fails at 14.4\u03c3 without ~50\u201360 min loiter.",
+          "sources": [
+            "08"
+          ]
+        },
+        "C3_bfo_0019_dive": {
+          "status": "PASS",
+          "metric": "log10 BF = +428.5",
+          "detail": "Steep dive on 7th Arc is compatible with 00:19Z BFO.",
+          "sources": [
+            "05"
+          ]
+        },
+        "C4_fuel_wind": {
+          "status": "FALSIFIED",
+          "metric": "Needs 50 min loiter (+4821 kg)",
+          "detail": "Requires M0.716 (sub-cruise) or ~50 min loiter to burn +4821 kg excess fuel under real NCEP winds.",
+          "sources": [
+            "08"
+          ]
+        },
+        "C5_debris_drift": {
+          "status": "PASS",
+          "metric": "SODA P=11.9%",
+          "detail": "Drift-only P=9.9%, Joint SODA+SST P=11.9%.",
+          "sources": [
+            "06"
+          ]
+        },
+        "C6_barnacle_sst": {
+          "status": "PASS",
+          "metric": "SST 20.41\u00b0C",
+          "detail": "Mar 2014 OISST at 32.0\u00b0S (20.41\u00b0C) lies inside 18\u201322\u00b0C Lepas window.",
+          "sources": [
+            "06"
+          ]
+        },
+        "C7_wspr_placebo": {
+          "status": "PASS",
+          "metric": "Null (non-discriminating)",
+          "detail": "Does not rely on WSPR.",
+          "sources": [
+            "13"
+          ]
+        },
+        "C8_seismic_sofar": {
+          "status": "FALSIFIED",
+          "metric": "Dual blackout 0/9 (SELF-FALSIFIED)",
+          "detail": "GMRT 104 m audit self-falsified dual-station \u226520 dB blackout (0/9 unclipped; earlier result was ETOPO1 -175 m error). Only single-station HA08s shadow survives (2/9).",
+          "sources": [
+            "02",
+            "03"
+          ]
+        },
+        "C9_sonar_holidays": {
+          "status": "PASS",
+          "metric": "140 km\u00b2 hol. (48.2\u00b0 max)",
+          "detail": "Real Broken Ridge scarps up to 48.2\u00b0 (2226 km\u00b2 unsearched), though OI 2018 + Armada 2025/2026 heavily traversed it.",
+          "sources": [
+            "02",
+            "04"
+          ]
+        }
+      },
+      "tally": {
+        "PASS": 5,
+        "CONDITIONAL": 0,
+        "FALSIFIED": 4
+      }
+    },
+    {
+      "id": "H-F",
+      "name": "Christmas Island / Northern SIO (25\u00b0S\u201328\u00b0S)",
+      "region": "25.0\u00b0S\u201328.0\u00b0S, 100\u00b0E\u2013103\u00b0E",
+      "verdict": "FALSIFIED",
+      "bayesian_posterior": "0.0% (R1 & R2)",
+      "scores": {
+        "C1_bto": {
+          "status": "FALSIFIED",
+          "metric": "26.5\u00b0S straight RMS 1354 \u00b5s (\u03c7\u00b2=13084)",
+          "detail": "Straight cruise to 26.5\u00b0S (1998 NM) violates Arcs 2\u20137 BTO by 1354 \u00b5s (114\u03c3).",
+          "sources": [
+            "08",
+            "inmarsat_live"
+          ]
+        },
+        "C2_bfo_cruise": {
+          "status": "FALSIFIED",
+          "metric": "Worse than 29\u00b0S (>23.5 Hz, >14\u03c3)",
+          "detail": "Too far north: requires extreme slow flight (~385 kt) or >90 min loiter, incompatible with Arcs 2\u20136 BFOs.",
+          "sources": [
+            "08",
+            "inmarsat_live"
+          ]
+        },
+        "C3_bfo_0019_dive": {
+          "status": "PASS",
+          "metric": "log10 BF = +428.5",
+          "detail": "00:19Z steep dive constrains terminal descent rate, not latitude along the 7th Arc.",
+          "sources": [
+            "05"
+          ]
+        },
+        "C4_fuel_wind": {
+          "status": "FALSIFIED",
+          "metric": "Needs ~90 min loiter (GS 353 kt)",
+          "detail": "Only 1998 NM from MEKAR: requires ~90 min loiter (or sub-stall ~385 kt) to exhaust 37.5t fuel at 00:19Z.",
+          "sources": [
+            "08",
+            "inmarsat_live"
+          ]
+        },
+        "C5_debris_drift": {
+          "status": "FALSIFIED",
+          "metric": "SODA P=1.31% (BF 0.07\u00d7 @28\u00b0S)",
+          "detail": "25\u00b0S\u201328\u00b0S carries only 1.31% drift-only SODA mass (log10 BF at 28\u00b0S = -1.17); too far north for R\u00e9union/SE Africa arrival timing.",
+          "sources": [
+            "06"
+          ]
+        },
+        "C6_barnacle_sst": {
+          "status": "FALSIFIED",
+          "metric": "SST 23.3\u201323.9\u00b0C (too warm)",
+          "detail": "Mar 2014 OISST is 23.3\u201323.9\u00b0C (above 18\u201322\u00b0C Lepas window; joint SODA+SST 25\u201328\u00b0S P=0.69%).",
+          "sources": [
+            "06"
+          ]
+        },
+        "C7_wspr_placebo": {
+          "status": "PASS",
+          "metric": "Null (non-discriminating)",
+          "detail": "WSPR is non-discriminating.",
+          "sources": [
+            "13"
+          ]
+        },
+        "C8_seismic_sofar": {
+          "status": "PASS",
+          "metric": "Null (non-discriminating)",
+          "detail": "Consistent with IRIS 14-station null.",
+          "sources": [
+            "03"
+          ]
+        },
+        "C9_sonar_holidays": {
+          "status": "PASS",
+          "metric": "45114 km\u00b2 unsearched (78%)",
+          "detail": "Mostly unsearched flat abyssal plain (77.8% of 25\u00b0S\u201328\u00b0S unsearched), but already killed by BTO/fuel/drift/SST.",
+          "sources": [
+            "04"
+          ]
+        }
+      },
+      "tally": {
+        "PASS": 4,
+        "CONDITIONAL": 0,
+        "FALSIFIED": 5
+      }
+    },
+    {
+      "id": "H-G",
+      "name": "Piloted Controlled Glide (+50 to +115 NM East, Blelly/Marchand)",
+      "region": "33\u00b0S\u201336\u00b0S, +50 to +115 NM East of 7th Arc",
+      "verdict": "FALSIFIED",
+      "bayesian_posterior": "R3 (only if 00:19:37 BFO discarded): out-of-corridor tail 37.4%; FALSIFIED by 00:19Z BFO",
+      "scores": {
+        "C1_bto": {
+          "status": "PASS",
+          "metric": "Crosses Arcs 2\u20137 on schedule",
+          "detail": "Glide begins *after* 00:19:29Z Arc 7 ping, so pre-exhaustion Arcs 2\u20137 BTO can match Fork A or Zero-Loiter.",
+          "sources": [
+            "08",
+            "10"
+          ]
+        },
+        "C2_bfo_cruise": {
+          "status": "PASS",
+          "metric": "Cruise BFOs match pre-00:19Z",
+          "detail": "Pre-exhaustion cruise BFOs (18:39Z\u201300:11Z) are identical to the corresponding 7th-Arc crossing track.",
+          "sources": [
+            "08",
+            "10"
+          ]
+        },
+        "C3_bfo_0019_dive": {
+          "status": "FALSIFIED",
+          "metric": "log10 BF = -428.5 (-147.5 @\u00b130 Hz)",
+          "detail": "All 7 9M-MRO SDU reboots have POSITIVE OCXO drift (+160.8 Hz, \u03c4=95.7 s) which *masks* descent; controlled glide (-1,500..-2,000 fpm) is crushed by log10 BF = -428.5 (single-point caveat: Perth GES raw BER/C/N0 on 00:19:37 -2 Hz).",
+          "sources": [
+            "05"
+          ]
+        },
+        "C4_fuel_wind": {
+          "status": "CONDITIONAL",
+          "metric": "Max L/D=19 glide 109\u2013123 NM",
+          "detail": "Aerodynamically reachable from FL350 (109 NM still air, 123\u2013124 NM downwind at L/D=19), but requires conscious pilot + surviving 00:19Z BFO.",
+          "sources": [
+            "08"
+          ]
+        },
+        "C5_debris_drift": {
+          "status": "PASS",
+          "metric": "Drift insensitive to \u00b1100 NM E/W",
+          "detail": "Indian Ocean drift is insensitive to a +50..+115 NM eastward offset at 34\u00b0S\u201336\u00b0S.",
+          "sources": [
+            "06"
+          ]
+        },
+        "C6_barnacle_sst": {
+          "status": "PASS",
+          "metric": "SST insensitive to \u00b1100 NM E/W",
+          "detail": "OISST at 34\u00b0S\u201336\u00b0S (+50..+115 NM E) remains in 18\u201322\u00b0C Lepas window.",
+          "sources": [
+            "06"
+          ]
+        },
+        "C7_wspr_placebo": {
+          "status": "PASS",
+          "metric": "Null (non-discriminating)",
+          "detail": "WSPR is non-discriminating.",
+          "sources": [
+            "13"
+          ]
+        },
+        "C8_seismic_sofar": {
+          "status": "PASS",
+          "metric": "Gentle ditching < detection floor",
+          "detail": "Consistent with IRIS 14-station null.",
+          "sources": [
+            "03"
+          ]
+        },
+        "C9_sonar_holidays": {
+          "status": "PASS",
+          "metric": "100% unsearched > +40 NM East",
+          "detail": "Everything > +40 NM east of 7th Arc is completely unsearched by ATSB/OI, but requires invalidating the 00:19:37Z BFO (-2 Hz) signal.",
+          "sources": [
+            "04",
+            "05",
+            "14"
+          ]
+        }
+      },
+      "tally": {
+        "PASS": 7,
+        "CONDITIONAL": 1,
+        "FALSIFIED": 1
+      }
+    },
+    {
+      "id": "H-H",
+      "name": "Northern Route (Central Asia / Kazakhstan)",
+      "region": "~45.1\u00b0N, 66.6\u00b0E (Kazakhstan)",
+      "verdict": "FALSIFIED",
+      "bayesian_posterior": "0.0% (mathematically excluded by BFO sign & SIO debris)",
+      "scores": {
+        "C1_bto": {
+          "status": "CONDITIONAL",
+          "metric": "GC RMS 162 \u00b5s (curved path fits)",
+          "detail": "BTO rings are symmetric N/S of Inmarsat 3F1; simple GC gives 162 \u00b5s, and a curved/speed-adjusted northbound route can fit Arcs 2\u20137 BTO.",
+          "sources": [
+            "inmarsat_live"
+          ]
+        },
+        "C2_bfo_cruise": {
+          "status": "FALSIFIED",
+          "metric": "\u0394BFO -8.1 vs +141.0 Hz (30.2\u03c3)",
+          "detail": "OPPOSITE SIGN: Observed BFO rises +141.0 Hz (111\u2192252 Hz, 19:41\u219200:11Z), while northbound predicts -8.1 Hz. Even with free bias, Arcs 2\u20136 \u03c7\u00b2=912.4 (30.2\u03c3, log10 BF=-196.8); fixed-bias all-7 \u03c7\u00b2=1244.5 (35.3\u03c3).",
+          "sources": [
+            "inmarsat_live",
+            "08"
+          ]
+        },
+        "C3_bfo_0019_dive": {
+          "status": "FALSIFIED",
+          "metric": "Landlocked / opposite-hemisphere Doppler",
+          "detail": "00:19Z SDU reboot + steep descent occurred over the Southern Indian Ocean, not Central Asia.",
+          "sources": [
+            "05",
+            "inmarsat_live"
+          ]
+        },
+        "C4_fuel_wind": {
+          "status": "CONDITIONAL",
+          "metric": "Range ~2,800 NM feasible (~469 kt)",
+          "detail": "Fuel endurance alone could reach Kazakhstan (~2,800 NM), though overflying India/China/Central Asia military radar without detection is implausible.",
+          "sources": [
+            "inmarsat_live"
+          ]
+        },
+        "C5_debris_drift": {
+          "status": "FALSIFIED",
+          "metric": "0.0% (20+ confirmed SIO debris items)",
+          "detail": "Confirmed 9M-MRO flaperon (R\u00e9union) + 20+ MH370 debris items on W Indian Ocean beaches cannot drift from landlocked Kazakhstan.",
+          "sources": [
+            "06"
+          ]
+        },
+        "C6_barnacle_sst": {
+          "status": "FALSIFIED",
+          "metric": "0.0% (pelagic Lepas marine barnacles)",
+          "detail": "Pelagic marine Lepas anatifera barnacles on the 9M-MRO flaperon prove oceanic immersion in 18\u201322\u00b0C SIO waters.",
+          "sources": [
+            "06"
+          ]
+        },
+        "C7_wspr_placebo": {
+          "status": "PASS",
+          "metric": "Null (non-discriminating)",
+          "detail": "WSPR is non-discriminating.",
+          "sources": [
+            "13"
+          ]
+        },
+        "C8_seismic_sofar": {
+          "status": "CONDITIONAL",
+          "metric": "Overland crash would trigger local seismic/radar",
+          "detail": "SIO IRIS/CTBTO audit does not cover Kazakhstan, but overland B777 impact would be seen by dense regional seismic/ATC networks.",
+          "sources": [
+            "03"
+          ]
+        },
+        "C9_sonar_holidays": {
+          "status": "FALSIFIED",
+          "metric": "N/A (overland / non-marine)",
+          "detail": "Not an underwater sonar-holiday problem; landlocked desert/steppe.",
+          "sources": [
+            "04"
+          ]
+        }
+      },
+      "tally": {
+        "PASS": 1,
+        "CONDITIONAL": 3,
+        "FALSIFIED": 5
+      }
+    },
+    {
+      "id": "H-I",
+      "name": "Vincent Lyne 'Penang Hole' (~33\u00b0S, 101\u00b0E, Broken Ridge 6,000 m)",
+      "region": "33.0\u00b0S, 101.0\u00b0E (221\u2013287 NM East of 7th Arc)",
+      "verdict": "FALSIFIED",
+      "bayesian_posterior": "0.0% (outside 7th Arc by 221\u2013287 NM; >50\u03c3 BTO & >1.9\u00d7 max glide)",
+      "scores": {
+        "C1_bto": {
+          "status": "FALSIFIED",
+          "metric": "+2188 \u00b5s (+50.9\u03c3); 221\u2013287 NM E",
+          "detail": "7th Arc at 33.0\u00b0S is 95.302\u00b0E (286.9 NM west of 101\u00b0E); closest 7th-Arc point (-30.76\u00b0S, 97.560\u00b0E) is still 221.0 NM away. BTO at (33\u00b0S, 101\u00b0E) = 20588 vs 18400 \u00b5s (+50.9\u03c3).",
+          "sources": [
+            "inmarsat_live",
+            "08"
+          ]
+        },
+        "C2_bfo_cruise": {
+          "status": "CONDITIONAL",
+          "metric": "Pre-00:19Z track could reach 31\u201333\u00b0S with loiter",
+          "detail": "Requires ~50\u201360 min loiter to reach 31\u201333\u00b0S on Arc 7, then fails catastrophically on post-Arc-7 distance & BTO.",
+          "sources": [
+            "08"
+          ]
+        },
+        "C3_bfo_0019_dive": {
+          "status": "FALSIFIED",
+          "metric": "log10 BF = -428.5 (requires controlled glide)",
+          "detail": "Lyne's controlled-ditching-into-hole scenario is falsified by 00:19Z BFO accelerating dive (log10 BF = -428.5, -147.5 even at \u00b130 Hz).",
+          "sources": [
+            "05"
+          ]
+        },
+        "C4_fuel_wind": {
+          "status": "FALSIFIED",
+          "metric": "Needs 221\u2013287 NM glide (1.80\u00d7\u20132.34\u00d7 max)",
+          "detail": "After 00:19:29Z fuel exhaustion on 7th Arc, max B777-200ER unpowered glide (FL350, L/D=19, downwind) is 122.8 NM (136.8 NM from FL390) \u2014 physically impossible to reach 221.0\u2013286.9 NM east without fuel.",
+          "sources": [
+            "08",
+            "inmarsat_live"
+          ]
+        },
+        "C5_debris_drift": {
+          "status": "PASS",
+          "metric": "33\u00b0S band P=14.9%",
+          "detail": "Latitude ~33\u00b0S is drift-compatible, though 101\u00b0E is east of the 7th Arc.",
+          "sources": [
+            "06"
+          ]
+        },
+        "C6_barnacle_sst": {
+          "status": "PASS",
+          "metric": "SST 20.65\u00b0C",
+          "detail": "33\u00b0S OISST lies inside the 18\u201322\u00b0C Lepas thermal window.",
+          "sources": [
+            "06"
+          ]
+        },
+        "C7_wspr_placebo": {
+          "status": "PASS",
+          "metric": "Null (non-discriminating)",
+          "detail": "Does not rely on WSPR.",
+          "sources": [
+            "13"
+          ]
+        },
+        "C8_seismic_sofar": {
+          "status": "PASS",
+          "metric": "Null (non-discriminating)",
+          "detail": "Consistent with IRIS 14-station null.",
+          "sources": [
+            "03"
+          ]
+        },
+        "C9_sonar_holidays": {
+          "status": "PASS",
+          "metric": "100% unsearched (>220 NM E of 7th Arc)",
+          "detail": "Unsearched solely because it lies 221\u2013287 NM outside the physically reachable 7th-Arc corridor.",
+          "sources": [
+            "04",
+            "inmarsat_live"
+          ]
+        }
+      },
+      "tally": {
+        "PASS": 5,
+        "CONDITIONAL": 1,
+        "FALSIFIED": 3
+      }
+    }
+  ]
+}

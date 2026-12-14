@@ -1,0 +1,4796 @@
+{
+  "metadata": {
+    "title": "MH370 Wave 4 Worker 6: Master 3-Harness Fork A Target Unification & NCI iy57 Package",
+    "social_embargo": "
+    "generated_utc": "2026-12-14T19:48:33Z",
+    "nci_ticket": "pending NCI `iy57` data request",
+    "total_raw_targets_ingested": 45,
+    "counts_by_harness": {
+      "Antigravity": 10,
+      "Claude": 9,
+      "Codex": 26
+    },
+    "total_deduplicated_clusters": 26,
+    "fork_a_clusters": 14,
+    "multi_harness_clusters": 4,
+    "triple_criteria_fork_a_clusters": [
+      "U-01",
+      "U-05"
+    ],
+    "armada_sustained_dwell_fix_counts": {
+      "phase_1_precontract": 54,
+      "phase_2_official_2025": 323,
+      "phase_3_official_2025_26": 436,
+      "phase_4_dec_2026": 336
+    }
+  },
+  "master_clusters": [
+    {
+      "rep_id": "MH370-H01",
+      "member_ids": [
+        "MH370-H01",
+        "CODEX-B568"
+      ],
+      "n_members": 2,
+      "harnesses": [
+        "Antigravity",
+        "Codex"
+      ],
+      "n_harnesses": 2,
+      "region_band": "Fork A (34.0S-36.0S)",
+      "in_fork_a": true,
+      "tier": "TIER 1 \u2014 MULTI-HARNESS CONVERGENCE",
+      "lat": -34.5151,
+      "lon": 93.8486,
+      "arc_offset_nm": 13.13,
+      "arc_offset_label": "13.1 NM E",
+      "has_proven_50m_gmrt_shadow": true,
+      "has_phase_invariant_gmrt_shadow": true,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": true,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 30.23,
+      "phase1_precontract_overlap_pct": 1.19,
+      "consensus_score": 135.23,
+      "unified_id": "U-01",
+      "consensus_rank": 1
+    },
+    {
+      "rep_id": "MH370-H10",
+      "member_ids": [
+        "MH370-H10",
+        "CLAUDE-L1",
+        "CLAUDE-B3",
+        "CLAUDE-B7",
+        "CODEX-M167-FE0196",
+        "CODEX-SITE-12062",
+        "CODEX-SITE-A"
+      ],
+      "n_members": 7,
+      "harnesses": [
+        "Antigravity",
+        "Claude",
+        "Codex"
+      ],
+      "n_harnesses": 3,
+      "region_band": "Fork A (34.0S-36.0S)",
+      "in_fork_a": true,
+      "tier": "TIER 1 \u2014 MULTI-HARNESS CONVERGENCE",
+      "lat": -34.4607,
+      "lon": 93.0789,
+      "arc_offset_nm": -15.73,
+      "arc_offset_label": "15.7 NM W",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": true,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 22.61,
+      "phase1_precontract_overlap_pct": 29.59,
+      "consensus_score": 133.66,
+      "unified_id": "U-02",
+      "consensus_rank": 2
+    },
+    {
+      "rep_id": "CODEX-B439",
+      "member_ids": [
+        "CODEX-B439",
+        "CODEX-B438",
+        "CLAUDE-B8"
+      ],
+      "n_members": 3,
+      "harnesses": [
+        "Claude",
+        "Codex"
+      ],
+      "n_harnesses": 2,
+      "region_band": "Fork A (34.0S-36.0S)",
+      "in_fork_a": true,
+      "tier": "TIER 1 \u2014 MULTI-HARNESS CONVERGENCE",
+      "lat": -34.17561,
+      "lon": 93.83234,
+      "arc_offset_nm": -1.94,
+      "arc_offset_label": "1.9 NM W",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": true,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 60.85,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 109.88,
+      "unified_id": "U-03",
+      "consensus_rank": 3
+    },
+    {
+      "rep_id": "CODEX-B673",
+      "member_ids": [
+        "CODEX-B673",
+        "CLAUDE-B5",
+        "CODEX-B692",
+        "CLAUDE-B6"
+      ],
+      "n_members": 4,
+      "harnesses": [
+        "Claude",
+        "Codex"
+      ],
+      "n_harnesses": 2,
+      "region_band": "Fork A (34.0S-36.0S)",
+      "in_fork_a": true,
+      "tier": "TIER 1 \u2014 MULTI-HARNESS CONVERGENCE",
+      "lat": -34.56129,
+      "lon": 93.2025,
+      "arc_offset_nm": -7.14,
+      "arc_offset_label": "7.1 NM W",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": true,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 54.36,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 108.39,
+      "unified_id": "U-04",
+      "consensus_rank": 4
+    },
+    {
+      "rep_id": "MH370-H04",
+      "member_ids": [
+        "MH370-H04"
+      ],
+      "n_members": 1,
+      "harnesses": [
+        "Antigravity"
+      ],
+      "n_harnesses": 1,
+      "region_band": "Fork A (34.0S-36.0S)",
+      "in_fork_a": true,
+      "tier": "TIER 2 \u2014 SINGLE-HARNESS VERIFIED FORK A",
+      "lat": -34.8554,
+      "lon": 92.5,
+      "arc_offset_nm": -18.01,
+      "arc_offset_label": "18.0 NM W",
+      "has_proven_50m_gmrt_shadow": true,
+      "has_phase_invariant_gmrt_shadow": true,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": true,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 14.84,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 102.3,
+      "unified_id": "U-05",
+      "consensus_rank": 5
+    },
+    {
+      "rep_id": "MH370-H02",
+      "member_ids": [
+        "MH370-H02"
+      ],
+      "n_members": 1,
+      "harnesses": [
+        "Antigravity"
+      ],
+      "n_harnesses": 1,
+      "region_band": "Fork A (34.0S-36.0S)",
+      "in_fork_a": true,
+      "tier": "TIER 2 \u2014 SINGLE-HARNESS VERIFIED FORK A",
+      "lat": -35.2504,
+      "lon": 92.3898,
+      "arc_offset_nm": -4.17,
+      "arc_offset_label": "4.2 NM W",
+      "has_proven_50m_gmrt_shadow": true,
+      "has_phase_invariant_gmrt_shadow": true,
+      "has_proven_phase2_mosaic_blank": false,
+      "survives_both_dhj0_conventions": false,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 29.14,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 89.43,
+      "unified_id": "U-06",
+      "consensus_rank": 6
+    },
+    {
+      "rep_id": "MH370-H03",
+      "member_ids": [
+        "MH370-H03"
+      ],
+      "n_members": 1,
+      "harnesses": [
+        "Antigravity"
+      ],
+      "n_harnesses": 1,
+      "region_band": "Fork A (34.0S-36.0S)",
+      "in_fork_a": true,
+      "tier": "TIER 2 \u2014 SINGLE-HARNESS VERIFIED FORK A",
+      "lat": -35.4356,
+      "lon": 91.7039,
+      "arc_offset_nm": -18.3,
+      "arc_offset_label": "18.3 NM W",
+      "has_proven_50m_gmrt_shadow": true,
+      "has_phase_invariant_gmrt_shadow": true,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": true,
+      "zero_official_armada_234": false,
+      "official_armada_234_overlap_pct": 44.96,
+      "official_armada_234_min_dist_km": 10.16,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 87.13,
+      "unified_id": "U-07",
+      "consensus_rank": 7
+    },
+    {
+      "rep_id": "CLAUDE-L2",
+      "member_ids": [
+        "CLAUDE-L2",
+        "CLAUDE-B4"
+      ],
+      "n_members": 2,
+      "harnesses": [
+        "Claude"
+      ],
+      "n_harnesses": 1,
+      "region_band": "Fork A (34.0S-36.0S)",
+      "in_fork_a": true,
+      "tier": "TIER 2 \u2014 SINGLE-HARNESS VERIFIED FORK A",
+      "lat": -34.481,
+      "lon": 93.296,
+      "arc_offset_nm": -7.41,
+      "arc_offset_label": "7.4 NM W",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": true,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 66.94,
+      "phase1_precontract_overlap_pct": 67.11,
+      "consensus_score": 78.28,
+      "unified_id": "U-08",
+      "consensus_rank": 8
+    },
+    {
+      "rep_id": "CODEX-M167-FE0194",
+      "member_ids": [
+        "CODEX-M167-FE0194"
+      ],
+      "n_members": 1,
+      "harnesses": [
+        "Codex"
+      ],
+      "n_harnesses": 1,
+      "region_band": "Fork A (34.0S-36.0S)",
+      "in_fork_a": true,
+      "tier": "TIER 2 \u2014 SINGLE-HARNESS VERIFIED FORK A",
+      "lat": -34.68157,
+      "lon": 92.77102,
+      "arc_offset_nm": -16.55,
+      "arc_offset_label": "16.6 NM W",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": true,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 18.06,
+      "phase1_precontract_overlap_pct": 92.88,
+      "consensus_score": 73.16,
+      "unified_id": "U-09",
+      "consensus_rank": 9
+    },
+    {
+      "rep_id": "CODEX-SITE-1005",
+      "member_ids": [
+        "CODEX-SITE-1005"
+      ],
+      "n_members": 1,
+      "harnesses": [
+        "Codex"
+      ],
+      "n_harnesses": 1,
+      "region_band": "Fork A (34.0S-36.0S)",
+      "in_fork_a": true,
+      "tier": "TIER 2 \u2014 SINGLE-HARNESS VERIFIED FORK A",
+      "lat": -35.82356,
+      "lon": 92.40706,
+      "arc_offset_nm": 21.9,
+      "arc_offset_label": "21.9 NM E",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": true,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 28.51,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 70.17,
+      "unified_id": "U-10",
+      "consensus_rank": 10
+    },
+    {
+      "rep_id": "MH370-H07",
+      "member_ids": [
+        "MH370-H07"
+      ],
+      "n_members": 1,
+      "harnesses": [
+        "Antigravity"
+      ],
+      "n_harnesses": 1,
+      "region_band": "Fork A (34.0S-36.0S)",
+      "in_fork_a": true,
+      "tier": "TIER 3 \u2014 FORK A SECONDARY / RECORDS CHECK",
+      "lat": -35.0645,
+      "lon": 92.7451,
+      "arc_offset_nm": -0.6,
+      "arc_offset_label": "0.6 NM W",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": false,
+      "survives_both_dhj0_conventions": false,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 46.69,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 59.99,
+      "unified_id": "U-11",
+      "consensus_rank": 11
+    },
+    {
+      "rep_id": "MH370-H08",
+      "member_ids": [
+        "MH370-H08"
+      ],
+      "n_members": 1,
+      "harnesses": [
+        "Antigravity"
+      ],
+      "n_harnesses": 1,
+      "region_band": "Fork A (34.0S-36.0S)",
+      "in_fork_a": true,
+      "tier": "TIER 3 \u2014 FORK A SECONDARY / RECORDS CHECK",
+      "lat": -34.6514,
+      "lon": 93.5504,
+      "arc_offset_nm": 8.68,
+      "arc_offset_label": "8.7 NM E",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": false,
+      "survives_both_dhj0_conventions": false,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 43.99,
+      "phase1_precontract_overlap_pct": 0.45,
+      "consensus_score": 57.69,
+      "unified_id": "U-12",
+      "consensus_rank": 12
+    },
+    {
+      "rep_id": "CLAUDE-EQ-175",
+      "member_ids": [
+        "CLAUDE-EQ-175"
+      ],
+      "n_members": 1,
+      "harnesses": [
+        "Claude"
+      ],
+      "n_harnesses": 1,
+      "region_band": "Fork A (34.0S-36.0S)",
+      "in_fork_a": true,
+      "tier": "TIER 3 \u2014 FORK A SECONDARY / RECORDS CHECK",
+      "lat": -34.639,
+      "lon": 92.785,
+      "arc_offset_nm": -17.95,
+      "arc_offset_label": "17.9 NM W",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": true,
+      "zero_official_armada_234": false,
+      "official_armada_234_overlap_pct": 6.08,
+      "official_armada_234_min_dist_km": 18.24,
+      "phase1_precontract_overlap_pct": 12.08,
+      "consensus_score": 57.33,
+      "unified_id": "U-13",
+      "consensus_rank": 13
+    },
+    {
+      "rep_id": "MH370-H06",
+      "member_ids": [
+        "MH370-H06"
+      ],
+      "n_members": 1,
+      "harnesses": [
+        "Antigravity"
+      ],
+      "n_harnesses": 1,
+      "region_band": "Fork A (34.0S-36.0S)",
+      "in_fork_a": true,
+      "tier": "TIER 3 \u2014 FORK A SECONDARY / RECORDS CHECK",
+      "lat": -34.8003,
+      "lon": 93.5101,
+      "arc_offset_nm": 13.73,
+      "arc_offset_label": "13.7 NM E",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": false,
+      "survives_both_dhj0_conventions": false,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 33.51,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 54.87,
+      "unified_id": "U-14",
+      "consensus_rank": 14
+    },
+    {
+      "rep_id": "CODEX-B384",
+      "member_ids": [
+        "CODEX-B384",
+        "CODEX-B383"
+      ],
+      "n_members": 2,
+      "harnesses": [
+        "Codex"
+      ],
+      "n_harnesses": 1,
+      "region_band": "North of Fork A (32.9S-34.0S)",
+      "in_fork_a": false,
+      "tier": "ANNEX \u2014 NORTH OF FORK A (32.9S-34.0S)",
+      "lat": -33.98868,
+      "lon": 94.05686,
+      "arc_offset_nm": -1.99,
+      "arc_offset_label": "2.0 NM W",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": true,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 65.9,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 27.95,
+      "unified_id": "U-15",
+      "consensus_rank": 15
+    },
+    {
+      "rep_id": "CODEX-B121",
+      "member_ids": [
+        "CODEX-B121",
+        "CODEX-B122"
+      ],
+      "n_members": 2,
+      "harnesses": [
+        "Codex"
+      ],
+      "n_harnesses": 1,
+      "region_band": "North of Fork A (32.9S-34.0S)",
+      "in_fork_a": false,
+      "tier": "ANNEX \u2014 NORTH OF FORK A (32.9S-34.0S)",
+      "lat": -33.40954,
+      "lon": 94.8483,
+      "arc_offset_nm": 2.14,
+      "arc_offset_label": "2.1 NM E",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": true,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 67.68,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 27.95,
+      "unified_id": "U-16",
+      "consensus_rank": 16
+    },
+    {
+      "rep_id": "CODEX-B349",
+      "member_ids": [
+        "CODEX-B349",
+        "CODEX-B365"
+      ],
+      "n_members": 2,
+      "harnesses": [
+        "Codex"
+      ],
+      "n_harnesses": 1,
+      "region_band": "North of Fork A (32.9S-34.0S)",
+      "in_fork_a": false,
+      "tier": "ANNEX \u2014 NORTH OF FORK A (32.9S-34.0S)",
+      "lat": -33.9264,
+      "lon": 94.26588,
+      "arc_offset_nm": 2.81,
+      "arc_offset_label": "2.8 NM E",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": true,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 51.62,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 27.91,
+      "unified_id": "U-17",
+      "consensus_rank": 17
+    },
+    {
+      "rep_id": "CODEX-B57",
+      "member_ids": [
+        "CODEX-B57"
+      ],
+      "n_members": 1,
+      "harnesses": [
+        "Codex"
+      ],
+      "n_harnesses": 1,
+      "region_band": "North of Fork A (32.9S-34.0S)",
+      "in_fork_a": false,
+      "tier": "ANNEX \u2014 NORTH OF FORK A (32.9S-34.0S)",
+      "lat": -32.99001,
+      "lon": 95.42122,
+      "arc_offset_nm": 5.99,
+      "arc_offset_label": "6.0 NM E",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": true,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 119.08,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 27.6,
+      "unified_id": "U-18",
+      "consensus_rank": 18
+    },
+    {
+      "rep_id": "CODEX-B316",
+      "member_ids": [
+        "CODEX-B316",
+        "CODEX-B317"
+      ],
+      "n_members": 2,
+      "harnesses": [
+        "Codex"
+      ],
+      "n_harnesses": 1,
+      "region_band": "North of Fork A (32.9S-34.0S)",
+      "in_fork_a": false,
+      "tier": "ANNEX \u2014 NORTH OF FORK A (32.9S-34.0S)",
+      "lat": -33.87399,
+      "lon": 94.45421,
+      "arc_offset_nm": 7.28,
+      "arc_offset_label": "7.3 NM E",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": true,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 42.82,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 27.42,
+      "unified_id": "U-19",
+      "consensus_rank": 19
+    },
+    {
+      "rep_id": "CODEX-B1302",
+      "member_ids": [
+        "CODEX-B1302"
+      ],
+      "n_members": 1,
+      "harnesses": [
+        "Codex"
+      ],
+      "n_harnesses": 1,
+      "region_band": "Diamantina (37.0S-38.0S)",
+      "in_fork_a": false,
+      "tier": "ANNEX \u2014 DIAMANTINA (37.0S-38.0S)",
+      "lat": -37.94155,
+      "lon": 87.82791,
+      "arc_offset_nm": -15.14,
+      "arc_offset_label": "15.1 NM W",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": true,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 377.37,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 25.9,
+      "unified_id": "U-20",
+      "consensus_rank": 20
+    },
+    {
+      "rep_id": "CODEX-B238",
+      "member_ids": [
+        "CODEX-B238"
+      ],
+      "n_members": 1,
+      "harnesses": [
+        "Codex"
+      ],
+      "n_harnesses": 1,
+      "region_band": "North of Fork A (32.9S-34.0S)",
+      "in_fork_a": false,
+      "tier": "ANNEX \u2014 NORTH OF FORK A (32.9S-34.0S)",
+      "lat": -33.7661,
+      "lon": 94.84379,
+      "arc_offset_nm": 16.77,
+      "arc_offset_label": "16.8 NM E",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": true,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 30.15,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 25.56,
+      "unified_id": "U-21",
+      "consensus_rank": 21
+    },
+    {
+      "rep_id": "CODEX-1005-ALT-ENC",
+      "member_ids": [
+        "CODEX-1005-ALT-ENC"
+      ],
+      "n_members": 1,
+      "harnesses": [
+        "Codex"
+      ],
+      "n_harnesses": 1,
+      "region_band": "South Transition (36.0S-37.0S)",
+      "in_fork_a": false,
+      "tier": "ANNEX \u2014 SOUTH TRANSITION (36.0S-37.0S)",
+      "lat": -36.16084,
+      "lon": 92.03169,
+      "arc_offset_nm": 24.95,
+      "arc_offset_label": "25.0 NM E",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": true,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 14.31,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 24.07,
+      "unified_id": "U-22",
+      "consensus_rank": 22
+    },
+    {
+      "rep_id": "MH370-H09",
+      "member_ids": [
+        "MH370-H09"
+      ],
+      "n_members": 1,
+      "harnesses": [
+        "Antigravity"
+      ],
+      "n_harnesses": 1,
+      "region_band": "Diamantina (37.0S-38.0S)",
+      "in_fork_a": false,
+      "tier": "ANNEX \u2014 DIAMANTINA (37.0S-38.0S)",
+      "lat": -37.3902,
+      "lon": 89.1075,
+      "arc_offset_nm": -6.34,
+      "arc_offset_label": "6.3 NM W",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": false,
+      "survives_both_dhj0_conventions": false,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 253.77,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 20.55,
+      "unified_id": "U-23",
+      "consensus_rank": 23
+    },
+    {
+      "rep_id": "MH370-H05",
+      "member_ids": [
+        "MH370-H05"
+      ],
+      "n_members": 1,
+      "harnesses": [
+        "Antigravity"
+      ],
+      "n_harnesses": 1,
+      "region_band": "Diamantina (37.0S-38.0S)",
+      "in_fork_a": false,
+      "tier": "ANNEX \u2014 DIAMANTINA (37.0S-38.0S)",
+      "lat": -37.7027,
+      "lon": 88.4497,
+      "arc_offset_nm": -9.77,
+      "arc_offset_label": "9.8 NM W",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": false,
+      "survives_both_dhj0_conventions": false,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 319.06,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 20.0,
+      "unified_id": "U-24",
+      "consensus_rank": 24
+    },
+    {
+      "rep_id": "CODEX-B1136",
+      "member_ids": [
+        "CODEX-B1136"
+      ],
+      "n_members": 1,
+      "harnesses": [
+        "Codex"
+      ],
+      "n_harnesses": 1,
+      "region_band": "South Transition (36.0S-37.0S)",
+      "in_fork_a": false,
+      "tier": "ANNEX \u2014 SOUTH TRANSITION (36.0S-37.0S)",
+      "lat": -36.68881,
+      "lon": 91.33182,
+      "arc_offset_nm": 27.01,
+      "arc_offset_label": "27.0 NM E",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": false,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 71.85,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 19.59,
+      "unified_id": "U-25",
+      "consensus_rank": 25
+    },
+    {
+      "rep_id": "CODEX-B1120",
+      "member_ids": [
+        "CODEX-B1120",
+        "CODEX-B1119"
+      ],
+      "n_members": 2,
+      "harnesses": [
+        "Codex"
+      ],
+      "n_harnesses": 1,
+      "region_band": "South Transition (36.0S-37.0S)",
+      "in_fork_a": false,
+      "tier": "ANNEX \u2014 SOUTH TRANSITION (36.0S-37.0S)",
+      "lat": -36.57761,
+      "lon": 91.70403,
+      "arc_offset_nm": 33.5,
+      "arc_offset_label": "33.5 NM E",
+      "has_proven_50m_gmrt_shadow": false,
+      "has_phase_invariant_gmrt_shadow": false,
+      "has_proven_phase2_mosaic_blank": true,
+      "survives_both_dhj0_conventions": false,
+      "zero_official_armada_234": true,
+      "official_armada_234_overlap_pct": 0.0,
+      "official_armada_234_min_dist_km": 36.71,
+      "phase1_precontract_overlap_pct": 0.0,
+      "consensus_score": 18.98,
+      "unified_id": "U-26",
+      "consensus_rank": 26
+    }
+  ],
+  "cross_harness_matches": [
+    {
+      "id_a": "CLAUDE-B8",
+      "harness_a": "Claude",
+      "id_b": "CODEX-B438",
+      "harness_b": "Codex",
+      "centroid_dist_km": 0.101,
+      "edge_dist_km": 0.0,
+      "overlap_area_km2": 0.1565,
+      "spatially_overlapping": true
+    },
+    {
+      "id_a": "CLAUDE-B5",
+      "harness_a": "Claude",
+      "id_b": "CODEX-B673",
+      "harness_b": "Codex",
+      "centroid_dist_km": 0.15,
+      "edge_dist_km": 0.0,
+      "overlap_area_km2": 3.3015,
+      "spatially_overlapping": true
+    },
+    {
+      "id_a": "CLAUDE-B6",
+      "harness_a": "Claude",
+      "id_b": "CODEX-B692",
+      "harness_b": "Codex",
+      "centroid_dist_km": 0.38,
+      "edge_dist_km": 0.0,
+      "overlap_area_km2": 0.5494,
+      "spatially_overlapping": true
+    },
+    {
+      "id_a": "MH370-H01",
+      "harness_a": "Antigravity",
+      "id_b": "CODEX-B568",
+      "harness_b": "Codex",
+      "centroid_dist_km": 3.978,
+      "edge_dist_km": 0.0,
+      "overlap_area_km2": 0.0932,
+      "spatially_overlapping": true
+    },
+    {
+      "id_a": "CLAUDE-EQ-175",
+      "harness_a": "Claude",
+      "id_b": "CODEX-M167-FE0194",
+      "harness_b": "Codex",
+      "centroid_dist_km": 4.893,
+      "edge_dist_km": 0.0,
+      "overlap_area_km2": 0.7841,
+      "spatially_overlapping": true
+    },
+    {
+      "id_a": "CLAUDE-EQ-175",
+      "harness_a": "Claude",
+      "id_b": "CODEX-M167-FE0196",
+      "harness_b": "Codex",
+      "centroid_dist_km": 13.492,
+      "edge_dist_km": 0.0,
+      "overlap_area_km2": 0.7841,
+      "spatially_overlapping": true
+    },
+    {
+      "id_a": "MH370-H10",
+      "harness_a": "Antigravity",
+      "id_b": "CLAUDE-L1",
+      "harness_b": "Claude",
+      "centroid_dist_km": 17.878,
+      "edge_dist_km": 0.0,
+      "overlap_area_km2": 0.4028,
+      "spatially_overlapping": true
+    },
+    {
+      "id_a": "CLAUDE-EQ-175",
+      "harness_a": "Claude",
+      "id_b": "CODEX-SITE-A",
+      "harness_b": "Codex",
+      "centroid_dist_km": 20.811,
+      "edge_dist_km": 0.0,
+      "overlap_area_km2": 0.196,
+      "spatially_overlapping": true
+    },
+    {
+      "id_a": "CLAUDE-EQ-175",
+      "harness_a": "Claude",
+      "id_b": "CODEX-SITE-12062",
+      "harness_b": "Codex",
+      "centroid_dist_km": 23.894,
+      "edge_dist_km": 0.0,
+      "overlap_area_km2": 0.196,
+      "spatially_overlapping": true
+    },
+    {
+      "id_a": "CLAUDE-L1",
+      "harness_a": "Claude",
+      "id_b": "CODEX-M167-FE0196",
+      "harness_b": "Codex",
+      "centroid_dist_km": 24.732,
+      "edge_dist_km": 0.0,
+      "overlap_area_km2": 0.2661,
+      "spatially_overlapping": true
+    },
+    {
+      "id_a": "MH370-H10",
+      "harness_a": "Antigravity",
+      "id_b": "CLAUDE-EQ-175",
+      "harness_b": "Claude",
+      "centroid_dist_km": 33.45,
+      "edge_dist_km": 0.0,
+      "overlap_area_km2": 34.3232,
+      "spatially_overlapping": true
+    },
+    {
+      "id_a": "CLAUDE-L1",
+      "harness_a": "Claude",
+      "id_b": "CODEX-SITE-A",
+      "harness_b": "Codex",
+      "centroid_dist_km": 35.06,
+      "edge_dist_km": 0.0,
+      "overlap_area_km2": 0.196,
+      "spatially_overlapping": true
+    },
+    {
+      "id_a": "MH370-H04",
+      "harness_a": "Antigravity",
+      "id_b": "CLAUDE-EQ-175",
+      "harness_b": "Claude",
+      "centroid_dist_km": 35.459,
+      "edge_dist_km": 0.0,
+      "overlap_area_km2": 84.0575,
+      "spatially_overlapping": true
+    },
+    {
+      "id_a": "CLAUDE-EQ-175",
+      "harness_a": "Claude",
+      "id_b": "CODEX-B692",
+      "harness_b": "Codex",
+      "centroid_dist_km": 36.787,
+      "edge_dist_km": 0.0,
+      "overlap_area_km2": 0.5717,
+      "spatially_overlapping": true
+    },
+    {
+      "id_a": "CLAUDE-L1",
+      "harness_a": "Claude",
+      "id_b": "CODEX-SITE-12062",
+      "harness_b": "Codex",
+      "centroid_dist_km": 38.237,
+      "edge_dist_km": 0.0,
+      "overlap_area_km2": 0.196,
+      "spatially_overlapping": true
+    },
+    {
+      "id_a": "CLAUDE-EQ-175",
+      "harness_a": "Claude",
+      "id_b": "CODEX-B673",
+      "harness_b": "Codex",
+      "centroid_dist_km": 39.256,
+      "edge_dist_km": 0.0,
+      "overlap_area_km2": 3.3015,
+      "spatially_overlapping": true
+    },
+    {
+      "id_a": "MH370-H07",
+      "harness_a": "Antigravity",
+      "id_b": "CLAUDE-EQ-175",
+      "harness_b": "Claude",
+      "centroid_dist_km": 47.345,
+      "edge_dist_km": 0.0,
+      "overlap_area_km2": 0.149,
+      "spatially_overlapping": true
+    },
+    {
+      "id_a": "MH370-H03",
+      "harness_a": "Antigravity",
+      "id_b": "CODEX-CTRL-U2B",
+      "harness_b": "Codex",
+      "centroid_dist_km": 23.168,
+      "edge_dist_km": 0.057,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "CLAUDE-B8",
+      "harness_a": "Claude",
+      "id_b": "CODEX-B439",
+      "harness_b": "Codex",
+      "centroid_dist_km": 0.74,
+      "edge_dist_km": 0.169,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "CLAUDE-B5",
+      "harness_a": "Claude",
+      "id_b": "CODEX-B692",
+      "harness_b": "Codex",
+      "centroid_dist_km": 2.939,
+      "edge_dist_km": 0.497,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "CLAUDE-B6",
+      "harness_a": "Claude",
+      "id_b": "CODEX-B673",
+      "harness_b": "Codex",
+      "centroid_dist_km": 2.853,
+      "edge_dist_km": 0.635,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "CLAUDE-L2",
+      "harness_a": "Claude",
+      "id_b": "CODEX-B673",
+      "harness_b": "Codex",
+      "centroid_dist_km": 12.37,
+      "edge_dist_km": 1.296,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "CLAUDE-B7",
+      "harness_a": "Claude",
+      "id_b": "CODEX-SITE-12062",
+      "harness_b": "Codex",
+      "centroid_dist_km": 2.554,
+      "edge_dist_km": 1.375,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "CLAUDE-L1",
+      "harness_a": "Claude",
+      "id_b": "CODEX-M167-FE0194",
+      "harness_b": "Codex",
+      "centroid_dist_km": 20.924,
+      "edge_dist_km": 3.11,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "MH370-H04",
+      "harness_a": "Antigravity",
+      "id_b": "CLAUDE-L1",
+      "harness_b": "Claude",
+      "centroid_dist_km": 52.101,
+      "edge_dist_km": 3.707,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "CLAUDE-B7",
+      "harness_a": "Claude",
+      "id_b": "CODEX-SITE-A",
+      "harness_b": "Codex",
+      "centroid_dist_km": 5.203,
+      "edge_dist_km": 3.851,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "CLAUDE-L2",
+      "harness_a": "Claude",
+      "id_b": "CODEX-B692",
+      "harness_b": "Codex",
+      "centroid_dist_km": 15.239,
+      "edge_dist_km": 4.554,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "MH370-H04",
+      "harness_a": "Antigravity",
+      "id_b": "CODEX-SITE-A",
+      "harness_b": "Codex",
+      "centroid_dist_km": 18.326,
+      "edge_dist_km": 7.626,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "CLAUDE-L1",
+      "harness_a": "Claude",
+      "id_b": "CODEX-B673",
+      "harness_b": "Codex",
+      "centroid_dist_km": 21.247,
+      "edge_dist_km": 7.738,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "MH370-H04",
+      "harness_a": "Antigravity",
+      "id_b": "CODEX-SITE-12062",
+      "harness_b": "Codex",
+      "centroid_dist_km": 15.76,
+      "edge_dist_km": 7.973,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "CLAUDE-L1",
+      "harness_a": "Claude",
+      "id_b": "CODEX-B692",
+      "harness_b": "Codex",
+      "centroid_dist_km": 18.862,
+      "edge_dist_km": 8.298,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "MH370-H04",
+      "harness_a": "Antigravity",
+      "id_b": "CLAUDE-B7",
+      "harness_b": "Claude",
+      "centroid_dist_km": 16.004,
+      "edge_dist_km": 8.984,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "MH370-H10",
+      "harness_a": "Antigravity",
+      "id_b": "CLAUDE-B3",
+      "harness_b": "Claude",
+      "centroid_dist_km": 24.89,
+      "edge_dist_km": 10.184,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "MH370-H10",
+      "harness_a": "Antigravity",
+      "id_b": "CLAUDE-L2",
+      "harness_b": "Claude",
+      "centroid_dist_km": 20.072,
+      "edge_dist_km": 12.692,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "CLAUDE-B7",
+      "harness_a": "Claude",
+      "id_b": "CODEX-M167-FE0196",
+      "harness_b": "Codex",
+      "centroid_dist_km": 14.954,
+      "edge_dist_km": 13.109,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "MH370-H10",
+      "harness_a": "Antigravity",
+      "id_b": "CLAUDE-B6",
+      "harness_b": "Claude",
+      "centroid_dist_km": 15.644,
+      "edge_dist_km": 13.127,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "MH370-H10",
+      "harness_a": "Antigravity",
+      "id_b": "CLAUDE-B5",
+      "harness_b": "Claude",
+      "centroid_dist_km": 15.784,
+      "edge_dist_km": 13.413,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "MH370-H10",
+      "harness_a": "Antigravity",
+      "id_b": "CODEX-B673",
+      "harness_b": "Codex",
+      "centroid_dist_km": 15.917,
+      "edge_dist_km": 14.239,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "MH370-H10",
+      "harness_a": "Antigravity",
+      "id_b": "CODEX-B692",
+      "harness_b": "Codex",
+      "centroid_dist_km": 16.024,
+      "edge_dist_km": 14.256,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "MH370-H07",
+      "harness_a": "Antigravity",
+      "id_b": "CLAUDE-B7",
+      "harness_b": "Claude",
+      "centroid_dist_km": 24.108,
+      "edge_dist_km": 17.72,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "CLAUDE-B4",
+      "harness_a": "Claude",
+      "id_b": "CODEX-B673",
+      "harness_b": "Codex",
+      "centroid_dist_km": 21.84,
+      "edge_dist_km": 18.486,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "CLAUDE-B7",
+      "harness_a": "Claude",
+      "id_b": "CODEX-M167-FE0194",
+      "harness_b": "Codex",
+      "centroid_dist_km": 21.153,
+      "edge_dist_km": 19.427,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "CLAUDE-B3",
+      "harness_a": "Claude",
+      "id_b": "CODEX-B673",
+      "harness_b": "Codex",
+      "centroid_dist_km": 23.271,
+      "edge_dist_km": 19.977,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    },
+    {
+      "id_a": "CLAUDE-B4",
+      "harness_a": "Claude",
+      "id_b": "CODEX-B692",
+      "harness_b": "Codex",
+      "centroid_dist_km": 24.692,
+      "edge_dist_km": 21.932,
+      "overlap_area_km2": 0.0,
+      "spatially_overlapping": false
+    }
+  ],
+  "gmrt_pocket_vs_codex_mosaic_checks": [
+    {
+      "agy_target": "MH370-H01",
+      "pocket_type": "top_phase_invariant_pockets",
+      "pocket_rank": 1,
+      "lat": -34.51317,
+      "lon": 93.88521,
+      "area_km2": 0.035,
+      "local_relief_m": 171.5,
+      "nearest_codex_blank_id": "CODEX-B568",
+      "nearest_codex_blank_dist_km": 0.706,
+      "mosaic_250m_blank_primary_pct": 10.74,
+      "mosaic_250m_blank_dhj0valid_pct": 10.74
+    },
+    {
+      "agy_target": "MH370-H01",
+      "pocket_type": "top_phase_invariant_pockets",
+      "pocket_rank": 2,
+      "lat": -34.52367,
+      "lon": 93.82056,
+      "area_km2": 0.03,
+      "local_relief_m": 66.2,
+      "nearest_codex_blank_id": "CODEX-B568",
+      "nearest_codex_blank_dist_km": 6.601,
+      "mosaic_250m_blank_primary_pct": 3.31,
+      "mosaic_250m_blank_dhj0valid_pct": 3.31
+    },
+    {
+      "agy_target": "MH370-H01",
+      "pocket_type": "top_phase_invariant_pockets",
+      "pocket_rank": 3,
+      "lat": -34.52773,
+      "lon": 93.80151,
+      "area_km2": 0.025,
+      "local_relief_m": 149.2,
+      "nearest_codex_blank_id": "CODEX-B568",
+      "nearest_codex_blank_dist_km": 8.395,
+      "mosaic_250m_blank_primary_pct": 3.31,
+      "mosaic_250m_blank_dhj0valid_pct": 3.31
+    },
+    {
+      "agy_target": "MH370-H01",
+      "pocket_type": "top_phase_invariant_pockets",
+      "pocket_rank": 4,
+      "lat": -34.54067,
+      "lon": 93.72955,
+      "area_km2": 0.0125,
+      "local_relief_m": 100.0,
+      "nearest_codex_blank_id": "CODEX-B568",
+      "nearest_codex_blank_dist_km": 15.148,
+      "mosaic_250m_blank_primary_pct": 0.0,
+      "mosaic_250m_blank_dhj0valid_pct": 0.0
+    },
+    {
+      "agy_target": "MH370-H01",
+      "pocket_type": "top_phase_invariant_pockets",
+      "pocket_rank": 5,
+      "lat": -34.52167,
+      "lon": 93.83735,
+      "area_km2": 0.0125,
+      "local_relief_m": 93.3,
+      "nearest_codex_blank_id": "CODEX-B568",
+      "nearest_codex_blank_dist_km": 5.044,
+      "mosaic_250m_blank_primary_pct": 0.0,
+      "mosaic_250m_blank_dhj0valid_pct": 0.0
+    },
+    {
+      "agy_target": "MH370-H01",
+      "pocket_type": "top_dual_look_pockets",
+      "pocket_rank": 1,
+      "lat": -34.5247,
+      "lon": 93.81942,
+      "area_km2": 0.085,
+      "local_relief_m": 157.9,
+      "nearest_codex_blank_id": "CODEX-B568",
+      "nearest_codex_blank_dist_km": 6.72,
+      "mosaic_250m_blank_primary_pct": 0.0,
+      "mosaic_250m_blank_dhj0valid_pct": 0.0
+    },
+    {
+      "agy_target": "MH370-H01",
+      "pocket_type": "top_dual_look_pockets",
+      "pocket_rank": 2,
+      "lat": -34.51328,
+      "lon": 93.88479,
+      "area_km2": 0.08,
+      "local_relief_m": 212.8,
+      "nearest_codex_blank_id": "CODEX-B568",
+      "nearest_codex_blank_dist_km": 0.734,
+      "mosaic_250m_blank_primary_pct": 19.01,
+      "mosaic_250m_blank_dhj0valid_pct": 19.01
+    },
+    {
+      "agy_target": "MH370-H01",
+      "pocket_type": "top_dual_look_pockets",
+      "pocket_rank": 3,
+      "lat": -34.53039,
+      "lon": 93.81377,
+      "area_km2": 0.06,
+      "local_relief_m": 292.4,
+      "nearest_codex_blank_id": "CODEX-B568",
+      "nearest_codex_blank_dist_km": 7.342,
+      "mosaic_250m_blank_primary_pct": 0.0,
+      "mosaic_250m_blank_dhj0valid_pct": 0.0
+    },
+    {
+      "agy_target": "MH370-H01",
+      "pocket_type": "top_dual_look_pockets",
+      "pocket_rank": 4,
+      "lat": -34.52147,
+      "lon": 93.8325,
+      "area_km2": 0.0575,
+      "local_relief_m": 400.1,
+      "nearest_codex_blank_id": "CODEX-B568",
+      "nearest_codex_blank_dist_km": 5.484,
+      "mosaic_250m_blank_primary_pct": 0.0,
+      "mosaic_250m_blank_dhj0valid_pct": 0.0
+    },
+    {
+      "agy_target": "MH370-H01",
+      "pocket_type": "top_dual_look_pockets",
+      "pocket_rank": 5,
+      "lat": -34.47208,
+      "lon": 94.03966,
+      "area_km2": 0.05,
+      "local_relief_m": 214.4,
+      "nearest_codex_blank_id": "CODEX-B568",
+      "nearest_codex_blank_dist_km": 14.431,
+      "mosaic_250m_blank_primary_pct": 100.0,
+      "mosaic_250m_blank_dhj0valid_pct": 100.0
+    },
+    {
+      "agy_target": "MH370-H02",
+      "pocket_type": "top_dual_look_pockets",
+      "pocket_rank": 1,
+      "lat": -35.24139,
+      "lon": 92.36907,
+      "area_km2": 0.085,
+      "local_relief_m": 304.4,
+      "nearest_codex_blank_id": "CODEX-B692",
+      "nearest_codex_blank_dist_km": 104.343,
+      "mosaic_250m_blank_primary_pct": 0.0,
+      "mosaic_250m_blank_dhj0valid_pct": 0.0
+    },
+    {
+      "agy_target": "MH370-H02",
+      "pocket_type": "top_dual_look_pockets",
+      "pocket_rank": 2,
+      "lat": -35.28123,
+      "lon": 92.38844,
+      "area_km2": 0.0275,
+      "local_relief_m": 125.2,
+      "nearest_codex_blank_id": "CODEX-B692",
+      "nearest_codex_blank_dist_km": 106.279,
+      "mosaic_250m_blank_primary_pct": 0.0,
+      "mosaic_250m_blank_dhj0valid_pct": 0.0
+    },
+    {
+      "agy_target": "MH370-H02",
+      "pocket_type": "top_dual_look_pockets",
+      "pocket_rank": 3,
+      "lat": -35.27721,
+      "lon": 92.37217,
+      "area_km2": 0.0225,
+      "local_relief_m": 135.5,
+      "nearest_codex_blank_id": "CODEX-B692",
+      "nearest_codex_blank_dist_km": 106.973,
+      "mosaic_250m_blank_primary_pct": 0.0,
+      "mosaic_250m_blank_dhj0valid_pct": 0.0
+    },
+    {
+      "agy_target": "MH370-H02",
+      "pocket_type": "top_dual_look_pockets",
+      "pocket_rank": 4,
+      "lat": -35.23315,
+      "lon": 92.36745,
+      "area_km2": 0.0225,
+      "local_relief_m": 46.4,
+      "nearest_codex_blank_id": "CODEX-B692",
+      "nearest_codex_blank_dist_km": 103.81,
+      "mosaic_250m_blank_primary_pct": 0.0,
+      "mosaic_250m_blank_dhj0valid_pct": 0.0
+    },
+    {
+      "agy_target": "MH370-H02",
+      "pocket_type": "top_dual_look_pockets",
+      "pocket_rank": 5,
+      "lat": -35.28125,
+      "lon": 92.3984,
+      "area_km2": 0.02,
+      "local_relief_m": 23.5,
+      "nearest_codex_blank_id": "CODEX-B692",
+      "nearest_codex_blank_dist_km": 105.664,
+      "mosaic_250m_blank_primary_pct": 0.0,
+      "mosaic_250m_blank_dhj0valid_pct": 0.0
+    },
+    {
+      "agy_target": "MH370-H03",
+      "pocket_type": "top_dual_look_pockets",
+      "pocket_rank": 1,
+      "lat": -35.10353,
+      "lon": 92.17395,
+      "area_km2": 0.0275,
+      "local_relief_m": 45.2,
+      "nearest_codex_blank_id": "CODEX-B692",
+      "nearest_codex_blank_dist_km": 108.839,
+      "mosaic_250m_blank_primary_pct": 100.0,
+      "mosaic_250m_blank_dhj0valid_pct": 100.0
+    },
+    {
+      "agy_target": "MH370-H04",
+      "pocket_type": "top_dual_look_pockets",
+      "pocket_rank": 1,
+      "lat": -34.935,
+      "lon": 92.36804,
+      "area_km2": 0.0275,
+      "local_relief_m": 161.1,
+      "nearest_codex_blank_id": "CODEX-B692",
+      "nearest_codex_blank_dist_km": 84.143,
+      "mosaic_250m_blank_primary_pct": 100.0,
+      "mosaic_250m_blank_dhj0valid_pct": 100.0
+    },
+    {
+      "agy_target": "MH370-H04",
+      "pocket_type": "top_dual_look_pockets",
+      "pocket_rank": 2,
+      "lat": -34.93427,
+      "lon": 92.38904,
+      "area_km2": 0.0175,
+      "local_relief_m": 31.8,
+      "nearest_codex_blank_id": "CODEX-B692",
+      "nearest_codex_blank_dist_km": 82.412,
+      "mosaic_250m_blank_primary_pct": 100.0,
+      "mosaic_250m_blank_dhj0valid_pct": 100.0
+    },
+    {
+      "agy_target": "MH370-H04",
+      "pocket_type": "top_dual_look_pockets",
+      "pocket_rank": 3,
+      "lat": -34.93192,
+      "lon": 92.37159,
+      "area_km2": 0.0125,
+      "local_relief_m": 36.4,
+      "nearest_codex_blank_id": "CODEX-B692",
+      "nearest_codex_blank_dist_km": 83.697,
+      "mosaic_250m_blank_primary_pct": 100.0,
+      "mosaic_250m_blank_dhj0valid_pct": 100.0
+    }
+  ],
+  "all_targets": [
+    {
+      "id": "MH370-H01",
+      "harness": "Antigravity",
+      "source_study": "11_top10_holiday_pinpoint + 20_fork_a_sonar_raytrace",
+      "category": "steep_slope_holiday",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.5151,
+      "lon": 93.8486,
+      "arc_offset_nm": 13.13,
+      "arc_offset_label": "13.1 NM E",
+      "area_km2": 55.67,
+      "radius_m": null,
+      "mean_slope_deg": 25.55,
+      "max_slope_deg": 51.54,
+      "agy_rank": 1,
+      "agy_score": 2.3131,
+      "oi2018_status": "traced_auv=12.4%, site_box=7.2%",
+      "gmrt_50m_raytrace": {
+        "gmrt_50m_max_slope_deg": 69.21,
+        "gmrt_50m_relief_m": 1444.0,
+        "single_pass_blind_pct": 14.88,
+        "single_pass_terrain_shadow_km2": 3.496,
+        "dual_look_surviving_blind_pct": 2.09,
+        "dual_look_surviving_blind_km2": 1.163,
+        "phase_invariant_blind_km2": 0.26,
+        "quad_look_surviving_km2": 0.123,
+        "top_dual_look_pockets": [
+          {
+            "rank": 1,
+            "n_pixels": 34,
+            "area_m2": 85000.0,
+            "area_km2": 0.085,
+            "centroid_lat": -34.5247,
+            "centroid_lon": 93.81942,
+            "bbox": [
+              -34.52749,
+              -34.5216,
+              93.81713,
+              93.822
+            ],
+            "depth_shallowest_m": -3779.9,
+            "depth_deepest_m": -3937.8,
+            "local_relief_m": 157.9,
+            "survives_orthogonal_pct": 20.6,
+            "survives_orthogonal_km2": 0.0175
+          },
+          {
+            "rank": 2,
+            "n_pixels": 32,
+            "area_m2": 80000.0,
+            "area_km2": 0.08,
+            "centroid_lat": -34.51328,
+            "centroid_lon": 93.88479,
+            "bbox": [
+              -34.51439,
+              -34.51169,
+              93.88237,
+              93.88619
+            ],
+            "depth_shallowest_m": -3566.4,
+            "depth_deepest_m": -3779.3,
+            "local_relief_m": 212.8,
+            "survives_orthogonal_pct": 9.4,
+            "survives_orthogonal_km2": 0.0075
+          },
+          {
+            "rank": 3,
+            "n_pixels": 24,
+            "area_m2": 60000.0,
+            "area_km2": 0.06,
+            "centroid_lat": -34.53039,
+            "centroid_lon": 93.81377,
+            "bbox": [
+              -34.53249,
+              -34.52885,
+              93.81174,
+              93.81607
+            ],
+            "depth_shallowest_m": -3918.7,
+            "depth_deepest_m": -4211.1,
+            "local_relief_m": 292.4,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 4,
+            "n_pixels": 23,
+            "area_m2": 57500.0,
+            "area_km2": 0.0575,
+            "centroid_lat": -34.52147,
+            "centroid_lon": 93.8325,
+            "bbox": [
+              -34.52334,
+              -34.5197,
+              93.83072,
+              93.83504
+            ],
+            "depth_shallowest_m": -3823.1,
+            "depth_deepest_m": -4223.3,
+            "local_relief_m": 400.1,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 5,
+            "n_pixels": 20,
+            "area_m2": 50000.0,
+            "area_km2": 0.05,
+            "centroid_lat": -34.47208,
+            "centroid_lon": 94.03966,
+            "bbox": [
+              -34.47396,
+              -34.47033,
+              94.03821,
+              94.0409
+            ],
+            "depth_shallowest_m": -3880.5,
+            "depth_deepest_m": -4094.9,
+            "local_relief_m": 214.4,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          }
+        ],
+        "top_phase_invariant_pockets": [
+          {
+            "rank": 1,
+            "n_pixels": 14,
+            "area_m2": 35000.0,
+            "area_km2": 0.035,
+            "centroid_lat": -34.51317,
+            "centroid_lon": 93.88521,
+            "bbox": [
+              -34.51395,
+              -34.51213,
+              93.88401,
+              93.88618
+            ],
+            "depth_shallowest_m": -3594.9,
+            "depth_deepest_m": -3766.4,
+            "local_relief_m": 171.5,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 2,
+            "n_pixels": 12,
+            "area_m2": 30000.0,
+            "area_km2": 0.03,
+            "centroid_lat": -34.52367,
+            "centroid_lon": 93.82056,
+            "bbox": [
+              -34.52477,
+              -34.5225,
+              93.81983,
+              93.82146
+            ],
+            "depth_shallowest_m": -3779.9,
+            "depth_deepest_m": -3846.2,
+            "local_relief_m": 66.2,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 3,
+            "n_pixels": 10,
+            "area_m2": 25000.0,
+            "area_km2": 0.025,
+            "centroid_lat": -34.52773,
+            "centroid_lon": 93.80151,
+            "bbox": [
+              -34.5285,
+              -34.52714,
+              93.8008,
+              93.80243
+            ],
+            "depth_shallowest_m": -3919.2,
+            "depth_deepest_m": -4068.4,
+            "local_relief_m": 149.2,
+            "survives_orthogonal_pct": 30.0,
+            "survives_orthogonal_km2": 0.0075
+          },
+          {
+            "rank": 4,
+            "n_pixels": 5,
+            "area_m2": 12500.0,
+            "area_km2": 0.0125,
+            "centroid_lat": -34.54067,
+            "centroid_lon": 93.72955,
+            "bbox": [
+              -34.54112,
+              -34.54022,
+              93.729,
+              93.73009
+            ],
+            "depth_shallowest_m": -3928.8,
+            "depth_deepest_m": -4028.8,
+            "local_relief_m": 100.0,
+            "survives_orthogonal_pct": 40.0,
+            "survives_orthogonal_km2": 0.005
+          },
+          {
+            "rank": 5,
+            "n_pixels": 5,
+            "area_m2": 12500.0,
+            "area_km2": 0.0125,
+            "centroid_lat": -34.52167,
+            "centroid_lon": 93.83735,
+            "bbox": [
+              -34.52194,
+              -34.52149,
+              93.8367,
+              93.83779
+            ],
+            "depth_shallowest_m": -3974.3,
+            "depth_deepest_m": -4067.6,
+            "local_relief_m": 93.3,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          }
+        ],
+        "top_single_pass_pockets": [
+          {
+            "rank": 1,
+            "n_pixels": 106,
+            "area_m2": 265000.0,
+            "area_km2": 0.265,
+            "centroid_lat": -34.51313,
+            "centroid_lon": 93.88513,
+            "bbox": [
+              -34.51665,
+              -34.5094,
+              93.88018,
+              93.88941
+            ],
+            "depth_shallowest_m": -3494.8,
+            "depth_deepest_m": -3972.3,
+            "local_relief_m": 477.5,
+            "survives_orthogonal_pct": 22.6,
+            "survives_orthogonal_km2": 0.06
+          },
+          {
+            "rank": 2,
+            "n_pixels": 81,
+            "area_m2": 202500.0,
+            "area_km2": 0.2025,
+            "centroid_lat": -34.52616,
+            "centroid_lon": 93.82249,
+            "bbox": [
+              -34.53154,
+              -34.52067,
+              93.81717,
+              93.8269
+            ],
+            "depth_shallowest_m": -3889.0,
+            "depth_deepest_m": -4201.3,
+            "local_relief_m": 312.3,
+            "survives_orthogonal_pct": 6.2,
+            "survives_orthogonal_km2": 0.0125
+          },
+          {
+            "rank": 3,
+            "n_pixels": 56,
+            "area_m2": 140000.0,
+            "area_km2": 0.14,
+            "centroid_lat": -34.52079,
+            "centroid_lon": 93.8357,
+            "bbox": [
+              -34.52334,
+              -34.51966,
+              93.8307,
+              93.84159
+            ],
+            "depth_shallowest_m": -3817.2,
+            "depth_deepest_m": -4223.3,
+            "local_relief_m": 406.1,
+            "survives_orthogonal_pct": 3.6,
+            "survives_orthogonal_km2": 0.005
+          },
+          {
+            "rank": 4,
+            "n_pixels": 55,
+            "area_m2": 137500.0,
+            "area_km2": 0.1375,
+            "centroid_lat": -34.52835,
+            "centroid_lon": 93.80825,
+            "bbox": [
+              -34.53024,
+              -34.52665,
+              93.80515,
+              93.81169
+            ],
+            "depth_shallowest_m": -3896.6,
+            "depth_deepest_m": -4070.9,
+            "local_relief_m": 174.3,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 5,
+            "n_pixels": 52,
+            "area_m2": 130000.0,
+            "area_km2": 0.13,
+            "centroid_lat": -34.47134,
+            "centroid_lon": 94.0398,
+            "bbox": [
+              -34.47396,
+              -34.46898,
+              94.03817,
+              94.04093
+            ],
+            "depth_shallowest_m": -3818.5,
+            "depth_deepest_m": -4094.9,
+            "local_relief_m": 276.3,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          }
+        ]
+      },
+      "is_point": false,
+      "notes": "ATSB Phase 2 only (no Armada 2025/26)",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 10.73,
+          "overlap_r5p5_pct": 1.19,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 32.31,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 10.73,
+          "overlap_r5p5_pct": 1.19,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 57,
+        "polygon_blank_primary_pct": 14.04,
+        "polygon_blank_dhj0valid_pct": 14.04,
+        "centroid_250m_blank_primary_pct": 0.0,
+        "centroid_250m_blank_dhj0valid_pct": 0.0,
+        "per_layer_imaged_pct": {
+          "gp": 85.96,
+          "dhj": 0.0,
+          "auv_p0": 1.75,
+          "dt_p1": 1.75
+        },
+        "verdict": "PARTIAL_PHASE2_MOSAIC_BLANK"
+      }
+    },
+    {
+      "id": "MH370-H02",
+      "harness": "Antigravity",
+      "source_study": "11_top10_holiday_pinpoint + 20_fork_a_sonar_raytrace",
+      "category": "steep_slope_holiday",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -35.2504,
+      "lon": 92.3898,
+      "arc_offset_nm": -4.17,
+      "arc_offset_label": "4.2 NM W",
+      "area_km2": 37.12,
+      "radius_m": null,
+      "mean_slope_deg": 21.11,
+      "max_slope_deg": 34.9,
+      "agy_rank": 2,
+      "agy_score": 2.0772,
+      "oi2018_status": "traced_auv=0.0%, site_box=0.0%",
+      "gmrt_50m_raytrace": {
+        "gmrt_50m_max_slope_deg": 57.04,
+        "gmrt_50m_relief_m": 1076.4,
+        "single_pass_blind_pct": 11.74,
+        "single_pass_terrain_shadow_km2": 1.176,
+        "dual_look_surviving_blind_pct": 1.04,
+        "dual_look_surviving_blind_km2": 0.385,
+        "phase_invariant_blind_km2": 0.02,
+        "quad_look_surviving_km2": 0.033,
+        "top_dual_look_pockets": [
+          {
+            "rank": 1,
+            "n_pixels": 34,
+            "area_m2": 85000.0,
+            "area_km2": 0.085,
+            "centroid_lat": -35.24139,
+            "centroid_lon": 92.36907,
+            "bbox": [
+              -35.24452,
+              -35.23868,
+              92.36584,
+              92.37247
+            ],
+            "depth_shallowest_m": -3205.0,
+            "depth_deepest_m": -3509.4,
+            "local_relief_m": 304.4,
+            "survives_orthogonal_pct": 2.9,
+            "survives_orthogonal_km2": 0.0025
+          },
+          {
+            "rank": 2,
+            "n_pixels": 11,
+            "area_m2": 27500.0,
+            "area_km2": 0.0275,
+            "centroid_lat": -35.28123,
+            "centroid_lon": 92.38844,
+            "bbox": [
+              -35.28205,
+              -35.28025,
+              92.38698,
+              92.38974
+            ],
+            "depth_shallowest_m": -3323.7,
+            "depth_deepest_m": -3448.9,
+            "local_relief_m": 125.2,
+            "survives_orthogonal_pct": 36.4,
+            "survives_orthogonal_km2": 0.01
+          },
+          {
+            "rank": 3,
+            "n_pixels": 9,
+            "area_m2": 22500.0,
+            "area_km2": 0.0225,
+            "centroid_lat": -35.27721,
+            "centroid_lon": 92.37217,
+            "bbox": [
+              -35.27836,
+              -35.27611,
+              92.37161,
+              92.37327
+            ],
+            "depth_shallowest_m": -3508.6,
+            "depth_deepest_m": -3644.0,
+            "local_relief_m": 135.5,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 4,
+            "n_pixels": 9,
+            "area_m2": 22500.0,
+            "area_km2": 0.0225,
+            "centroid_lat": -35.23315,
+            "centroid_lon": 92.36745,
+            "bbox": [
+              -35.23415,
+              -35.23235,
+              92.36646,
+              92.36812
+            ],
+            "depth_shallowest_m": -3264.2,
+            "depth_deepest_m": -3310.6,
+            "local_relief_m": 46.4,
+            "survives_orthogonal_pct": 11.1,
+            "survives_orthogonal_km2": 0.0025
+          },
+          {
+            "rank": 5,
+            "n_pixels": 8,
+            "area_m2": 20000.0,
+            "area_km2": 0.02,
+            "centroid_lat": -35.28125,
+            "centroid_lon": 92.3984,
+            "bbox": [
+              -35.28165,
+              -35.28075,
+              92.39743,
+              92.39909
+            ],
+            "depth_shallowest_m": -3465.5,
+            "depth_deepest_m": -3489.0,
+            "local_relief_m": 23.5,
+            "survives_orthogonal_pct": 37.5,
+            "survives_orthogonal_km2": 0.0075
+          }
+        ],
+        "top_phase_invariant_pockets": [],
+        "top_single_pass_pockets": [
+          {
+            "rank": 1,
+            "n_pixels": 147,
+            "area_m2": 367500.0,
+            "area_km2": 0.3675,
+            "centroid_lat": -35.24219,
+            "centroid_lon": 92.36939,
+            "bbox": [
+              -35.24679,
+              -35.23777,
+              92.36529,
+              92.37302
+            ],
+            "depth_shallowest_m": -3202.4,
+            "depth_deepest_m": -3532.0,
+            "local_relief_m": 329.7,
+            "survives_orthogonal_pct": 4.1,
+            "survives_orthogonal_km2": 0.015
+          },
+          {
+            "rank": 2,
+            "n_pixels": 34,
+            "area_m2": 85000.0,
+            "area_km2": 0.085,
+            "centroid_lat": -35.28141,
+            "centroid_lon": 92.38847,
+            "bbox": [
+              -35.28296,
+              -35.28025,
+              92.38533,
+              92.39084
+            ],
+            "depth_shallowest_m": -3323.7,
+            "depth_deepest_m": -3454.4,
+            "local_relief_m": 130.6,
+            "survives_orthogonal_pct": 26.5,
+            "survives_orthogonal_km2": 0.0225
+          },
+          {
+            "rank": 3,
+            "n_pixels": 23,
+            "area_m2": 57500.0,
+            "area_km2": 0.0575,
+            "centroid_lat": -35.27767,
+            "centroid_lon": 92.37133,
+            "bbox": [
+              -35.28015,
+              -35.27566,
+              92.36942,
+              92.37327
+            ],
+            "depth_shallowest_m": -3498.5,
+            "depth_deepest_m": -3748.6,
+            "local_relief_m": 250.1,
+            "survives_orthogonal_pct": 4.3,
+            "survives_orthogonal_km2": 0.0025
+          },
+          {
+            "rank": 4,
+            "n_pixels": 23,
+            "area_m2": 57500.0,
+            "area_km2": 0.0575,
+            "centroid_lat": -35.25029,
+            "centroid_lon": 92.4033,
+            "bbox": [
+              -35.25146,
+              -35.24966,
+              92.40205,
+              92.40536
+            ],
+            "depth_shallowest_m": -3261.9,
+            "depth_deepest_m": -3304.3,
+            "local_relief_m": 42.5,
+            "survives_orthogonal_pct": 4.3,
+            "survives_orthogonal_km2": 0.0025
+          },
+          {
+            "rank": 5,
+            "n_pixels": 14,
+            "area_m2": 35000.0,
+            "area_km2": 0.035,
+            "centroid_lat": -35.23208,
+            "centroid_lon": 92.40329,
+            "bbox": [
+              -35.23298,
+              -35.23073,
+              92.40219,
+              92.4044
+            ],
+            "depth_shallowest_m": -3227.8,
+            "depth_deepest_m": -3358.0,
+            "local_relief_m": 130.3,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          }
+        ]
+      },
+      "is_point": false,
+      "notes": "ATSB Phase 2 only (no Armada 2025/26)",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 60.95,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 29.14,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 29.14,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 215,
+        "polygon_blank_primary_pct": 0.0,
+        "polygon_blank_dhj0valid_pct": 0.0,
+        "centroid_250m_blank_primary_pct": 0.0,
+        "centroid_250m_blank_dhj0valid_pct": 0.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 100.0,
+          "dt_p1": 100.0
+        },
+        "verdict": "IMAGED_IN_PHASE2_MOSAIC_SLOPE_SHADOW_ONLY"
+      }
+    },
+    {
+      "id": "MH370-H03",
+      "harness": "Antigravity",
+      "source_study": "11_top10_holiday_pinpoint + 20_fork_a_sonar_raytrace",
+      "category": "unsearched_oi_box_gap",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -35.4356,
+      "lon": 91.7039,
+      "arc_offset_nm": -18.3,
+      "arc_offset_label": "18.3 NM W",
+      "area_km2": 246.95,
+      "radius_m": null,
+      "mean_slope_deg": 4.33,
+      "max_slope_deg": 32.97,
+      "agy_rank": 3,
+      "agy_score": 1.6703,
+      "oi2018_status": "traced_auv=0.0%, site_box=100.0%",
+      "gmrt_50m_raytrace": {
+        "gmrt_50m_max_slope_deg": 59.96,
+        "gmrt_50m_relief_m": 852.2,
+        "single_pass_blind_pct": 8.86,
+        "single_pass_terrain_shadow_km2": 0.664,
+        "dual_look_surviving_blind_pct": 0.1,
+        "dual_look_surviving_blind_km2": 0.235,
+        "phase_invariant_blind_km2": 0.025,
+        "quad_look_surviving_km2": 0.005,
+        "top_dual_look_pockets": [
+          {
+            "rank": 1,
+            "n_pixels": 11,
+            "area_m2": 27500.0,
+            "area_km2": 0.0275,
+            "centroid_lat": -35.10353,
+            "centroid_lon": 92.17395,
+            "bbox": [
+              -35.10483,
+              -35.10259,
+              92.17324,
+              92.1749
+            ],
+            "depth_shallowest_m": -4144.8,
+            "depth_deepest_m": -4190.1,
+            "local_relief_m": 45.2,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          }
+        ],
+        "top_phase_invariant_pockets": [],
+        "top_single_pass_pockets": [
+          {
+            "rank": 1,
+            "n_pixels": 52,
+            "area_m2": 130000.0,
+            "area_km2": 0.13,
+            "centroid_lat": -35.0945,
+            "centroid_lon": 92.18971,
+            "bbox": [
+              -35.09906,
+              -35.09099,
+              92.18591,
+              92.19203
+            ],
+            "depth_shallowest_m": -4161.0,
+            "depth_deepest_m": -4260.6,
+            "local_relief_m": 99.6,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 2,
+            "n_pixels": 21,
+            "area_m2": 52500.0,
+            "area_km2": 0.0525,
+            "centroid_lat": -35.10256,
+            "centroid_lon": 92.18298,
+            "bbox": [
+              -35.104,
+              -35.10085,
+              92.18149,
+              92.18425
+            ],
+            "depth_shallowest_m": -4120.0,
+            "depth_deepest_m": -4181.9,
+            "local_relief_m": 61.8,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 3,
+            "n_pixels": 12,
+            "area_m2": 30000.0,
+            "area_km2": 0.03,
+            "centroid_lat": -35.10606,
+            "centroid_lon": 92.1761,
+            "bbox": [
+              -35.10666,
+              -35.10531,
+              92.17486,
+              92.17762
+            ],
+            "depth_shallowest_m": -4182.3,
+            "depth_deepest_m": -4312.0,
+            "local_relief_m": 129.7,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 4,
+            "n_pixels": 6,
+            "area_m2": 15000.0,
+            "area_km2": 0.015,
+            "centroid_lat": -35.4989,
+            "centroid_lon": 91.6321,
+            "bbox": [
+              -35.49935,
+              -35.49846,
+              91.63118,
+              91.63284
+            ],
+            "depth_shallowest_m": -3907.0,
+            "depth_deepest_m": -3971.4,
+            "local_relief_m": 64.4,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 5,
+            "n_pixels": 6,
+            "area_m2": 15000.0,
+            "area_km2": 0.015,
+            "centroid_lat": -35.49683,
+            "centroid_lon": 91.63526,
+            "bbox": [
+              -35.49714,
+              -35.49623,
+              91.63452,
+              91.63617
+            ],
+            "depth_shallowest_m": -3789.3,
+            "depth_deepest_m": -3812.1,
+            "local_relief_m": 22.8,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          }
+        ]
+      },
+      "is_point": false,
+      "notes": "Unsearched OI 2018 Site-Box Gap (ATSB Phase 1 bathy only) + Armada 2025/26 overlap (45%)",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 123.68,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 10.16,
+          "overlap_r5p5_pct": 44.96,
+          "overlap_r3p0_pct": 30.2
+        },
+        "all_1234": {
+          "min_dist_km": 10.16,
+          "overlap_r5p5_pct": 44.96,
+          "overlap_r3p0_pct": 30.2
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 22,
+        "polygon_blank_primary_pct": 100.0,
+        "polygon_blank_dhj0valid_pct": 100.0,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "MH370-H04",
+      "harness": "Antigravity",
+      "source_study": "11_top10_holiday_pinpoint + 20_fork_a_sonar_raytrace",
+      "category": "unsearched_oi_box_gap",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.8554,
+      "lon": 92.5,
+      "arc_offset_nm": -18.01,
+      "arc_offset_label": "18.0 NM W",
+      "area_km2": 84.13,
+      "radius_m": null,
+      "mean_slope_deg": 5.13,
+      "max_slope_deg": 33.92,
+      "agy_rank": 4,
+      "agy_score": 1.5488,
+      "oi2018_status": "traced_auv=0.0%, site_box=100.0%",
+      "gmrt_50m_raytrace": {
+        "gmrt_50m_max_slope_deg": 50.43,
+        "gmrt_50m_relief_m": 767.6,
+        "single_pass_blind_pct": 9.25,
+        "single_pass_terrain_shadow_km2": 0.546,
+        "dual_look_surviving_blind_pct": 0.23,
+        "dual_look_surviving_blind_km2": 0.196,
+        "phase_invariant_blind_km2": 0.015,
+        "quad_look_surviving_km2": 0.02,
+        "top_dual_look_pockets": [
+          {
+            "rank": 1,
+            "n_pixels": 11,
+            "area_m2": 27500.0,
+            "area_km2": 0.0275,
+            "centroid_lat": -34.935,
+            "centroid_lon": 92.36804,
+            "bbox": [
+              -34.93622,
+              -34.93398,
+              92.36729,
+              92.36894
+            ],
+            "depth_shallowest_m": -3735.8,
+            "depth_deepest_m": -3896.9,
+            "local_relief_m": 161.1,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 2,
+            "n_pixels": 7,
+            "area_m2": 17500.0,
+            "area_km2": 0.0175,
+            "centroid_lat": -34.93427,
+            "centroid_lon": 92.38904,
+            "bbox": [
+              -34.93498,
+              -34.93363,
+              92.38865,
+              92.38975
+            ],
+            "depth_shallowest_m": -3858.9,
+            "depth_deepest_m": -3890.7,
+            "local_relief_m": 31.8,
+            "survives_orthogonal_pct": 14.3,
+            "survives_orthogonal_km2": 0.0025
+          },
+          {
+            "rank": 3,
+            "n_pixels": 5,
+            "area_m2": 12500.0,
+            "area_km2": 0.0125,
+            "centroid_lat": -34.93192,
+            "centroid_lon": 92.37159,
+            "bbox": [
+              -34.93219,
+              -34.93174,
+              92.37115,
+              92.37225
+            ],
+            "depth_shallowest_m": -3732.8,
+            "depth_deepest_m": -3769.2,
+            "local_relief_m": 36.4,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          }
+        ],
+        "top_phase_invariant_pockets": [],
+        "top_single_pass_pockets": [
+          {
+            "rank": 1,
+            "n_pixels": 33,
+            "area_m2": 82500.0,
+            "area_km2": 0.0825,
+            "centroid_lat": -34.93191,
+            "centroid_lon": 92.37377,
+            "bbox": [
+              -34.9331,
+              -34.93084,
+              92.37115,
+              92.37663
+            ],
+            "depth_shallowest_m": -3732.8,
+            "depth_deepest_m": -3857.1,
+            "local_relief_m": 124.3,
+            "survives_orthogonal_pct": 3.0,
+            "survives_orthogonal_km2": 0.0025
+          },
+          {
+            "rank": 2,
+            "n_pixels": 27,
+            "area_m2": 67500.0,
+            "area_km2": 0.0675,
+            "centroid_lat": -34.93428,
+            "centroid_lon": 92.38912,
+            "bbox": [
+              -34.93544,
+              -34.93272,
+              92.38702,
+              92.39084
+            ],
+            "depth_shallowest_m": -3848.4,
+            "depth_deepest_m": -3897.9,
+            "local_relief_m": 49.5,
+            "survives_orthogonal_pct": 11.1,
+            "survives_orthogonal_km2": 0.0075
+          },
+          {
+            "rank": 3,
+            "n_pixels": 22,
+            "area_m2": 55000.0,
+            "area_km2": 0.055,
+            "centroid_lat": -34.93461,
+            "centroid_lon": 92.3677,
+            "bbox": [
+              -34.93623,
+              -34.93352,
+              92.36621,
+              92.36894
+            ],
+            "depth_shallowest_m": -3709.4,
+            "depth_deepest_m": -3896.9,
+            "local_relief_m": 187.4,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 4,
+            "n_pixels": 19,
+            "area_m2": 47500.0,
+            "area_km2": 0.0475,
+            "centroid_lat": -34.90473,
+            "centroid_lon": 92.40483,
+            "bbox": [
+              -34.90575,
+              -34.9035,
+              92.40365,
+              92.40584
+            ],
+            "depth_shallowest_m": -3941.4,
+            "depth_deepest_m": -4045.4,
+            "local_relief_m": 104.0,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          },
+          {
+            "rank": 5,
+            "n_pixels": 16,
+            "area_m2": 40000.0,
+            "area_km2": 0.04,
+            "centroid_lat": -34.98562,
+            "centroid_lon": 92.36139,
+            "bbox": [
+              -34.98624,
+              -34.98489,
+              92.35978,
+              92.36253
+            ],
+            "depth_shallowest_m": -4211.8,
+            "depth_deepest_m": -4282.9,
+            "local_relief_m": 71.0,
+            "survives_orthogonal_pct": 0.0,
+            "survives_orthogonal_km2": 0.0
+          }
+        ]
+      },
+      "is_point": false,
+      "notes": "Unsearched OI 2018 Site-Box Gap (ATSB Phase 1 bathy only) (no Armada 2025/26)",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 33.53,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 14.84,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 14.84,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 33,
+        "polygon_blank_primary_pct": 100.0,
+        "polygon_blank_dhj0valid_pct": 100.0,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "MH370-H05",
+      "harness": "Antigravity",
+      "source_study": "11_top10_holiday_pinpoint + 20_fork_a_sonar_raytrace",
+      "category": "steep_slope_holiday",
+      "region_band": "Diamantina (37.0S-38.0S)",
+      "lat": -37.7027,
+      "lon": 88.4497,
+      "arc_offset_nm": -9.77,
+      "arc_offset_label": "9.8 NM W",
+      "area_km2": 103.2,
+      "radius_m": null,
+      "mean_slope_deg": 26.47,
+      "max_slope_deg": 54.16,
+      "agy_rank": 5,
+      "agy_score": 1.4848,
+      "oi2018_status": "traced_auv=0.0%, site_box=0.0%",
+      "gmrt_50m_raytrace": null,
+      "is_point": false,
+      "notes": "ATSB Phase 2 only (no Armada 2025/26)",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 506.69,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 319.06,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 319.06,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 17,
+        "polygon_blank_primary_pct": 0.0,
+        "polygon_blank_dhj0valid_pct": 0.0,
+        "centroid_250m_blank_primary_pct": 0.0,
+        "centroid_250m_blank_dhj0valid_pct": 0.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 100.0,
+          "dt_p1": 100.0
+        },
+        "verdict": "IMAGED_IN_PHASE2_MOSAIC_SLOPE_SHADOW_ONLY"
+      }
+    },
+    {
+      "id": "MH370-H06",
+      "harness": "Antigravity",
+      "source_study": "11_top10_holiday_pinpoint + 20_fork_a_sonar_raytrace",
+      "category": "steep_slope_holiday",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.8003,
+      "lon": 93.5101,
+      "arc_offset_nm": 13.73,
+      "arc_offset_label": "13.7 NM E",
+      "area_km2": 46.24,
+      "radius_m": null,
+      "mean_slope_deg": 21.08,
+      "max_slope_deg": 37.83,
+      "agy_rank": 6,
+      "agy_score": 1.4743,
+      "oi2018_status": "traced_auv=14.6%, site_box=7.1%",
+      "gmrt_50m_raytrace": null,
+      "is_point": false,
+      "notes": "ATSB Phase 2 only (no Armada 2025/26)",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 18.35,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 33.51,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 18.35,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 119,
+        "polygon_blank_primary_pct": 3.36,
+        "polygon_blank_dhj0valid_pct": 3.36,
+        "centroid_250m_blank_primary_pct": 0.0,
+        "centroid_250m_blank_dhj0valid_pct": 0.0,
+        "per_layer_imaged_pct": {
+          "gp": 87.39,
+          "dhj": 0.0,
+          "auv_p0": 83.19,
+          "dt_p1": 0.0
+        },
+        "verdict": "IMAGED_IN_PHASE2_MOSAIC_SLOPE_SHADOW_ONLY"
+      }
+    },
+    {
+      "id": "MH370-H07",
+      "harness": "Antigravity",
+      "source_study": "11_top10_holiday_pinpoint + 20_fork_a_sonar_raytrace",
+      "category": "steep_slope_holiday",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -35.0645,
+      "lon": 92.7451,
+      "arc_offset_nm": -0.6,
+      "arc_offset_label": "0.6 NM W",
+      "area_km2": 15.71,
+      "radius_m": null,
+      "mean_slope_deg": 21.56,
+      "max_slope_deg": 37.19,
+      "agy_rank": 7,
+      "agy_score": 1.1319,
+      "oi2018_status": "traced_auv=0.0%, site_box=0.0%",
+      "gmrt_50m_raytrace": null,
+      "is_point": false,
+      "notes": "ATSB Phase 2 only (no Armada 2025/26)",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 24.3,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 46.69,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 24.3,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 94,
+        "polygon_blank_primary_pct": 0.0,
+        "polygon_blank_dhj0valid_pct": 0.0,
+        "centroid_250m_blank_primary_pct": 0.0,
+        "centroid_250m_blank_dhj0valid_pct": 0.0,
+        "per_layer_imaged_pct": {
+          "gp": 1.06,
+          "dhj": 0.0,
+          "auv_p0": 98.94,
+          "dt_p1": 100.0
+        },
+        "verdict": "IMAGED_IN_PHASE2_MOSAIC_SLOPE_SHADOW_ONLY"
+      }
+    },
+    {
+      "id": "MH370-H08",
+      "harness": "Antigravity",
+      "source_study": "11_top10_holiday_pinpoint + 20_fork_a_sonar_raytrace",
+      "category": "steep_slope_holiday",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.6514,
+      "lon": 93.5504,
+      "arc_offset_nm": 8.68,
+      "arc_offset_label": "8.7 NM E",
+      "area_km2": 18.01,
+      "radius_m": null,
+      "mean_slope_deg": 19.83,
+      "max_slope_deg": 34.89,
+      "agy_rank": 8,
+      "agy_score": 1.0446,
+      "oi2018_status": "traced_auv=0.0%, site_box=0.0%",
+      "gmrt_50m_raytrace": null,
+      "is_point": false,
+      "notes": "ATSB Phase 2 only (no Armada 2025/26)",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 9.79,
+          "overlap_r5p5_pct": 0.45,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 43.99,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 9.79,
+          "overlap_r5p5_pct": 0.45,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 106,
+        "polygon_blank_primary_pct": 3.77,
+        "polygon_blank_dhj0valid_pct": 3.77,
+        "centroid_250m_blank_primary_pct": 0.0,
+        "centroid_250m_blank_dhj0valid_pct": 0.0,
+        "per_layer_imaged_pct": {
+          "gp": 96.23,
+          "dhj": 0.0,
+          "auv_p0": 38.68,
+          "dt_p1": 1.89
+        },
+        "verdict": "IMAGED_IN_PHASE2_MOSAIC_SLOPE_SHADOW_ONLY"
+      }
+    },
+    {
+      "id": "MH370-H09",
+      "harness": "Antigravity",
+      "source_study": "11_top10_holiday_pinpoint + 20_fork_a_sonar_raytrace",
+      "category": "steep_slope_holiday",
+      "region_band": "Diamantina (37.0S-38.0S)",
+      "lat": -37.3902,
+      "lon": 89.1075,
+      "arc_offset_nm": -6.34,
+      "arc_offset_label": "6.3 NM W",
+      "area_km2": 44.61,
+      "radius_m": null,
+      "mean_slope_deg": 21.65,
+      "max_slope_deg": 47.8,
+      "agy_rank": 9,
+      "agy_score": 1.0229,
+      "oi2018_status": "traced_auv=0.0%, site_box=0.0%",
+      "gmrt_50m_raytrace": null,
+      "is_point": false,
+      "notes": "ATSB Phase 2 only (no Armada 2025/26)",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 439.38,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 253.77,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 253.77,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 39,
+        "polygon_blank_primary_pct": 0.0,
+        "polygon_blank_dhj0valid_pct": 0.0,
+        "centroid_250m_blank_primary_pct": 0.0,
+        "centroid_250m_blank_dhj0valid_pct": 0.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 51.28,
+          "dt_p1": 100.0
+        },
+        "verdict": "IMAGED_IN_PHASE2_MOSAIC_SLOPE_SHADOW_ONLY"
+      }
+    },
+    {
+      "id": "MH370-H10",
+      "harness": "Antigravity",
+      "source_study": "11_top10_holiday_pinpoint + 20_fork_a_sonar_raytrace",
+      "category": "steep_slope_holiday",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.4607,
+      "lon": 93.0789,
+      "arc_offset_nm": -15.73,
+      "arc_offset_label": "15.7 NM W",
+      "area_km2": 34.36,
+      "radius_m": null,
+      "mean_slope_deg": 29.68,
+      "max_slope_deg": 45.82,
+      "agy_rank": 10,
+      "agy_score": 0.8489,
+      "oi2018_status": "traced_auv=100.0%, site_box=100.0%",
+      "gmrt_50m_raytrace": null,
+      "is_point": false,
+      "notes": "ATSB Phase 2 + OI 2018 overlap + Armada 2025/26 overlap (30%)",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 5.3,
+          "overlap_r5p5_pct": 29.36,
+          "overlap_r3p0_pct": 3.85
+        },
+        "official_234": {
+          "min_dist_km": 48.61,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 5.3,
+          "overlap_r5p5_pct": 29.36,
+          "overlap_r3p0_pct": 3.85
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 43,
+        "polygon_blank_primary_pct": 58.14,
+        "polygon_blank_dhj0valid_pct": 58.14,
+        "centroid_250m_blank_primary_pct": 86.78,
+        "centroid_250m_blank_dhj0valid_pct": 86.78,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 41.86
+        },
+        "verdict": "CONFIRMED_PHASE2_MOSAIC_BLANK"
+      }
+    },
+    {
+      "id": "CLAUDE-L1",
+      "harness": "Claude",
+      "source_study": "s34_35_coverage (R4 PASS) + auv_widen",
+      "category": "ga_5m_mosaic_blank_lane",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.597,
+      "lon": 92.975,
+      "arc_offset_nm": -13.32,
+      "arc_offset_label": "13.3 NM W",
+      "area_km2": 359.1,
+      "radius_m": null,
+      "mean_slope_deg": 7.4,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "241.1 km2 >=3km inside OI 2018 bulge; 85.5 km2 (SW end) >=3km outside; 32.4 km2 within 3km edge",
+      "gmrt_50m_raytrace": null,
+      "claude_auv_cog_partb": {
+        "km2": 359.1,
+        "AUV_5m_imaged_share": 0.0007,
+        "cells_with_any_AUV": 0.005,
+        "AUV_imagery_within_10km_km2": 124.5,
+        "GA_merged_imaged_share_z13": 0.0078,
+        "verdict": "NOT IMAGED"
+      },
+      "is_point": false,
+      "notes": "Main 84x4.5 km S34_35 GA mosaic lane. Standalone GA 5m AUV COG: 0.07% imaged (NOT IMAGED). ATSB Fig 65 draws Equator AUV tracks over 95.6% of SW end (south of 34.7S, 104.7 km2).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 8.14,
+          "overlap_r5p5_pct": 29.59,
+          "overlap_r3p0_pct": 14.91
+        },
+        "official_234": {
+          "min_dist_km": 35.7,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 8.14,
+          "overlap_r5p5_pct": 29.59,
+          "overlap_r3p0_pct": 14.91
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 52,
+        "polygon_blank_primary_pct": 98.08,
+        "polygon_blank_dhj0valid_pct": 98.08,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 1.92
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CLAUDE-L2",
+      "harness": "Claude",
+      "source_study": "s34_35_coverage (R4 PASS) + auv_widen",
+      "category": "ga_5m_mosaic_blank_lane",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.481,
+      "lon": 93.296,
+      "arc_offset_nm": -7.41,
+      "arc_offset_label": "7.4 NM W",
+      "area_km2": 51.7,
+      "radius_m": null,
+      "mean_slope_deg": 5.5,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "46.5/51.7 km2 within 3 km of OI 2018 edge; 5.2 km2 inside",
+      "gmrt_50m_raytrace": null,
+      "claude_auv_cog_partb": {
+        "km2": 51.7,
+        "AUV_5m_imaged_share": 0.0016,
+        "cells_with_any_AUV": 0.007,
+        "AUV_imagery_within_10km_km2": 50.5,
+        "GA_merged_imaged_share_z13": 0.0115,
+        "verdict": "NOT IMAGED"
+      },
+      "is_point": false,
+      "notes": "Secondary S34_35 GA mosaic patch. Standalone GA 5m AUV COG: 0.16% imaged (NOT IMAGED).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 2.56,
+          "overlap_r5p5_pct": 67.11,
+          "overlap_r3p0_pct": 18.87
+        },
+        "official_234": {
+          "min_dist_km": 66.94,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 2.56,
+          "overlap_r5p5_pct": 67.11,
+          "overlap_r3p0_pct": 18.87
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 108,
+        "polygon_blank_primary_pct": 95.37,
+        "polygon_blank_dhj0valid_pct": 95.37,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 4.63
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CLAUDE-B3",
+      "harness": "Claude",
+      "source_study": "s34_35_check/blobs_z13.json",
+      "category": "ga_z13_mosaic_blank_blob",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.381,
+      "lon": 93.332,
+      "arc_offset_nm": -10.5,
+      "arc_offset_label": "10.5 NM W",
+      "area_km2": 5.6,
+      "radius_m": null,
+      "mean_slope_deg": 6.0,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "See parent S34_35 OI 2018 georeference",
+      "gmrt_50m_raytrace": null,
+      "is_point": false,
+      "notes": "Claude z13 blank blob #3 (5.6 km2, mean slope 6.0 deg)",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 12.42,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 73.49,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 12.42,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 484,
+        "polygon_blank_primary_pct": 56.4,
+        "polygon_blank_dhj0valid_pct": 56.4,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 43.6
+        },
+        "verdict": "CONFIRMED_PHASE2_MOSAIC_BLANK"
+      }
+    },
+    {
+      "id": "CLAUDE-B4",
+      "harness": "Claude",
+      "source_study": "s34_35_check/blobs_z13.json",
+      "category": "ga_z13_mosaic_blank_blob",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.448,
+      "lon": 93.397,
+      "arc_offset_nm": -5.37,
+      "arc_offset_label": "5.4 NM W",
+      "area_km2": 5.4,
+      "radius_m": null,
+      "mean_slope_deg": 3.6,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "See parent S34_35 OI 2018 georeference",
+      "gmrt_50m_raytrace": null,
+      "is_point": false,
+      "notes": "Claude z13 blank blob #4 (5.4 km2, mean slope 3.6 deg)",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 6.37,
+          "overlap_r5p5_pct": 13.68,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 68.31,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 6.37,
+          "overlap_r5p5_pct": 13.68,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 484,
+        "polygon_blank_primary_pct": 58.26,
+        "polygon_blank_dhj0valid_pct": 58.26,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 34.09,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 29.13
+        },
+        "verdict": "CONFIRMED_PHASE2_MOSAIC_BLANK"
+      }
+    },
+    {
+      "id": "CLAUDE-B5",
+      "harness": "Claude",
+      "source_study": "s34_35_check/blobs_z13.json",
+      "category": "ga_z13_mosaic_blank_blob",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.56,
+      "lon": 93.202,
+      "arc_offset_nm": -7.21,
+      "arc_offset_label": "7.2 NM W",
+      "area_km2": 5.3,
+      "radius_m": null,
+      "mean_slope_deg": 3.0,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "See parent S34_35 OI 2018 georeference",
+      "gmrt_50m_raytrace": null,
+      "is_point": false,
+      "notes": "Claude z13 blank blob #5 (5.3 km2, mean slope 3.0 deg)",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 10.49,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 56.84,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 10.49,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 484,
+        "polygon_blank_primary_pct": 72.93,
+        "polygon_blank_dhj0valid_pct": 72.93,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 14.88,
+          "dt_p1": 12.19
+        },
+        "verdict": "CONFIRMED_PHASE2_MOSAIC_BLANK"
+      }
+    },
+    {
+      "id": "CLAUDE-B6",
+      "harness": "Claude",
+      "source_study": "s34_35_check/blobs_z13.json",
+      "category": "ga_z13_mosaic_blank_blob",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.576,
+      "lon": 93.177,
+      "arc_offset_nm": -7.37,
+      "arc_offset_label": "7.4 NM W",
+      "area_km2": 1.3,
+      "radius_m": null,
+      "mean_slope_deg": 2.1,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "See parent S34_35 OI 2018 georeference",
+      "gmrt_50m_raytrace": null,
+      "is_point": false,
+      "notes": "Claude z13 blank blob #6 (1.3 km2, mean slope 2.1 deg)",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 10.41,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 54.36,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 10.41,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 484,
+        "polygon_blank_primary_pct": 53.51,
+        "polygon_blank_dhj0valid_pct": 53.51,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 27.89,
+          "dt_p1": 18.6
+        },
+        "verdict": "CONFIRMED_PHASE2_MOSAIC_BLANK"
+      }
+    },
+    {
+      "id": "CLAUDE-B7",
+      "harness": "Claude",
+      "source_study": "s34_35_check/blobs_z13.json",
+      "category": "ga_z13_mosaic_blank_blob",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.855,
+      "lon": 92.675,
+      "arc_offset_nm": -12.15,
+      "arc_offset_label": "12.2 NM W",
+      "area_km2": 0.6,
+      "radius_m": null,
+      "mean_slope_deg": 7.4,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "See parent S34_35 OI 2018 georeference",
+      "gmrt_50m_raytrace": null,
+      "is_point": false,
+      "notes": "Claude z13 blank blob #7 (0.6 km2, mean slope 7.4 deg)",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 18.6,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 25.11,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 18.6,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 484,
+        "polygon_blank_primary_pct": 27.69,
+        "polygon_blank_dhj0valid_pct": 27.69,
+        "centroid_250m_blank_primary_pct": 55.37,
+        "centroid_250m_blank_dhj0valid_pct": 55.37,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 72.31
+        },
+        "verdict": "CONFIRMED_PHASE2_MOSAIC_BLANK"
+      }
+    },
+    {
+      "id": "CLAUDE-B8",
+      "harness": "Claude",
+      "source_study": "s34_35_check/blobs_z13.json",
+      "category": "ga_z13_mosaic_blank_blob",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.17,
+      "lon": 93.828,
+      "arc_offset_nm": -2.34,
+      "arc_offset_label": "2.3 NM W",
+      "area_km2": 0.3,
+      "radius_m": null,
+      "mean_slope_deg": 3.5,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "See parent S34_35 OI 2018 georeference",
+      "gmrt_50m_raytrace": null,
+      "is_point": false,
+      "notes": "Claude z13 blank blob #8 (0.3 km2, mean slope 3.5 deg)",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 46.49,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 61.58,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 46.49,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 484,
+        "polygon_blank_primary_pct": 77.69,
+        "polygon_blank_dhj0valid_pct": 77.69,
+        "centroid_250m_blank_primary_pct": 99.17,
+        "centroid_250m_blank_dhj0valid_pct": 99.17,
+        "per_layer_imaged_pct": {
+          "gp": 22.31,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "CONFIRMED_PHASE2_MOSAIC_BLANK"
+      }
+    },
+    {
+      "id": "CLAUDE-EQ-175",
+      "harness": "Claude",
+      "source_study": "s34_35_coverage/auv_widen/along_arc_scan.json",
+      "category": "equator_auv_unsupported_cluster",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.639,
+      "lon": 92.785,
+      "arc_offset_nm": -17.95,
+      "arc_offset_label": "17.9 NM W",
+      "area_km2": null,
+      "radius_m": null,
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Spans L1/FE0194/FE0196 corridor; Equator Fig 65 magenta on blank GA tiles",
+      "gmrt_50m_raytrace": null,
+      "is_point": false,
+      "notes": "175-px Equator AUV track cluster (~107 km track, 0% in deep-tow; Supporter/Harmony 0.0% unsupported).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 7.2,
+          "overlap_r5p5_pct": 12.08,
+          "overlap_r3p0_pct": 4.96
+        },
+        "official_234": {
+          "min_dist_km": 18.24,
+          "overlap_r5p5_pct": 6.08,
+          "overlap_r3p0_pct": 2.88
+        },
+        "all_1234": {
+          "min_dist_km": 7.2,
+          "overlap_r5p5_pct": 18.17,
+          "overlap_r3p0_pct": 7.84
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 484,
+        "polygon_blank_primary_pct": 61.16,
+        "polygon_blank_dhj0valid_pct": 61.16,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 15.91,
+          "dhj": 0.0,
+          "auv_p0": 9.71,
+          "dt_p1": 25.83
+        },
+        "verdict": "CONFIRMED_PHASE2_MOSAIC_BLANK"
+      }
+    },
+    {
+      "id": "CODEX-B57",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "North of Fork A (32.9S-34.0S)",
+      "lat": -32.9900109375,
+      "lon": 95.4212171875,
+      "arc_offset_nm": 5.99,
+      "arc_offset_label": "6.0 NM E",
+      "area_km2": 0.3991,
+      "radius_m": 144.8,
+      "radius_bracket_m": [
+        144.8,
+        146.0
+      ],
+      "inside_gp_rect": true,
+      "survives_both_dhj0": true,
+      "historical_label": null,
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #57 (r=144.8-146.0 m, survives_both_dhj0=True, GP_rect=True).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 220.89,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 119.08,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 119.08,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 97.52,
+        "polygon_blank_dhj0valid_pct": 97.52,
+        "centroid_250m_blank_primary_pct": 97.52,
+        "centroid_250m_blank_dhj0valid_pct": 97.52,
+        "per_layer_imaged_pct": {
+          "gp": 2.48,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-B121",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "North of Fork A (32.9S-34.0S)",
+      "lat": -33.40954453125,
+      "lon": 94.84829765625,
+      "arc_offset_nm": 2.14,
+      "arc_offset_label": "2.1 NM E",
+      "area_km2": 0.1319,
+      "radius_m": 157.4,
+      "radius_bracket_m": [
+        157.4,
+        158.6
+      ],
+      "inside_gp_rect": true,
+      "survives_both_dhj0": true,
+      "historical_label": "C7 partner",
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #121 (r=157.4-158.6 m, survives_both_dhj0=True, GP_rect=True, match=C7 partner).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 152.4,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 68.4,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 68.4,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 95.87,
+        "polygon_blank_dhj0valid_pct": 95.87,
+        "centroid_250m_blank_primary_pct": 95.87,
+        "centroid_250m_blank_dhj0valid_pct": 95.87,
+        "per_layer_imaged_pct": {
+          "gp": 4.13,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-B122",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "North of Fork A (32.9S-34.0S)",
+      "lat": -33.41521171875,
+      "lon": 94.85536171875,
+      "arc_offset_nm": 2.63,
+      "arc_offset_label": "2.6 NM E",
+      "area_km2": 0.1306,
+      "radius_m": 157.7,
+      "radius_bracket_m": [
+        157.7,
+        158.9
+      ],
+      "inside_gp_rect": true,
+      "survives_both_dhj0": true,
+      "historical_label": "C7 native",
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #122 (r=157.7-158.9 m, survives_both_dhj0=True, GP_rect=True, match=C7 native).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 152.2,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 67.68,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 67.68,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 97.52,
+        "polygon_blank_dhj0valid_pct": 97.52,
+        "centroid_250m_blank_primary_pct": 97.52,
+        "centroid_250m_blank_dhj0valid_pct": 97.52,
+        "per_layer_imaged_pct": {
+          "gp": 2.48,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-B238",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "North of Fork A (32.9S-34.0S)",
+      "lat": -33.76609921875,
+      "lon": 94.84379453125,
+      "arc_offset_nm": 16.77,
+      "arc_offset_label": "16.8 NM E",
+      "area_km2": 2.4694,
+      "radius_m": 287.3,
+      "radius_bracket_m": [
+        287.3,
+        288.6
+      ],
+      "inside_gp_rect": true,
+      "survives_both_dhj0": true,
+      "historical_label": null,
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #238 (r=287.3-288.6 m, survives_both_dhj0=True, GP_rect=True).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 120.04,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 30.15,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 30.15,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 100.0,
+        "polygon_blank_dhj0valid_pct": 100.0,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-B316",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "North of Fork A (32.9S-34.0S)",
+      "lat": -33.87398671875,
+      "lon": 94.45420546875,
+      "arc_offset_nm": 7.28,
+      "arc_offset_label": "7.3 NM E",
+      "area_km2": 1.4851,
+      "radius_m": 361.9,
+      "radius_bracket_m": [
+        361.9,
+        363.2
+      ],
+      "inside_gp_rect": true,
+      "survives_both_dhj0": true,
+      "historical_label": "C3 shape",
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #316 (r=361.9-363.2 m, survives_both_dhj0=True, GP_rect=True, match=C3 shape).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 89.51,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 42.82,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 42.82,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 100.0,
+        "polygon_blank_dhj0valid_pct": 100.0,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-B317",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "North of Fork A (32.9S-34.0S)",
+      "lat": -33.87657421875,
+      "lon": 94.41931484375,
+      "arc_offset_nm": 6.15,
+      "arc_offset_label": "6.2 NM E",
+      "area_km2": 0.1908,
+      "radius_m": 132.8,
+      "radius_bracket_m": [
+        132.8,
+        133.9
+      ],
+      "inside_gp_rect": true,
+      "survives_both_dhj0": true,
+      "historical_label": "C10 shape",
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #317 (r=132.8-133.9 m, survives_both_dhj0=True, GP_rect=True, match=C10 shape).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 87.76,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 45.18,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 45.18,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 95.04,
+        "polygon_blank_dhj0valid_pct": 95.04,
+        "centroid_250m_blank_primary_pct": 95.04,
+        "centroid_250m_blank_dhj0valid_pct": 95.04,
+        "per_layer_imaged_pct": {
+          "gp": 4.96,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-B349",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "North of Fork A (32.9S-34.0S)",
+      "lat": -33.92639765625,
+      "lon": 94.26588203125,
+      "arc_offset_nm": 2.81,
+      "arc_offset_label": "2.8 NM E",
+      "area_km2": 0.1175,
+      "radius_m": 125.5,
+      "radius_bracket_m": [
+        125.5,
+        126.7
+      ],
+      "inside_gp_rect": true,
+      "survives_both_dhj0": true,
+      "historical_label": null,
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #349 (r=125.5-126.7 m, survives_both_dhj0=True, GP_rect=True).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 77.11,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 52.41,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 52.41,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 85.12,
+        "polygon_blank_dhj0valid_pct": 85.12,
+        "centroid_250m_blank_primary_pct": 85.12,
+        "centroid_250m_blank_dhj0valid_pct": 85.12,
+        "per_layer_imaged_pct": {
+          "gp": 14.88,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "CONFIRMED_PHASE2_MOSAIC_BLANK"
+      }
+    },
+    {
+      "id": "CODEX-B365",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "North of Fork A (32.9S-34.0S)",
+      "lat": -33.93147421875,
+      "lon": 94.27194921875,
+      "arc_offset_nm": 3.24,
+      "arc_offset_label": "3.2 NM E",
+      "area_km2": 0.0902,
+      "radius_m": 134.2,
+      "radius_bracket_m": [
+        134.2,
+        135.4
+      ],
+      "inside_gp_rect": true,
+      "survives_both_dhj0": true,
+      "historical_label": null,
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #365 (r=134.2-135.4 m, survives_both_dhj0=True, GP_rect=True).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 76.76,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 51.62,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 51.62,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 86.78,
+        "polygon_blank_dhj0valid_pct": 86.78,
+        "centroid_250m_blank_primary_pct": 86.78,
+        "centroid_250m_blank_dhj0valid_pct": 86.78,
+        "per_layer_imaged_pct": {
+          "gp": 13.22,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "CONFIRMED_PHASE2_MOSAIC_BLANK"
+      }
+    },
+    {
+      "id": "CODEX-B383",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "North of Fork A (32.9S-34.0S)",
+      "lat": -33.98385703125,
+      "lon": 94.05059140625,
+      "arc_offset_nm": -2.41,
+      "arc_offset_label": "2.4 NM W",
+      "area_km2": 0.1217,
+      "radius_m": 143.5,
+      "radius_bracket_m": [
+        143.5,
+        144.7
+      ],
+      "inside_gp_rect": true,
+      "survives_both_dhj0": true,
+      "historical_label": "C8 partner",
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #383 (r=143.5-144.7 m, survives_both_dhj0=True, GP_rect=True, match=C8 partner).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 66.61,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 66.64,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 66.61,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 93.39,
+        "polygon_blank_dhj0valid_pct": 93.39,
+        "centroid_250m_blank_primary_pct": 93.39,
+        "centroid_250m_blank_dhj0valid_pct": 93.39,
+        "per_layer_imaged_pct": {
+          "gp": 6.61,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "CONFIRMED_PHASE2_MOSAIC_BLANK"
+      }
+    },
+    {
+      "id": "CODEX-B384",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "North of Fork A (32.9S-34.0S)",
+      "lat": -33.98868046875,
+      "lon": 94.05686484375,
+      "arc_offset_nm": -1.99,
+      "arc_offset_label": "2.0 NM W",
+      "area_km2": 0.13,
+      "radius_m": 164.4,
+      "radius_bracket_m": [
+        164.4,
+        165.5
+      ],
+      "inside_gp_rect": true,
+      "survives_both_dhj0": true,
+      "historical_label": "C8 native",
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #384 (r=164.4-165.5 m, survives_both_dhj0=True, GP_rect=True, match=C8 native).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 66.13,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 65.9,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 65.9,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 97.52,
+        "polygon_blank_dhj0valid_pct": 97.52,
+        "centroid_250m_blank_primary_pct": 97.52,
+        "centroid_250m_blank_dhj0valid_pct": 97.52,
+        "per_layer_imaged_pct": {
+          "gp": 2.48,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-B438",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.16911640625,
+      "lon": 93.82827109375,
+      "arc_offset_nm": -2.36,
+      "arc_offset_label": "2.4 NM W",
+      "area_km2": 0.3982,
+      "radius_m": 223.4,
+      "radius_bracket_m": [
+        223.4,
+        224.6
+      ],
+      "inside_gp_rect": true,
+      "survives_both_dhj0": true,
+      "historical_label": "C5 native",
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #438 (r=223.4-224.6 m, survives_both_dhj0=True, GP_rect=True, match=C5 native).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 46.58,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 61.63,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 46.58,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 100.0,
+        "polygon_blank_dhj0valid_pct": 100.0,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-B439",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.17561328125,
+      "lon": 93.83234453125,
+      "arc_offset_nm": -1.94,
+      "arc_offset_label": "1.9 NM W",
+      "area_km2": 0.43,
+      "radius_m": 232.9,
+      "radius_bracket_m": [
+        232.9,
+        234.1
+      ],
+      "inside_gp_rect": true,
+      "survives_both_dhj0": true,
+      "historical_label": "C6 native",
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #439 (r=232.9-234.1 m, survives_both_dhj0=True, GP_rect=True, match=C6 native).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 45.8,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 60.85,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 45.8,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 100.0,
+        "polygon_blank_dhj0valid_pct": 100.0,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-B568",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.51630546875,
+      "lon": 93.89189921875,
+      "arc_offset_nm": 14.68,
+      "arc_offset_label": "14.7 NM E",
+      "area_km2": 0.4106,
+      "radius_m": 172.4,
+      "radius_bracket_m": [
+        172.4,
+        173.6
+      ],
+      "inside_gp_rect": true,
+      "survives_both_dhj0": true,
+      "historical_label": null,
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #568 (r=172.4-173.6 m, survives_both_dhj0=True, GP_rect=True).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 8.09,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 30.23,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 8.09,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 100.0,
+        "polygon_blank_dhj0valid_pct": 100.0,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-B673",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.56128789063,
+      "lon": 93.20250429688,
+      "arc_offset_nm": -7.14,
+      "arc_offset_label": "7.1 NM W",
+      "area_km2": 5.7329,
+      "radius_m": 1026.0,
+      "radius_bracket_m": [
+        1026.0,
+        1027.2
+      ],
+      "inside_gp_rect": true,
+      "survives_both_dhj0": true,
+      "historical_label": "C1 overview",
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #673 (r=1026.0-1027.2 m, survives_both_dhj0=True, GP_rect=True, match=C1 overview).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 10.52,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 56.86,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 10.52,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 100.0,
+        "polygon_blank_dhj0valid_pct": 100.0,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-B692",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.57878515625,
+      "lon": 93.17940859375,
+      "arc_offset_nm": -7.17,
+      "arc_offset_label": "7.2 NM W",
+      "area_km2": 1.6394,
+      "radius_m": 426.9,
+      "radius_bracket_m": [
+        426.9,
+        428.3
+      ],
+      "inside_gp_rect": true,
+      "survives_both_dhj0": true,
+      "historical_label": "C2 overview",
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #692 (r=426.9-428.3 m, survives_both_dhj0=True, GP_rect=True, match=C2 overview).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 10.79,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 54.55,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 10.79,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 100.0,
+        "polygon_blank_dhj0valid_pct": 100.0,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-B1119",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "South Transition (36.0S-37.0S)",
+      "lat": -36.57203203125,
+      "lon": 91.69855078125,
+      "arc_offset_nm": 33.07,
+      "arc_offset_label": "33.1 NM E",
+      "area_km2": 0.0597,
+      "radius_m": 137.8,
+      "radius_bracket_m": [
+        137.8,
+        139.0
+      ],
+      "inside_gp_rect": false,
+      "survives_both_dhj0": false,
+      "historical_label": null,
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #1119 (r=137.8-139.0 m, survives_both_dhj0=False, GP_rect=False).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 216.39,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 36.81,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 36.81,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 89.26,
+        "polygon_blank_dhj0valid_pct": 0.0,
+        "centroid_250m_blank_primary_pct": 89.26,
+        "centroid_250m_blank_dhj0valid_pct": 0.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 10.74,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "CONFIRMED_PHASE2_MOSAIC_BLANK"
+      }
+    },
+    {
+      "id": "CODEX-B1120",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "South Transition (36.0S-37.0S)",
+      "lat": -36.57761484375,
+      "lon": 91.70403359375,
+      "arc_offset_nm": 33.5,
+      "arc_offset_label": "33.5 NM E",
+      "area_km2": 0.0816,
+      "radius_m": 161.1,
+      "radius_bracket_m": [
+        161.1,
+        162.3
+      ],
+      "inside_gp_rect": false,
+      "survives_both_dhj0": false,
+      "historical_label": null,
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #1120 (r=161.1-162.3 m, survives_both_dhj0=False, GP_rect=False).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 216.68,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 36.71,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 36.71,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 97.52,
+        "polygon_blank_dhj0valid_pct": 0.0,
+        "centroid_250m_blank_primary_pct": 97.52,
+        "centroid_250m_blank_dhj0valid_pct": 0.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 1.65,
+          "auv_p0": 0.0,
+          "dt_p1": 0.83
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-B1136",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "South Transition (36.0S-37.0S)",
+      "lat": -36.68880703125,
+      "lon": 91.33182109375,
+      "arc_offset_nm": 27.01,
+      "arc_offset_label": "27.0 NM E",
+      "area_km2": 0.0571,
+      "radius_m": 134.9,
+      "radius_bracket_m": [
+        134.9,
+        136.0
+      ],
+      "inside_gp_rect": false,
+      "survives_both_dhj0": false,
+      "historical_label": null,
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #1136 (r=134.9-136.0 m, survives_both_dhj0=False, GP_rect=False).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 244.98,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 71.85,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 71.85,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 98.35,
+        "polygon_blank_dhj0valid_pct": 0.0,
+        "centroid_250m_blank_primary_pct": 98.35,
+        "centroid_250m_blank_dhj0valid_pct": 0.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 1.65,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-B1302",
+      "harness": "Codex",
+      "source_study": "markwide + markfullscan + markcatalog",
+      "category": "native_4product_enclosed_blank",
+      "region_band": "Diamantina (37.0S-38.0S)",
+      "lat": -37.94155078125,
+      "lon": 87.82790859375,
+      "arc_offset_nm": -15.14,
+      "arc_offset_label": "15.1 NM W",
+      "area_km2": 0.4254,
+      "radius_m": 368.0,
+      "radius_bracket_m": [
+        368.0,
+        369.3
+      ],
+      "inside_gp_rect": false,
+      "survives_both_dhj0": true,
+      "historical_label": "C4 native (historical)",
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved 2018 infill (native 4-product 2014-17 census)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex native 4-product blank #1302 (r=368.0-369.3 m, survives_both_dhj0=True, GP_rect=False, match=C4 native (historical)).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 566.66,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 377.37,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 377.37,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 100.0,
+        "polygon_blank_dhj0valid_pct": 100.0,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-SITE-A",
+      "harness": "Codex",
+      "source_study": "simmap + pairclock + finalheight",
+      "category": "codex_fork_a_candidate_site",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.81045,
+      "lon": 92.69278,
+      "arc_offset_nm": -13.52,
+      "arc_offset_label": "13.5 NM W",
+      "area_km2": null,
+      "radius_m": 250.0,
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved; indistinguishable from 12062 on BTO/BFO (<2 us)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex Site A (3.20 km NE of 12062; sits inside AGY MH370-H04 bbox & adjacent to Claude L1 SW).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 15.96,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 22.61,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 15.96,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 100.0,
+        "polygon_blank_dhj0valid_pct": 100.0,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-SITE-12062",
+      "harness": "Codex",
+      "source_study": "simmap + aisfull + aisref + aisterrain + finalheight",
+      "category": "codex_fork_a_candidate_site",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.83235,
+      "lon": 92.67003,
+      "arc_offset_nm": -13.32,
+      "arc_offset_label": "13.3 NM W",
+      "area_km2": null,
+      "radius_m": 250.0,
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Unresolved; historical ship fix 141 m away on 2015-07-10 08:46:55Z; depth <=4458 m",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex Site 12062 (3.20 km SW of A; sits inside AGY MH370-H04 bbox & 2.5 km N of Claude B7).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 19.12,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 22.92,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 19.12,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 100.0,
+        "polygon_blank_dhj0valid_pct": 100.0,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-SITE-1005",
+      "harness": "Codex",
+      "source_study": "markaltarc + markaltjoint + marktimesweep",
+      "category": "codex_alternative_opening",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -35.82356,
+      "lon": 92.40706,
+      "arc_offset_nm": 21.9,
+      "arc_offset_label": "21.9 NM E",
+      "area_km2": null,
+      "radius_m": 250.0,
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Alternative opening 1005; high vertical jerk (23.85 m/s3) & failed shuffle control (2715/4096)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex alternative opening 1005 at 35.82356S, 92.40706E (timing-only 5/10; high jerk caveat).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 113.62,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 28.51,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 28.51,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 97.52,
+        "polygon_blank_dhj0valid_pct": 97.52,
+        "centroid_250m_blank_primary_pct": 97.52,
+        "centroid_250m_blank_dhj0valid_pct": 97.52,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 2.48
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-1005-ALT-ENC",
+      "harness": "Codex",
+      "source_study": "markwide (dhj0valid alternate-only topological witness)",
+      "category": "native_4product_alt_enclosure",
+      "region_band": "South Transition (36.0S-37.0S)",
+      "lat": -36.1608375,
+      "lon": 92.0316875,
+      "arc_offset_nm": 24.95,
+      "arc_offset_label": "25.0 NM E",
+      "area_km2": null,
+      "radius_m": 240.0,
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "Topological artifact witness (only encloses when DHJ 0 counts as present)",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Codex markwide component 1005 (alternate-only DHJ0 witness, >=240 m example).",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 161.98,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 14.31,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 14.31,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 100.0,
+        "polygon_blank_dhj0valid_pct": 100.0,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-M167-FE0194",
+      "harness": "Codex",
+      "source_study": "aiscast + aisdisplay + aisproof + MH370-records-request.txt",
+      "category": "ga_m167_records_contact",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.6815672,
+      "lon": 92.771017,
+      "arc_offset_nm": -16.55,
+      "arc_offset_label": "16.6 NM W",
+      "area_km2": null,
+      "radius_m": 500.0,
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "7.91 km from nearest visible AUV overview pixel; proves public 5m display omits surveyed data",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Fugro Equator FE0194 (2017-01-09, Block 13C, ping 115900, 8282_tM165_001_SSL_20170109_111438_Eq_HuginES7_GA4426_P_compressed.xtf). Sits directly inside Claude L1!",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 5.1,
+          "overlap_r5p5_pct": 92.88,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 18.06,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 5.1,
+          "overlap_r5p5_pct": 92.88,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 100.0,
+        "polygon_blank_dhj0valid_pct": 100.0,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    },
+    {
+      "id": "CODEX-M167-FE0196",
+      "harness": "Codex",
+      "source_study": "aiscast + aisclock + aisdisplay + aisproof + MH370-records-request.txt",
+      "category": "ga_m167_records_contact",
+      "region_band": "Fork A (34.0S-36.0S)",
+      "lat": -34.7605047,
+      "lon": 92.7915425,
+      "arc_offset_nm": -12.39,
+      "arc_offset_label": "12.4 NM W",
+      "area_km2": null,
+      "radius_m": 500.0,
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "UTC+8 clock discovery narrows M167 to 2017-01-12 09:40-11:23Z (~11:11Z, 85-97 m); 4.65 km display blank",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Fugro Equator FE0196 (2017-01-12, Block 13A, ping 87831, 8377_M167_004_SSL_20170112_042826_Eq_HuginES7_GA4426_P_compressed.xtf). Sits directly inside Claude L1 SW!",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 5.68,
+          "overlap_r5p5_pct": 25.12,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 24.13,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 5.68,
+          "overlap_r5p5_pct": 25.12,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 6.61,
+        "polygon_blank_dhj0valid_pct": 6.61,
+        "centroid_250m_blank_primary_pct": 6.61,
+        "centroid_250m_blank_dhj0valid_pct": 6.61,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 93.39,
+          "dt_p1": 0.0
+        },
+        "verdict": "PARTIAL_PHASE2_MOSAIC_BLANK"
+      }
+    },
+    {
+      "id": "CODEX-CTRL-U2B",
+      "harness": "Codex",
+      "source_study": "mark18ind + markmaptruth + marktrackpositive + marktrackref",
+      "category": "positive_control_caveat",
+      "region_band": "Positive Control (2018 OI Geological Contact)",
+      "lat": -35.294997,
+      "lon": 91.892377,
+      "arc_offset_nm": -18.51,
+      "arc_offset_label": "18.5 NM W",
+      "area_km2": null,
+      "radius_m": 250.0,
+      "mean_slope_deg": null,
+      "max_slope_deg": null,
+      "agy_rank": null,
+      "agy_score": null,
+      "oi2018_status": "KNOWN 2018 OI contact (0/42 green map readings, 0 slow AIS <=5kt within 5km) \u2014 MANDATORY NPV CAVEAT",
+      "gmrt_50m_raytrace": null,
+      "is_point": true,
+      "notes": "Documented Malaysian Update 2 geological contact U2b (UTM 46S 399289.58E, 6093679.66N). Proves missing green shading + missing slow AIS is necessary-but-NOT-sufficient to prove an unsearched hole.",
+      "armada": {
+        "phase_1_precontract": {
+          "min_dist_km": 101.18,
+          "overlap_r5p5_pct": 0.0,
+          "overlap_r3p0_pct": 0.0
+        },
+        "official_234": {
+          "min_dist_km": 5.35,
+          "overlap_r5p5_pct": 86.39,
+          "overlap_r3p0_pct": 0.0
+        },
+        "all_1234": {
+          "min_dist_km": 5.35,
+          "overlap_r5p5_pct": 86.39,
+          "overlap_r3p0_pct": 0.0
+        }
+      },
+      "markalltiles": {
+        "n_polygon_samples": 121,
+        "polygon_blank_primary_pct": 100.0,
+        "polygon_blank_dhj0valid_pct": 100.0,
+        "centroid_250m_blank_primary_pct": 100.0,
+        "centroid_250m_blank_dhj0valid_pct": 100.0,
+        "per_layer_imaged_pct": {
+          "gp": 0.0,
+          "dhj": 0.0,
+          "auv_p0": 0.0,
+          "dt_p1": 0.0
+        },
+        "verdict": "UNSEARCHED_OR_FULLY_BLANK_PHASE2_MOSAIC"
+      }
+    }
+  ],
+  "nci_iy57_and_m167_checklist": {
+    "nci_ticket": "pending NCI `iy57` data request",
+    "ga_records_contacts": [
+      "CODEX-M167-FE0194",
+      "CODEX-M167-FE0196"
+    ],
+    "mandatory_positive_control": "CODEX-CTRL-U2B",
+    "verification_script": "src/verify_nci_iy57_package.py",
+    "target_geojson": "unified_3harness_targets.geojson"
+  }
+}

@@ -1,0 +1,537 @@
+{
+  "bbox_lat_lon": [
+    -38.5,
+    86.5,
+    -33.5,
+    96.5
+  ],
+  "image_width_px": 4000,
+  "image_height_px": 2000,
+  "deg_per_px": 0.0025,
+  "endpoint_access_audit": {
+    "nasa_wvs_modis_terra_aqua_250m": "HTTP 200 (zero-auth, real NASA GIBS CorrectedReflectance TrueColor & Bands721, continuous 2000/2002-present)",
+    "nasa_gibs_viirs_snpp_truecolor": "Unavailable for 2014-03 (GIBS best layer rolling window only)",
+    "nasa_gibs_misr_rgb": "Unavailable for 2014-03 (GIBS MISR archive starts 2020-04-09)",
+    "nasa_laads_mod02qkm_hdf": "HTTP 401 (requires NASA Earthdata Login OAuth)",
+    "nasa_asdc_mi1b2t_hdf": "HTTP 401 (requires NASA Earthdata Login OAuth)"
+  },
+  "modis_mar8_10_granules_31s_39s": [
+    {
+      "date": "2014-03-08",
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "start_utc": "2014-03-08T03:05:00.000Z",
+      "end_utc": "2014-03-08T03:10:00.000Z",
+      "covered_arc_lat_range": [
+        -39.0,
+        -26.0
+      ],
+      "cloud_cover_pct": 85.95,
+      "clear_pct": 14.05,
+      "filename": "MOD02QKM.A2014067.0305.061.2017309030449.hdf",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014067.0305.061.2017309030449.hdf"
+    },
+    {
+      "date": "2014-03-08",
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "start_utc": "2014-03-08T04:40:00.000Z",
+      "end_utc": "2014-03-08T04:45:00.000Z",
+      "covered_arc_lat_range": [
+        -34.0,
+        -33.5
+      ],
+      "cloud_cover_pct": 59.15,
+      "clear_pct": 40.85,
+      "filename": "MOD02QKM.A2014067.0440.061.2017309025731.hdf",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014067.0440.061.2017309025731.hdf"
+    },
+    {
+      "date": "2014-03-08",
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "start_utc": "2014-03-08T04:45:00.000Z",
+      "end_utc": "2014-03-08T04:50:00.000Z",
+      "covered_arc_lat_range": [
+        -40.0,
+        -33.0
+      ],
+      "cloud_cover_pct": 90.86,
+      "clear_pct": 9.14,
+      "filename": "MOD02QKM.A2014067.0445.061.2017309025939.hdf",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014067.0445.061.2017309025939.hdf"
+    },
+    {
+      "date": "2014-03-08",
+      "short_name": "MYD02QKM",
+      "sensor": "MODIS Aqua 250m",
+      "start_utc": "2014-03-08T07:20:00.000Z",
+      "end_utc": "2014-03-08T07:25:00.000Z",
+      "covered_arc_lat_range": [
+        -40.0,
+        -28.5
+      ],
+      "cloud_cover_pct": 84.32,
+      "clear_pct": 15.68,
+      "filename": "MYD02QKM.A2014067.0720.061.2018052111646.hdf",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014067.0720.061.2018052111646.hdf"
+    },
+    {
+      "date": "2014-03-08",
+      "short_name": "MYD02QKM",
+      "sensor": "MODIS Aqua 250m",
+      "start_utc": "2014-03-08T09:00:00.000Z",
+      "end_utc": "2014-03-08T09:05:00.000Z",
+      "covered_arc_lat_range": [
+        -40.0,
+        -36.75
+      ],
+      "cloud_cover_pct": 70.95,
+      "clear_pct": 29.05,
+      "filename": "MYD02QKM.A2014067.0900.061.2018052111830.hdf",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014067.0900.061.2018052111830.hdf"
+    },
+    {
+      "date": "2014-03-09",
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "start_utc": "2014-03-09T03:45:00.000Z",
+      "end_utc": "2014-03-09T03:50:00.000Z",
+      "covered_arc_lat_range": [
+        -34.25,
+        -25.0
+      ],
+      "cloud_cover_pct": 76.49,
+      "clear_pct": 23.51,
+      "filename": "MOD02QKM.A2014068.0345.061.2017309022344.hdf",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014068.0345.061.2017309022344.hdf"
+    },
+    {
+      "date": "2014-03-09",
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "start_utc": "2014-03-09T03:50:00.000Z",
+      "end_utc": "2014-03-09T03:55:00.000Z",
+      "covered_arc_lat_range": [
+        -40.0,
+        -32.25
+      ],
+      "cloud_cover_pct": 92.81,
+      "clear_pct": 7.19,
+      "filename": "MOD02QKM.A2014068.0350.061.2017309022337.hdf",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014068.0350.061.2017309022337.hdf"
+    },
+    {
+      "date": "2014-03-09",
+      "short_name": "MYD02QKM",
+      "sensor": "MODIS Aqua 250m",
+      "start_utc": "2014-03-09T08:05:00.000Z",
+      "end_utc": "2014-03-09T08:10:00.000Z",
+      "covered_arc_lat_range": [
+        -40.0,
+        -27.0
+      ],
+      "cloud_cover_pct": 70.0,
+      "clear_pct": 30.0,
+      "filename": "MYD02QKM.A2014068.0805.061.2018052114010.hdf",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014068.0805.061.2018052114010.hdf"
+    },
+    {
+      "date": "2014-03-10",
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "start_utc": "2014-03-10T02:50:00.000Z",
+      "end_utc": "2014-03-10T02:55:00.000Z",
+      "covered_arc_lat_range": [
+        -34.25,
+        -25.0
+      ],
+      "cloud_cover_pct": 53.59,
+      "clear_pct": 46.41,
+      "filename": "MOD02QKM.A2014069.0250.061.2017309021204.hdf",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014069.0250.061.2017309021204.hdf"
+    },
+    {
+      "date": "2014-03-10",
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "start_utc": "2014-03-10T02:55:00.000Z",
+      "end_utc": "2014-03-10T03:00:00.000Z",
+      "covered_arc_lat_range": [
+        -36.0,
+        -32.5
+      ],
+      "cloud_cover_pct": 84.16,
+      "clear_pct": 15.84,
+      "filename": "MOD02QKM.A2014069.0255.061.2017309021415.hdf",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014069.0255.061.2017309021415.hdf"
+    },
+    {
+      "date": "2014-03-10",
+      "short_name": "MOD02QKM",
+      "sensor": "MODIS Terra 250m",
+      "start_utc": "2014-03-10T04:30:00.000Z",
+      "end_utc": "2014-03-10T04:35:00.000Z",
+      "covered_arc_lat_range": [
+        -40.0,
+        -29.25
+      ],
+      "cloud_cover_pct": 60.85,
+      "clear_pct": 39.15,
+      "filename": "MOD02QKM.A2014069.0430.061.2017309015836.hdf",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014069.0430.061.2017309015836.hdf"
+    },
+    {
+      "date": "2014-03-10",
+      "short_name": "MYD02QKM",
+      "sensor": "MODIS Aqua 250m",
+      "start_utc": "2014-03-10T07:10:00.000Z",
+      "end_utc": "2014-03-10T07:15:00.000Z",
+      "covered_arc_lat_range": [
+        -38.25,
+        -25.0
+      ],
+      "cloud_cover_pct": 70.37,
+      "clear_pct": 29.63,
+      "filename": "MYD02QKM.A2014069.0710.061.2018052115331.hdf",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014069.0710.061.2018052115331.hdf"
+    },
+    {
+      "date": "2014-03-10",
+      "short_name": "MYD02QKM",
+      "sensor": "MODIS Aqua 250m",
+      "start_utc": "2014-03-10T08:45:00.000Z",
+      "end_utc": "2014-03-10T08:50:00.000Z",
+      "covered_arc_lat_range": [
+        -40.0,
+        -35.0
+      ],
+      "cloud_cover_pct": 86.84,
+      "clear_pct": 13.16,
+      "filename": "MYD02QKM.A2014069.0845.061.2018052115417.hdf",
+      "download_url": "https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014069.0845.061.2018052115417.hdf"
+    }
+  ],
+  "misr_mar8_10_orbits": [
+    {
+      "date": "2014-03-08",
+      "path": "P119",
+      "orbit": "O075634",
+      "time_start_utc": "2014-03-08T02:29:20.905Z",
+      "time_end_utc": "2014-03-08T03:18:46.884Z",
+      "cameras": [
+        "AA",
+        "AF",
+        "AN",
+        "BA",
+        "BF",
+        "CA",
+        "CF",
+        "DA",
+        "DF"
+      ],
+      "granule_count": 18,
+      "sample_granule": "MISR_AM1_GRP_TERRAIN_GM_P119_O075634_DF_F03_0024.hdf",
+      "sample_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/MISR/MI1B2T.003/2014.03.08/MISR_AM1_GRP_TERRAIN_GM_P119_O075634_DF_F03_0024.hdf",
+      "polygon_pts_30s_40s": [],
+      "approx_min_dist_to_7th_arc_km": null
+    },
+    {
+      "date": "2014-03-09",
+      "path": "P126",
+      "orbit": "O075649",
+      "time_start_utc": "2014-03-09T03:12:27.531Z",
+      "time_end_utc": "2014-03-09T04:01:53.999Z",
+      "cameras": [
+        "AA",
+        "AF",
+        "AN",
+        "BA",
+        "BF",
+        "CA",
+        "CF",
+        "DA",
+        "DF"
+      ],
+      "granule_count": 18,
+      "sample_granule": "MISR_AM1_GRP_TERRAIN_GM_P126_O075649_DF_F03_0024.hdf",
+      "sample_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/MISR/MI1B2T.003/2014.03.09/MISR_AM1_GRP_TERRAIN_GM_P126_O075649_DF_F03_0024.hdf",
+      "polygon_pts_30s_40s": [],
+      "approx_min_dist_to_7th_arc_km": null
+    },
+    {
+      "date": "2014-03-10",
+      "path": "P117",
+      "orbit": "O075663",
+      "time_start_utc": "2014-03-10T02:16:42.116Z",
+      "time_end_utc": "2014-03-10T03:06:07.931Z",
+      "cameras": [
+        "AA",
+        "AF",
+        "AN",
+        "BA",
+        "BF",
+        "CA",
+        "CF",
+        "DA",
+        "DF"
+      ],
+      "granule_count": 18,
+      "sample_granule": "MISR_AM1_GRP_TERRAIN_GM_P117_O075663_DF_F03_0024.hdf",
+      "sample_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/MISR/MI1B2T.003/2014.03.10/MISR_AM1_GRP_TERRAIN_GM_P117_O075663_DF_F03_0024.hdf",
+      "polygon_pts_30s_40s": [
+        [
+          -39.99,
+          103.98
+        ]
+      ],
+      "approx_min_dist_to_7th_arc_km": 1085.2
+    },
+    {
+      "date": "2014-03-10",
+      "path": "P133",
+      "orbit": "O075664",
+      "time_start_utc": "2014-03-10T03:55:35.134Z",
+      "time_end_utc": "2014-03-10T04:45:00.948Z",
+      "cameras": [
+        "AA",
+        "AF",
+        "AN",
+        "BA",
+        "BF",
+        "CA",
+        "CF",
+        "DA",
+        "DF"
+      ],
+      "granule_count": 18,
+      "sample_granule": "MISR_AM1_GRP_TERRAIN_GM_P133_O075664_DF_F03_0024.hdf",
+      "sample_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/MISR/MI1B2T.003/2014.03.10/MISR_AM1_GRP_TERRAIN_GM_P133_O075664_DF_F03_0024.hdf",
+      "polygon_pts_30s_40s": [
+        [
+          -39.99,
+          79.26
+        ]
+      ],
+      "approx_min_dist_to_7th_arc_km": 228.4
+    }
+  ],
+  "downloaded_files": [
+    {
+      "date": "2014-03-05",
+      "satellite": "aqua",
+      "product": "bands721",
+      "layer": "MODIS_Aqua_CorrectedReflectance_Bands721",
+      "path": "data/wvs_250m/2014-03-05_aqua_bands721.png",
+      "bytes": 10252535,
+      "cached": false
+    },
+    {
+      "date": "2014-03-05",
+      "satellite": "aqua",
+      "product": "truecolor",
+      "layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
+      "path": "data/wvs_250m/2014-03-05_aqua_truecolor.png",
+      "bytes": 8235139,
+      "cached": false
+    },
+    {
+      "date": "2014-03-05",
+      "satellite": "terra",
+      "product": "bands721",
+      "layer": "MODIS_Terra_CorrectedReflectance_Bands721",
+      "path": "data/wvs_250m/2014-03-05_terra_bands721.png",
+      "bytes": 8487957,
+      "cached": false
+    },
+    {
+      "date": "2014-03-05",
+      "satellite": "terra",
+      "product": "truecolor",
+      "layer": "MODIS_Terra_CorrectedReflectance_TrueColor",
+      "path": "data/wvs_250m/2014-03-05_terra_truecolor.png",
+      "bytes": 8103716,
+      "cached": false
+    },
+    {
+      "date": "2014-03-06",
+      "satellite": "aqua",
+      "product": "bands721",
+      "layer": "MODIS_Aqua_CorrectedReflectance_Bands721",
+      "path": "data/wvs_250m/2014-03-06_aqua_bands721.png",
+      "bytes": 16666709,
+      "cached": false
+    },
+    {
+      "date": "2014-03-06",
+      "satellite": "aqua",
+      "product": "truecolor",
+      "layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
+      "path": "data/wvs_250m/2014-03-06_aqua_truecolor.png",
+      "bytes": 11325453,
+      "cached": false
+    },
+    {
+      "date": "2014-03-06",
+      "satellite": "terra",
+      "product": "bands721",
+      "layer": "MODIS_Terra_CorrectedReflectance_Bands721",
+      "path": "data/wvs_250m/2014-03-06_terra_bands721.png",
+      "bytes": 15626943,
+      "cached": false
+    },
+    {
+      "date": "2014-03-06",
+      "satellite": "terra",
+      "product": "truecolor",
+      "layer": "MODIS_Terra_CorrectedReflectance_TrueColor",
+      "path": "data/wvs_250m/2014-03-06_terra_truecolor.png",
+      "bytes": 12201769,
+      "cached": false
+    },
+    {
+      "date": "2014-03-07",
+      "satellite": "aqua",
+      "product": "bands721",
+      "layer": "MODIS_Aqua_CorrectedReflectance_Bands721",
+      "path": "data/wvs_250m/2014-03-07_aqua_bands721.png",
+      "bytes": 21346099,
+      "cached": false
+    },
+    {
+      "date": "2014-03-07",
+      "satellite": "aqua",
+      "product": "truecolor",
+      "layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
+      "path": "data/wvs_250m/2014-03-07_aqua_truecolor.png",
+      "bytes": 17657163,
+      "cached": false
+    },
+    {
+      "date": "2014-03-07",
+      "satellite": "terra",
+      "product": "bands721",
+      "layer": "MODIS_Terra_CorrectedReflectance_Bands721",
+      "path": "data/wvs_250m/2014-03-07_terra_bands721.png",
+      "bytes": 19115316,
+      "cached": false
+    },
+    {
+      "date": "2014-03-07",
+      "satellite": "terra",
+      "product": "truecolor",
+      "layer": "MODIS_Terra_CorrectedReflectance_TrueColor",
+      "path": "data/wvs_250m/2014-03-07_terra_truecolor.png",
+      "bytes": 15603132,
+      "cached": false
+    },
+    {
+      "date": "2014-03-08",
+      "satellite": "aqua",
+      "product": "bands721",
+      "layer": "MODIS_Aqua_CorrectedReflectance_Bands721",
+      "path": "data/wvs_250m/2014-03-08_aqua_bands721.png",
+      "bytes": 18999911,
+      "cached": false
+    },
+    {
+      "date": "2014-03-08",
+      "satellite": "aqua",
+      "product": "truecolor",
+      "layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
+      "path": "data/wvs_250m/2014-03-08_aqua_truecolor.png",
+      "bytes": 16772589,
+      "cached": false
+    },
+    {
+      "date": "2014-03-08",
+      "satellite": "terra",
+      "product": "bands721",
+      "layer": "MODIS_Terra_CorrectedReflectance_Bands721",
+      "path": "data/wvs_250m/2014-03-08_terra_bands721.png",
+      "bytes": 18597896,
+      "cached": false
+    },
+    {
+      "date": "2014-03-08",
+      "satellite": "terra",
+      "product": "truecolor",
+      "layer": "MODIS_Terra_CorrectedReflectance_TrueColor",
+      "path": "data/wvs_250m/2014-03-08_terra_truecolor.png",
+      "bytes": 14628443,
+      "cached": false
+    },
+    {
+      "date": "2014-03-09",
+      "satellite": "aqua",
+      "product": "bands721",
+      "layer": "MODIS_Aqua_CorrectedReflectance_Bands721",
+      "path": "data/wvs_250m/2014-03-09_aqua_bands721.png",
+      "bytes": 20707454,
+      "cached": false
+    },
+    {
+      "date": "2014-03-09",
+      "satellite": "aqua",
+      "product": "truecolor",
+      "layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
+      "path": "data/wvs_250m/2014-03-09_aqua_truecolor.png",
+      "bytes": 17078668,
+      "cached": false
+    },
+    {
+      "date": "2014-03-09",
+      "satellite": "terra",
+      "product": "bands721",
+      "layer": "MODIS_Terra_CorrectedReflectance_Bands721",
+      "path": "data/wvs_250m/2014-03-09_terra_bands721.png",
+      "bytes": 19929544,
+      "cached": false
+    },
+    {
+      "date": "2014-03-09",
+      "satellite": "terra",
+      "product": "truecolor",
+      "layer": "MODIS_Terra_CorrectedReflectance_TrueColor",
+      "path": "data/wvs_250m/2014-03-09_terra_truecolor.png",
+      "bytes": 16642206,
+      "cached": false
+    },
+    {
+      "date": "2014-03-10",
+      "satellite": "aqua",
+      "product": "bands721",
+      "layer": "MODIS_Aqua_CorrectedReflectance_Bands721",
+      "path": "data/wvs_250m/2014-03-10_aqua_bands721.png",
+      "bytes": 15983994,
+      "cached": false
+    },
+    {
+      "date": "2014-03-10",
+      "satellite": "aqua",
+      "product": "truecolor",
+      "layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
+      "path": "data/wvs_250m/2014-03-10_aqua_truecolor.png",
+      "bytes": 14906965,
+      "cached": false
+    },
+    {
+      "date": "2014-03-10",
+      "satellite": "terra",
+      "product": "bands721",
+      "layer": "MODIS_Terra_CorrectedReflectance_Bands721",
+      "path": "data/wvs_250m/2014-03-10_terra_bands721.png",
+      "bytes": 13933885,
+      "cached": false
+    },
+    {
+      "date": "2014-03-10",
+      "satellite": "terra",
+      "product": "truecolor",
+      "layer": "MODIS_Terra_CorrectedReflectance_TrueColor",
+      "path": "data/wvs_250m/2014-03-10_terra_truecolor.png",
+      "bytes": 12414884,
+      "cached": false
+    }
+  ]
+}
