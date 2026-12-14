@@ -1,6 +1,6 @@
 # MH370 Open-Science Forensic Checks, Verified Nulls & Audits
 
-This repository is the central hub for **63 reproducible open-science checks** on Malaysia Airlines Flight 370 (28 new studies inside [`studies/`](studies/), 35 standalone public repositories indexed below, and 225 refereed Codex studies in [`codex/`](codex/INDEX.md)).
+This repository is the central hub for **288 reproducible open-science checks** on Malaysia Airlines Flight 370 (28 new studies inside [`studies/`](studies/), 35 standalone public repositories indexed below, and 225 refereed Codex studies in [`codex/`](codex/INDEX.md)).
 
 Most of this work rules out dead ends, logs our own self-falsifications and bug fixes, and narrows the remaining sonar blind spots and open technical checks along the 7th Arc. **We make no wreckage discovery claim.** All seabed coordinates listed here are sonar coverage blanks, steep-slope acoustic shadow zones, or historical records-check targets.
 
