@@ -1,5 +1,7 @@
 # Codex MH370 studies, refereed (2026-12-14)
 
+Archived on Zenodo: [doi:10.5281/zenodo.25212295](https://doi.org/10.5281/zenodo.25212295).
+
 Codex (OpenAI) ran these 259 MH370 studies for me between 12 and 14 December 2026. Before publishing them I had each one refereed blind: Claude (Anthropic) worked in a clean room, with no access to our other reviews, and checked the claims against the code and results in the folder. Where it could, it reran the scripts. Each study has its own `REFEREE.md`, and the batch reports are in [`referee/`](referee/). A separate re-review had already read every study with its full data; its verdict is the "re-review verdict" column.
 
 What this is and isn't:

@@ -162,7 +162,7 @@ On 14 December I had every MH370 result from Gemini, Claude and Codex re-reviewe
 
 None of this locates the aircraft.
 
-- **Codex: 225 refereed studies are now in [`codex/`](codex/INDEX.md).** I had all 259 refereed blind before publishing. 28 are held because their data licence (mostly AMSA vessel positions) doesn't allow redistribution, and 6 are not published (failed the referee or not MH370). The [index](codex/INDEX.md) lists all of them. An independent re-review found none broken and about 16 weaker than worded. The findings that matter for other work:
+- **Codex: 225 refereed studies are now in [`codex/`](codex/INDEX.md)** (doi:10.5281/zenodo.25212295). I had all 259 refereed blind before publishing. 28 are held because their data licence (mostly AMSA vessel positions) doesn't allow redistribution, and 6 are not published (failed the referee or not MH370). The [index](codex/INDEX.md) lists all of them. An independent re-review found none broken and about 16 weaker than worded. The findings that matter for other work:
   - **Master grid errors:** block (45,9) is stored as 27.9% imaged but is 72.4% imaged (1,168 cells). The filled 2018 coverage mask claims about 48,500 km² more than the mapped strips.
   - **Unstable leaders:** leading squares move 38-468 km under seeds, priors, masks or winds.
   - **Drift launch points** sit 39-85 km east of the 7th arc.
