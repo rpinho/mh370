@@ -1,6 +1,6 @@
 # MH370 Open-Science Forensic Checks, Verified Nulls & Audits
 
-This repository is the central hub for **62 reproducible open-science checks** on Malaysia Airlines Flight 370 (28 new studies inside [`studies/`](studies/) plus 34 earlier standalone public repositories indexed below).
+This repository is the central hub for **63 reproducible open-science checks** on Malaysia Airlines Flight 370 (28 new studies inside [`studies/`](studies/) plus 35 standalone public repositories indexed below).
 
 Most of this work rules out dead ends, logs our own self-falsifications and bug fixes, and narrows the remaining sonar blind spots and open technical checks along the 7th Arc. **We make no wreckage discovery claim.** All seabed coordinates listed here are sonar coverage blanks, steep-slope acoustic shadow zones, or historical records-check targets.
 
@@ -34,7 +34,7 @@ Every row below ran on public archival data with explicit controls or placebo ba
 When a follow-up check broke one of our own earlier findings or caught a bug in a script or upstream table, we logged it directly instead of burying it:
 
 1. **`31.8°S` SOFAR dual-blackout self-falsification ([`02_sofar_318s_deepdive`](studies/02_sofar_318s_deepdive/REPORT.md)):** Re-running our earlier hydroacoustic blockage check on `104 m` GMRT v4.5.1 bathymetry with a corrected parabolic-equation starter showed the earlier ETOPO1-based dual-station blackout was an artifact (`0/9` ≥20 dB dual-station shadow). Single-station `HA08s` shadowing (`25–26.5 dB`) and steep scarps (`38.9°–48.2°`) still exist at `32.1°S–32.2°S`.
-2. **May 2014 zero-wind ASCAT bug ([`19_windage_leeway_sweep`](studies/19_windage_leeway_sweep/REPORT.md)):** Cross-auditing caught a missing May 2014 ASCAT wind month in an earlier drift script. Fixing it and sweeping all `100/100` physically measured CSIRO Griffin et al. (2017) windage × leeway pairs confirmed Fork A (`34.5°S–35.6°S`) still beats Zero-Loiter (`37.36°S`) across all 100 parameter pairs.
+2. **May 2014 zero-wind ASCAT bug ([`19_windage_leeway_sweep`](studies/19_windage_leeway_sweep/REPORT.md)):** Cross-auditing caught a missing May 2014 ASCAT wind month in an earlier drift script (the gap is wider than May, see Section 6). Fixing it and sweeping all `100/100` physically measured CSIRO Griffin et al. (2017) windage × leeway pairs confirmed Fork A (`34.5°S–35.6°S`) still beats Zero-Loiter (`37.36°S`) across all 100 parameter pairs.
 3. **Wave 2 `53.4°` over-bank bug ([`15_radar_igogu_hold_audit`](studies/15_radar_igogu_hold_audit/REPORT.md)):** Our initial Wave 2 holding-loop fit used a 5-minute racetrack that exceeded the B777 autopilot bank limit (`25°`). Replacing it with smooth `≤25°`-bank kinematics (`R ≈ 7.45 NM`, zero instantaneous heading jumps) still passes all 7 BTOs, 7 BFOs, and `00:19 UTC` fuel exhaustion at `35.0°S` and `35.6°S`.
 4. **Geoscience Australia Record 2017/13 errata ([`25_pleiades_40obj_backdrift`](studies/25_pleiades_40obj_backdrift/REPORT.md)):** Extracting every row directly from the official GA 2017/13 PDF showed the Rating-4/5 count is `12 + 27 = 39` (not `40`; `70` objects total across Tables 1–4) and caught a printed lat/lon column swap on Table 2 (`PHR_2`) Point `12^`.
 
@@ -93,13 +93,13 @@ Large raw downloads (`.nc`, `.tif`, `.mseed`, `.pdf`, raw satellite PNGs) are ex
 
 ---
 
-## Section 5 — Earlier Standalone `rpinho/mh370-*` Public Repositories (34)
+## Section 5 — Standalone `rpinho/mh370-*` Public Repositories (35)
 
-These 34 earlier standalone public repositories remain live at their original URLs so existing links and DOIs stay intact. Going forward, all new MH370 studies will be added as subfolders inside this hub repository.
+These standalone public repositories remain live at their original URLs so existing links and DOIs stay intact. Going forward, all new MH370 studies will be added as subfolders inside this hub repository.
 
 | # | Repository | Description |
 |---|---|---|
-| 1 | [mh370-100m-mc-master-grid-2026](https://github.com/rpinho/mh370-100m-mc-master-grid-2026) | 100-Million-Sample Vectorized MH370 Bayesian Master Grid & Exact Negative-Evidence Search Conditioning (R2 VERDICT: ACCEPT) |
+| 1 | [mh370-100m-mc-master-grid-2026](https://github.com/rpinho/mh370-100m-mc-master-grid-2026) | 100-Million-Sample Vectorized MH370 Bayesian Master Grid & Exact Negative-Evidence Search Conditioning (R2 VERDICT: ACCEPT). **Caveat (12-14), see Section 6:** the leading square moves 38-227 km under new seeds. |
 | 2 | [mh370-argo-sst-isoscape-2026](https://github.com/rpinho/mh370-argo-sst-isoscape-2026) | Pre-registered validation of NOAA OISST v2.1 and seawater d18O_sw isoscapes against 2014-2015 SIO Argo/MEOP profiles for MH370 barnacle paleothermometry (R1 ACCEPT) |
 | 3 | [mh370-armada-residual-map-2026](https://github.com/rpinho/mh370-armada-residual-map-2026) | Terrain-aware Bayesian residual probability map of the MH370 7th-arc seabed search through Ocean Infinity Armada 78-06 / 86-05 Phases 1-4 (2026-12-13). |
 | 4 | [mh370-ausseabed-sonar-audit-2026](https://github.com/rpinho/mh370-ausseabed-sonar-audit-2026) | Pre-registered terrain-aware coverage and detection-completeness audit of Geoscience Australia's 4-layer 5 m MH370 Phase-2 sonar mosaic and GMRT bathymetry (32S-39S) |
@@ -110,7 +110,7 @@ These 34 earlier standalone public repositories remain live at their original UR
 | 9 | [mh370-crlb-arc-map-2026](https://github.com/rpinho/mh370-crlb-arc-map-2026) | Exact 7th-arc Cramér-Rao Information Map (25°S-40°S) & AR(1) spatial-autocorrelation-controlled AusSeabed Phase-2 overlap audit for MH370 (R2 VERDICT: ACCEPT) |
 | 10 | [mh370-debris-forensics-2026](https://github.com/rpinho/mh370-debris-forensics-2026) | Pre-registered blind tests of what the MH370 debris finds can say about the 7th-arc latitude: search effort, absence, drift class |
 | 11 | [mh370-debris-pair-dispersion-2026](https://github.com/rpinho/mh370-debris-pair-dispersion-2026) | Blind clean-room test of MH370 debris pair-dispersion clock and observer-clustering bias in the South Indian Ocean (R2 VERDICT: ACCEPT) |
-| 12 | [mh370-end-of-flight-energy-2026](https://github.com/rpinho/mh370-end-of-flight-energy-2026) | Pre-registered three-model flight-dynamics and work-energy bounding study of MH370 post-fuel-exhaustion 7th-arc cross-arc distance (R1-ACCEPTED) |
+| 12 | [mh370-end-of-flight-energy-2026](https://github.com/rpinho/mh370-end-of-flight-energy-2026) | Pre-registered three-model flight-dynamics and work-energy bounding study of MH370 post-fuel-exhaustion 7th-arc cross-arc distance (R1-ACCEPTED). **Caveat (12-14):** inherits the uncalibrated glide assumption, see Section 6. |
 | 13 | [mh370-final-descent-bfo-2026](https://github.com/rpinho/mh370-final-descent-bfo-2026) | MH370 final-descent BFOs (00:19:29, 00:19:37): conditional posteriors on vertical speed; frozen controls; three blind referee rounds |
 | 14 | [mh370-fragment-powerlaw-2026](https://github.com/rpinho/mh370-fragment-powerlaw-2026) | Selection-corrected Bayesian and power-law analysis of the official 27-item MH370 floating debris catalog (R1 VERDICT: ACCEPT) |
 | 15 | [mh370-global-bto-bfo-2026](https://github.com/rpinho/mh370-global-bto-bfo-2026) | Pre-registered, blinded global 7-arc Inmarsat BTO+BFO trajectory inversion for MH370 with Tempered SMC posteriors and 4,250 pre-unblinding controls |
@@ -121,7 +121,7 @@ These 34 earlier standalone public repositories remain live at their original UR
 | 20 | [mh370-mesoscale-eddy-trap-2026](https://github.com/rpinho/mh370-mesoscale-eddy-trap-2026) | Pre-registered, blinded audit of 2014 Southern Indian Ocean mesoscale eddy trapping along the MH370 7th arc (NOAA DT altimetry, SODA 2014, NOAA GDP drifters, Bayesian WIO arrival spread; R1 VERDICT: ACCEPT, HONEST NULL) |
 | 21 | [mh370-modis-viirs-contrails-2026](https://github.com/rpinho/mh370-modis-viirs-contrails-2026) | Blind clean-room MODIS/VIIRS split-window contrail & Schmidt-Appleman thermodynamic audit for MH370 (2014-03-07 18:48-19:15 UTC) |
 | 22 | [mh370-multi-observable-fusion-2026](https://github.com/rpinho/mh370-multi-observable-fusion-2026) | Synthetic WGS84 multi-observable Bayesian fusion & identifiability benchmark for MH370 7th-arc localization (R2 CLEAN_ROOM ACCEPT) |
-| 23 | [mh370-piloted-maneuver-escape-2026](https://github.com/rpinho/mh370-piloted-maneuver-escape-2026) | Pre-registered 800,000-trajectory 4D NCEP-wind analysis of MH370 piloted maneuvers, holding patterns, and post-Arc-7 controlled glide escape zones (R2 VERDICT: ACCEPT) |
+| 23 | [mh370-piloted-maneuver-escape-2026](https://github.com/rpinho/mh370-piloted-maneuver-escape-2026) | Pre-registered 800,000-trajectory 4D NCEP-wind analysis of MH370 piloted maneuvers, holding patterns, and post-Arc-7 controlled glide escape zones (R2 VERDICT: ACCEPT). **Caveat (12-14):** inherits the uncalibrated glide assumption, see Section 6. |
 | 24 | [mh370-radar-consistency-2026](https://github.com/rpinho/mh370-radar-consistency-2026) | MH370 radar records (SIR 2018, DSTG 2016): reproducible screen against stated Boeing 777 assumptions; three blind referee rounds |
 | 25 | [mh370-radar-fuel-burn-2026](https://github.com/rpinho/mh370-radar-fuel-burn-2026) | Pre-registered 3-model Boeing 777 primary radar & fuel-range consistency study for MH370 (R2 CLEAN_ROOM VERDICT: ACCEPT) |
 | 26 | [mh370-sas-swath-pod-map-2026](https://github.com/rpinho/mh370-sas-swath-pod-map-2026) | MH370 Phase-2 5 m SAS/SSS pixel-level swath footprint reconciliation and terrain-degraded POD map (R2 VERDICT: ACCEPT) |
@@ -133,6 +133,49 @@ These 34 earlier standalone public repositories remain live at their original UR
 | 32 | [mh370-weather-jetstream-2026](https://github.com/rpinho/mh370-weather-jetstream-2026) | Blind clean-room atmospheric reanalysis & 7th-arc wind-sensitivity study for MH370 (March 8, 2014 Southern Indian Ocean) |
 | 33 | [mh370-windage-class-backtrack-2026](https://github.com/rpinho/mh370-windage-class-backtrack-2026) | Pre-registered per-item windage-class agreement test for MH370 7th-arc drift inversion (R1 VERDICT: ACCEPT) |
 | 34 | [mh370-wspr-physics-bound-2026](https://github.com/rpinho/mh370-wspr-physics-bound-2026) | First-principles electromagnetic, coherent WSPR-2 baseband, and empirical quiet-ionosphere bounds on commercial aircraft detectability in long-range HF WSPR links |
+| 35 | [mh370-sonar-repass-2026](https://github.com/rpinho/mh370-sonar-repass-2026) | Which searched cells deserve a second sonar pass: detection probability from the 4 shipwrecks the 2014-17 search found, and a re-pass ranking under 5 end-point priors (doi:10.5281/zenodo.25210436; clean-room referee PASS). The ranking depends on the prior. |
+
+---
+
+## Section 6 — Corrections from the 12-14 re-review
+
+On 14 December I had every MH370 result from Gemini, Claude and Codex re-reviewed, together with the prior art behind them. These are the corrections that change what this hub says. The rest is in the re-review ledgers and will be published with the work it belongs to.
+
+**Credit**
+- **The S34-35 sonar gaps** (about 34.3-34.9°S, 92.6-93.4°E) were published first by [lilani-dk/mh370-open-search-map](https://github.com/lilani-dk/mh370-open-search-map) on 30 Nov 2026, two weeks before our work. Our part is the check of the gaps and the audit of 2018 and 2025 coverage.
+- **Discovery-delay bias in the debris finds** was described earlier by Durgadoo et al. 2021 and Iannello 2017.
+- **The hybrid LNAV plus magnetic-heading path** is by Thompson and Godfrey (2016). It is hosted on Steel's site.
+
+**Data**
+- **ASCAT winds:** the gap in NOAA CoastWatch's ASCAT product is wider than May. It is empty over the drift area from 3 April to 14 June 2014, so the monthly "April" wind is a mean of only 1-2 April. The RSS ASCAT product and the Metop-A-only product (`erdQAwindmday`) have this period. Every drift run through mid-June that used CoastWatch winds needs a rerun, including Study 19 and the drift repos above.
+- **Blank tiles in GA's 5 m mosaic are not proof that the seabed was never imaged.** ATSB 2017 (Fig 65) draws Fugro Equator AUV coverage over parts of the mosaic that are blank, including most of the S34-35 south-west end. A separate AUV layer is in GA's phase-2 download.
+- **doi:10.26186/150685** is backscatter from the hull multibeam of the bathymetry survey ships (2021), not the search sonar mosaic. Coverage numbers built on it in repos 4, 9, 17 and 26 need to be checked again.
+- **Shipwrecks:** the 2014-17 search found 4 shipwrecks, not 2 (ATSB 2017).
+
+**Results**
+- **Repo 1 (master grid, doi:10.5281/zenodo.25172634):** Codex's audit found that the leading square at 32.64°S 97.35°E moves 38-227 km when rerun with new seeds, and that one family of solutions carries 88% of the weight. The top-10 share falls to 4.9-8.2%, not 14.43%. The 25% glide prior is uncalibrated, and the glide branch ignores the last two satellite readings. **Read the grid as one model run, not a location.**
+- **Repos 12 and 23** inherit the same glide assumption.
+- **Repo 7 (end point from BTO/BFO):** its constant-heading starting points at 19:41 can't be reached from the 18:22 radar fix (they need 1,150-1,640 km/h). With a 1,000 km/h limit, the 95% range is 40.7-26.1°S, not 43.1-26.1°S. The constant-magnetic-heading result no longer holds. A corrected version is being prepared.
+- **New versions with citation fixes** (no headline result changed): seismic v1.1.0 (doi:10.5281/zenodo.25210486), log-on v1.1.0 (doi:10.5281/zenodo.25210421), radar v2.2 (doi:10.5281/zenodo.25210434), contrail v1.1.0 (doi:10.5281/zenodo.25210439). The debris repo's correction is in review.
+
+## Section 7 — Work not released yet
+
+This work exists but has not been through a referee for release, so I'm only describing it here. None of it locates the aircraft.
+
+- **Codex: 258 MH370 studies, not public.** An independent re-review found none broken and about 16 weaker than worded. The findings that matter for other work:
+  - **Master grid errors:** block (45,9) is stored as 27.9% imaged but is 72.4% imaged (1,168 cells). The filled 2018 coverage mask claims about 48,500 km² more than the mapped strips.
+  - **Unstable leaders:** leading squares move 38-468 km under seeds, priors, masks or winds.
+  - **Drift launch points** sit 39-85 km east of the 7th arc.
+  - **Point 34.832°S 92.670°E** is inside the S34-35 south-west end. Ships ran survey-like lines over it on 12 Jan 2017 (Fugro Equator mission M167), so it was probably imaged and the data is missing from the public mosaic.
+  - **Sites near 34.17°S 93.83°E** pass the radio and timing screen in one model, and have a single close 2018 pass.
+  - **Ruled down:** simulator-like dives can't reach 37.94°S 87.83°E.
+  - **The 19:41 BFO** misses by 6-8 Hz in several models, and this is unexplained.
+- **Claude, S34-35 coverage audit** (referee passed, round 2 under way):
+  - **Every survey campaign is UNKNOWN** by the frozen rule.
+  - **The 2018 search** covered about 241 of 359 km² of the larger gap.
+  - **The 2016-17 AUV data** probably covers most of the south-west end.
+- **Claude, SOFAR shadow check:** its Yemenia 626 control failed, so it makes no "blocked" claim.
+- **Published end points nobody has checked against coverage:** 28 of them, listed in our bibliography. They include Ulich & Bodin Nov 2026 (about 37.3°S 89.3°E), Godfrey 2024 (29.13°S 99.93°E), points on the northern arc and points south of 40°S.
 
 ---
 
