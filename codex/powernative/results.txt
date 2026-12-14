@@ -1,0 +1,3 @@
+total, distinct pixels, repeats 1071105 512877 558228
+no-data, uniform, range, min unique 0 0 22 255 69
+max center offset m 3.2534

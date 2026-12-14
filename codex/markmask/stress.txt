@@ -1,0 +1,12 @@
+mid first 0 must exceed 8482 meters
+mid first 300 must exceed 7988 meters
+mid second 0 must exceed 8452 meters
+mid second 300 must exceed 7958 meters
+mid either 0 must exceed 8856 meters
+mid either 300 must exceed 8759 meters
+excess first 0 must exceed 16428 meters
+excess first 300 must exceed 14873 meters
+excess second 0 must exceed 9939 meters
+excess second 300 must exceed 8351 meters
+excess either 0 must exceed 16428 meters
+excess either 300 must exceed 14873 meters

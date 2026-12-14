@@ -1,0 +1,7 @@
+{
+  "key": "osmc",
+  "source": "https://osmc.noaa.gov/erddap/info/osmc_rt_60day/index.json",
+  "status": 404,
+  "url": "https://osmc.noaa.gov/erddap/info/osmc_rt_60day/index.json",
+  "ctype": "text/plain;charset=UTF-8"
+}

@@ -1,0 +1,14 @@
+boeing.zip: OK
+checks 8192 force histories and endpoint disk constraints, 4096 over-bound negatives
+independent state error 3.6841277446156683e-06
+independent state error 3.5086682823461543e-06
+independent state error 2.694437064248392e-05
+independent state error 2.244892350520837e-05
+independent state error 5.891232853557065e-06
+independent state error 6.323498255606461e-05
+independent state error 0.00011199094231332755
+independent state error 0.00010633796789156657
+examples.csv: OK
+outer.csv: OK
+release.csv: OK
+knots.csv: OK

@@ -1,0 +1,43 @@
+update 10
+RMS < 1 px, shuffled and jittered 0 5000 of 5000
+coherent east-west reversed labels RMS 0.461
+legend+noise, blue+noise, swapped red/blue+noise 5000 0 3302 of 5000
+fill45 center, min dense [17.376 17.553] [7.517 7.7  ]
+fill65 center, min dense [17.376 17.553] [7.517 6.889]
+anything with B-R<55 center, min dense [14.739 15.324] [5.458 3.572]
+anything dark mean<90 center, min dense [14.739 15.653] [5.399 2.958]
+max perturbed corner displacement (km) 0.791
+alternate model quadratic max displacement km 0.247
+alternate model affine max displacement km 1.229
+update 18
+RMS < 1 px, shuffled and jittered 0 5000 of 5000
+coherent east-west reversed labels RMS 0.323
+legend+noise, blue+noise, swapped red/blue+noise 5000 0 3753 of 5000
+fill45 center, min dense [19.284 20.415] [ 9.56  10.929]
+fill65 center, min dense [19.284 20.058] [ 9.56  10.371]
+anything with B-R<55 center, min dense [15.816 16.187] [6.538 4.705]
+anything dark mean<90 center, min dense [16.75  15.841] [6.278 3.01 ]
+max perturbed corner displacement (km) 1.012
+alternate model quadratic max displacement km 0.232
+alternate model affine max displacement km 1.229
+ATSB tick residuals [ 0.09  0.12 -0.46  0.22  0.03]
+Fig53 center colors [[ 7  3  0]
+ [15  4  0]]
+ATSB tick residuals [ 0.09  0.12 -0.46  0.22  0.03]
+Fig53 opposite yellow pixels within 3 px [25 24]
+Mock Fig53 center recovery of 5000. 2px stroke, 2px crossing, 2px real gap, 8px real gap 5000 5000 5000 0
+GA invalidity Self-intersection[93.3125488 -34.39125855]
+block 0 clipped valid? True
+as supplied deep tow only at center, total True 5
+clipped repaired deep tow only at center, total True 5
+clipped buffer0 deep tow only at center, total True 5
+block 1 clipped valid? True
+as supplied deep tow only at center, total False 0
+clipped repaired deep tow only at center, total False 0
+clipped buffer0 deep tow only at center, total False 0
+ATSB tick residuals [ 0.09  0.17 -0.36 -0.13  0.23]
+Fig65 center, RGB and legend gray [[555.737 299.404]
+ [590.363 265.522]] [[ 5.  0. 34.]
+ [ 4.  9.  3.]] [104. 104. 104.]
+Fig65 pixels within 30 RGB of gray [ 4 18]
+Fig65 magenta-like R-G>50 and B-G>30 [11  1]

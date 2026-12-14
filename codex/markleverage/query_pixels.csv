@@ -1,0 +1,15 @@
+name,coverage,buffer_km,native_count,shaded10,shaded20,shaded40
+strip_flip,outline_only,0.0,546,0,0,0
+strip_flip,outline_only,3.75,312,0,0,0
+outline_flip,outline_only,0.0,4491,1,3,3
+outline_flip,outline_only,3.75,3029,0,0,0
+outline_flip,trace_only,0.0,8,0,0,0
+outline_flip,trace_only,3.75,0,0,0,0
+outline_robust,outline_only,0.0,4597,1,3,3
+outline_robust,outline_only,3.75,3102,0,0,0
+outline_robust,trace_only,0.0,8,0,0,0
+outline_robust,trace_only,3.75,0,0,0,0
+full_common,outline_only,0.0,992,0,0,0
+full_common,outline_only,3.75,655,0,0,0
+broad_common,outline_only,0.0,1446,0,0,0
+broad_common,outline_only,3.75,1007,0,0,0

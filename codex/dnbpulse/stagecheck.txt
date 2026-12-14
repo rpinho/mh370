@@ -1,0 +1,27 @@
+all 7808 C2 flag-selected peaks, count 1=HGS 2=MGS 4=LGS
+southAtlantic all [22515098        0 22514578      520        0        0        0        0
+        0]
+peaks 2773 stages [   0 2266  507    0    0    0    0    0] non-HGS anywhere in cross 509
+match 1290 stages [   0 1290    0    0    0    0    0    0] non-HGS anywhere in cross 0
+deficit 21 stages [ 0 21  0  0  0  0  0  0] non-HGS anywhere in cross 0
+joint8 0 stages [0 0 0 0 0 0 0 0] non-HGS anywhere in cross 0
+joint 0 stages [0 0 0 0 0 0 0 0] non-HGS anywhere in cross 0
+rest all [114971739         0 114971329       410         0         0         0
+         0         0]
+peaks 5035 stages [   0 4775  260    0    0    0    0    0] non-HGS anywhere in cross 267
+match 1329 stages [   0 1329    0    0    0    0    0    0] non-HGS anywhere in cross 0
+deficit 10 stages [ 0 10  0  0  0  0  0  0] non-HGS anywhere in cross 0
+joint8 0 stages [0 0 0 0 0 0 0 0] non-HGS anywhere in cross 0
+joint 0 stages [0 0 0 0 0 0 0 0] non-HGS anywhere in cross 0
+examples
+348 1274 1323 n 1
+stages [1. 1. 1. 1. 1.] center,lower,left,right,mean flank z [ 8.8701078e+02  2.0927100e+00 -6.4558000e-01 -2.1519100e+00
+ -1.3987500e+00]
+348 2856 1284 n 1
+stages [1. 1. 1. 1. 1.] center,lower,left,right,mean flank z [ 1.078021e+01  1.798860e+00 -3.013880e+00  3.580000e-03 -1.505150e+00]
+348 2154 1323 n 1
+stages [1. 1. 1. 1. 1.] center,lower,left,right,mean flank z [12.82223  2.28702 -1.68133 -1.44357 -1.56245]
+518 2297 1310 n 1
+stages [1. 1. 1. 1. 1.] center,lower,left,right,mean flank z [668.18891   3.78436  14.21472  14.68839  14.45156]
+1706 169 1310 n 1
+stages [1. 1. 1. 1. 1.] center,lower,left,right,mean flank z [29.79626  1.97402 -0.95396  0.75438 -0.09979]

@@ -1,0 +1,21 @@
+{
+ "VIIRS-DNB-SDRdate.xml": "https://noaa-nesdis-snpp-pds.s3.amazonaws.com/?list-type=2&prefix=VIIRS-DNB-SDR/2014/03/07/&max-keys=5",
+ "VIIRS-DNB-SDRctl.xml": "https://noaa-nesdis-snpp-pds.s3.amazonaws.com/?list-type=2&prefix=VIIRS-DNB-SDR/&max-keys=5",
+ "VIIRS-DNB-GEOdate.xml": "https://noaa-nesdis-snpp-pds.s3.amazonaws.com/?list-type=2&prefix=VIIRS-DNB-GEO/2014/03/07/&max-keys=5",
+ "VIIRS-DNB-GEOctl.xml": "https://noaa-nesdis-snpp-pds.s3.amazonaws.com/?list-type=2&prefix=VIIRS-DNB-GEO/&max-keys=5",
+ "VIIRS-DNB-RDRdate.xml": "https://noaa-nesdis-snpp-pds.s3.amazonaws.com/?list-type=2&prefix=VIIRS-DNB-RDR/2014/03/07/&max-keys=5",
+ "VIIRS-DNB-RDRctl.xml": "https://noaa-nesdis-snpp-pds.s3.amazonaws.com/?list-type=2&prefix=VIIRS-DNB-RDR/&max-keys=5",
+ "VIIRS-DNB-SDR-Reprocesseddate.xml": "https://noaa-nesdis-snpp-pds.s3.amazonaws.com/?list-type=2&prefix=VIIRS-DNB-SDR-Reprocessed/2014/03/07/&max-keys=5",
+ "VIIRS-DNB-SDR-Reprocessedctl.xml": "https://noaa-nesdis-snpp-pds.s3.amazonaws.com/?list-type=2&prefix=VIIRS-DNB-SDR-Reprocessed/&max-keys=5",
+ "root.xml": "https://noaa-nesdis-snpp-pds.s3.amazonaws.com/?list-type=2&delimiter=/",
+ "VNP01.json": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=VNP01&bounding_box=94.00,5.20,94.25,5.48&temporal=2014-03-07T18:50:00Z,2014-03-07T19:00:00Z&page_size=50",
+ "VNP02DNB.json": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=VNP02DNB&bounding_box=94.00,5.20,94.25,5.48&temporal=2014-03-07T18:50:00Z,2014-03-07T19:00:00Z&page_size=50",
+ "VNP03DNB.json": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=VNP03DNB&bounding_box=94.00,5.20,94.25,5.48&temporal=2014-03-07T18:50:00Z,2014-03-07T19:00:00Z&page_size=50",
+ "VNP46A1.json": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=VNP46A1&bounding_box=94.00,5.20,94.25,5.48&temporal=2014-03-07T18:50:00Z,2014-03-07T19:00:00Z&page_size=50",
+ "VNP01DNB.json": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=VNP01DNB&bounding_box=94.00,5.20,94.25,5.48&temporal=2014-03-07T18:50:00Z,2014-03-07T19:00:00Z&page_size=50",
+ "VNP02DNB_NRT.json": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=VNP02DNB_NRT&bounding_box=94.00,5.20,94.25,5.48&temporal=2014-03-07T18:50:00Z,2014-03-07T19:00:00Z&page_size=50",
+ "VNP01_NRT.json": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=VNP01_NRT&bounding_box=94.00,5.20,94.25,5.48&temporal=2014-03-07T18:50:00Z,2014-03-07T19:00:00Z&page_size=50",
+ "VNP02DNB_C1.json": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=VNP02DNB_C1&bounding_box=94.00,5.20,94.25,5.48&temporal=2014-03-07T18:50:00Z,2014-03-07T19:00:00Z&page_size=50",
+ "VNP46A2.json": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=VNP46A2&bounding_box=94.00,5.20,94.25,5.48&temporal=2014-03-07T18:50:00Z,2014-03-07T19:00:00Z&page_size=50",
+ "VNP46A1_NRT.json": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=VNP46A1_NRT&bounding_box=94.00,5.20,94.25,5.48&temporal=2014-03-07T18:50:00Z,2014-03-07T19:00:00Z&page_size=50"
+}

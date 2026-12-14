@@ -1,0 +1,21 @@
+# Private native census beyond the GO Phoenix rectangle
+
+The four complete files contain **19 separate enclosed blanks with at least 120 m clearance** when 0 and 256 mean blank. The independent [outer check](../../markouterref/src/README.md) recovered the same four geographic additions on a different grid. Counting DHJ zero as present changes 19 to 17. Only 16 survive both conventions. One of the 16 is the already known C4. The other 15 are the [earlier census](../../markfullscan/src/README.md), all recovered within five meters in the expanded frame.
+
+| ID here | Latitude | Longitude | Best radius bracket in meters | Interpretation |
+|---|---:|---:|---:|---|
+| 1119 | −36.57203 | 91.69855 | 137.804–138.969 | DHJ zero sensitivity |
+| 1120 | −36.57761 | 91.70403 | 161.116–162.295 | DHJ zero sensitivity |
+| 1136 | −36.68881 | 91.33182 | 134.859–136.021 | DHJ zero sensitivity |
+| 1302 | −37.94155 | 87.82791 | 367.969–369.287 | Matches historical C4 |
+| 1005, alternate only | −36.16084 | 92.03169 | ≥240 at one example | A path to the exterior closes when DHJ zeros count as present |
+
+These are display properties under explicit value conventions. They cannot identify a missed survey, establish sonar quality or show wreckage. The large alternate enclosure illustrates a topological artifact. Its 1,220,191 possible center cells are a conservative superset. That count is neither the area of the gap nor a count of independent openings. The 1005 example is deliberately off the maximum. See [primary](primary_enclosed_refined.csv), [alternate](dhj0valid_enclosed_refined.csv) and [cross-check](verification.csv).
+
+## Census and safeguards
+
+[Plan](PLAN.md) frozen at 8d409fa. The four unrotated native grids contribute 75,365,999,133 samples, without overview resampling. All four archives were hash verified. Each source pixel is an area rectangle on WGS84. In a padded domain, divide the grid into 33,800 × 41,600 blocks of .000275° × .000225°. For every block record whether any positive footprint intersects, and whether one source completely fills it. Edge tolerances enlarge the ambiguous set. A 120 m empty disk cannot be centered in a block containing any positive. For inner connections require edge adjacency of completely blank blocks, and for possible connections allow diagonal contact between any blocks without full coverage. Skip any inner component with an explicit blank path to the outside. Both rules had one such exterior label. The boundary files are empty by construction. No unresolved connection to the exterior remained among the eligible inner components. They all mapped to distinct possible outer components.
+
+The original full-grid labeling process stopped before producing a table. The replacement uses run intervals and sparse connected components, checked on 4,096 masks against SciPy. The necessary and sufficient disk kernels are connected and contain their centers, so no admissible patch crosses two disjoint inner components. WGS84 scales are conservatively bracketed by 83,500–96,000 m per longitude degree and 109,000–112,000 per latitude degree over the padded domain. [Native refinement](refine.py) uses nonresampled edge rectangles, local metric bounds and a distance Lipschitz bound on each subdivision. For rejected regions an upper bound below 120 applies to the retained boxes only. Other boxes were eliminated earlier. [Verification](verify.py) also reopens every accepted witness without the spatial tree and checks all native cells within a .004° window. Cross-check distances are truncated at 330 m. IDs are local to each convention and grid.
+
+Run sh replay.sh from a sibling clone with the SHA256SUMS inputs. The clean clone at b2d5687 reproduced all 19 output hashes. The first pass and two fresh raw scans had identical union hash 420179b4…ab50d. Controls also checked 4,096 each of source overlays, 120 m injections, larger disks, small controls and scrambled controls. Source credit to the Commonwealth of Australia, Geoscience Australia and the governments of Australia, Malaysia and the People's Republic of China. See [input history](../../markrepeat/src/README.md) and [flight sensitivity](../../markwideradio/src/README.md). Private use only.

@@ -1,0 +1,9 @@
+{
+  "key": "mooring",
+  "source": "https://data.marine.copernicus.eu/product/INSITU_GLO_PHYBGCWAV_DISCRETE_NRT_013_030/description",
+  "status": 200,
+  "url": "https://data.marine.copernicus.eu/product/INSITU_GLO_PHYBGCWAV_DISCRETE_NRT_013_030/description",
+  "ctype": "text/html; charset=utf-8",
+  "length": 47039,
+  "sha256": "41ad0074878c8e5f70b4cbb5125ce54e2571236a983aef27e26d39e51ef3b078"
+}

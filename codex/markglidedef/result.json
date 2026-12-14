@@ -1,0 +1,70 @@
+{
+  "A_cross_arc_before_drift": {
+    "rat_only_glide": {
+      "grid_normal_p05_p50_p95_nm": [
+        -11.118,
+        11.91,
+        34.938
+      ],
+      "grid_normal_probability_above_source_p95": 1.067796e-09,
+      "source_p05_p50_p95_nm": [
+        0.33,
+        11.91,
+        95.73
+      ]
+    },
+    "spiral_dive": {
+      "grid_normal_p05_p50_p95_nm": [
+        -2.2412,
+        6.97,
+        16.1812
+      ],
+      "grid_normal_probability_above_source_p95": 0.201155788474242,
+      "source_p05_p50_p95_nm": [
+        4.83,
+        6.97,
+        11.66
+      ]
+    }
+  },
+  "B_pool": {
+    "class2a_full_glide": {
+      "before_jitter_and_drift": 0.4818982,
+      "count": 2822,
+      "if_class_duplicated": 0.65037963,
+      "marked_searched": 1027
+    },
+    "class2b_rec_glide": {
+      "before_jitter_and_drift": 0.5181018,
+      "count": 2907,
+      "if_class_duplicated": 0.6825653,
+      "marked_searched": 1575
+    }
+  },
+  "controls": {
+    "full_detection_zeroed": 5000,
+    "max_error_under_1e_12": true,
+    "scrambled_rejected": 5000,
+    "trials": 5000
+  },
+  "from_rounded_detection_rates": {
+    "B_over_A_miss_ratio": 6.00656,
+    "B_share_by_q": {
+      "0": 0.0,
+      "0.01": 0.0572018,
+      "0.05": 0.2401994,
+      "0.1": 0.4002623,
+      "0.15": 0.5145587,
+      "0.25": 0.6669095,
+      "0.4": 0.8001748,
+      "0.5": 0.8572766,
+      "1": 1.0
+    },
+    "q_for_B_majority": 0.1427234
+  },
+  "grid": {
+    "cells": 47300,
+    "max_abs_cell_error": 1.1659e-10,
+    "p_detected": 0.759743936
+  }
+}

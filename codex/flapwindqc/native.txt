@@ -1,0 +1,18 @@
+uwnd stored 112..173, first 2014-05-01T00, last 2014-05-31T12. 96720 May values, max abs error 0.000009155, all rounded identical. 602 matching 2014 frames, base 2014-03-08T00.
+uwnd minus12h RMSE 3.3037
+uwnd minus6h RMSE 2.2451
+uwnd plus6h RMSE 2.2836
+uwnd plus12h RMSE 3.3340
+uwnd flipY RMSE 8.9221
+uwnd flipX RMSE 5.9934
+uwnd sign RMSE 12.4788
+uwnd swapped RMSE 8.7827
+vwnd stored 112..173, first 2014-05-01T00, last 2014-05-31T12. 96720 May values, max abs error 0.000009155, all rounded identical. 602 matching 2014 frames, base 2014-03-08T00.
+vwnd minus12h RMSE 4.0108
+vwnd minus6h RMSE 2.6323
+vwnd plus6h RMSE 2.6053
+vwnd plus12h RMSE 4.0261
+vwnd flipY RMSE 6.6552
+vwnd flipX RMSE 6.1194
+vwnd sign RMSE 9.6913
+vwnd swapped RMSE 8.7827

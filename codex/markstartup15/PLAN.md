@@ -1,0 +1,7 @@
+# Private restart evidence audit
+
+Question fixed before source extraction. Is the oscillator-only decrease between two log-on messages approximately eight seconds apart necessarily between 0 and 6 Hz? Distinguish an empirical convention for a model from a measured bound and a hard limit. Evaluate raw communication timestamps and published comparisons from Holland and local primary reports only. No previous screening calculations. No external action.
+
+For each relevant pair check timing from the actual records, message type, whether it immediately follows an independently documented power interruption, duration and initial thermal state, platform motion, same oscillator, channel and quality. Identify adjustments required to isolate oscillator-only change. Keep observed total, model/subtracted residual, oscillator term and other error separate. Treat missing data as missing. Check the stated source of the 6 Hz figure, whether signs and units agree, and whether there are validation data for short interruptions at altitude.
+
+Preserve primary files or exact hashes and page references. Use independent arithmetic on paired values, event-time differences and units. Run seeded synthetic checks including cancellation, confounding and a test of whether a finite sample maximum certifies population support. Label hypothetical inputs as such. Complete a local clean replay and specify which additional observations would change the assessment.

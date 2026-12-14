@@ -1,0 +1,12 @@
+{
+  "operational.pdf": {
+    "official_url": "https://www.atsb.gov.au/sites/default/files/media/5773565/operational-search-for-mh370_final_3oct2017.pdf",
+    "original_pdf_local_cache": "disposition/2017c.pdf",
+    "sha256": "bb6ccea27d83d42caeaea2dfaad9c8b0b8e9e12c7e75c103fbf0e09628509bf3"
+  },
+  "drift2.pdf": {
+    "official_url": "https://www.atsb.gov.au/sites/default/files/media/5772655/mh370_ocean_driftii_final.pdf",
+    "original_pdf_local_cache": "flapleeway/public2.pdf",
+    "sha256": "42f1d128046339ad65c21aea84c5eae44f2ed38f1051a0a92fd0d52cd839cbaa"
+  }
+}

@@ -1,0 +1,5 @@
+# Extension after the primary two native raster check
+
+The primary 16 NM polygon had 353,687 of 35,263,574 blank GO Phoenix pixels. The DHJ product is blank here. Overview imagery covers some of the same locations. The other worker found a 22 NM secondary window that outlasts flight perturbations better. Before checking either union, retrieve the native AUV and Deep Tow rasters from the same public archive with ZIP validation. Use the GO Phoenix pixel centers on both windows as reference, read each other image via nearest-neighbor coordinates, and report residual contiguous blanks and distances, including those touching the edge. Compare with a reverse grid in the largest interior gap and a one-native-pixel alignment stress. The result describes the displays. These are not calibrated maps of operational misses.
+
+Test both windows and the full outline with pairwise dependence. Also include the 32 NM window selected by the other worker in the overview-only comparisons. Label extensions exploratory.

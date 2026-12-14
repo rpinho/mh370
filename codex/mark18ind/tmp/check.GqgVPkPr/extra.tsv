@@ -1,0 +1,2 @@
+noaa.json	https://gis.ngdc.noaa.gov/arcgis/rest/services/web_mercator/multibeam_dynamic/MapServer/0/query?f=json&geometry=90%2C-38%2C95%2C-34&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=SURVEY_YEAR&returnGeometry=true&outSR=4326&where=1%3D1
+dcdb.pdf	https://legacy.iho.int/mtg_docs/com_wg/GEBCO/GGC/XXXV_GGC/GGC35-7.2.3-Seabed2030-Work_Plan-Year_2-2018_2019.pdf

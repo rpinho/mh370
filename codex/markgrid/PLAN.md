@@ -1,0 +1,3 @@
+# Private, unblinded check of upstream grid
+
+Read results and implementation first. Use direct Gaussian integration on saved 2 NM cells. Reconstruct separate probability maps from upstream summary statistics and glide endpoints. Compare separate versus joint normalization of the two fork weights under transport factors, with unaltered search assumptions and reduced effective detection. Evaluate consequences of unknown coverage away from bathymetry. Test rank sensitivity to 10 NM bin boundaries, 3 NM smoothing and fuel assumptions. Negative fuel margins seen for ghost example only. Model weights are scenarios and conditioning is not a frequency measurement. Do not publish.

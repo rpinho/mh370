@@ -1,0 +1,3 @@
+# Pressure and temperature test
+
+Check Table 3 original labels and assumptions before identifying airspeeds. Compare implied temperatures of speed/Mach pairs against ISA, ACARS and NOAA R1 and R2 reanalyses along the two unsupported leg areas. Compare Mach held fixed, TAS held fixed, and GS corrected if relevant. Calculate equivalent standard-day TAS and support fractions. Hold Boeing stock and downstream thresholds fixed, reuse previous exact integration for both cubic and smooth laws. Do not treat rounded tables, representative weather, cross-interpretation or legs as independent. Test inverse roundtrips and shuffled controls over 4096 cases. No route exclusions.

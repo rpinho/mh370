@@ -1,0 +1,5 @@
+h5py==3.16.0
+numpy==2.5.5
+pyproj==3.8.0
+requests==2.34.2
+PyMuPDF==2.2

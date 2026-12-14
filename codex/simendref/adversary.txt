@@ -1,0 +1,8 @@
+maximum pair displacement 2663.17783 retained distance 13589.69734 under distortion 2957.68342
+corners WGS84 [706.27 704.41 711.78 713.59 706.27]
+linear 4096 paired angular enclosures 8192 shuffled individual rejected 8013 max excursion ratio 0.74287
+hermite 4096 paired angular enclosures 8192 shuffled individual rejected 7929 max excursion ratio 0.76574
+radio witness, f,bto [  73.11343181 -149.35552373] [18351.08279542 18351.66648639] [-0.64069385] [-0.64447627]
+native witness 300 110283 49256 0
+native witness 550 110323 49286 0
+final height if physical shift -352.4768

@@ -1,0 +1,10 @@
+import Spec
+open Autoprize
+#print mergeRuns.induct
+#check List.pairwise_map
+#check List.Pairwise.filter
+#check List.Pairwise.imp
+#check List.pairwise_cons
+#check List.foldl_append
+#check List.reverseRecOn
+#check List.cons_append

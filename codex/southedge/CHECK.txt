@@ -1,0 +1,13 @@
+4096 roundtrips and 4096 shuffled coordinate rejects
+coordinate 89.9022777132 -38.0210363351
+covers 4421 Multibeam Multibeam-11
+depth -3851.91796875
+AUV 69796 115967 overview 0 native 0 under 0 / 64 disk 0 / 1292 nearest >100 min/max 0 0
+DT 86557 111977 overview 0 native 0 under 0 / 64 disk 511 / 1241 nearest 16.66318524841206 min/max 0 251
+coordinate 89.9116724587 -38.0158554496
+covers 4421 Multibeam Multibeam-11
+depth -3657.44970703125
+AUV 69965 115851 overview 0 native 0 under 0 / 64 disk 0 / 1292 nearest >100 min/max 0 0
+DT 86726 111865 overview 0 native 0 under 0 / 64 disk 448 / 1250 nearest 23.940057182765795 min/max 0 247
+GEBCO TID 11 1 km [(11, 17)]
+GEBCO TID 11 1 km [(11, 18)]

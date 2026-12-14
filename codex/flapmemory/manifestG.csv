@@ -1,0 +1,13 @@
+name,path,url,bytes,sha
+u201401,gauge/u201401,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_u_2014_01.nc.dods?u[0:1:30][0:1:1][519:1:559][534:1:574],418181,10764ed16df26aeab7f2a5e624556f80be150bd0076ac4f2cfdf9172c4da6837
+v201401,gauge/v201401,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_v_2014_01.nc.dods?v[0:1:30][0:1:1][519:1:559][534:1:574],418181,28357595361d134d0732786bbfcba3ab0318f2f4dd2d4baa06028f39a8a0696a
+u201402,gauge/u201402,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_u_2014_02.nc.dods?u[0:1:27][0:1:1][519:1:559][534:1:574],377813,95066c77dcf0c2ccfeadcb0d71199b68a4a5998389b2d8036ed3601aed61ac1c
+v201402,gauge/v201402,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_v_2014_02.nc.dods?v[0:1:27][0:1:1][519:1:559][534:1:574],377813,2329c9a56dd1350ae256ccbabb64cf4bec834d9f662fd3f170612a987f9babdb
+u201403,gauge/u201403,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_u_2014_03.nc.dods?u[0:1:30][0:1:1][519:1:559][534:1:574],418181,ff2b883b87da9c41d686d882a57d29dc090e756dc368813069a6d68e80f146a2
+v201403,gauge/v201403,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_v_2014_03.nc.dods?v[0:1:30][0:1:1][519:1:559][534:1:574],418181,2469133e4947a111e2039b8d6d1848cf2f80c7e9c77863dc9da791d8a3895bd9
+u201404,gauge/u201404,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_u_2014_04.nc.dods?u[0:1:29][0:1:1][519:1:559][534:1:574],404725,6a86949ed3e66de00826b971bef41fc3bf598122dbb075abd4fdb25536415ff9
+v201404,gauge/v201404,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_v_2014_04.nc.dods?v[0:1:29][0:1:1][519:1:559][534:1:574],404725,83ea6b5d1316a128625b1e37252abcc9196cd52d73802b328aa463d8f8aa800a
+u201408,gauge/u201408,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_u_2014_08.nc.dods?u[0:1:30][0:1:1][519:1:559][534:1:574],418181,8981b414ec2e70c533c8273a37f1d6f13d614816b60aaccb61b8dd1bbe49268f
+v201408,gauge/v201408,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_v_2014_08.nc.dods?v[0:1:30][0:1:1][519:1:559][534:1:574],418181,d4c059f68466bcbfd1f7f58ecd2ad2d9474bdfc738320afee29e1eadebe93bed
+u201409,gauge/u201409,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_u_2014_09.nc.dods?u[0:1:29][0:1:1][519:1:559][534:1:574],404725,e1f5f29e6091c087aa520fb31db5315a825db5bb14e8fd4fcf1381787c2a2b29
+v201409,gauge/v201409,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_v_2014_09.nc.dods?v[0:1:29][0:1:1][519:1:559][534:1:574],404725,914998c66998d82bfa7374f3a23b4b931d7662033ac3648aba2b6ac9e7706b5c

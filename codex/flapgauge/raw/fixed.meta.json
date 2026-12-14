@@ -1,0 +1,9 @@
+{
+  "key": "fixed",
+  "source": "https://s3.waw3-1.cloudferro.com/mdl-native-01/native/INSITU_GLO_PHYBGCWAV_DISCRETE_MYNRT_013_030/cmems_obs-ins_glo_phybgcwav_mynrt_na_irr_202311/index_history.txt",
+  "status": 200,
+  "url": "https://s3.waw3-1.cloudferro.com/mdl-native-01/native/INSITU_GLO_PHYBGCWAV_DISCRETE_MYNRT_013_030/cmems_obs-ins_glo_phybgcwav_mynrt_na_irr_202311/index_history.txt",
+  "ctype": "binary/octet-stream",
+  "length": 28815395,
+  "sha256": "bbad512fdbeafad7f6576fcfe36bb5cc12e66f20b4dc7fd4039c05994a194a0a"
+}

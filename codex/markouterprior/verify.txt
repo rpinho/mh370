@@ -1,0 +1,23 @@
+AGY dissolved km2 94.27284
+ATSBmap dissolved km2 398.76503
+sss_deeptow dissolved km2 722.89972
+ATSBmap AGY overlap km2 50.7258
+sss_deeptow ATSBmap overlap km2 0.00026
+sss_deeptow AGY overlap km2 0.58772
+derived review within GP True
+outer1 conservative common blank cells, clipped (34228, 0)
+outer2 conservative common blank cells, clipped (697668, 1)
+AGY Counter({'positive': 492, 'blank': 31})
+ATSBmap Counter({'blank': 24})
+DT_AUV_fill Counter({'positive': 3})
+DT_ring_label Counter({'blank': 14, 'positive': 6})
+approx_auv Counter({'positive': 125})
+approx_deeptow Counter({'blank': 6, 'positive': 1})
+approx_dhj Counter({'blank': 1})
+context_model Counter({'blank': 210})
+gap2018 Counter({'blank': 1})
+named_site Counter({'blank': 5})
+prior_image Counter({'blank': 17})
+sss_deeptow Counter({'positive': 31, 'blank': 10})
+strip_origin Counter({'blank': 1})
+broad context boxes 39

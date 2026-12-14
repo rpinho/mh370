@@ -1,0 +1,5 @@
+site,grid,kind,scope,ids,n,zero,nearest,corner,previous,med_zero,med_nearest,med_corner,med_previous,gain_lo,gain_hi
+Reunion,native,dry,all,12,90,7.28264,6.44482,6.18961,5.04758,5.68808,5.04292,4.91532,4.23321,-0.37097,2.16554
+Reunion,native,dry,first,12,90,7.04934,6.38482,6.12949,5.0143,4.45264,5.04394,3.95875,4.13728,-0.67425,2.26875
+Reunion,native,wet,all,12,90,6.80956,6.86321,6.86321,3.9863,6.50091,6.47176,6.47176,4.35892,-0.64885,0.58432
+Reunion,native,wet,first,12,90,7.05548,7.45665,7.45665,3.51556,7.7195,6.17867,6.17867,3.87376,-1.23664,0.51698

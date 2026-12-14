@@ -1,0 +1,5 @@
+576 verified rows and stops
+5697 independent discrete threshold checks
+original records, keys, metadata mismatches among days or coordinates 110 55398 235 48
+original records, keys, metadata mismatches among days or coordinates 104 122027 353 39
+independent SQL summaries 36

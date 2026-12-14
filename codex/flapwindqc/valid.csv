@@ -1,0 +1,21 @@
+platform,interval,test,n,mean_u,mean_v,median,p90,rms_or_days
+ASCAT,6,nominal,1208225,-0.05998,-0.71623,3.31388,6.97206,4.60583
+ASCAT,6,actual UTC reference+6,1208225,-0.08165,-0.40695,2.25697,4.70634,3.12677
+ASCAT,6,days lower squared error after valid time correction,31,,,,,of 31
+ASCAT,6,month pass raw,30646,-0.07778,-0.70957,0.95183,1.73498,1.15339
+ASCAT,6,month pass corrected,30646,-0.08460,-0.40794,0.70098,1.28092,0.84966
+ASCAT,6,month unweighted raw labels plus 0h,30646,-0.03948,-0.60558,1.10454,2.04822,1.34931
+ASCAT,6,month unweighted raw labels plus 6h,30646,-0.04778,-0.59427,1.09124,2.03622,1.34079
+ASCAT,12,nominal,1208225,-0.10697,-0.75644,3.24163,6.75202,4.41578
+ASCAT,12,actual UTC reference+6,1208225,-0.09009,-0.49229,2.39272,4.99445,3.32639
+ASCAT,12,days lower squared error after valid time correction,31,,,,,of 31
+ASCAT,12,month pass raw,30646,-0.12152,-0.74882,0.99003,1.73671,1.16544
+ASCAT,12,month pass corrected,30646,-0.10158,-0.50479,0.78738,1.39330,0.93456
+ASCAT,12,month unweighted raw labels plus 0h,30646,-0.06758,-0.70411,1.16651,2.15309,1.41415
+ASCAT,12,month unweighted raw labels plus 6h,30646,-0.06758,-0.70411,1.16651,2.15309,1.41415
+WindSat,6,nominal,722607,-0.31698,-1.41738,3.71883,7.44103,4.91574
+WindSat,6,actual UTC reference+6,722607,-0.23431,-0.84504,2.56475,5.23061,3.45507
+WindSat,6,days lower squared error after valid time correction,28,,,,,of 28
+WindSat,12,nominal,722607,-0.36450,-1.40160,3.71195,7.33677,4.83929
+WindSat,12,actual UTC reference+6,722607,-0.32546,-1.15208,2.93696,6.11977,4.01460
+WindSat,12,days lower squared error after valid time correction,28,,,,,of 28

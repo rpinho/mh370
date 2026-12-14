@@ -1,0 +1,15 @@
+{
+  "name": "arcau",
+  "requested": "https://webarchive.nla.gov.au/awa/20190410111212/http://www.marine.csiro.au/%7Egriffin/MH370/fieldwork/",
+  "status": 200,
+  "url": "https://webarchive.nla.gov.au/.within.website/?redir=https://webarchive.nla.gov.au/awa/20190410111212/http://www.marine.csiro.au/~griffin/MH370/fieldwork/",
+  "headers": {
+    "Date": "Mon, 14 Dec 2026 00:53:12 GMT",
+    "Content-Type": "text/html; charset=utf-8"
+  },
+  "bytes": 28,
+  "sha256": "a44c82cf881be1aa803cd3363302f1133910a5890409402826608a2836fa113c",
+  "original_bytes": 7074,
+  "original_sha256": "25d998286e3eb20de4d716ae9757d9f3507d52b643e5c09e33d331f3127aa212",
+  "redacted": "challenge and error payload shortened to label only"
+}

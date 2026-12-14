@@ -1,0 +1,40 @@
+4096 each flat, tilted, raised obstacle, scrambled and coordinate checks
+observed ends and width min med max [572.5 582.5 592.5] [567.5 577.5 587.5] [1150. 1160. 1175.]
+cross slope extremes [-16.59  -0.74   9.99]
+real 1700 100 1110 width [1185. 1190. 1200.] both abs med [10. 15.] overlap 0.9645 intact shadow fraction inside 0.0
+real 1700 100 1000 width [1395. 1395. 1515.] both abs med [115. 120.] overlap 0.8245 intact shadow fraction inside 0.0
+real 1700 50 1110 width [1185. 1210. 1525.] both abs med [10. 40.] overlap 0.9166 intact shadow fraction inside 0.0
+real 1700 50 1000 width [1395. 1395. 1540.] both abs med [115. 120.] overlap 0.8155 intact shadow fraction inside 0.0
+real 1700 150 1110 width [1200. 1200. 1215.] both abs med [20. 20.] overlap 0.9648 intact shadow fraction inside 0.0
+real 1700 150 1000 width [1395. 1395. 1395.] both abs med [115. 120.] overlap 0.8322 intact shadow fraction inside 0.0
+real 1600 100 1110 width [ 985.  990. 1000.] both abs med [85. 80.] overlap 0.8521 intact shadow fraction inside 0.0
+real 1600 100 1000 width [1195. 1195. 1195.] both abs med [15. 20.] overlap 0.9684 intact shadow fraction inside 0.0
+real 1600 50 1110 width [ 985. 1020. 1105.] both abs med [90. 45.] overlap 0.8374 intact shadow fraction inside 0.0
+real 1600 50 1000 width [1195. 1195. 1440.] both abs med [15. 25.] overlap 0.9223 intact shadow fraction inside 0.0
+real 1600 150 1110 width [1000. 1005. 1015.] both abs med [80. 75.] overlap 0.865 intact shadow fraction inside 0.0
+real 1600 150 1000 width [1195. 1195. 1195.] both abs med [15. 20.] overlap 0.9715 intact shadow fraction inside 0.0
+real 1800 100 1110 width [1385. 1385. 1540.] both abs med [110. 115.] overlap 0.8222 intact shadow fraction inside 0.0
+real 1800 100 1000 width [1595. 1595. 1640.] both abs med [215. 220.] overlap 0.7265 intact shadow fraction inside 0.0
+real 1800 50 1110 width [1385. 1385. 1535.] both abs med [110. 115.] overlap 0.8166 intact shadow fraction inside 0.0
+real 1800 50 1000 width [1595. 1595. 1640.] both abs med [215. 220.] overlap 0.7242 intact shadow fraction inside 0.0
+real 1800 150 1110 width [1395. 1400. 1410.] both abs med [115. 120.] overlap 0.8288 intact shadow fraction inside 0.0
+real 1800 150 1000 width [1595. 1595. 1595.] both abs med [215. 220.] overlap 0.7278 intact shadow fraction inside 0.0
+flat 1700 100 1110 width [1185. 1185. 1185.] both abs med [10. 15.] overlap 0.9797 intact shadow fraction inside 0.0
+flat 1700 100 1000 width [1395. 1395. 1395.] both abs med [115. 120.] overlap 0.8322 intact shadow fraction inside 0.0
+flat 1700 50 1110 width [1185. 1185. 1185.] both abs med [10. 15.] overlap 0.9797 intact shadow fraction inside 0.0
+flat 1700 50 1000 width [1395. 1395. 1395.] both abs med [115. 120.] overlap 0.8322 intact shadow fraction inside 0.0
+flat 1700 150 1110 width [1205. 1205. 1205.] both abs med [20. 25.] overlap 0.9634 intact shadow fraction inside 0.0
+flat 1700 150 1000 width [1395. 1395. 1395.] both abs med [115. 120.] overlap 0.8322 intact shadow fraction inside 0.0
+flat 1600 100 1110 width [985. 985. 985.] both abs med [90. 85.] overlap 0.8485 intact shadow fraction inside 0.0
+flat 1600 100 1000 width [1195. 1195. 1195.] both abs med [15. 20.] overlap 0.9715 intact shadow fraction inside 0.0
+flat 1600 50 1110 width [985. 985. 985.] both abs med [90. 85.] overlap 0.8485 intact shadow fraction inside 0.0
+flat 1600 50 1000 width [1195. 1195. 1195.] both abs med [15. 20.] overlap 0.9715 intact shadow fraction inside 0.0
+flat 1600 150 1110 width [1005. 1005. 1005.] both abs med [80. 75.] overlap 0.8657 intact shadow fraction inside 0.0
+flat 1600 150 1000 width [1195. 1195. 1195.] both abs med [15. 20.] overlap 0.9715 intact shadow fraction inside 0.0
+flat 1800 100 1110 width [1385. 1385. 1385.] both abs med [110. 115.] overlap 0.8382 intact shadow fraction inside 0.0
+flat 1800 100 1000 width [1595. 1595. 1595.] both abs med [215. 220.] overlap 0.7278 intact shadow fraction inside 0.0
+flat 1800 50 1110 width [1385. 1385. 1385.] both abs med [110. 115.] overlap 0.8382 intact shadow fraction inside 0.0
+flat 1800 50 1000 width [1595. 1595. 1595.] both abs med [215. 220.] overlap 0.7278 intact shadow fraction inside 0.0
+flat 1800 150 1110 width [1405. 1405. 1405.] both abs med [120. 125.] overlap 0.8263 intact shadow fraction inside 0.0
+flat 1800 150 1000 width [1595. 1595. 1595.] both abs med [215. 220.] overlap 0.7278 intact shadow fraction inside 0.0
+cross-section relief p5 p50 p95 m [ 81.2  91.5 114.9]

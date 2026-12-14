@@ -1,0 +1,2 @@
+4096 translated asymmetric templates, median mirror and translation Dice [0.8756 1.    ]
+texture-aligned overlap, actual 0.59993 random-lag mean at least actual 5 of 8192 null p95 0.36523

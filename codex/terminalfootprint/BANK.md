@@ -1,0 +1,2 @@
+# After seeing the survey edge
+Four assumed left turns approached a public Deep Tow display edge. Vary just the left turn duration by ±1, ±3, ±6 and ±12 s for those four post-burst scenarios. Compare predicted locations across the display boundary and the independently digitised historical reconstruction. These cases were selected for proximity. No geographic preference, calibrated score or independent evidence follows.

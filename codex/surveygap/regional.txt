@@ -1,0 +1,25 @@
+0 extra [ 94.890473 -33.399424] peak contrast 24
+largest bounded 406 within 220m 176
+1 extra [ 95.366976 -33.003512] peak contrast 20
+largest bounded 1922 within 220m 1
+2 extra [ 95.556095 -32.838191] peak contrast 17
+largest bounded 1137 within 220m 0
+3 extra [ 94.905503 -33.200567] peak contrast -35
+largest bounded 424 within 220m 11
+4 extra [ 94.794188 -33.58452 ] peak contrast -19
+largest bounded 449 within 220m 4
+5 extra [ 94.816549 -33.593377] peak contrast -42
+largest bounded 2501 within 220m 33
+bounded GP components >=300 detected within 2.5km of one of ten marks 12 cells lon lat nearest_mark_m deep_tow_nonzero
+5238 94.848621 -33.409786 51 0
+5187 94.855093 -33.414997 13 0
+3911 95.141939 -33.178406 18 0
+3795 95.141551 -33.168135 12 0
+3123 95.147817 -33.183949 12 0
+3115 95.134896 -33.16388 75 0
+2806 94.784234 -33.49117 41 0
+1755 94.837475 -33.445844 68 0
+1042 94.745195 -33.524958 69 0
+658 94.786511 -33.503029 1373 658
+406 94.861598 -33.424859 81 0
+405 94.743383 -33.544771 2222 405

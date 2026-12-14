@@ -1,0 +1,9 @@
+# Deep Tow blanks under a second instrument
+
+**All 100,288 nominal 5 m Deep Tow display pixels inside the three gaps were zero. Every one mapped to a populated autonomous underwater vehicle (AUV) pixel.** Shifting the AUV registration one cell in each of eight directions also left zero missing or blank assignments. This rules out a joint hole at these points in the published images. It cannot establish usable sonar quality, actual registration accuracy, shadow coverage, inspection completeness, or aircraft presence.
+
+The grids have different origins and pixel sizes. In the 1,567 [empty overview cells](../southmask/edges.csv), we found 103,494 AUV centers with values 61–251 and no zeros. A separate [direct pairing](paired.csv) checked the AUV cell containing each Deep Tow center including edge cells. The analytical assignment matched spherical nearest position among nine neighbors. In group 16 there were 80 repeated assignments. [Independent totals](counts.csv) · [Original plan](PLAN.md) · [Follow-up](PAIR.md)
+
+Of 43 [catalogue contacts](../contacts/catalog.csv), RMSFD002 on line 01034, ping 226047, with ROV_DIVE_12 was closest to groups 2 and 3 at 3.296 and 3.479 km. FE0002 on line 00114, ping 364660, with 3R_AUV2 was closest to group 16 at 14.629 km. The [129 comparisons](nearest.csv) use the nearest coarse cell center. Contact pins alone cannot establish the route of an instrument or dive.
+
+Run `sh replay.sh` here with Python 3.12, NumPy, SciPy and PyProj. Five AUV and six Deep Tow tiles from the [Australian archive](https://files.ausseabed.gov.au/survey/MH370-Phase2-SOnarImagery-Backscatter-5m-2018.zip) used [five byte ranges](ranges.txt) totaling 33 MB. Each offset matched 17–71 unique compressed sizes. To rebuild tiles from the working cache run `python3 source.py PATH_TO_NORTH` using the original north helper directory. The replay checks 2,048 planted grids, 33 corrupted streams, forward and inverse cell counts and output hashes.

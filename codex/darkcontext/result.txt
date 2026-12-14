@@ -1,0 +1,16 @@
+80 count 158 >=20 9 largest sizes [774, 127, 88, 60, 53, 45, 36]
+observed 77 127 larger 1
+bbox 256 287 349 362 closest 247.39 diameter 156.99 axis 102.62 axis ratio 4.35 touch seams False False
+observed 64 88 larger 2
+bbox 287 302 361 375 closest 244.22 diameter 86.78 axis 136.83 axis ratio 1.74 touch seams False False
+100 count 206 >=20 13 largest sizes [973, 284, 70, 70, 67, 51, 36]
+observed 173 284 larger 1
+bbox 252 302 346 375 closest 237.33 diameter 271.99 axis 118.23 axis ratio 4.38 touch seams False False
+120 count 321 >=20 16 largest sizes [1126, 352, 90, 87, 72, 64, 60]
+observed 215 352 larger 1
+bbox 252 302 345 376 closest 228.17 diameter 274.48 axis 118.01 axis ratio 4.27 touch seams False False
+observed 21 1126 larger 0
+bbox 302 466 367 418 closest 269.51 diameter 823.69 axis 105.8 axis ratio 7.47 touch seams True False
+150 count 1219 >=20 23 largest sizes [1948, 211, 199, 130, 126, 107, 105]
+observed 352 1948 larger 0
+bbox 252 473 339 418 closest 228.17 diameter 1136.13 axis 106.15 axis ratio 9.6 touch seams True False

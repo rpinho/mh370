@@ -1,0 +1,42 @@
+24 random uniform patch directions within 20 degrees of their estimated mean, passing half of 24 70
+seam peak correct noise 69
+seam peak correct bright 4096
+seam peak correct dark 4096
+metres per pixel 4.8857 5.1641
+planted, noise, shuffle at 10 degrees and 0.5 coherence [[4096, 4096], [0, 0], [0, 0]]
+margin, blocks 32 24
+20 60 5 mean/vote [58.71 61.17] mean coherence 0.098 support 14
+20 60 5 mean/vote [54.94 61.56] mean coherence 0.152 support 16
+stable True
+60 160 15 mean/vote [59.54 63.02] mean coherence 0.335 support 17
+60 160 15 mean/vote [59.21 61.98] mean coherence 0.396 support 17
+stable True
+160 350 40 mean/vote [50.19 53.24] mean coherence 0.339 support 15
+160 350 40 mean/vote [58.74 60.96] mean coherence 0.462 support 16
+stable True
+margin, blocks 64 21
+20 60 5 mean/vote [58.19 59.08] mean coherence 0.106 support 13
+20 60 5 mean/vote [55.66 60.19] mean coherence 0.17 support 15
+stable True
+60 160 15 mean/vote [60.16 64.4 ] mean coherence 0.367 support 15
+60 160 15 mean/vote [60.19 63.46] mean coherence 0.444 support 16
+stable True
+160 350 40 mean/vote [51.87 56.46] mean coherence 0.375 support 14
+160 350 40 mean/vote [60.79 64.23] mean coherence 0.522 support 15
+stable True
+region 100 pixels 284 axis 118.23 median and dark fraction on extension and at 80m offsets [(204.6, 0.029), (204.3, 0.037), (216.6, 0.129)]
+region 120 pixels 352 axis 118.01 median and dark fraction on extension and at 80m offsets [(203.6, 0.046), (205.3, 0.046), (217.9, 0.154)]
+region 150 pixels 1948 axis 106.15 median and dark fraction on extension and at 80m offsets [(221.8, 0.0), (217.0, 0.058), (224.0, 0.008)]
+boundary locations 453 256
+boundary 453 mean step, median, percentile [12.053 12.177  0.439]
+boundary 256 mean step, median, percentile [10.019 12.018  0.025]
+catalogue 43
+within km 10 0
+within km 25 1
+within km 50 2
+near 13.297 FD0302_ROV 17B 235.92142 C:\SonarWiz-Projects\GP1500DiscoverySwing11\XTF\02603_17B_SSS_20151204_085355_Discovery_Intrepid_GA4428_P_USBL_compressed.xtf difference [62.31 62.09 50.23]
+near 49.046 FE0019_FS0055_FS0057_1R_AUV_DJ-008 17A 54.1 U:\GP1500\GP1500-3_(Proc)\04_Equator_Downloads\Swing 2\20150310\002_SSS_XTF\00417_17A_SSS_20150310_101531_Equator_Spero_GA4426_P_HAIN_compressed.xtf difference [64.13 63.91 52.05]
+near 60.052 FE0090_ROV 17A 234.3851523 U:\GP1500\GP1500-3_(Proc)\04_Equator_Downloads\Swing 5\27SE\002_SSS_XTF\01125_17A_SSS_20150714_014840_Equator_Spero_GA4426_P_HAIN_compressed.xtf difference [63.85 63.63 51.76]
+near 65.469 FD0151_2R_AUV 17A 233.3 U:\GP1500\GP1500-3_(Proc)\01_Discovery_Downloads\20141224\002_SSS_XTF\00562_17A_SSS_20141224_230451_Discovery_Dragon_GA4428_P_layback_compressed.xtf difference [64.93 64.71 52.85]
+near 72.571 HH0009_2R_AUV2_ROV 18A 44.36505841 U:\GP1500\GP1500-3_(Proc)\07_Havila_Downloads\Swing 1\Mission_066\002_SSS_XTF\Mission_066_SSS_XTF_Compressed\ssl\01071_m66d402_SSS_20151219_022553_HH_HuginES7_GA4450_P_compressed.xtf difference [73.87 73.65 61.78]
+catalogue axes within 10 degrees of nearest, nonzero 35 42

@@ -1,0 +1,9 @@
+zero,positive,missing,count
+False,False,False,0
+False,False,True,43454
+False,True,False,0
+False,True,True,0
+True,False,False,6287
+True,False,True,596
+True,True,False,799
+True,True,True,9

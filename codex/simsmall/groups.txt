@@ -1,0 +1,11 @@
+4096 artificial disks with clutter and edge links, both adjacency rules. Enclosed 2119 false enclosed among deliberate connections 0
+grid 0 runs 11093 n per layer and union [38993404  6939407 28086765   243248  6706403 34694389]
+0 1 interior groups total, n≥25, floor 266 36 10
+outside later 7
+0 0 interior groups total, n≥25, floor 431 37 10
+outside later 7
+grid 0.5 runs 11084 n per layer and union [38995925  6940008 28088444   243175  6706939 34696690]
+0.5 1 interior groups total, n≥25, floor 259 38 11
+outside later 8
+0.5 0 interior groups total, n≥25, floor 408 41 12
+outside later 9

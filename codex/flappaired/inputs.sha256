@@ -1,0 +1,7 @@
+392982bc380004b5e84adf5c8f18dfe5d7f48943d4420c1c7cad86446c17362b  ../../flapwindobs/src/201405.npz
+6d7d15d3baee82d3d48d963d30f5e2e0965191739b2c4a7b740a6709e95fcd93  ../../flapnative/src/ocean.npz
+a81cb78b2acc4a0cfc1ae3c217171396968b58b29cd6632ff834b111d3f5c464  ../../reconcile/coordinator/wind.py
+6963209cd09517f2b83088d3fb49222a13f5de5f014dd7a3f4997e60da887c0f  <local>/mh370_drift_bayesian/data/ascat_wind_2014_2016.nc
+455030cd7a460c97c61c0c8d38f66b99cf76bfe95235359462c7a62310414c3a  <local>/mh370_drift_bayesian/data/gdp_monthlymeans.nc
+269180dd5d2e1c17ccecdd07308d7e7429a33407ce97a5dbad3fef255ad7c2ce  <local>/mh370_drift_bayesian/data/gdp_variance.nc
+9ba723d95834d17c3c583bbf0526f3f1b63b888ddde6fb9a30aa72c57f639fc2  <local>/mh370_drift_bayesian/data/soda_surface_2014_2015.nc

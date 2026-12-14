@@ -1,0 +1,13 @@
+{
+  "name": "index2021",
+  "requested": "https://web.archive.org/web/20211129020943id_/http://www.marine.csiro.au/%7Egriffin/MH370/fieldwork/",
+  "status": 200,
+  "url": "https://web.archive.org/web/20211129020943id_/http://www.marine.csiro.au/~griffin/MH370/fieldwork/",
+  "headers": {
+    "Date": "Mon, 14 Dec 2026 00:53:12 GMT",
+    "Content-Type": "text/html;charset=ISO-8859-1",
+    "memento-datetime": "Mon, 29 Nov 2021 02:09:43 GMT"
+  },
+  "bytes": 1431,
+  "sha256": "6d02385d8fd572941e29e85dc5a50e780707b51f54c341559718d26b45cc3104"
+}

@@ -1,0 +1,36 @@
+old 284 terrain region center [ 89.805672 -37.961416]
+old to new contact, nearest row distance m 199 1753.56
+shared 641x641 pixels, old component 606 0
+threshold 80 pixels 7 old intersection 0 largest [2, 1, 1, 1, 1, 1]
+threshold 100 pixels 46 old intersection 0 largest [5, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1]
+threshold 120 pixels 531 old intersection 0 largest [11, 9, 7, 5, 4, 4, 4, 4, 4, 4, 3, 3]
+16 left 32 0 center [ 89.76501  -37.981464] stripe, rough, relative 2.0 3.0 0.75 old overlap 0 dark80,100,120 0 0 0 min old m 4031.9
+16 left 32 32 center [ 89.76501  -37.982953] stripe, rough, relative 4.0 4.0 0.571 old overlap 0 dark80,100,120 0 0 0 min old m 4124.6
+37 left 32 32 center [ 89.764121 -37.98165 ] stripe, rough, relative 1.0 5.0 0.833 old overlap 0 dark80,100,120 0 0 0 min old m 4108.7
+44 right 32 32 center [ 87.999038 -37.687613] stripe, rough, relative 16.0 11.0 1.222 old overlap 0 dark80,100,120 0 0 0 min old m 161718.1
+58 left -32 -32 center [ 89.724537 -37.993188] stripe, rough, relative 5.0 5.0 1.0 old overlap 0 dark80,100,120 0 0 0 min old m 7767.7
+176 right 32 0 center [ 88.053632 -37.732463] stripe, rough, relative 19.0 10.0 1.25 old overlap 0 dark80,100,120 0 0 0 min old m 156069.8
+182 right -32 0 center [ 88.049073 -37.725577] stripe, rough, relative 18.0 11.0 0.344 old overlap 0 dark80,100,120 0 2 7 min old m 156598.2
+194 right 32 32 center [ 88.056579 -37.730974] stripe, rough, relative 15.0 10.0 1.25 old overlap 0 dark80,100,120 0 0 0 min old m 155842.3
+214 left -32 -32 center [ 89.763287 -37.978951] stripe, rough, relative 21.0 14.0 0.519 old overlap 0 dark80,100,120 0 4 24 min old m 4018.7
+214 left 0 32 center [ 89.765066 -37.981929] stripe, rough, relative 1.0 3.0 1.0 old overlap 0 dark80,100,120 0 0 0 min old m 4056.3
+214 left 32 32 center [ 89.766845 -37.981929] stripe, rough, relative 4.0 5.0 0.625 old overlap 0 dark80,100,120 0 0 0 min old m 3927.4
+215 right -32 32 center [ 87.979357 -37.668026] stripe, rough, relative 15.0 13.0 1.444 old overlap 0 dark80,100,120 0 0 6 min old m 163857.9
+221 right 0 32 center [ 87.977189 -37.662397] stripe, rough, relative 16.0 10.0 1.25 old overlap 0 dark80,100,120 0 0 0 min old m 164175.7
+239 right 32 -32 center [ 87.991255 -37.673562] stripe, rough, relative 15.0 10.0 1.25 old overlap 0 dark80,100,120 0 0 0 min old m 162704.0
+251 right 0 0 center [ 87.998982 -37.687706] stripe, rough, relative 15.0 11.0 1.222 old overlap 0 dark80,100,120 0 0 0 min old m 161720.9
+256 left -32 0 center [ 89.726205 -37.993979] stripe, rough, relative 3.0 5.0 1.0 old overlap 0 dark80,100,120 0 0 0 min old m 7677.9
+259 left 32 0 center [ 89.716921 -37.998445] stripe, rough, relative 22.0 8.0 0.8 old overlap 0 dark80,100,120 0 0 0 min old m 8630.7
+374 right 0 0 center [ 88.040456 -37.720925] stripe, rough, relative 15.0 10.0 1.25 old overlap 0 dark80,100,120 0 0 0 min old m 157437.3
+380 right 32 32 center [ 88.052687 -37.732975] stripe, rough, relative 15.0 10.0 1.25 old overlap 0 dark80,100,120 0 0 0 min old m 156142.1
+old slope 24.078
+shared smooth pixels 360
+bright >=235 total, smooth, adjacent difference min median max 11 2 [3. 7. 9.]
+available slopes 975
+row, slopes, shifted range 16 [ 5.88 10.6   2.59  5.97 15.48  1.59 16.76  7.94  1.25] 0.83 14.42
+local shifts slope >= smooth 500 1535 unique 2946
+local shifts slope >= smooth 8149 1540 unique 2938
+row, slopes, shifted range 214 [14.17 22.87 12.55  3.07 16.93  4.98 11.59 12.14  4.9 ] 0.9 12.1
+local shifts slope >= smooth 500 3623 unique 2946
+local shifts slope >= smooth 8149 3660 unique 2938
+selected slopes [7.938 4.978]

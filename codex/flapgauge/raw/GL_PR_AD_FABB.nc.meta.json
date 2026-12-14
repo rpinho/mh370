@@ -1,0 +1,9 @@
+{
+  "key": "GL_PR_AD_FABB.nc",
+  "source": "https://s3.waw3-1.cloudferro.com/mdl-native-03/native/INSITU_GLO_PHY_UV_DISCRETE_MY_013_044/cmems_obs-ins_glo_phy-cur_my_adcp_irr_202611/history/AD/GL_PR_AD_FABB.nc",
+  "status": 200,
+  "url": "https://s3.waw3-1.cloudferro.com/mdl-native-03/native/INSITU_GLO_PHY_UV_DISCRETE_MY_013_044/cmems_obs-ins_glo_phy-cur_my_adcp_irr_202611/history/AD/GL_PR_AD_FABB.nc",
+  "ctype": "binary/octet-stream",
+  "length": 186101145,
+  "sha256": "f8b08489700997f75aa6b5a9faadad9cda79f80fc5b15e80502ba604484161c3"
+}

@@ -1,0 +1,33 @@
+ep,n,clock,count,remaining,first,last
+hermite,C1,True,0,,-1,-1
+hermite,C2,True,0,,-1,-1
+hermite,C3,True,0,,-1,-1
+hermite,C3,False,0,,-1,-1
+hermite,C4,True,0,,-1,-1
+hermite,C5,True,0,,-1,-1
+hermite,C6,True,0,,-1,-1
+hermite,C7,True,0,,-1,-1
+hermite,C8,True,0,,-1,-1
+hermite,C9,True,0,,-1,-1
+hermite,C10,True,0,,-1,-1
+hermite,C10,False,780,4 5,303.295625,1799.059125
+hermite,C11,True,0,,-1,-1
+hermite,C11,False,0,,-1,-1
+hermite,C12,True,0,,-1,-1
+hermite,C13,True,0,,-1,-1
+linear,C1,True,0,,-1,-1
+linear,C2,True,0,,-1,-1
+linear,C3,True,0,,-1,-1
+linear,C3,False,0,,-1,-1
+linear,C4,True,0,,-1,-1
+linear,C5,True,0,,-1,-1
+linear,C6,True,0,,-1,-1
+linear,C7,True,0,,-1,-1
+linear,C8,True,0,,-1,-1
+linear,C9,True,0,,-1,-1
+linear,C10,True,0,,-1,-1
+linear,C10,False,774,4 5,303.295625,1799.059125
+linear,C11,True,0,,-1,-1
+linear,C11,False,0,,-1,-1
+linear,C12,True,0,,-1,-1
+linear,C13,True,0,,-1,-1

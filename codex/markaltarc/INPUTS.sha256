@@ -1,0 +1,13 @@
+5c5bf33ec43f89244861fd7c57dbd039ccc1a0de3a8e9f8940bdba5aa8a49d6b  ../../markwide/src/grid.py
+67323361cb3e9cfcb633b62d43015bd97820d758548d474f84744331115c72e5  ../../markwide/src/scan.py
+4922dee88ac42e6408c50611a9f20d94b861893cef3a6bde52601e2274f9c568  ../../markwide/src/dhj0valid_enclosed.npz
+d7b42d8193f6a5912eb23afdd8e3e5db3849f8c589e8444cb2c288f84045b732  ../../markradio15/src/geo.py
+2f28c3ccbd1d1957d978b0ff336255b2e2ea16a1710f2ff464fed5843d1fa94e  ../../markradio15/src/core.py
+988635cb8b23de17d6d86ed6ddd03d73ef5aa482e6fbc93337f98f44b6fa9282  ../../markradio15/src/masks.py
+a4e04e6b43ee0088eec6accb81acdef173c1c87f01dc6f0e93252b5d12c0a0d7  ../../markradio15/src/radio.py
+4dd843a6eb899a25ddaa31fc1808c6c2aefe7f8b4e5a502088c25e3cd5738618  ../../markradio15/src/clock.csv
+e400ac73478dff8698cd344a69d7969804f6adb0eb2121d5cacd3b58d63111db  ../../markradio15/src/boeing.zip
+0eedfc253516d7ba29d767fc98cb610015adf80795ced74b446091374b2e3370  ../../markradio15/src/areas.geojson
+59a284793ed72f0d586956ad25dc896d0a4e2dfb531d5d4da933c4beb7f89d0b  ../../markradio15/src/oi_coverage.geojson
+7477aebc101173ed80503485730129bd2215f02caa353f212f19381aee702c08  ../../markwide/src/census.py
+9eb0b55030db3f82b7eafc158bec97c2ffc1dcd63cac7d39c4c01593cafde130  ../../markwide/src/screen.py

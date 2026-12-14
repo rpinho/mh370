@@ -1,0 +1,30 @@
+0 9395 random positives and 605 random negatives 10000 shifted negatives
+1 9963 random positives and 37 random negatives 10000 shifted negatives
+2 9696 random positives and 304 random negatives 10000 shifted negatives
+3 9907 random positives and 93 random negatives 10000 shifted negatives
+n,visible,components,exterior,internal 1718686 1333171 87 3 335
+centers past 1km screen 366193 1
+history/oi/gap 51655 355588 5797
+distance stats minimum abs cross offset
+outside later 10605 [18250. 20500. 46750. 50000. 50000.]
+history 51655 [ 2750.  6500. 19500. 49500. 50000.]
+internal 1 [8250. 8250. 8250. 8250. 8250.]
+oldgap 5797 [ 5250.  9000. 20000. 46250. 48750.]
+historical and no later 3461 [18250. 19250. 26250. 46750. 50000.]
+history 1 km past later 2925 [18250. 19250. 26250. 45500. 49500.]
+oldgap no later 1964 [18250. 19000. 44250. 46500. 48750.]
+external beyond all 7144 [26250. 27000. 49250. 50000. 50000.]
+regions 12 [{'shift': 0, 'c': 12, 'n': np.int64(759), 'x': np.float64(92.73441310634938), 'y': np.float64(-34.80135061299326), 'r': np.float64(-18250.0), 'dmax': np.float64(2.5696755282886943), 'minr': np.float64(-21250.0), 'maxr': np.float64(-18250.0), 'oldgap': np.True_, 'plan': np.True_, 'internal': np.False_}, {'shift': 0, 'c': 11, 'n': np.int64(908), 'x': np.float64(92.39055411261761), 'y': np.float64(-34.976359468673955), 'r': np.float64(-25250.0), 'dmax': np.float64(2.5712927512718364), 'minr': np.float64(-26750.0), 'maxr': np.float64(-25250.0), 'oldgap': np.False_, 'plan': np.True_, 'internal': np.False_}, {'shift': 0, 'c': 6, 'n': np.int64(1073), 'x': np.float64(86.6006201244488), 'y': np.float64(-38.367121398853335), 'r': np.float64(-43750.0), 'dmax': np.float64(2.3642912774493188), 'minr': np.float64(-47000.0), 'maxr': np.float64(-43750.0), 'oldgap': np.True_, 'plan': np.False_, 'internal': np.False_}, {'shift': 0, 'c': 1, 'n': np.int64(6), 'x': np.float64(86.00091026419383), 'y': np.float64(-38.66410894041338), 'r': np.float64(-44000.0), 'dmax': np.float64(1.5542842638997092), 'minr': np.float64(-44500.0), 'maxr': np.float64(-44000.0), 'oldgap': np.False_, 'plan': np.False_, 'internal': np.False_}, {'shift': 0, 'c': 2, 'n': np.int64(28), 'x': np.float64(86.02068182542999), 'y': np.float64(-38.65442354300219), 'r': np.float64(-44000.0), 'dmax': np.float64(2.120180549334902), 'minr': np.float64(-45250.0), 'maxr': np.float64(-44000.0), 'oldgap': np.False_, 'plan': np.False_, 'internal': np.False_}]
+n,visible,components,exterior,internal 1718686 1333185 89 3 359
+centers past 1km screen 366277 1
+history/oi/gap 52025 356345 5616
+distance stats minimum abs cross offset
+outside later 9932 [18375. 20375. 46375. 49875. 49875.]
+history 52025 [ 2875.  6375. 19625. 49625. 50125.]
+internal 1 [8125. 8125. 8125. 8125. 8125.]
+oldgap 5616 [ 5125.   9125.  20125.  45937.5 47875. ]
+historical and no later 3476 [18375. 19125. 26375. 46625. 49875.]
+history 1 km past later 2948 [18375. 19125. 26125. 45625. 49375.]
+oldgap no later 1925 [18375. 18875. 44125. 46625. 47125.]
+external beyond all 6456 [26375. 27125. 49375. 49875. 49875.]
+regions 12 [{'shift': 0.5, 'c': 12, 'n': np.int64(728), 'x': np.float64(92.71072798592809), 'y': np.float64(-34.81794798783588), 'r': np.float64(-18375.0), 'dmax': np.float64(2.313263824777806), 'minr': np.float64(-21125.0), 'maxr': np.float64(-18375.0), 'oldgap': np.True_, 'plan': np.True_, 'internal': np.False_}, {'shift': 0.5, 'c': 11, 'n': np.int64(946), 'x': np.float64(92.38869487695094), 'y': np.float64(-34.979279358682376), 'r': np.float64(-25125.0), 'dmax': np.float64(2.5713131673128955), 'minr': np.float64(-26625.0), 'maxr': np.float64(-25125.0), 'oldgap': np.False_, 'plan': np.True_, 'internal': np.False_}, {'shift': 0.5, 'c': 6, 'n': np.int64(1085), 'x': np.float64(86.50864997493294), 'y': np.float64(-38.41253343015874), 'r': np.float64(-43875.0), 'dmax': np.float64(2.584342238611593), 'minr': np.float64(-47125.0), 'maxr': np.float64(-43875.0), 'oldgap': np.True_, 'plan': np.False_, 'internal': np.False_}, {'shift': 0.5, 'c': 1, 'n': np.int64(3), 'x': np.float64(86.00156272369193), 'y': np.float64(-38.662462007816956), 'r': np.float64(-44125.0), 'dmax': np.float64(1.2952372344366045), 'minr': np.float64(-44375.0), 'maxr': np.float64(-44125.0), 'oldgap': np.False_, 'plan': np.False_, 'internal': np.False_}, {'shift': 0.5, 'c': 2, 'n': np.int64(29), 'x': np.float64(86.02133181809958), 'y': np.float64(-38.65277693215937), 'r': np.float64(-44125.0), 'dmax': np.float64(2.070939511571824), 'minr': np.float64(-45125.0), 'maxr': np.float64(-44125.0), 'oldgap': np.False_, 'plan': np.False_, 'internal': np.False_}]

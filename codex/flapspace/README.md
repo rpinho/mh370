@@ -1,0 +1,29 @@
+# Spatial controls for March 2014 particulate organic carbon
+
+Private measurement, 13 December 2026. NASA Aqua MODIS, eight-day composite starting day 081 each year 2003–24. Over 89–94°E and 37–39°S, 2014 had 5,743 valid pixels of 5,760 and a mean of 90.8323 mg/m³. The mean was **48.70% above the median of 20 other qualifying years**. It was the largest proportional increase of 26 eligible disjoint boxes and ranked first in the reference box's own 21-year series.
+
+**The increase extends across a region.** All five 2014 series highs occurred in the reference box or its immediate neighbors. Among seven eligible neighboring boxes, the median increase was 30.13%. The 18 remaining boxes had median increase 1.63%. The southwestern neighbor at 84–89°E, 39–41°S had only 2,508 valid 2014 pixels and failed the 50% screen. Our prespecified eight-neighbor contrast therefore has no primary estimate. The 45 boxes are contiguous, and neither those boxes nor the years should be treated as independent replicates.
+
+| Minimum valid pixels | Eligible boxes in 2014 | Eligible years at reference | Increase | Rank by increase | Neighbor median | Farther median | Excess over 8 neighbors |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Any finite | 45 | 22 | 44.55% | 1 | 26.02% | 1.39% | 14.71% |
+| 25% | 37 | 21 | 48.70% | 1 | 26.02% | 0.82% | 18.00% |
+| 50% | 26 | 21 | 48.70% | 1 | 30.13% | 1.63% | unavailable |
+| 75% | 12 | insufficient | — | — | — | — | — |
+
+All tests require at least 15 comparison years per box. The 50% screen loses 2020 in the reference series. Raising it to 75%, 90% or 95% leaves too few years there. With the cutoff removed, the reference's excess relative to eight neighbors ranks fourth of 21 interior boxes and 19th of 462 interior box-year contrasts. Restricting to exact R2022.0 releases gives a 48.70% increase and first of 18 eligible boxes at 50%. Using 4,782 locations observed in 2014 with at least 15 other valid years, the rise relative to the mean of per-location historical medians is 48.90%, first of 20 boxes passing that matched screen.
+
+## Checks against overinterpretation
+
+* [All 22 years](years.csv) and [regional scan](regional.csv). Moving a 3×3 neighborhood through the domain finds five local series highs in 2014. Other locations had six in 2003 and five in 2010. Because eligibility varies, these counts describe rather than calibrate clustering. Independent-year shuffling by box gives zero such events in the fixed neighborhood in 4,096 trials but breaks spatial dependence. It is an inappropriate null for geographic rarity.
+* [After seeing these results](RESOLUTION.md), moving 5°×2° windows by whole degrees gives the original box rank **7 of 214**. The largest increase occurs at 87–92°E and 37–39°S (+55.94%). Every one of the original box's ten 1°×1° tiles set a series high under the same thresholds, but the largest percentage increase among 256 eligible tiles lies outside it at 93–94°E and 35–36°S (+93.51%). See [overlapping windows](scan5.csv) and [small tiles](scan1.csv). These searches reuse the original observations. The exact peak depends on boundaries.
+* Over 4,096 synthetic fields each, uniform and 3×3 regional shifts cancel to within 10⁻¹² in the local contrast, isolated 60% shifts recover the expected log ratio, and a missing neighbor suppresses the contrast. [Control output](controls.txt) also includes empirical shuffles. These are implementation checks, with no inferential probability assigned.
+* Concentration is a satellite retrieval subject to sampling, cloud, optical, algorithm and temporal-compositing effects. No cause or physical target follows from this spatial pattern.
+
+## Methods and replay
+
+[Protocol](PLAN.md) and [metadata amendment](AMENDMENT.md). Prior 2013 and 2014 reference values were known. The region spans 69–114°E and 33–43°S, 9 columns and 5 rows. The reference is index 22, counting from zero, west to east, north to south. [Raw sources](requests.txt) are NASA GSFC OBPG public OPeNDAP Level 3 mapped Aqua MODIS R2022 POC products, [2014 example](https://oceandata.sci.gsfc.nasa.gov/opendap/MODISA/L3SMI/2014/0322/AQUA_MODIS.20140322_20140329.L3m.8D.POC.poc.4km.nc.das). Nominal day 081 is March 22 in ordinary years, March 21 in leap years. Global times can extend beyond nominal dates. Metadata show R2022.0 for 2003–20, R2022.0.1 for 2021 and R2022.0.3 for 2022–24. Each center represents a 1/24° cell. Binary indices 2952–3191 and 5976–7055 inclusive. Drop packed −32767 and all values outside [−32000, −27000] before decoding with the recorded Float32 gain and offset. Eleven non-fill cells above valid_max were excluded across the whole series. Their counts by year are regression-tested.
+
+[Primary rows](boxes.csv) and [threshold summaries](summary.csv). Compare equal-pixel means with the median of other qualifying years. Standardized scores use those other years' sample SD and mean. Highest-first rankings assign equal values the same best rank. Spatial summaries use median log-ratios, converted back to percentages, and the local contrast subtracts median neighbor log-ratio before conversion. No imputation. [Same-pixel test](matched.csv) uses 2014 pixels with ≥15 valid historical samples and requires ≥50% of the box's pixels to qualify.
+
+To replay offline, clone this repository into a sibling of src under work/flapspace and run `sh replay.sh`. Python 3.15.2, NumPy 2.5.5 and Requests 2.34.2. [66 hashed records](SHA256SUMS) are in ../raw. The fetch script retrieves missing records only. The separate ASCII calculation selects cells by coordinates within a one-pixel border, checks every packed value against binary and recomputes the 990 means and all 855 eligible primary changes, z values and temporal ranks. Annual summaries are descriptive, with no claim that 2014 or the region were selected blind.

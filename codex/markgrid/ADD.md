@@ -1,0 +1,3 @@
+# Additional sensitivity after upstream audit
+
+The adaptive generator retained 19 original Latin hypercube families in each glide class. Hold the selected cruise, altitude, glide ratio and winds fixed. Check original and 90 degree alternatives against the seeded run. Integrate the last track change over its allowed −90 to +90 degree range by midpoint quadrature. Evaluate uniform angular density, centered normal scales 15, 30, 60 degrees and a straight-ahead test. Compare the same 10 NM squares, total mass inside the original ten, and peak moves. Examine initial-family reweighting as a stress, without claiming it corrects the sampling scheme.

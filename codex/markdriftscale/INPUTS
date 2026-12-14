@@ -1,0 +1,5 @@
+a1448fd6306db1e9eb65aef889d2a1259f297cee8dfd89c6390f0e9c449e79d2  ../../markwindref/src/raw/gdp_tracks_io_2005_2024.npz
+13e0786ad42e23e469dfef61395619a18a1ee75b913fc6228efd391b6a60a414  ../../markwindref/src/model/__init__.py
+2d6779eeee5f98096321905abf82bad0dd1fef991abadef3d843307f7d071263  ../../markwindref/src/model/model_a_gdp.py
+c6595c7aa4d78dbafce020af4e95f4b41930b4bb0eece7d7c0310de07fc1e8c4  ../../markwindref/src/model/catalog.py
+7b15e4a36eaf87681dcf0e1c5693c53d5d24fc74cf02a9b376972ab6a34d6a54  ../../flaparcsource/src/grid.csv

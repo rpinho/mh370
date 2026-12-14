@@ -1,0 +1,13 @@
+4096 planted masks, zero masks, shifted coordinates and depth planes checked
+4096 coarse positive with one planted blank, displaced positives verified
+auv coarse native Counter({(0, 0): 323, (1, 1): 45, (1, 0): 2})
+mask or outside Counter({0: 325})
+within one pixel of mixed edge 2
+dt coarse native Counter({(1, 1): 369, (1, 0): 1})
+mask or outside Counter({0: 1})
+within one pixel of mixed edge 0
+dhj coarse native Counter({(0, 0): 370})
+mask or outside Counter({-1: 277, 256: 65, 0: 28})
+within one pixel of mixed edge 0
+all blank 1 edge index sensitivity 1
+{'row': 327, 'mode': 'right', 'duration': '100', 'lon': '88.384022703', 'lat': '-37.3137708017', 'auv_coarse': 0, 'auv_raw': 0, 'auv_visible': 0, 'auv_near9': 0, 'auv_wrong': 0, 'auv_offset_m': 1.906, 'dt_coarse': 1, 'dt_raw': 0, 'dt_visible': 0, 'dt_near9': 0, 'dt_wrong': 0, 'dt_offset_m': 1.896, 'dhj_coarse': 0, 'dhj_raw': -1, 'dhj_visible': 0, 'dhj_near9': 0, 'dhj_wrong': 0, 'dhj_offset_m': -1, 'all_blank': 1, 'all_blank_wrong': 1, 'auv_n10': 0, 'auv_n100': 0, 'auv_n1000': 0, 'auv_nearest_m': '', 'dt_n10': 0, 'dt_n100': 538, 'dt_n1000': 60998, 'dt_nearest_m': 12.037, 'dhj_n10': 0, 'dhj_n100': 0, 'dhj_n1000': 0, 'dhj_nearest_m': '', 'ph_n10': 0, 'ph_n100': 0, 'ph_n1000': 0, 'ph_nearest_m': ''}

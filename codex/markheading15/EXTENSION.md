@@ -1,0 +1,3 @@
+# Sensitivity check
+
+Use the new independent piecewise paths ending at 16 and 30 seconds from markcone15 b0fb85a. At the observed model near-miss time 303.5 s, use 1 s velocity without further velocity perturbation or PCHIP, nominal positions, no reflection, common startup 17 to 130, 0.25° angular grid, require both timing calibrations and both orbits. Report the lowest sampled first-only frequency offset above a common startup allowing both observations to pass, with residuals left free inside nominal bounds for each orbit. Recheck reconstructed signals directly. A grid miss cannot exclude. This tests the effect of changing the 6 Hz cap, without assigning a probability. Verify planted signals and scrambled controls first.

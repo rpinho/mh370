@@ -1,0 +1,12 @@
+sc1 9f31099ff4aa7a3f24b0f856f0cd7caf12098b15803161db592a8e668625fde4
+sc2 a292b95a9aa9cb7c6dbb94c4f1987ccc05eba228a9215ebed24de4bbfb15b1c9
+sc3 9f953f670222b5bca755f5fc2a6c6a9d1d9c5e0c762145d4e9c7b64a93ccec04
+sc4 e3611f100979cd094095e75c9a519a101abefe61314c8e3221a5608e2eb4e233
+phase1 54efcdc5e6196da3f618d0dc9ac1cef87d7347241d618d9da2f3d8751918d40a
+phase2 e2dc0a50476bb3a7fcb68132ec3152c4e09a2801ee2cd0dba65a6629200430a5
+phase3 474a90f05801bc7d06c54168ede7bb2eb1817915daa37e9b384e4fa1910fd4a9
+referee 0.03 uncertainty nm 0 coarse cells 18410 refined 44 coarse negative -2.103803 refined spare min -12.317734
+referee 0.06 uncertainty nm 0 coarse cells 18410 refined 47 coarse negative -0.037854 refined spare min -3.544807
+referee 0.1 uncertainty nm 0 coarse cells 18410 refined 49 coarse negative -3.866209 refined spare min -0.035636
+referee 1000000.0 uncertainty nm 0 coarse cells 18410 refined 50 coarse negative -2.002588 refined spare min 5.22812
+referee 0.1 uncertainty nm 0.16198704103671704 coarse cells 18410 refined 50 coarse negative -1.962539 refined spare min 5.268169

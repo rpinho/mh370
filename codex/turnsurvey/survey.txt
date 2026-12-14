@@ -1,0 +1,71 @@
+4096 planted boxes, shifted nulls, crossing and oblique segments
+repaired gaunknown12
+sample 1 n 39
+ga4421 min -19252.6 inside/1km/5km 39 39 39
+ga4430 min -974.2 inside/1km/5km 4 6 6
+ga1154 min nan inside/1km/5km 0 0 0
+ga3650 min nan inside/1km/5km 0 0 0
+ga4480 min nan inside/1km/5km 0 0 0
+ga2493 min nan inside/1km/5km 0 0 0
+ga2309 min nan inside/1km/5km 0 0 0
+gaunknown7 min nan inside/1km/5km 0 0 0
+ga4860 min nan inside/1km/5km 0 0 0
+ga4473 min nan inside/1km/5km 0 0 0
+ga2389 min nan inside/1km/5km 0 0 0
+ga2477 min nan inside/1km/5km 0 0 0
+gaunknown12 min nan inside/1km/5km 0 0 0
+ga4478 min nan inside/1km/5km 0 0 0
+depth min -17437.0 inside/1km/5km 37 39 39
+back min -8975.8 inside/1km/5km 32 35 39
+noaa_m min 11795.1 inside/1km/5km 0 0 0
+sc50_m min 90565.7 inside/1km/5km 0 0 0
+sc8_m min 259499.8 inside/1km/5km 0 0 0
+phase50_m min 294870.0 inside/1km/5km 0 0 0
+phase8_m min 294878.6 inside/1km/5km 0 0 0
+sample 0 n 11
+ga4421 min -21027.7 inside/1km/5km 11 11 11
+ga4430 min 3645.5 inside/1km/5km 0 0 1
+ga1154 min nan inside/1km/5km 0 0 0
+ga3650 min nan inside/1km/5km 0 0 0
+ga4480 min nan inside/1km/5km 0 0 0
+ga2493 min nan inside/1km/5km 0 0 0
+ga2309 min nan inside/1km/5km 0 0 0
+gaunknown7 min nan inside/1km/5km 0 0 0
+ga4860 min nan inside/1km/5km 0 0 0
+ga4473 min nan inside/1km/5km 0 0 0
+ga2389 min nan inside/1km/5km 0 0 0
+ga2477 min nan inside/1km/5km 0 0 0
+gaunknown12 min nan inside/1km/5km 0 0 0
+ga4478 min nan inside/1km/5km 0 0 0
+depth min -20992.0 inside/1km/5km 11 11 11
+back min -5495.1 inside/1km/5km 11 11 11
+noaa_m min 5321.9 inside/1km/5km 0 0 0
+sc50_m min 95579.9 inside/1km/5km 0 0 0
+sc8_m min 267358.0 inside/1km/5km 0 0 0
+phase50_m min 316265.2 inside/1km/5km 0 0 0
+phase8_m min 316274.9 inside/1km/5km 0 0 0
+sample control n 9
+ga4421 min -22411.4 inside/1km/5km 9 9 9
+ga4430 min -1182.6 inside/1km/5km 1 1 2
+ga1154 min nan inside/1km/5km 0 0 0
+ga3650 min nan inside/1km/5km 0 0 0
+ga4480 min nan inside/1km/5km 0 0 0
+ga2493 min nan inside/1km/5km 0 0 0
+ga2309 min nan inside/1km/5km 0 0 0
+gaunknown7 min nan inside/1km/5km 0 0 0
+ga4860 min nan inside/1km/5km 0 0 0
+ga4473 min nan inside/1km/5km 0 0 0
+ga2389 min nan inside/1km/5km 0 0 0
+ga2477 min nan inside/1km/5km 0 0 0
+gaunknown12 min nan inside/1km/5km 0 0 0
+ga4478 min nan inside/1km/5km 0 0 0
+depth min -22470.1 inside/1km/5km 9 9 9
+back min -11599.4 inside/1km/5km 9 9 9
+noaa_m min 2514.5 inside/1km/5km 0 0 1
+sc50_m min 96893.9 inside/1km/5km 0 0 0
+sc8_m min 264844.8 inside/1km/5km 0 0 0
+phase50_m min 301659.6 inside/1km/5km 0 0 0
+phase8_m min 301659.6 inside/1km/5km 0 0 0
+{'row': '207', 'sample': '1', 'lon': np.float64(88.3939594394), 'lat': np.float64(-37.2179193647), 'ga4421': -702.1, 'ga4430': 571.0, 'ga1154': nan, 'ga3650': nan, 'ga4480': nan, 'ga2493': nan, 'ga2309': nan, 'gaunknown7': nan, 'ga4860': nan, 'ga4473': nan, 'ga2389': nan, 'ga2477': nan, 'gaunknown12': nan, 'ga4478': nan, 'depth': 108.0, 'back': 1920.7, 'noaa_name': 'MONS4AAR', 'noaa_m': 32902.1, 'sc50_m': 95128.5, 'sc50_track': 'sc1', 'sc50_time': '2018-01-20 23:00Z', 'sc50_kmh': 29.59, 'sc8_m': 279049.8, 'sc8_track': 'sc1', 'sc8_time': '2018-01-21 10:00Z', 'sc8_kmh': 2.71, 'phase50_m': 338686.5, 'phase50_track': 'phase2', 'phase50_time': '2025-03-12 00:00Z', 'phase50_kmh': 7.45, 'phase8_m': 338686.5, 'phase8_track': 'phase2', 'phase8_time': '2025-03-12 00:00Z', 'phase8_kmh': 7.45}
+{'row': '386', 'sample': '1', 'lon': np.float64(88.2516946405), 'lat': np.float64(-37.3183301197), 'ga4421': -3327.2, 'ga4430': 8174.7, 'ga1154': nan, 'ga3650': nan, 'ga4480': nan, 'ga2493': nan, 'ga2309': nan, 'gaunknown7': nan, 'ga4860': nan, 'ga4473': nan, 'ga2389': nan, 'ga2477': nan, 'gaunknown12': nan, 'ga4478': nan, 'depth': -62.2, 'back': 166.9, 'noaa_name': 'MONS4AAR', 'noaa_m': 23683.1, 'sc50_m': 105948.6, 'sc50_track': 'sc1', 'sc50_time': '2018-01-20 23:00Z', 'sc50_kmh': 29.59, 'sc8_m': 294800.6, 'sc8_track': 'sc1', 'sc8_time': '2018-01-21 10:00Z', 'sc8_kmh': 2.71, 'phase50_m': 353756.2, 'phase50_track': 'phase2', 'phase50_time': '2025-03-12 00:00Z', 'phase50_kmh': 7.45, 'phase8_m': 353756.2, 'phase8_track': 'phase2', 'phase8_time': '2025-03-12 00:00Z', 'phase8_kmh': 7.45}
+{'row': '417', 'sample': '1', 'lon': np.float64(88.3961548341), 'lat': np.float64(-37.2158056942), 'ga4421': -723.3, 'ga4430': 736.8, 'ga1154': nan, 'ga3650': nan, 'ga4480': nan, 'ga2493': nan, 'ga2309': nan, 'gaunknown7': nan, 'ga4860': nan, 'ga4473': nan, 'ga2389': nan, 'ga2477': nan, 'gaunknown12': nan, 'ga4478': nan, 'depth': 113.9, 'back': 1954.6, 'noaa_name': 'MONS4AAR', 'noaa_m': 33106.3, 'sc50_m': 94899.1, 'sc50_track': 'sc1', 'sc50_time': '2018-01-20 23:00Z', 'sc50_kmh': 29.59, 'sc8_m': 278785.9, 'sc8_track': 'sc1', 'sc8_time': '2018-01-21 10:00Z', 'sc8_kmh': 2.71, 'phase50_m': 338439.5, 'phase50_track': 'phase2', 'phase50_time': '2025-03-12 00:00Z', 'phase50_kmh': 7.45, 'phase8_m': 338439.5, 'phase8_track': 'phase2', 'phase8_time': '2025-03-12 00:00Z', 'phase8_kmh': 7.45}

@@ -1,0 +1,3 @@
+Constant-flow injections 4096 max discrepancy < 0.001 m. Invalid payloads and time brackets rejected. Brute force sign-flips matched.
+Median shuffled BRAN wins 23 6.0 of 9
+Median shuffled BRAN wins 20 16.0 of 26

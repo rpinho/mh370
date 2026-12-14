@@ -1,0 +1,29 @@
+oracle and time perturbations 4096 shuffled equal 4
+sc1 9f31099ff4aa7a3f24b0f856f0cd7caf12098b15803161db592a8e668625fde4
+sc2 a292b95a9aa9cb7c6dbb94c4f1987ccc05eba228a9215ebed24de4bbfb15b1c9
+sc3 9f953f670222b5bca755f5fc2a6c6a9d1d9c5e0c762145d4e9c7b64a93ccec04
+sc4 e3611f100979cd094095e75c9a519a101abefe61314c8e3221a5608e2eb4e233
+phase1 54efcdc5e6196da3f618d0dc9ac1cef87d7347241d618d9da2f3d8751918d40a
+phase2 e2dc0a50476bb3a7fcb68132ec3152c4e09a2801ee2cd0dba65a6629200430a5
+phase3 474a90f05801bc7d06c54168ede7bb2eb1817915daa37e9b384e4fa1910fd4a9
+tracking 4fd9f2abb274fbd65c96ca834dc18f74d414d425bd52896c426b90ccc2a5a1f6
+ellipsoid shortest nm 31.20912980519839
+ellipsoid sc1 390 gaps 1 speed outliers 12
+ellipsoid sc2 921 gaps 0 speed outliers 37
+ellipsoid sc3 951 gaps 1 speed outliers 22
+ellipsoid sc4 920 gaps 0 speed outliers 16
+ellipsoid phase1 561 gaps 3 speed outliers 0
+ellipsoid March-before 447 gaps 0 speed outliers 0
+ellipsoid phase2 96 gaps 0 speed outliers 0
+ellipsoid phase3 576 gaps 0 speed outliers 0
+ellipsoid tracking 619 gaps 0 speed outliers 0
+sphere shortest nm 31.21358371407176
+sphere sc1 390 gaps 1 speed outliers 12
+sphere sc2 921 gaps 0 speed outliers 36
+sphere sc3 951 gaps 1 speed outliers 21
+sphere sc4 920 gaps 0 speed outliers 16
+sphere phase1 561 gaps 3 speed outliers 0
+sphere March-before 447 gaps 0 speed outliers 0
+sphere phase2 96 gaps 0 speed outliers 0
+sphere phase3 576 gaps 0 speed outliers 0
+sphere tracking 619 gaps 0 speed outliers 0

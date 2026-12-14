@@ -1,0 +1,25 @@
+{
+  "argo": {
+    "source": "https://erddap.ifremer.fr/erddap/tabledap/ArgoFloats.csv",
+    "raw_rows": 30260,
+    "qc_passed_rows": 28068,
+    "n_profiles": 7851,
+    "n_unique_platforms": 263,
+    "n_valid_salinity": 7655,
+    "n_delayed_mode": 7836,
+    "date_min": "2014-03-08",
+    "date_max": "2015-07-29",
+    "file": "<local>/dev/agy_swarm_m4_1213/mh370_argo_seal_sst/data/raw/argo_sio_20140308_20150729.npz"
+  },
+  "meop": {
+    "source": "https://erddap.emodnet-physics.eu/erddap/tabledap/EP_ERD_MEO_ALLP_AL_PP_GLO.csv",
+    "raw_rows": 23,
+    "qc_passed_rows": 23,
+    "n_profiles": 23,
+    "n_unique_platforms": 1,
+    "n_valid_salinity": 23,
+    "date_min": "2014-07-25",
+    "date_max": "2014-08-09",
+    "file": "<local>/dev/agy_swarm_m4_1213/mh370_argo_seal_sst/data/raw/meop_sio_20140308_20150729.npz"
+  }
+}

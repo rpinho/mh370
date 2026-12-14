@@ -1,0 +1,9 @@
+{
+  "key": "glider_index",
+  "source": "https://s3.waw3-1.cloudferro.com/mdl-native-03/native/INSITU_GLO_PHY_UV_DISCRETE_MY_013_044/cmems_obs-ins_glo_phy-cur_my_glider_irr_202611/index_history.txt",
+  "status": 200,
+  "url": "https://s3.waw3-1.cloudferro.com/mdl-native-03/native/INSITU_GLO_PHY_UV_DISCRETE_MY_013_044/cmems_obs-ins_glo_phy-cur_my_glider_irr_202611/index_history.txt",
+  "ctype": "binary/octet-stream",
+  "length": 18892,
+  "sha256": "ae543a346ca28ad81b73e8647044c975f42ca886a4d4461e4c29663ef26b99e7"
+}

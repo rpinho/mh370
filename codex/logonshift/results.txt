@@ -1,0 +1,47 @@
+level-only approximate diagnostic peaks 71 [  10.22 -120.81  -29.    -28.05  -25.44   -1.72   -0.67] [ 2.6300e+01 -1.0493e+02 -1.3450e+01 -1.2490e+01 -9.9100e+00 -9.5000e-01
+  1.0000e-01]
+within 7 Hz of all five 18:27 and 18:28 R measurements 0
+times from ack [ -7.04    0.     89.444  89.944  93.943 151.443 160.443]
+required shifts Hz [-2.6300e+01  1.0493e+02  1.3450e+01  1.2490e+01  9.9100e+00  9.5000e-01
+ -1.0000e-01] [-10.22 120.81  29.    28.05  25.44   1.72   0.67]
+monotone with first 0 excluding first 71
+any exponential within ±7 71
+any exponential within 3/5/7/10/14 Hz [18, 65, 71, 71, 71]
+tau fitted s [41.276 62.349]
+fit, conditional check, both 71 57 57
+18:28 error range [1.79  2.288] [9.493 9.139]
+first extrapolation [13.509 20.267]
+ground times and shifts [  0.    16.52  22.19 155.87 170.32] [ 6.10e+01  4.53e+01  4.05e+01  6.00e-01 -6.00e-02]
+ground linear interpolation and exponential [61.    20.425 20.276 19.082  1.917  0.388] [112.424  21.58   21.382  19.861   6.874   5.822]
+ground exponential tau 54.192
+ground shape test at ±7 raw,scaled,exp 0 0 67
+terminal decline 59 linear,exp,templates vs 18:27 only 0 64 0 64
+terminal decline 60 linear,exp,templates vs 18:27 only 0 66 0 66
+terminal decline 61 linear,exp,templates vs 18:27 only 0 67 0 67
+terminal decline 62 linear,exp,templates vs 18:27 only 0 62 0 62
+terminal decline 63 linear,exp,templates vs 18:27 only 0 57 0 61
+same-aircraft early normalized profile mismatch Hz
+[ 0.   -4.42 -4.87  0.8   1.04] [0.   1.51 2.23 4.41 4.03]
+model, total, fitted pass, any exponential, historical scaled linear, historical scaled exp
+proxy 12 8 12 0 12
+B 7 1 7 0 7
+D 24 24 24 0 24
+V 28 24 28 0 24
+4096 injection and cyclic controls pass, random permutations accepted 78
+template back-extrapolation excess at first [14.56 16.76]
+monotone first correction would require measured change Hz [131.   131.33]
+alternate 18:28 AFC, adjusted template & independent fit successes 67 71
+width 3 historical exp,fit,any 0 10 18
+width 5 historical exp,fit,any 8 33 65
+width 7 historical exp,fit,any 67 57 71
+width 10 historical exp,fit,any 71 71 71
+width 3 historical exp,fit,any 20 40 57
+width 5 historical exp,fit,any 53 65 71
+width 7 historical exp,fit,any 67 71 71
+width 10 historical exp,fit,any 71 71 71
+shape-preserving cubic sensitivity, shift second early marker s, predicted percentages at 18:27 and 18:28, hits -3 [16.284  1.436] 62
+shape-preserving cubic sensitivity, shift second early marker s, predicted percentages at 18:27 and 18:28, hits 0 [20.972  1.474] 61
+shape-preserving cubic sensitivity, shift second early marker s, predicted percentages at 18:27 and 18:28, hits 3 [24.398  1.502] 43
+historical scaled exp vs historical offsets Hz [ 0.    -0.324  0.     2.842  2.692]
+4096 template perturbations tau 0 10 50 90 100pct [48.73 51.79 54.2  56.68 60.  ]
+hits [ 8. 55. 63. 67. 67.]

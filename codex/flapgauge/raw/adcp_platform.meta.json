@@ -1,0 +1,9 @@
+{
+  "key": "adcp_platform",
+  "source": "https://s3.waw3-1.cloudferro.com/mdl-native-03/native/INSITU_GLO_PHY_UV_DISCRETE_MY_013_044/cmems_obs-ins_glo_phy-cur_my_adcp_irr_202611/index_platform.txt",
+  "status": 200,
+  "url": "https://s3.waw3-1.cloudferro.com/mdl-native-03/native/INSITU_GLO_PHY_UV_DISCRETE_MY_013_044/cmems_obs-ins_glo_phy-cur_my_adcp_irr_202611/index_platform.txt",
+  "ctype": "binary/octet-stream",
+  "length": 10573,
+  "sha256": "4822cc0ed380870fbbb7094a4157a87c0af15db021f9486bf761065effe899ed"
+}

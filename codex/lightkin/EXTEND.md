@@ -1,0 +1,3 @@
+# After seeing the near miss
+
+The closest 19:41 frequency miss was 7.034 Hz while that burst timing was fitted exactly. Test whether 7 Hz remains exceeded if the timing needs only to pass its own ±29 μs screen. Keep the same altitude and turn duration. Sweep constant ground speed from 390 to 540 knots at 1 knot. Solve just the turn time and exit heading from the two coordinates. Do not fit any measurement. Retain the original gates and compare both shapes. Apply the same test to all displaced sites. Check for any convergence or angular-bound issues. This sensitivity test uses the previous near miss and cannot count as out-of-sample validation. Later times should also be checked without changing any speeds or directions.

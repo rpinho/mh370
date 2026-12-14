@@ -1,0 +1,22 @@
+fixed translation 3 times [246.43] fraction within 3 0.968 
+fixed translation 3 times [544 550] fraction within 3 0.144 0.142 
+4096 center perturbations 3 242 251
+timing with detached fit 3 tight [  0.88 246.5 ]
+timing with detached fit 3 free4 [  7.06 235.67]
+timing with detached fit 3 aff [  0.27 246.61]
+fixed translation 4 times [244.37] fraction within 3 0.976 
+fixed translation 4 times [408 409] fraction within 3 0.076 0.081 
+4096 center perturbations 4 239 249
+timing with detached fit 4 tight [  0.94 244.73]
+timing with detached fit 4 free4 [  7.1  247.87]
+timing with detached fit 4 aff [ 24.6  251.92]
+fixed translation 5 times [969.6] fraction within 3 0.963 
+fixed translation 5 times [1867 1873] fraction within 3 0.062 0.068 
+4096 center perturbations 5 961 1662
+timing with detached fit 5 tight [9.500e-01 9.696e+02]
+timing with detached fit 5 free4 [ 15.98 972.11]
+timing with detached fit 5 aff [  1.08 971.05]
+max +8 at 5 3480.0
+max +8 at 10 3990.0
+max +8 at 20 4770.0
+max +8 at 40 11250.0

@@ -1,0 +1,6 @@
+sector strong both 0 352 0
+aligned covariance by lag -2..2 0 20 [0.00945, 0.01046, 0.01068, 0.01013, 0.00908]
+aligned covariance by lag -2..2 0 100 [0.01178, 0.01232, 0.01167, 0.01036, 0.01191]
+sector strong both 1 867 416
+aligned covariance by lag -2..2 1 20 [0.53755, 0.5571, 0.61348, 0.54295, 0.51316]
+aligned covariance by lag -2..2 1 100 [0.33957, 0.40848, 0.61636, 0.38879, 0.31415]

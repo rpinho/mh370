@@ -1,0 +1,45 @@
+C5 11 38 all full central supports [0.9988399, 1.0]
+mean nominal center/median [120.802 118.614] difference min/max 2.0153 2.2183 inside 5
+sd nominal center/median [5.137 5.171] difference min/max -0.2867 0.1154 inside 5
+detrend nominal center/median [5.122 4.811] difference min/max 0.1856 0.3684 inside 5
+levels nominal center/median [25.  22.5] difference min/max 1.0 2.5 inside 5
+texture nominal center/median [4.927 4.679] difference min/max 0.1582 0.3144 inside 5
+hi nominal center/median [0.698 0.675] difference min/max -0.0275 0.0303 inside 5
+lo nominal center/median [0.115 0.109] difference min/max -0.005 0.0292 inside 5
+corrA nominal center/median [0.227 0.161] difference min/max 0.048 0.0812 inside 5
+corrB nominal center/median [0.112 0.178] difference min/max -0.0715 0.0074 inside 5
+rowRepeat nominal center/median [0. 0.] difference min/max 0.0 0.0 inside 5
+colRepeat nominal center/median [0. 0.] difference min/max 0.0 0.0 inside 5
+C5 relative separation 0.26431960830817935 3.5254791385608604
+C7 11 42 all full central supports [0.9953864, 1.0]
+mean nominal center/median [77.823 76.939] difference min/max 0.6665 1.0526 inside 5
+sd nominal center/median [7.514 7.205] difference min/max 0.0083 0.6144 inside 5
+detrend nominal center/median [7.075 7.201] difference min/max -0.4331 0.1511 inside 5
+levels nominal center/median [47.  47.5] difference min/max -1.5 1.5 inside 5
+texture nominal center/median [6.837 6.896] difference min/max -0.133 0.2237 inside 5
+hi nominal center/median [0.716 0.684] difference min/max 0.0164 0.0534 inside 4
+lo nominal center/median [0.109 0.096] difference min/max -0.024 0.0183 inside 5
+corrA nominal center/median [0.132 0.165] difference min/max -0.0752 -0.0332 inside 4
+corrB nominal center/median [0.145 0.208] difference min/max -0.0821 -0.0571 inside 4
+rowRepeat nominal center/median [0. 0.] difference min/max 0.0 0.0 inside 5
+colRepeat nominal center/median [0. 0.] difference min/max 0.0 0.0 inside 5
+C7 relative separation 0.10010009204495024 2.4607089861195854
+C8 11 42 all full central supports [0.9976932, 1.0]
+mean nominal center/median [160.983 159.423] difference min/max 1.1793 1.7425 inside 5
+sd nominal center/median [15.638 13.512] difference min/max 1.2716 2.7163 inside 5
+detrend nominal center/median [13.986 13.195] difference min/max 0.3016 1.4075 inside 5
+levels nominal center/median [55.  50.5] difference min/max 3.5 5.0 inside 5
+texture nominal center/median [12.922 11.23 ] difference min/max 1.1872 1.7519 inside 5
+hi nominal center/median [0.64  0.576] difference min/max 0.0444 0.0988 inside 5
+lo nominal center/median [0.176 0.225] difference min/max -0.0896 -0.0399 inside 5
+corrA nominal center/median [0.229 0.263] difference min/max -0.1237 -0.0312 inside 5
+corrB nominal center/median [0.261 0.347] difference min/max -0.1054 -0.0304 inside 5
+rowRepeat nominal center/median [0. 0.] difference min/max 0.0 0.0 inside 5
+colRepeat nominal center/median [0. 0.] difference min/max 0.0 0.0 inside 5
+C8 relative separation 0.8531130306701545 1.927592734057746
+C5 central zeros 2 21621 inside ±15 m 2
+C5 4096 cyclic nulls, either as strong 3147 both as strong 3136
+C7 central zeros 41 21443 inside ±15 m 19
+C7 4096 cyclic nulls, either as strong 3599 both as strong 2706
+C8 central zeros 21 21624 inside ±15 m 3
+C8 4096 cyclic nulls, either as strong 1328 both as strong 2376

@@ -1,0 +1,403 @@
+{
+  "class2a_full_glide_all": {
+    "n": 2822,
+    "end_distinct_exact_2_3_4": [
+      2822,
+      2662,
+      2820,
+      2822
+    ],
+    "arc7_distinct_exact_2_3_4": [
+      2822,
+      2184,
+      2810,
+      2822
+    ],
+    "roots": 19,
+    "last_elite_slots": 363,
+    "largest": 771,
+    "family_kish": 7.52803652622723,
+    "path_params_distinct": 2822,
+    "cruise_distinct": 2822,
+    "angle_boundary": 37,
+    "rotated_in_band": 2821,
+    "rotated_km_p0_50_100": [
+      203.97853813329436,
+      250.80847076849818,
+      339.8699643098475
+    ],
+    "1": {
+      "max": 5,
+      "center": [
+        -33.16971346580902,
+        97.44464270716166
+      ],
+      "arbitrary_bound": 12,
+      "top_root_count": 2,
+      "equal_root_max": 0.010526315789473684,
+      "equal_root_shift_km": 461.7026742138716,
+      "drop_largest_n": 2051,
+      "drop_largest_max": 5
+    },
+    "5": {
+      "max": 37,
+      "center": [
+        -31.670255292001908,
+        95.8701712932592
+      ],
+      "arbitrary_bound": 112,
+      "top_root_count": 1,
+      "equal_root_max": 0.026733500417710943,
+      "equal_root_shift_km": 378.2907313312275,
+      "drop_largest_n": 2051,
+      "drop_largest_max": 37
+    },
+    "10": {
+      "max": 112,
+      "center": [
+        -31.686990597370837,
+        95.82602447159518
+      ],
+      "arbitrary_bound": 215,
+      "top_root_count": 1,
+      "equal_root_max": 0.05359435173299102,
+      "equal_root_shift_km": 379.98383759440225,
+      "drop_largest_n": 2051,
+      "drop_largest_max": 112
+    },
+    "25": {
+      "max": 249,
+      "center": [
+        -31.72671322424542,
+        95.76963237961377
+      ],
+      "arbitrary_bound": 515,
+      "tie_shift_range_km": [
+        383.15134813063463,
+        387.5052309240011
+      ],
+      "tied_peak_root_counts": [
+        1
+      ],
+      "top_root_count": 1,
+      "equal_root_max": 0.09715599975548625,
+      "equal_root_shift_km": 385.5021374735816,
+      "drop_largest_n": 2051,
+      "drop_largest_max": 249
+    },
+    "50": {
+      "max": 515,
+      "center": [
+        -33.18697081146284,
+        97.15282499445625
+      ],
+      "arbitrary_bound": 844,
+      "top_root_count": 6,
+      "equal_root_max": 0.1614616430735159,
+      "equal_root_shift_km": 17.677633054879383,
+      "drop_largest_n": 2051,
+      "drop_largest_max": 405
+    }
+  },
+  "class2a_full_glide_outside": {
+    "n": 1603,
+    "end_distinct_exact_2_3_4": [
+      1603,
+      1520,
+      1602,
+      1603
+    ],
+    "arc7_distinct_exact_2_3_4": [
+      1603,
+      1386,
+      1601,
+      1603
+    ],
+    "roots": 16,
+    "last_elite_slots": 219,
+    "largest": 328,
+    "family_kish": 8.100885558368352,
+    "path_params_distinct": 1603,
+    "cruise_distinct": 1603,
+    "angle_boundary": 37,
+    "rotated_in_band": 1602,
+    "rotated_km_p0_50_100": [
+      203.97853813329436,
+      252.18376383686586,
+      339.8699643098475
+    ],
+    "1": {
+      "max": 5,
+      "center": [
+        -33.16971346580902,
+        97.44464270716166
+      ],
+      "arbitrary_bound": 12,
+      "top_root_count": 2,
+      "equal_root_max": 0.0125,
+      "equal_root_shift_km": 461.7026742138716,
+      "drop_largest_n": 1275,
+      "drop_largest_max": 5
+    },
+    "5": {
+      "max": 30,
+      "center": [
+        -33.0979350701826,
+        96.64918004395217
+      ],
+      "arbitrary_bound": 81,
+      "top_root_count": 2,
+      "equal_root_max": 0.034523809523809526,
+      "equal_root_shift_km": 235.6907563504387,
+      "drop_largest_n": 1275,
+      "drop_largest_max": 30
+    },
+    "10": {
+      "max": 81,
+      "center": [
+        -33.096717343053754,
+        96.68371927341398
+      ],
+      "arbitrary_bound": 178,
+      "top_root_count": 2,
+      "equal_root_max": 0.06989329268292682,
+      "equal_root_shift_km": 242.31144539895223,
+      "drop_largest_n": 1275,
+      "drop_largest_max": 81
+    },
+    "25": {
+      "max": 223,
+      "center": [
+        -32.9699417511531,
+        96.66721783618743
+      ],
+      "arbitrary_bound": 515,
+      "tie_shift_range_km": [
+        260.3058324127295,
+        264.4469417538191
+      ],
+      "tied_peak_root_counts": [
+        2
+      ],
+      "top_root_count": 2,
+      "equal_root_max": 0.1257894163763066,
+      "equal_root_shift_km": 262.6393363592042,
+      "drop_largest_n": 1275,
+      "drop_largest_max": 223
+    },
+    "50": {
+      "max": 515,
+      "center": [
+        -33.18697081146284,
+        97.15282499445625
+      ],
+      "arbitrary_bound": 802,
+      "top_root_count": 6,
+      "equal_root_max": 0.2163227707496248,
+      "equal_root_shift_km": 10.904119136762166,
+      "drop_largest_n": 1275,
+      "drop_largest_max": 515
+    }
+  },
+  "class2b_rec_glide_all": {
+    "n": 2907,
+    "end_distinct_exact_2_3_4": [
+      2907,
+      2652,
+      2902,
+      2907
+    ],
+    "arc7_distinct_exact_2_3_4": [
+      2907,
+      2159,
+      2896,
+      2907
+    ],
+    "roots": 19,
+    "last_elite_slots": 385,
+    "largest": 1057,
+    "family_kish": 5.202701379872079,
+    "path_params_distinct": 2907,
+    "cruise_distinct": 2907,
+    "angle_boundary": 88,
+    "rotated_in_band": 2905,
+    "rotated_km_p0_50_100": [
+      112.5561805931482,
+      142.73645682116197,
+      207.67698385730054
+    ],
+    "1": {
+      "max": 9,
+      "center": [
+        -33.4718721147407,
+        95.01160987168164
+      ],
+      "arbitrary_bound": 16,
+      "top_root_count": 2,
+      "equal_root_max": 0.013157894736842105,
+      "equal_root_shift_km": 146.02010383252647,
+      "drop_largest_n": 1850,
+      "drop_largest_max": 7
+    },
+    "5": {
+      "max": 59,
+      "center": [
+        -33.439601403527746,
+        95.00749213591821
+      ],
+      "arbitrary_bound": 141,
+      "top_root_count": 2,
+      "equal_root_max": 0.039473684210526314,
+      "equal_root_shift_km": 146.134673481185,
+      "drop_largest_n": 1850,
+      "drop_largest_max": 50
+    },
+    "10": {
+      "max": 141,
+      "center": [
+        -33.426358923768284,
+        95.04017739661732
+      ],
+      "arbitrary_bound": 281,
+      "top_root_count": 2,
+      "equal_root_max": 0.06315789473684211,
+      "equal_root_shift_km": 129.8273859941435,
+      "drop_largest_n": 1850,
+      "drop_largest_max": 117
+    },
+    "25": {
+      "max": 363,
+      "center": [
+        -32.73320503041552,
+        95.2850114215409
+      ],
+      "arbitrary_bound": 796,
+      "tie_shift_range_km": [
+        143.03729548487968,
+        144.69511209502528
+      ],
+      "tied_peak_root_counts": [
+        1,
+        1
+      ],
+      "top_root_count": 1,
+      "equal_root_max": 0.09824561403508772,
+      "equal_root_shift_km": 143.70339723785025,
+      "drop_largest_n": 1850,
+      "drop_largest_max": 268
+    },
+    "50": {
+      "max": 796,
+      "center": [
+        -33.03368768143474,
+        95.20874020137018
+      ],
+      "arbitrary_bound": 1241,
+      "top_root_count": 2,
+      "equal_root_max": 0.1915434654050857,
+      "equal_root_shift_km": 130.48319173551315,
+      "drop_largest_n": 1850,
+      "drop_largest_max": 508
+    }
+  },
+  "class2b_rec_glide_outside": {
+    "n": 1148,
+    "end_distinct_exact_2_3_4": [
+      1148,
+      1043,
+      1146,
+      1148
+    ],
+    "arc7_distinct_exact_2_3_4": [
+      1148,
+      951,
+      1147,
+      1148
+    ],
+    "roots": 10,
+    "last_elite_slots": 137,
+    "largest": 432,
+    "family_kish": 3.8245345219854205,
+    "path_params_distinct": 1148,
+    "cruise_distinct": 1148,
+    "angle_boundary": 86,
+    "rotated_in_band": 1148,
+    "rotated_km_p0_50_100": [
+      128.4104943590976,
+      164.4382111392665,
+      203.65015485458017
+    ],
+    "1": {
+      "max": 6,
+      "center": [
+        -31.64004986706011,
+        98.16120077354138
+      ],
+      "arbitrary_bound": 15,
+      "top_root_count": 1,
+      "equal_root_max": 0.025,
+      "equal_root_shift_km": 235.38809571248692,
+      "drop_largest_n": 716,
+      "drop_largest_max": 6
+    },
+    "5": {
+      "max": 50,
+      "center": [
+        -32.64874953700247,
+        97.20609150101842
+      ],
+      "arbitrary_bound": 117,
+      "top_root_count": 1,
+      "equal_root_max": 0.07500000000000001,
+      "equal_root_shift_km": 90.25567752180353,
+      "drop_largest_n": 716,
+      "drop_largest_max": 35
+    },
+    "10": {
+      "max": 117,
+      "center": [
+        -32.60563447075792,
+        97.23250604971102
+      ],
+      "arbitrary_bound": 227,
+      "top_root_count": 2,
+      "equal_root_max": 0.12,
+      "equal_root_shift_km": 135.92594870368094,
+      "drop_largest_n": 716,
+      "drop_largest_max": 77
+    },
+    "25": {
+      "max": 268,
+      "center": [
+        -32.576413665713474,
+        97.29169235887275
+      ],
+      "arbitrary_bound": 508,
+      "tie_shift_range_km": [
+        135.1898334348529,
+        141.72628129891703
+      ],
+      "tied_peak_root_counts": [
+        3
+      ],
+      "top_root_count": 3,
+      "equal_root_max": 0.18666666666666668,
+      "equal_root_shift_km": 137.77096939216406,
+      "drop_largest_n": 716,
+      "drop_largest_max": 229
+    },
+    "50": {
+      "max": 508,
+      "center": [
+        -32.493480035352036,
+        97.48510270686008
+      ],
+      "arbitrary_bound": 855,
+      "top_root_count": 3,
+      "equal_root_max": 0.37929718875502005,
+      "equal_root_shift_km": 163.5960023006783,
+      "drop_largest_n": 716,
+      "drop_largest_max": 357
+    }
+  }
+}

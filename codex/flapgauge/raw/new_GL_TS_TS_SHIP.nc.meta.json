@@ -1,0 +1,9 @@
+{
+  "key": "new_GL_TS_TS_SHIP.nc",
+  "source": "https://s3.waw3-1.cloudferro.com/mdl-native-01/native/INSITU_GLO_PHYBGCWAV_DISCRETE_MYNRT_013_030/cmems_obs-ins_glo_phybgcwav_mynrt_na_irr_202311/history/TS/GL_TS_TS_SHIP.nc",
+  "status": 200,
+  "url": "https://s3.waw3-1.cloudferro.com/mdl-native-01/native/INSITU_GLO_PHYBGCWAV_DISCRETE_MYNRT_013_030/cmems_obs-ins_glo_phybgcwav_mynrt_na_irr_202311/history/TS/GL_TS_TS_SHIP.nc",
+  "ctype": "binary/octet-stream",
+  "length": 271180,
+  "sha256": "f7498d02254a309267f9fa2e6e7cbf6fa2ac4a2af680d1e4a080422f287d21e7"
+}

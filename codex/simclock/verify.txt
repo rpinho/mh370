@@ -1,0 +1,37 @@
+4096 transformations and crossings recovered, scrambled matches 67
+global [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] [532.57  503.201] rms 0.688 second near miss rms beyond 40px 19.351
+global [0, 1, 5, 6, 7, 8, 9] [532.856 503.718] rms 0.598 second near miss rms beyond 40px 16.168
+global [1, 2, 4, 7, 9] [532.554 503.285] rms 0.647 second near miss rms beyond 40px 19.121
+1 time 1191.69 onset 481 offset -590.7 rates 1950.0 2310.0 max 40 at t,t+8 2580.0 2580.0 [(1167, 1215)]
+2 time 1189.74 onset 466 offset -603.7 rates 2790.0 3060.0 max 40 at t,t+8 3090.0 3090.0 [(1164, 1213)]
+3 time 246.43 onset 165 offset 38.6 rates -660.0 -840.0 max 40 at t,t+8 660.0 -90.0 [(230, 263)]
+4 time 244.37 onset 157 offset 32.6 rates -840.0 -2310.0 max 40 at t,t+8 1770.0 330.0 [(228, 261)]
+5 time 969.6 onset 852 offset 2.4 rates 4230.0 2880.0 max 40 at t,t+8 11250.0 11250.0 [(945, 991), (1613, 1680)]
+6 time 242.6 onset 156 offset 33.4 rates -60.0 540.0 max 40 at t,t+8 2070.0 4110.0 [(226, 260)]
+7 time 1197.07 onset 480 offset -597.1 rates 2310.0 2550.0 max 40 at t,t+8 2700.0 2700.0 [(1172, 1221)]
+8 time 999.63 onset 772 offset -107.6 rates 3810.0 2520.0 max 40 at t,t+8 4590.0 4590.0 [(975, 1022)]
+9 time 918.83 onset 489 offset -309.8 rates 3300.0 2460.0 max 40 at t,t+8 3960.0 3960.0 [(895, 940)]
+10 time 246.87 onset 164 offset 37.1 rates -360.0 -1560.0 max 40 at t,t+8 2130.0 900.0 [(231, 263)]
+random 0 drifted local fit as good [ 66  20  76 161 249 102  42  94  14  47]
+other masks 3 [np.int64(2)] [  0.29 246.43] [0.41 0.54 1.63]
+other masks 3 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] [1.1000e-01 2.4652e+02] [0.39 0.5  0.62]
+other masks 4 [np.int64(9)] [  1.41 244.37] [ 2.43 27.87 46.92]
+other masks 4 [3, 9] [  0.56 244.32] [0.45 0.65 1.27]
+swap 4 [  1.12 243.15] [ 0.45  0.65 17.99]
+other masks 5 [np.int64(4)] [  1.11 969.6 ] [0.44 0.59 2.22]
+other masks 5 [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] [8.0000e-01 9.7028e+02] [0.4  0.52 0.62]
+other masks 10 [np.int64(3)] [  0.74 246.87] [0.41 0.55 0.68]
+other masks 10 [3, 9] [  0.74 246.87] [0.41 0.55 0.68]
+swap 10 [  3.02 247.74] [ 3.14 27.39 45.55]
+test 3 543.5 -8.027 253.42
+test 3 543.5 0 255.26
+test 3 543.5 8.027 255.51
+test 4 408.25 -8.027 106.43
+test 4 408.25 0 89.82
+test 4 408.25 8.027 78.57
+test 5 1866.375 -8.027 237.78
+test 5 1866.375 0 240.63
+test 5 1866.375 8.027 243.1
+test 5 1869.125 -8.027 238.91
+test 5 1869.125 0 241.43
+test 5 1869.125 8.027 244.2

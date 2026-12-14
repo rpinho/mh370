@@ -1,0 +1,14 @@
+U differences 114/2072, reference labels
+  2014-07-18T00 through 2014-07-21T18 inclusive count 16
+  2014-08-09T12 through 2014-08-09T18 inclusive count 2
+  2014-12-15T00 through 2014-12-17T18 inclusive count 12
+  2015-05-06T00 through 2015-05-26T18 inclusive count 84
+V differences 114/2072, reference labels
+  2014-07-18T00 through 2014-07-21T18 inclusive count 16
+  2014-08-09T12 through 2014-08-09T18 inclusive count 2
+  2014-12-15T00 through 2014-12-17T18 inclusive count 12
+  2015-05-06T00 through 2015-05-26T18 inclusive count 84
+all, all: changed vectors 170414 / 3174600. vector RMS 0.10720, P99 0.56569, max 4.00500 m/s
+all, differing: changed vectors 170414 / 177840. vector RMS 0.45294, P99 1.30384, max 4.00500 m/s
+south, all: changed vectors 63136 / 1164020. vector RMS 0.10747, P99 0.53852, max 3.32866 m/s
+south, differing: changed vectors 63136 / 65208. vector RMS 0.45406, P99 1.34536, max 3.32866 m/s

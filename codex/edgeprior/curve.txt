@@ -1,0 +1,9 @@
+3 x 4096 clockwise and reversed turns
+model speed kt 0 263.487
+model speed kt 132 262.333
+smooth 0 kt 83.2 557.9 reversed 32 any cases [3, 4, 5, 6, 10]
+support 15 cases [4, 10] max sustained min 1.163 max continuous right samples 114 114 100
+smooth 11 kt 77.37 556.56 reversed 32 any cases [3, 4, 5, 6, 10]
+support 12 cases [4, 10] max sustained min 1.161 max continuous right samples 111 111 97
+smooth 21 kt 70.69 552.35 reversed 32 any cases [3, 4, 5, 6, 10]
+support 8 cases [10] max sustained min 0.246 max continuous right samples 106 106 92

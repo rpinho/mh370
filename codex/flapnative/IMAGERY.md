@@ -1,0 +1,15 @@
+# A 754 m coincidence becomes a 151 km miss
+
+Private test. The earlier HYCOM path from the surface above FD0078 ended 754.094 m from PHR4_19. We reproduced it to the meter. Replacing only the gridded current product with native BRAN2023 resulted in a **150.764 km** miss under the identical wind record, 1.2% wind response, times, Earth metric and solver. An independent adaptive solver with separate interpolation gave 0.75409 and 150.76433 km. No wreckage or identification. This test undermines the precision of that retrospective coincidence, while leaving both transport models unvalidated locally.
+
+## Where the difference comes from
+
+The 0 m HYCOM field uses mostly three-hour samples. BRAN is a daily mean centered at 2.5 m depth. Twelve new HYCOM files spanning depths 0, 2 and 4 m reproduced all 1,685,376 original overlapping surface elements exactly. Interpolating HYCOM to 2.5 m gave a 13.13 km miss. Integrating each UTC day by trapezoids gave 17.07 km at 2.5 m. Resampling that result to the 0.1° BRAN grid gave 17.75 km. The BRAN miss at the same half-hour step was still 150.76 km. The changed vertical and time conventions matter but leave a large difference. A depth-interpolated sample is only an approximation to a layer average. Different assimilation, grid and dynamics remain confounded. Neither calculation is an observation of actual currents at the target.
+
+The nine combinations spanning ±2 hours and 1.1–1.3% wind response kept the native BRAN miss above 150 km. The nearest high-grade object over 12 contact positions and three wind settings remained 53.96 km away under native BRAN. None of 4,096 launches uniformly sampled by local area within 25 km of FD0078 came within 10 km of any of the twelve grade-5 points under native BRAN. Under the earlier field, 1,376 did. These are conditional comparisons. Their shared input, earlier target selection and unverified object origins preclude interpreting them as discovery odds.
+
+## Verification and sources
+
+Run sh imagery.sh in a clean clone beside ../validated with the March U and V files listed in first.csv. The geodesic launch disk uses uniform azimuth and square-root radius. The WGS84 flow update is held fixed. In imagery.csv, object19 is a distance to the selected point, min_km the nearest grade-5 point. depthcheck.csv uses the shorter timestep. The original 36 high-grade distances are checked within the precision of the historical table.
+
+Adapted from [Geoscience Australia Record 2017/13](https://doi.org/10.11636/Record.2017.013), [CSIRO Part III](https://www.atsb.gov.au/sites/default/files/media/5773371/mh370_csiro-ocean-drift-iiil.pdf#page=9), [HYCOM GOFS 3.1](https://www.hycom.org/dataserver/gofs-3pt1/reanalysis), [BRAN2023](https://doi.org/10.25914/2wxj-vt48) and [NOAA PSL R1 winds](https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html). See ../hy for downloaded DAP segments, depth.csv for their hashes, work/hindcast for archived inputs and work/pleiades for the 70-point extraction. The approximately 04 UTC image epoch is a reconstruction. Some clustered items were graded partly because they were near one another.

@@ -1,0 +1,3 @@
+# Post-run checks
+
+Aggregate midpoint and optimization counts vary by altitude. Terrain is missing at some controls and in one strict relief disc. Preserve the primary draw unchanged. Repeat with another 4,096 signed and 4,096 random-bearing translations on a new seed. Quantify the number of valid and missing native points per relief range and retain observed spans only as lower bounds when incomplete. Compare nominal rays against densely sampled WGS84 paths. Evaluate how high actual terrain rises above the connecting ray at fixed observer heights, how far from each endpoint this occurs and what happens if a target lies 1, 5 or 10 m above the bed. These target offsets are illustrative. Report one-sided versus joint outcomes explicitly. No re-selection of pairs.

@@ -1,0 +1,23 @@
+{
+  "n": 4096,
+  "matched": {
+    "correlation": 0.830250721234996,
+    "mae": 2.6346987096793693,
+    "within_2deg": 0.46337890625
+  },
+  "random_pairs": {
+    "correlation": -0.03210496616773052,
+    "mae": 6.610134766608134,
+    "within_2deg": 0.18212890625
+  },
+  "scramble_each_item": {
+    "correlation": -0.006033027695703409,
+    "mae": 5.948511605570882,
+    "within_2deg": 0.18603515625
+  },
+  "flat_mae": 5.236572265625,
+  "null_abs_corr_99": 0.039948611922039114,
+  "permutations": 4096,
+  "null_ge_matched": 0,
+  "null_max": 0.059616473560534525
+}

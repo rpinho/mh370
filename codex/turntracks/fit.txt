@@ -1,0 +1,44 @@
+4096 affine and similarity recoveries with scrambled controls
+801 32745 similar 190 km/px 1.629 train [0.51 3.02] holdout 410 [0.47 0.72 0.83 2.27] target [233.1 193.4]
+shifted heldout at least as close 0
+ink extrapolated km [(6.48, 9.53), (4.97, 8.35)]
+801 32745 affine 190 km/px 1.63 train [0.51 2.98] holdout 410 [0.47 0.73 0.8  2.36] target [233.3 193.3]
+ink extrapolated km [(6.42, 9.56), (5.08, 8.45)]
+801 32746 similar 190 km/px 1.63 train [0.54 3.05] holdout 410 [0.46 0.73 0.83 2.12] target [233.1 193.2]
+ink extrapolated km [(6.72, 9.82), (5.3, 8.63)]
+801 32745 similar 182 km/px 1.63 train [0.57 3.15] holdout 410 [0.54 0.86 0.94 2.29] target [233.1 193.4]
+ink extrapolated km [(6.48, 9.54), (4.98, 8.35)]
+801 32745 similar 198 km/px 1.628 train [0.5  2.97] holdout 410 [0.45 0.73 0.8  2.6 ] target [233.  193.4]
+ink extrapolated km [(6.61, 9.64), (5.04, 8.41)]
+801 3857 affine 190 km/px 1.624 train [0.89 4.95] holdout 410 [0.87 2.95 4.55 5.49] target [236.1 190. ]
+ink extrapolated km [(10.01, 12.87), (8.58, 11.74)]
+804 32745 similar 190 km/px 1.92 train [0.52 2.7 ] holdout 410 [0.44 0.7  0.78 1.21] target [175.7 222.7]
+shifted heldout at least as close 0
+ink extrapolated km [(30.92, 35.27), (28.5, 34.04)]
+804 32745 affine 190 km/px 1.9 train [0.54 2.72] holdout 410 [0.44 0.7  0.78 1.3 ] target [175.5 222.8]
+ink extrapolated km [(30.59, 34.99), (28.18, 33.57)]
+804 32746 similar 190 km/px 1.92 train [0.53 2.7 ] holdout 410 [0.46 0.71 0.76 1.15] target [175.7 222.6]
+ink extrapolated km [(31.19, 35.5), (28.77, 34.33)]
+804 32745 similar 182 km/px 1.921 train [0.58 2.79] holdout 410 [0.52 0.82 0.92 1.38] target [175.7 222.8]
+ink extrapolated km [(30.9, 35.27), (28.48, 34.01)]
+804 32745 similar 198 km/px 1.918 train [0.49 2.65] holdout 410 [0.44 0.69 0.73 1.64] target [175.6 222.7]
+ink extrapolated km [(30.96, 35.33), (28.54, 34.05)]
+804 3857 affine 190 km/px 1.88 train [0.87 4.16] holdout 410 [0.77 2.49 3.45 4.66] target [177.7 220. ]
+ink extrapolated km [(34.19, 37.67), (32.29, 36.58)]
+801 coarse distance km [9.21 8.14 6.44 9.34 8.22 9.19 9.15 9.08 8.97 8.82 8.63 9.31 9.27 9.19
+ 9.08 8.91 8.71]
+masked sample px 17250984
+loose 0 visible quantiles [ 0.75  2.99  9.59 21.44] 12 examples 8.85 9.53 positive adverse 50 absent adverse 3704 shifted adverse 29 cross shift 568
+loose 1 visible quantiles [0.71 1.62 3.08 5.86] 12 examples 7.72 8.35 positive adverse 0 absent adverse 3676 shifted adverse 24 cross shift 392
+804 coarse distance km [33.67 31.13 30.91 33.81 31.15 33.85 33.74 33.47 33.17 32.73 32.23 33.95
+ 33.84 33.53 33.24 32.76 32.25]
+masked sample px 3252208
+loose 0 visible quantiles [ 0.95  5.34  9.86 16.4 ] 12 examples 33.83 35.27 positive adverse 0 absent adverse 2414 shifted adverse 0 cross shift 605
+loose 1 visible quantiles [ 0.86  3.34  7.26 14.48] 12 examples 32.51 34.04 positive adverse 0 absent adverse 2282 shifted adverse 0 cross shift 373
+monthly position range 145.76768809670025 154.57121262895015 518.7655519749851 526.4617599861144
+Oct nearest pixels [20.7 20.1 18.9 20.8 20.1 20.7 20.6 20.5 20.5 20.5 20.4 20.8 20.7 20.6
+ 20.6 20.5 20.4]
+Nov nearest pixels [67.6 67.  65.7 67.7 67.1 67.7 67.8 67.7 67.7 67.5 67.4 67.8 67.9 67.8
+ 67.7 67.6 67.4]
+Dec nearest pixels [71.4 70.5 69.5 71.5 70.6 71.3 71.2 71.1 71.  70.9 70.8 71.4 71.3 71.2
+ 71.1 71.  70.9]

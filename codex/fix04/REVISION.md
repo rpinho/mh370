@@ -1,0 +1,1 @@
+The upstream update changes the prior 03:30 position and speed fields. Preserve both source snapshots. Recompute all distances from the corrected history. Permit only the pinned correction at row 1068. Check distances before and after for all comparisons. No operational inference.

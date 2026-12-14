@@ -1,0 +1,8 @@
+{
+  "stratified_year_only": {
+    "n": 50000,
+    "informative_years": 5,
+    "p_exact": 0.142857,
+    "p_mc": 0.14448
+  }
+}

@@ -1,0 +1,46 @@
+Mercator integer-grid matches sc1 390 390
+Mercator integer-grid matches sc2 921 921
+Mercator integer-grid matches sc3 951 951
+Mercator integer-grid matches sc4 920 920
+Mercator integer-grid matches tracking 0 1055
+Mercator integer-grid matches phase1 0 561
+Mercator integer-grid matches phase2 0 795
+Mercator integer-grid matches phase3 0 855
+Approx grid width km 0.2532
+Nearby C5,C6 2018-02-25 06:00:00 (93.83148, -34.18454) 2.9 1.828 1.34
+Nearby C5,C6 2018-02-25 07:00:00 (93.84521, -34.17773) 0.8 1.821 1.012
+Q km from GA 2022 review center 247.457
+Q ATSB inside False 1.013
+Q OI2018 inside True 40.847
+C5 km from GA 2022 review center 175.188
+C5 ATSB inside True 5.377
+C5 OI2018 inside True 49.427
+C6 km from GA 2022 review center 175.042
+C6 ATSB inside True 6.191
+C6 OI2018 inside True 50.241
+C8 km from GA 2022 review center 146.379
+C8 ATSB inside True 6.172
+C8 OI2018 inside True 50.141
+C7 km from GA 2022 review center 49.151
+C7 ATSB inside True 14.186
+C7 OI2018 inside True 54.372
+phase1 highest interfix kt 14.09
+C5 via visit minimum kt 18.234 2025-02-27 00:00:00 15kt floor km 17.967
+C6 via visit minimum kt 18.232 2025-02-27 00:00:00 15kt floor km 17.958
+C8 via visit minimum kt 23.157 2025-02-27 00:00:00 15kt floor km 44.474
+C7 via visit minimum kt 40.18 2025-02-27 00:00:00 15kt floor km 103.028
+phase2 highest interfix kt 12.881
+C5 via visit minimum kt 37.657 2025-03-28 18:00:00 15kt floor km 20.981
+C6 via visit minimum kt 36.825 2025-03-28 18:00:00 15kt floor km 20.21
+C8 via visit minimum kt 25.005 2025-03-28 20:00:00 15kt floor km 9.264
+C7 via visit minimum kt 26.992 2025-03-29 01:00:00 15kt floor km 11.105
+phase3 highest interfix kt 13.85
+C5 via visit minimum kt 66.794 2026-01-12 20:00:00 15kt floor km 47.961
+C6 via visit minimum kt 65.917 2026-01-12 20:00:00 15kt floor km 47.149
+C8 via visit minimum kt 71.518 2026-01-21 07:00:00 15kt floor km 52.336
+C7 via visit minimum kt 73.075 2026-01-23 10:00:00 15kt floor km 53.777
+tracking highest interfix kt 12.078
+C5 via visit minimum kt 49.341 2026-12-05 18:00:00 15kt floor km 15.9
+C6 via visit minimum kt 50.992 2026-12-05 18:00:00 15kt floor km 16.664
+C8 via visit minimum kt 41.427 2026-12-05 16:00:00 15kt floor km 12.236
+C7 via visit minimum kt 16.397 2026-12-05 09:00:00 15kt floor km 0.647

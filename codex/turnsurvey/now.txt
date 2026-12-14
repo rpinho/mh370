@@ -1,0 +1,17 @@
+4096 detours and shifted nulls
+from to 2026-11-21 21:30Z 2026-12-13 18:00Z n 1050 gaps h 0.5 max observed speed 22.368
+lowest ['418', np.str_('2026-12-09 08:00Z'), np.float64(273.382), np.float64(260.983), np.float64(4.3194)]
+excluded 3.6kt,4kt 39 39
+['207', np.str_('2026-12-09 08:00Z'), np.float64(287.704), np.float64(275.31), np.float64(4.5574)]
+['386', np.str_('2026-12-09 08:00Z'), np.float64(304.47), np.float64(292.073), np.float64(4.8359)]
+['417', np.str_('2026-12-09 08:00Z'), np.float64(287.409), np.float64(275.014), np.float64(4.5525)]
+4096 direct pairwise controls
+stride, longest gap, endurance, position error, minimum necessary kt, excluded at 4 kt 1 0.5 65 0 4.3685 39 selected [('207', 4.6069), ('386', 4.8853), ('417', 4.602)]
+stride, longest gap, endurance, position error, minimum necessary kt, excluded at 4 kt 0 167.0 65 0 0.0 0 selected [('207', 0.0), ('386', 0.0), ('417', 0.0)]
+stride, longest gap, endurance, position error, minimum necessary kt, excluded at 4 kt -1 27.0 65 0 0.0 0 selected [('207', 0.0), ('386', 0.0), ('417', 0.0)]
+stride, longest gap, endurance, position error, minimum necessary kt, excluded at 4 kt 1 0.5 65 5 4.2854 39 selected [('207', 4.5238), ('386', 4.8022), ('417', 4.5189)]
+stride, longest gap, endurance, position error, minimum necessary kt, excluded at 4 kt 2 1.0 65 0 4.1651 39 selected [('207', 4.4035), ('386', 4.6819), ('417', 4.3986)]
+stride, longest gap, endurance, position error, minimum necessary kt, excluded at 4 kt 4 2.0 65 0 3.8004 36 selected [('207', 4.0422), ('386', 4.3223), ('417', 4.0372)]
+stride, longest gap, endurance, position error, minimum necessary kt, excluded at 4 kt 8 4.0 65 0 3.0316 6 selected [('207', 3.2734), ('386', 3.5563), ('417', 3.2684)]
+stride, longest gap, endurance, position error, minimum necessary kt, excluded at 4 kt 1 0.5 72 0 4.0376 39 selected [('207', 4.2525), ('386', 4.5039), ('417', 4.2481)]
+stride, longest gap, endurance, position error, minimum necessary kt, excluded at 4 kt 1 0.5 96 0 2.9922 0 selected [('207', 3.1507), ('386', 3.3397), ('417', 3.1474)]

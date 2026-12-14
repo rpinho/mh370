@@ -1,0 +1,36 @@
+full sides brightness within 1/8 23 /36 both geometries 3 /18 both geometry & phase 2 /18
+full sides contrast within 1/8 30 /36 both geometries 16 /18 both geometry & phase 11 /18
+full band_sides contrast within 1/8 28 /36 both geometries 17 /18 both geometry & phase 11 /18
+full contrast midpoint trough within .1 17 members 30 median absolute offset 11.12 19.42
+full brightness 1x pos power 18 within 1/8 18 power median 0.00933
+full brightness 2x pos power 14 within 1/8 10 power median 0.00651
+full brightness 4x pos power 16 within 1/8 15 power median 0.01316
+full contrast 1x pos power 18 within 1/8 18 power median 0.0153
+full contrast 2x pos power 14 within 1/8 11 power median 0.00054
+full contrast 4x pos power 16 within 1/8 12 power median 0.00125
+trim sides brightness within 1/8 23 /36 both geometries 4 /18 both geometry & phase 4 /18
+trim sides contrast within 1/8 30 /36 both geometries 15 /18 both geometry & phase 11 /18
+trim band_sides contrast within 1/8 28 /36 both geometries 16 /18 both geometry & phase 11 /18
+trim contrast midpoint trough within .1 16 members 31 median absolute offset 8.76 16.29
+trim brightness 1x pos power 18 within 1/8 16 power median 0.01219
+trim brightness 2x pos power 17 within 1/8 12 power median 0.00702
+trim brightness 4x pos power 17 within 1/8 16 power median 0.01758
+trim contrast 1x pos power 18 within 1/8 18 power median 0.01671
+trim contrast 2x pos power 13 within 1/8 10 power median 0.0007
+trim contrast 4x pos power 16 within 1/8 13 power median 0.00157
+brightness 0 exterior weighted mean ±3 cycles / half-step [ 0.324 -0.395 -0.613 -0.074  0.377 -0.189  0.161 -0.353  0.391  0.084
+ -0.672 -0.205  0.315]
+brightness 1 exterior weighted mean ±3 cycles / half-step [ 0.47  -0.28  -0.413 -0.072  0.373 -0.373  0.109 -0.11   0.388 -0.185
+ -0.633 -0.192  0.237]
+brightness midpoint minus ± 1 weighted -0.248 positive 9 of 18
+brightness midpoint minus ± 2 weighted 0.718 positive 13 of 18
+brightness midpoint minus ± 3 weighted -0.201 positive 10 of 18
+brightness midpoint minus ± 4 weighted -0.29 positive 4 of 14
+contrast 0 exterior weighted mean ±3 cycles / half-step [-0.201  0.266 -0.     0.549 -0.116  0.381 -0.022  0.455 -0.123  0.18
+  0.036  0.348 -0.089]
+contrast 1 exterior weighted mean ±3 cycles / half-step [-0.187  0.278  0.073  0.356 -0.132  0.247  0.069  0.327 -0.122  0.348
+ -0.019  0.159 -0.105]
+contrast midpoint minus ± 1 weighted 0.146 positive 11 of 18
+contrast midpoint minus ± 2 weighted 0.001 positive 6 of 18
+contrast midpoint minus ± 3 weighted 0.169 positive 9 of 18
+contrast midpoint minus ± 4 weighted 0.189 positive 10 of 14

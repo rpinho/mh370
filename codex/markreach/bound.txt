@@ -1,0 +1,37 @@
+injected bends and segments OK 4096
+sc1 9f31099ff4aa7a3f24b0f856f0cd7caf12098b15803161db592a8e668625fde4
+sc2 a292b95a9aa9cb7c6dbb94c4f1987ccc05eba228a9215ebed24de4bbfb15b1c9
+sc3 9f953f670222b5bca755f5fc2a6c6a9d1d9c5e0c762145d4e9c7b64a93ccec04
+sc4 e3611f100979cd094095e75c9a519a101abefe61314c8e3221a5608e2eb4e233
+phase1 54efcdc5e6196da3f618d0dc9ac1cef87d7347241d618d9da2f3d8751918d40a
+phase2 e2dc0a50476bb3a7fcb68132ec3152c4e09a2801ee2cd0dba65a6629200430a5
+phase3 474a90f05801bc7d06c54168ede7bb2eb1817915daa37e9b384e4fa1910fd4a9
+Jan straight 60 full up 2.3369 single min max 24.903 36.498 at least six h 10
+Jan straight 65 full up 2.8093 single min max 29.66 41.221 at least six h 10
+Jan straight 76 full up 3.7537 single min max 39.087 50.748 at least six h 10
+Jan 15 60 full up 2.6855 single min max 28.375 39.834 at least six h 10
+Jan 15 65 full up 3.1628 single min max 33.184 44.607 at least six h 10
+Jan 15 76 full up 4.0139 single min max 42.278 53.862 at least six h 10
+Jan 20 60 full up 2.822 single min max 29.739 41.198 at least six h 10
+Jan 20 65 full up 3.2992 single min max 34.549 45.971 at least six h 10
+Jan 20 76 full up 4.1504 single min max 43.642 55.226 at least six h 10
+all orders 3628800 129.5856
+tracking 4fd9f2abb274fbd65c96ca834dc18f74d414d425bd52896c426b90ccc2a5a1f6
+Dec1 straight 60 full up -0.8659 single min max -3.755 -2.1 at least six h 0
+Dec1 straight 65 full up -0.5686 single min max -2.308 2.14 at least six h 0
+Dec1 straight 76 full up 0.777 single min max 8.457 15.721 at least six h 10
+Dec1 15 60 full up -0.7934 single min max -2.859 -1.473 at least six h 0
+Dec1 15 65 full up -0.4668 single min max -2.0 3.503 at least six h 0
+Dec1 15 76 full up 0.8831 single min max 9.495 17.103 at least six h 10
+Dec1 20 60 full up -0.7593 single min max -2.177 -0.791 at least six h 0
+Dec1 20 65 full up -0.4327 single min max -1.842 4.186 at least six h 0
+Dec1 20 76 full up 0.9172 single min max 9.836 17.785 at least six h 10
+Dec7 straight 60 full up -6.669 single min max -66.162 -50.453 at least six h 0
+Dec7 straight 65 full up -6.1768 single min max -61.239 -45.532 at least six h 0
+Dec7 straight 76 full up -5.0227 single min max -49.699 -33.989 at least six h 0
+Dec7 15 60 full up -6.4925 single min max -64.395 -48.689 at least six h 0
+Dec7 15 65 full up -5.9923 single min max -59.394 -43.687 at least six h 0
+Dec7 15 76 full up -4.8367 single min max -47.839 -32.129 at least six h 0
+Dec7 20 60 full up -6.4243 single min max -63.713 -48.007 at least six h 0
+Dec7 20 65 full up -5.9241 single min max -58.711 -43.005 at least six h 0
+Dec7 20 76 full up -4.7685 single min max -47.157 -31.447 at least six h 0

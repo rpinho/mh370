@@ -1,0 +1,9 @@
+{
+  "key": "multi",
+  "source": "https://data.marine.copernicus.eu/product/INSITU_GLO_PHYBGCWAV_DISCRETE_MYNRT_013_030/description",
+  "status": 200,
+  "url": "https://data.marine.copernicus.eu/product/INSITU_GLO_PHYBGCWAV_DISCRETE_MYNRT_013_030/description",
+  "ctype": "text/html; charset=utf-8",
+  "length": 1200151,
+  "sha256": "d7a0e43ec058b97ee1f506436c3a8229dd08bf0a9fe53b05bbc5259e9f30f51c"
+}

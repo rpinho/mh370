@@ -1,0 +1,10 @@
+45_75
+block 63 15 ratio vs leader now, without 2018 low, high 1.0 1.0 1.0
+block 39 8 ratio vs leader now, without 2018 low, high 0.5113090637749305 0.9116593185554784 1.5266680359924745
+block 43 8 ratio vs leader now, without 2018 low, high 0.33355258617786887 1.2902008151358864 1.2902008151358864
+pair crossover fraction 2018 contribution retained 0.3033516462492942
+45_90
+block 63 15 ratio vs leader now, without 2018 low, high 1.0 1.0 1.0
+block 39 8 ratio vs leader now, without 2018 low, high 0.5308363281552758 0.9463768930601898 1.584734317097116
+block 43 8 ratio vs leader now, without 2018 low, high 0.3466349822667691 1.3409236093645744 1.3409236093645744
+pair crossover fraction 2018 contribution retained 0.34288193596228145

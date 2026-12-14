@@ -1,0 +1,65 @@
+control 19 4096 recovered 4096 impossible accepted 0 scrambled admissible 3357 max error m 0.00597
+control 37 4096 recovered 4096 impossible accepted 0 scrambled admissible 3364 max error m 0.00604
+control 45 4096 recovered 4096 impossible accepted 0 scrambled admissible 3397 max error m 0.00568
+warm [[3900.0, 14800.0], [14800.0, 25300.0]]
+no drift [[2900.0, 6800.0], [13800.0, 17600.0]]
+s0_0.npz 730615efc3f8bb46e79b70defe03f0b62ad9c0494d111b8c0d0fea404a7d1930
+steady glide ft/min [2434.7894, 2462.7023, 2607.3741, 3119.2562, 3167.7049] inside A, B 502 0
+minimum speed for B at LD15 kt 2048.6064543812286
+s0_1.npz 83818347921a5d000761e32271fa8c11f0c7980a5be8db9d4b026ce95bd25621
+loss ft [7548.5864, 9226.4109, 12752.1843, 15311.058, 17582.7166] mean ft/min [10064.7819, 12301.8812, 17002.9124, 20414.744, 23443.6221]
+end sink ft/min [2309.6787, 2336.3175, 2834.7623, 2920.8375, 3006.8204]
+pair 2900 13800 delta g 0.7058 loss AB ft 1113.33
+  start A counts linear_1g,mono_ideal,mono_1g,peak30_.5g,peak30_1g,peak40_1g,peak40_1.5g [0, 249, 85, 794, 2469, 2900, 2907]
+  start B counts linear_1g,mono_ideal,mono_1g,peak30_.5g,peak30_1g,peak40_1g,peak40_1.5g [0, 356, 269, 2197, 2907, 2907, 2907]
+pair 4600 15400 delta g 0.6993 loss AB ft 1333.33
+  start A counts linear_1g,mono_ideal,mono_1g,peak30_.5g,peak30_1g,peak40_1g,peak40_1.5g [0, 387, 295, 1168, 2753, 2905, 2907]
+  start B counts linear_1g,mono_ideal,mono_1g,peak30_.5g,peak30_1g,peak40_1g,peak40_1.5g [0, 740, 395, 2431, 2907, 2907, 2907]
+pair 6800 17600 delta g 0.6993 loss AB ft 1626.67
+  start A counts linear_1g,mono_ideal,mono_1g,peak30_.5g,peak30_1g,peak40_1g,peak40_1.5g [25, 1284, 732, 1480, 2830, 2907, 2907]
+  start B counts linear_1g,mono_ideal,mono_1g,peak30_.5g,peak30_1g,peak40_1g,peak40_1.5g [1, 1663, 1207, 2686, 2907, 2907, 2907]
+pair 3900 14800 delta g 0.7058 loss AB ft 1246.67
+  start A counts linear_1g,mono_ideal,mono_1g,peak30_.5g,peak30_1g,peak40_1g,peak40_1.5g [0, 359, 263, 1057, 2671, 2904, 2907]
+  start B counts linear_1g,mono_ideal,mono_1g,peak30_.5g,peak30_1g,peak40_1g,peak40_1.5g [0, 489, 371, 2356, 2907, 2907, 2907]
+pair 8850 19550 delta g 0.6928 loss AB ft 1893.33
+  start A counts linear_1g,mono_ideal,mono_1g,peak30_.5g,peak30_1g,peak40_1g,peak40_1.5g [35, 1916, 1453, 1726, 2883, 2907, 2907]
+  start B counts linear_1g,mono_ideal,mono_1g,peak30_.5g,peak30_1g,peak40_1g,peak40_1.5g [28, 2442, 1777, 2792, 2907, 2907, 2907]
+pair 14800 25300 delta g 0.6799 loss AB ft 2673.33
+  start A counts linear_1g,mono_ideal,mono_1g,peak30_.5g,peak30_1g,peak40_1g,peak40_1.5g [636, 2907, 2833, 2320, 2907, 2907, 2907]
+  start B counts linear_1g,mono_ideal,mono_1g,peak30_.5g,peak30_1g,peak40_1g,peak40_1.5g [370, 2907, 2900, 2830, 2907, 2907, 2907]
+mid pair A prior ft 0 end fpm 0 counts cap 19.55/25/30/35/40 [1223, 2246, 2825, 2898, 2900]
+mid pair A prior ft 0 end fpm 2000 counts cap 19.55/25/30/35/40 [1360, 2571, 2866, 2904, 2907]
+mid pair A prior ft 0 end fpm 3000 counts cap 19.55/25/30/35/40 [1460, 2660, 2890, 2905, 2907]
+mid pair A prior ft 2000 end fpm 0 counts cap 19.55/25/30/35/40 [2138, 2873, 2907, 2907, 2907]
+mid pair A prior ft 2000 end fpm 2000 counts cap 19.55/25/30/35/40 [2412, 2900, 2907, 2907, 2907]
+mid pair A prior ft 2000 end fpm 3000 counts cap 19.55/25/30/35/40 [2511, 2900, 2907, 2907, 2907]
+mid pair A prior ft 4000 end fpm 0 counts cap 19.55/25/30/35/40 [2862, 2907, 2907, 2907, 2907]
+mid pair A prior ft 4000 end fpm 2000 counts cap 19.55/25/30/35/40 [2865, 2879, 2879, 2879, 2879]
+mid pair A prior ft 4000 end fpm 3000 counts cap 19.55/25/30/35/40 [2856, 2864, 2864, 2864, 2864]
+mid pair A prior ft 6000 end fpm 0 counts cap 19.55/25/30/35/40 [2673, 2673, 2673, 2673, 2673]
+mid pair A prior ft 6000 end fpm 2000 counts cap 19.55/25/30/35/40 [2536, 2536, 2536, 2536, 2536]
+mid pair A prior ft 6000 end fpm 3000 counts cap 19.55/25/30/35/40 [2492, 2492, 2492, 2492, 2492]
+prior 0 initial cruise end VMO D/W lb [0.1816, 0.2259, 0.3338, 0.4049, 0.4506] fail L/D>=15,L/W<=2.5 2907
+prior 0 initial cruise end Mach only D/W lb [0.1334, 0.1679, 0.2456, 0.2999, 0.3689] fail L/D>=15,L/W<=2.5 2786
+prior 0 initial 200 end VMO D/W lb [0.1036, 0.1531, 0.2616, 0.3348, 0.377] fail L/D>=15,L/W<=2.5 2652
+prior 0 initial 200 end Mach only D/W lb [0.0555, 0.0949, 0.1735, 0.2292, 0.2953] fail L/D>=15,L/W<=2.5 1607
+prior 0 initial 160 end VMO D/W lb [0.0427, 0.0926, 0.2019, 0.2757, 0.3171] fail L/D>=15,L/W<=2.5 2155
+prior 0 initial 160 end Mach only D/W lb [0.0, 0.0343, 0.1137, 0.1699, 0.2354] fail L/D>=15,L/W<=2.5 197
+prior 2000 initial cruise end VMO D/W lb [0.1355, 0.18, 0.2886, 0.36, 0.4008] fail L/D>=15,L/W<=2.5 2864
+prior 2000 initial cruise end Mach only D/W lb [0.0873, 0.122, 0.2003, 0.255, 0.3191] fail L/D>=15,L/W<=2.5 2316
+prior 2000 initial 200 end VMO D/W lb [0.0531, 0.1028, 0.212, 0.2858, 0.3273] fail L/D>=15,L/W<=2.5 2384
+prior 2000 initial 200 end Mach only D/W lb [0.005, 0.0446, 0.1238, 0.1799, 0.2456] fail L/D>=15,L/W<=2.5 389
+prior 2000 initial 160 end VMO D/W lb [0.0, 0.0423, 0.1523, 0.2265, 0.2674] fail L/D>=15,L/W<=2.5 1208
+prior 2000 initial 160 end Mach only D/W lb [0.0, 0.0, 0.0641, 0.1207, 0.1857] fail L/D>=15,L/W<=2.5 7
+prior 4000 initial cruise end VMO D/W lb [0.0894, 0.1341, 0.2433, 0.315, 0.3513] fail L/D>=15,L/W<=2.5 2540
+prior 4000 initial cruise end Mach only D/W lb [0.0413, 0.0761, 0.1549, 0.2101, 0.2696] fail L/D>=15,L/W<=2.5 1221
+prior 4000 initial 200 end VMO D/W lb [0.0026, 0.0526, 0.1624, 0.2366, 0.2775] fail L/D>=15,L/W<=2.5 1357
+prior 4000 initial 200 end Mach only D/W lb [0.0, 0.0, 0.0742, 0.1308, 0.1958] fail L/D>=15,L/W<=2.5 36
+prior 4000 initial 160 end VMO D/W lb [0.0, 0.0, 0.1027, 0.1773, 0.2176] fail L/D>=15,L/W<=2.5 287
+prior 4000 initial 160 end Mach only D/W lb [0.0, 0.0, 0.0145, 0.0715, 0.1359] fail L/D>=15,L/W<=2.5 0
+prior 6000 initial cruise end VMO D/W lb [0.0433, 0.0881, 0.198, 0.2701, 0.3059] fail L/D>=15,L/W<=2.5 2085
+prior 6000 initial cruise end Mach only D/W lb [0.0, 0.0301, 0.1096, 0.1651, 0.2242] fail L/D>=15,L/W<=2.5 123
+prior 6000 initial 200 end VMO D/W lb [0.0, 0.0023, 0.1128, 0.1874, 0.2278] fail L/D>=15,L/W<=2.5 621
+prior 6000 initial 200 end Mach only D/W lb [0.0, 0.0, 0.0247, 0.0815, 0.1461] fail L/D>=15,L/W<=2.5 0
+prior 6000 initial 160 end VMO D/W lb [0.0, 0.0, 0.0531, 0.128, 0.1679] fail L/D>=15,L/W<=2.5 2
+prior 6000 initial 160 end Mach only D/W lb [0.0, 0.0, 0.0, 0.0223, 0.0862] fail L/D>=15,L/W<=2.5 0

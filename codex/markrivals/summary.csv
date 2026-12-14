@@ -1,0 +1,4 @@
+site,lat,lon,i,j,trace_inside,trace_cells,edge_km,disk_fraction,phase1_bathy_cells,AUV_overview_center,AUV_overview_cells,DeepTow_overview_center,DeepTow_overview_cells,DHJ_overview_center,DHJ_overview_cells,GoPhoenix_overview_center,GoPhoenix_overview_cells,gp_native_center,gp_native_cells,gp_101x101_nonblank
+lead,-32.486549377441406,97.75640106201172,63,15,0,0,74.4398739009377,0.0,0,-1,0,-1,0,-1,0,-1,0,-1,0,
+all_rival,-34.659420013427734,93.43316650390625,39,8,0,0,19.121019895081734,0.0,25,0,8,186,5,256,0,100,24,110,24,0.9989216743456524
+historical_rival,-34.19192123413086,94.01051330566406,43,8,0,0,18.280586119536952,0.00015100611213415767,25,0,0,0,0,256,0,97,25,86,25,0.9997059111851779

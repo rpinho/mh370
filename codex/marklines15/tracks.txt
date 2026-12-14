@@ -1,0 +1,19 @@
+jittered and scrambled recoveries 4096 14
+shared phase (np.float64(0.8929536947868942), np.float64(0.03663355469722654)) family corrected upper tails for two scores 0.062774658203125 0.008087158203125
+regional reports 14806 date-only skipped 0
+reports 100 18 median quartiles [1594.94 1598.55 1601.38]
+reports 150 18 median quartiles [1594.94 1598.55 1601.38]
+reports 250 18 median quartiles [1595.23 1598.55 1601.38]
+repeat 100 18 median quartiles [1598.7  1602.5  1606.48]
+repeat 150 18 median quartiles [1598.7  1602.5  1606.48]
+repeat 250 18 median quartiles [1598.99 1602.5  1606.48]
+chords 100 17 median quartiles [1606.76 1611.01 2958.65]
+chords 150 17 median quartiles [1606.76 1611.01 2958.65]
+chords 250 17 median quartiles [1606.76 1611.01 2958.65]
+regional reports 14806 date-only skipped 0
+omit 12 h around each crossing 83 within 100m 80
+distinct geometric line pitches ['1600', '1610']
+aligned within 40m 16
+within-pair along separation (m) [18.1  1.5 65.3 16.4  2.4 27.1 33.2  4.2 59.3  8.3  0.3 25.2 29.7 54.6
+ 50.5 20.9 26.4  4.7]
+14/15 longitudinal and lateral difference (m) [430.2   2.8]

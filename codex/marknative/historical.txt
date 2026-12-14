@@ -1,0 +1,30 @@
+45 9 trace centers 10 edge km 3.580434926589312
+etopatch gray 10 green 9
+etodirect gray 14 green 5
+gmtpatch gray 14 green 5
+gmtdirect gray 15 green 5
+GP + trace unions 0.8519609375 0.990459375 0.9958984375 trace nominal 0.3068609375
+44 9 trace centers 9 edge km 3.6625481774127198
+etopatch gray 10 green 10
+etodirect gray 10 green 9
+gmtpatch gray 15 green 5
+gmtdirect gray 15 green 5
+GP + trace unions 0.8575578124999998 0.9909703125 0.9941828125000001 trace nominal 0.29980625
+46 9 trace centers 10 edge km 1.4750269154959832
+etopatch gray 10 green 10
+etodirect gray 10 green 10
+gmtpatch gray 10 green 9
+gmtdirect gray 10 green 9
+GP + trace unions 0.9634874999999999 0.9991718750000002 0.999478125 trace nominal 0.3927312499999999
+43 8 trace centers 0 edge km 18.280586119536952
+etopatch gray 25 green 0
+etodirect gray 25 green 0
+gmtpatch gray 25 green 0
+gmtdirect gray 25 green 0
+GP + trace unions 0.9871968750000001 0.9871968750000001 0.9871968750000001 trace nominal 0.0
+39 8 trace centers 0 edge km 19.121019895081734
+etopatch gray 25 green 0
+etodirect gray 25 green 0
+gmtpatch gray 25 green 0
+gmtdirect gray 25 green 0
+GP + trace unions 0.9709484374999999 0.9709484374999999 0.9709484374999999 trace nominal 0.0

@@ -1,0 +1,12 @@
+water main n 5 exact 0 same row/HAM 0 f min med 0.01990049751243781 0.03391959798994975 low 0
+water low n 8 exact 0 same row/HAM 0 f min med 0.01990049751243781 0.04450217187633081 low 0
+water weak n 12 exact 0 same row/HAM 0 f min med -0.1346153846153846 0.04195979899497487 low 1
+water raw100 n 33 exact 1 same row/HAM 2 f min med -0.001698204754973314 0.028634361233480177 low 0
+water nearBright n 45 exact 1 same row/HAM 3 f min med -0.001698204754973314 0.029335634167385678 low 0
+water allHeight n 6 exact 0 same row/HAM 0 f min med 0.01990049751243781 0.028190267744974875 low 0
+rest main n 85 exact 0 same row/HAM 6 f min med 0.01 0.1992248062015504 low 0
+rest low n 104 exact 0 same row/HAM 7 f min med -0.00819672131147541 0.19436404757385967 low 0
+rest weak n 111 exact 0 same row/HAM 7 f min med -0.00819672131147541 0.19318181818181818 low 0
+rest raw100 n 159 exact 0 same row/HAM 7 f min med 0.0017201834862385322 0.14136125654450263 low 0
+rest nearBright n 399 exact 0 same row/HAM 19 f min med 0.0017201834862385322 0.1519756838905775 low 0
+rest allHeight n 121 exact 0 same row/HAM 6 f min med 0.01 0.2033898305084746 low 0

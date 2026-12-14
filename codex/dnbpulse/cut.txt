@@ -1,0 +1,9 @@
+56 peak candidates 3722 pool 45743 anchor 387 1381 mode 8
+58 peak candidates 2988 pool 42714 anchor 1866 3661 mode 25
+59 peak candidates 5438 pool 50399 anchor 1429 2980 mode 12
+60 peak candidates 6868 pool 49782 anchor 1000 2292 mode 3
+61 peak candidates 4358 pool 48226 anchor 564 1608 mode 5
+62 peak candidates 3317 pool 40276 anchor 123 918 mode 15
+64 peak candidates 5615 pool 50399 anchor 1613 3206 mode 15
+65 peak candidates 7073 pool 50317 anchor 1169 2517 mode 5
+66 peak candidates 6451 pool 49728 anchor 734 1831 mode 2

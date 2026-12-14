@@ -1,0 +1,12 @@
+205 206 gp intercept union/shared m 320 320 midline valid 64 of 64
+205 206 all intercept union/shared m 320 320 midline valid 64 of 64
+671 674 gp intercept union/shared m 285 245 midline valid 47 of 49
+671 674 all intercept union/shared m 285 245 midline valid 47 of 49
+723 725 gp intercept union/shared m 335 290 midline valid 58 of 58
+723 725 all intercept union/shared m 335 290 midline valid 58 of 58
+931 935 gp intercept union/shared m 905 900 midline valid 180 of 180
+931 935 all intercept union/shared m 905 900 midline valid 180 of 180
+205 206 bridge width p05 p50 p95 [420. 425. 435.]
+671 674 bridge width p05 p50 p95 [100. 420. 461.]
+723 725 bridge width p05 p50 p95 [287.8 410.  425. ]
+931 935 bridge width p05 p50 p95 [310. 320. 330.]

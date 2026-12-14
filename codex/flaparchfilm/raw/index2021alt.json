@@ -1,0 +1,15 @@
+{
+  "name": "index2021alt",
+  "requested": "https://web.archive.org/web/20211129020943/http://www.marine.csiro.au/%7Egriffin/MH370/fieldwork/",
+  "status": 429,
+  "url": "https://web.archive.org/web/20211129020943/http://www.marine.csiro.au/~griffin/MH370/fieldwork/",
+  "headers": {
+    "Date": "Mon, 14 Dec 2026 00:53:12 GMT",
+    "Content-Type": "text/html"
+  },
+  "bytes": 8,
+  "sha256": "abf84a21b1ddfdf32c7fae75d3d5a14d68eff5e626b6e0d554841da86ad1646c",
+  "original_bytes": 1867,
+  "original_sha256": "0321a4d4f9e15332215058a4f64bc9168a8465350efc6145114e30cce62cc6df",
+  "redacted": "challenge and error payload shortened to label only"
+}

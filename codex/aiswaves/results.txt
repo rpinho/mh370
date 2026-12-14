@@ -1,0 +1,37 @@
+4096 interpolation, shifted and circular controls
+south valid 720 expected 720 first last 2015-04-01T00:00:00Z 2015-04-30T23:00:00Z
+full height [1.63 2.39 3.22 3.78 6.11] above 2.5 3 4 5 0.722 0.562 0.199 0.053
+interior height [1.63 2.46 3.3  3.84 6.11] above 2.5 3 4 5 0.738 0.582 0.213 0.057
+Apr15 height [3.49 3.46 3.42 3.39] all corners 3.34 3.54 direction [220.  220.5 221.2 221.5] axis offset [34.  33.5 32.8 32.5] corner axis bounds 32.0 35.0
+Apr15 windows 4096 as aligned 2351 at least as high 1746
+Apr16 height [3.45 3.42 3.39 3.36] all corners 3.31 3.52 direction [254.3 254.2 253.8 253.2] axis offset [9.3 9.2 8.8 8.2] corner axis bounds 7.0 11.0
+Apr16 windows 4096 as aligned 683 at least as high 1839
+Apr17 height [3.64 3.81 3.99] all corners 3.49 4.26 direction [288.5 333.  324.4] axis offset [47.8 87.7 83.6] corner axis bounds 25.3 89.7
+Apr17 windows 4096 as aligned 4027 at least as high 977
+north valid 744 expected 744 first last 2015-07-01T00:00:00Z 2015-07-31T23:00:00Z
+full height [2.03 2.66 3.28 3.81 6.18] above 2.5 3 4 5 0.833 0.647 0.199 0.056
+interior height [2.03 2.66 3.33 3.85 6.18] above 2.5 3 4 5 0.829 0.658 0.213 0.06
+Jul10 height [2.53 2.56 2.59 2.6 ] all corners 2.48 2.65 direction [215.7 211.9 210.7 210.1] axis offset [11.6 15.4 16.6 17.2] corner axis bounds 6.3 17.3
+Jul10 windows 4096 as aligned 2930 at least as high 3233
+Julturn height [2.62 2.61 2.59 2.56 2.53 2.5 ] all corners 2.49 2.66 direction [212.2 212.  212.  212.  212.  212.7] axis offset [15.1 15.3 15.3 15.3 15.3 14.6] corner axis bounds 14.3 15.3
+Julturn windows 4096 as aligned 2930 at least as high 3228
+pauseS valid 959 expected 960 first last 2016-05-08T00:00:00Z 2016-06-16T23:00:00Z
+full height [0.38 3.87 4.79 6.27 9.83] above 2.5 3 4 5 0.982 0.98 0.718 0.443
+interior height [0.38 4.   4.88 6.37 9.83] above 2.5 3 4 5 0.981 0.979 0.75 0.467
+strict 240 height [3.87 4.94 6.21] above 3 and 4 1.0 0.892
+trimmed 791 height [3.69 5.19 7.42] above 3 and 4 0.976 0.818
+attempt 96 height [3.42 3.65 4.46] above 3 and 4 1.0 0.198
+exclude after zero 24 hours 888 median 4.92 above 3 and 4 1.0 0.769
+exclude after zero 48 hours 864 median 4.88 above 3 and 4 1.0 0.763
+exclude after zero 72 hours 840 median 4.85 above 3 and 4 1.0 0.756
+exclude after zero 120 hours 792 median 4.84 above 3 and 4 1.0 0.751
+pauseN valid 959 expected 960 first last 2016-05-08T00:00:00Z 2016-06-16T23:00:00Z
+full height [0.39 3.51 4.54 5.86 8.27] above 2.5 3 4 5 0.972 0.934 0.617 0.404
+interior height [0.39 3.56 4.66 5.92 8.27] above 2.5 3 4 5 0.97 0.948 0.642 0.425
+strict 240 height [3.76 4.84 6.45] above 3 and 4 1.0 0.821
+trimmed 791 height [3.21 4.9  6.54] above 3 and 4 0.96 0.71
+attempt 96 height [2.77 3.41 3.55] above 3 and 4 0.844 0.0
+exclude after zero 24 hours 888 median 4.72 above 3 and 4 0.973 0.659
+exclude after zero 48 hours 864 median 4.72 above 3 and 4 0.979 0.66
+exclude after zero 72 hours 840 median 4.66 above 3 and 4 0.979 0.65
+exclude after zero 120 hours 792 median 4.71 above 3 and 4 0.977 0.659

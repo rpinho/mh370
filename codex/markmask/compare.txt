@@ -1,0 +1,20 @@
+post-hoc J max implied , peak mean , count over 10/12kt , peak excess km 10.794 10.755 5 0 21.139
+post-hoc D max implied , peak mean , count over 10/12kt , peak excess km 10.878 10.478 11 0 1.636
+post-hoc N max implied , peak mean , count over 10/12kt , peak excess km 12.078 11.569 85 0 4.06
+post-hoc phase1 max implied , peak mean , count over 10/12kt , peak excess km 14.09 12.838 150 44 8.668
+post-hoc phase2 max implied , peak mean , count over 10/12kt , peak excess km 12.881 12.639 230 9 17.029
+post-hoc D0 max implied , peak mean , count over 10/12kt , peak excess km 10.478 10.327 5 0 5.623
+post-hoc D1 max implied , peak mean , count over 10/12kt , peak excess km 10.344 10.312 5 0 5.769
+post-hoc sc1 max implied , peak mean , count over 10/12kt , peak excess km 19.652 18.092 99 69 20.492
+post-hoc sc2 max implied , peak mean , count over 10/12kt , peak excess km 19.936 18.441 158 81 23.296
+post-hoc sc3 max implied , peak mean , count over 10/12kt , peak excess km 19.933 19.072 115 65 28.674
+post-hoc sc4 max implied , peak mean , count over 10/12kt , peak excess km 19.952 16.513 102 54 41.234
+witness 497 speed 0.27225406568280136 required excess km 18.015785470355453
+witness 562 speed 3.793728748787808 required excess km 11.49401435724498
+analytic necessary threshold at capped speeds
+10.8 kt continuous necessary total spare minutes -40.6682
+11 kt continuous necessary total spare minutes -38.4853
+12 kt continuous necessary total spare minutes -27.5713
+13 kt continuous necessary total spare minutes -16.6572
+14 kt continuous necessary total spare minutes -5.7432
+15 kt continuous necessary total spare minutes 5.1922

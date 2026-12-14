@@ -1,0 +1,9 @@
+{
+  "key": "GL_TS_GL_5800970.nc",
+  "source": "https://s3.waw3-1.cloudferro.com/mdl-native-03/native/INSITU_GLO_PHY_UV_DISCRETE_MY_013_044/cmems_obs-ins_glo_phy-cur_my_glider_irr_202611/history/GL/GL_TS_GL_5800970.nc",
+  "status": 200,
+  "url": "https://s3.waw3-1.cloudferro.com/mdl-native-03/native/INSITU_GLO_PHY_UV_DISCRETE_MY_013_044/cmems_obs-ins_glo_phy-cur_my_glider_irr_202611/history/GL/GL_TS_GL_5800970.nc",
+  "ctype": "binary/octet-stream",
+  "length": 296815,
+  "sha256": "c7cd4ad2575f6c25ef2cc4583126151c00029752311a461970aa67f5d8514908"
+}

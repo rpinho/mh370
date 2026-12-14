@@ -1,0 +1,13 @@
+site,fit,gray_center,green_center,gray_cells,green_cells
+lead,etopatch,False,False,1,0
+lead,etodirect,False,False,1,0
+lead,gmtpatch,False,False,1,0
+lead,gmtdirect,False,False,1,0
+all_rival,etopatch,True,False,25,0
+all_rival,etodirect,True,False,25,0
+all_rival,gmtpatch,True,False,25,0
+all_rival,gmtdirect,True,False,25,0
+historical_rival,etopatch,True,False,25,0
+historical_rival,etodirect,True,False,25,0
+historical_rival,gmtpatch,True,False,25,0
+historical_rival,gmtdirect,True,False,25,0

@@ -1,0 +1,50 @@
+4096 planted, blank and displaced and positive-flank recovered/rejected; shuffled acceptance 0
+other peers 404 invalid raw [115] outside central 11x11 negative C2 114
+raw tgt bg, MAD*1.48, raw center lower left right, mean-flank z, ratio [359.        2.9652   24.        9.       -2.       -5.       -1.18036
+   0.375  ]
+n usable, comparable norm deficit, abs deficit, separately left+right, strict mean, mean plus lower, both flanks negative
+matched 355 2 0 0 2 1 10
+same 75 0 0 0 0 0 3
+broader 403 2 0 0 2 1 10
+C2 tgt bg, MAD*1.48, raw center lower left right, mean-flank z, ratio [ 0.26582  0.05761  0.72357  0.28194 -0.07083 -0.11496 -1.61243  0.38965]
+n usable, comparable norm deficit, abs deficit, separately left+right, strict mean, mean plus lower, both flanks negative
+matched 355 0 0 0 0 0 13
+same 75 0 0 0 0 0 3
+broader 404 0 0 0 0 0 13
+row3to5 tgt bg, MAD*1.48, raw center lower left right, mean-flank z, ratio [ 0.       2.2239  24.       9.      -2.      -5.      -1.57381  0.375  ]
+n usable, comparable norm deficit, abs deficit, separately left+right, strict mean, mean plus lower, both flanks negative
+matched 355 6 6 2 5 0 26
+same 75 0 1 0 0 0 7
+broader 403 6 6 2 5 0 26
+row3to15 tgt bg, MAD*1.48, raw center lower left right, mean-flank z, ratio [ 0.       2.9652  24.5     10.      -1.5     -4.5     -1.01174  0.40816]
+n usable, comparable norm deficit, abs deficit, separately left+right, strict mean, mean plus lower, both flanks negative
+matched 355 6 2 0 3 0 12
+same 75 2 1 0 0 0 5
+broader 403 6 2 0 3 0 12
+rowC2 tgt bg, MAD*1.48, raw center lower left right, mean-flank z, ratio [ 0.01456  0.06474  0.721    0.30103 -0.0734  -0.11753 -1.4746   0.41751]
+n usable, comparable norm deficit, abs deficit, separately left+right, strict mean, mean plus lower, both flanks negative
+matched 355 0 1 1 0 0 17
+same 75 0 1 1 0 0 4
+broader 404 0 1 1 0 0 17
+pedMedian tgt bg, MAD*1.48, raw center lower left right, mean-flank z, ratio [358.        1.4826   25.       10.       -2.       -4.       -2.02347
+   0.4    ]
+n usable, comparable norm deficit, abs deficit, separately left+right, strict mean, mean plus lower, both flanks negative
+matched 355 0 0 0 0 0 9
+same 75 0 0 0 0 0 2
+broader 403 0 0 0 0 0 9
+pedMean tgt bg, MAD*1.48, raw center lower left right, mean-flank z, ratio [358.475     2.12012  25.255     9.155    -2.065    -3.695    -1.35841
+   0.3625 ]
+n usable, comparable norm deficit, abs deficit, separately left+right, strict mean, mean plus lower, both flanks negative
+matched 355 0 0 0 0 0 12
+same 75 0 0 0 0 0 2
+broader 403 0 0 0 0 0 13
+correctedMedian tgt bg, MAD*1.48, raw center lower left right, mean-flank z, ratio [ 0.5      2.2239  23.5      9.5     -3.5     -5.5     -2.02347  0.40426]
+n usable, comparable norm deficit, abs deficit, separately left+right, strict mean, mean plus lower, both flanks negative
+matched 355 0 0 0 0 0 15
+same 75 0 0 0 0 0 4
+broader 403 0 0 0 0 0 15
+correctedMean tgt bg, MAD*1.48, raw center lower left right, mean-flank z, ratio [ 0.465    2.18313 24.65     9.54    -2.67    -4.3     -1.59633  0.38702]
+n usable, comparable norm deficit, abs deficit, separately left+right, strict mean, mean plus lower, both flanks negative
+matched 355 0 0 0 0 0 18
+same 75 0 0 0 0 0 4
+broader 403 0 0 0 0 0 18

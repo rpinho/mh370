@@ -1,0 +1,38 @@
+products complete 690 missing []
+Kd_490 days valid, >=10%, >=25%, >=50% 99 57 29 10
+mean days through March 6
+50 {'valid': 5239, 'coverage': np.float64(0.9093906392063684), 'mean': np.float64(0.05901642929794167), 'median': np.float64(0.058), 'uniform': np.float64(0.05898564611567093)}
+64 {'valid': 5582, 'coverage': np.float64(0.9694168954021773), 'mean': np.float64(0.058780027820952735), 'median': np.float64(0.0572), 'uniform': np.float64(0.05874138301683984)}
+doy, pixel-first daily mean vs composite, joint fraction, cells with >=2 days 41 0.0585166 0.0585239 0.5055 0.1226
+doy, pixel-first daily mean vs composite, joint fraction, cells with >=2 days 49 0.058111 0.0581771 0.97293 0.72224
+doy, pixel-first daily mean vs composite, joint fraction, cells with >=2 days 57 0.0601665 0.0596995 0.99656 0.78043
+doy, pixel-first daily mean vs composite, joint fraction, cells with >=2 days 65 0.060532 0.0605615 0.83292 0.39606
+doy, pixel-first daily mean vs composite, joint fraction, cells with >=2 days 73 0.06521 0.0652789 0.54608 0.1342
+doy, pixel-first daily mean vs composite, joint fraction, cells with >=2 days 81 0.0655104 0.0655753 0.99982 0.94769
+doy, pixel-first daily mean vs composite, joint fraction, cells with >=2 days 89 0.0653225 0.0653482 0.34225 0.03263
+doy, pixel-first daily mean vs composite, joint fraction, cells with >=2 days 97 0.0646027 0.0646107 0.95623 0.67098
+periods, overlap, means 41 65 0.4345 0.0586504 0.0622937
+periods, overlap, means 41 81 0.5055 0.0585239 0.0653436
+periods, overlap, means 49 65 0.8073 0.0588692 0.0602624
+periods, overlap, means 49 81 0.9728 0.0581762 0.0654941
+periods, overlap, means 57 65 0.8303 0.0602585 0.0605877
+periods, overlap, means 57 81 0.9964 0.0596993 0.0655862
+poc days valid, >=10%, >=25%, >=50% 99 57 29 10
+mean days through March 6
+50 {'valid': 5239, 'coverage': np.float64(0.9093906392063684), 'mean': np.float64(87.10471164812584), 'median': np.float64(86.0), 'uniform': np.float64(87.06066043138004)}
+64 {'valid': 5582, 'coverage': np.float64(0.9694168954021773), 'mean': np.float64(81.31927362075407), 'median': np.float64(78.6), 'uniform': np.float64(81.25653887495521)}
+doy, pixel-first daily mean vs composite, joint fraction, cells with >=2 days 41 81.4133605 81.5188049 0.5055 0.1226
+doy, pixel-first daily mean vs composite, joint fraction, cells with >=2 days 49 82.8675628 83.3517485 0.97293 0.72224
+doy, pixel-first daily mean vs composite, joint fraction, cells with >=2 days 57 82.3638337 82.0485491 0.99656 0.78008
+doy, pixel-first daily mean vs composite, joint fraction, cells with >=2 days 65 78.7955138 79.3762248 0.83292 0.39606
+doy, pixel-first daily mean vs composite, joint fraction, cells with >=2 days 73 90.6824546 90.8343364 0.54574 0.1342
+doy, pixel-first daily mean vs composite, joint fraction, cells with >=2 days 81 91.158689 91.9002597 0.99982 0.94769
+doy, pixel-first daily mean vs composite, joint fraction, cells with >=2 days 89 87.3119939 87.2753379 0.34034 0.03263
+doy, pixel-first daily mean vs composite, joint fraction, cells with >=2 days 97 83.6217605 84.2912077 0.95605 0.6708
+periods, overlap, means 41 65 0.4345 81.7435317 82.7604296
+periods, overlap, means 41 81 0.5055 81.5188049 92.0417078
+periods, overlap, means 49 65 0.8073 84.659991 78.8801785
+periods, overlap, means 49 81 0.9728 83.3503661 91.6861217
+periods, overlap, means 57 65 0.8303 82.9314314 79.4167465
+periods, overlap, means 57 81 0.9964 82.0481695 91.9211916
+units and valid domain ['m^-1', 'mg m^-3'] 18

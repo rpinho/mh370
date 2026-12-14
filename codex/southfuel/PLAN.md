@@ -1,0 +1,3 @@
+# Southern route, continuous cruise fuel stress test
+
+Take the eight original lightcall solutions linking 18:28 to the 37.75 S crossing at 38,000 ft. Reconstruct turns, airspeed, wind and pressure altitude continuously from the earlier kinematic models. Estimate required starting fuel at 18:28 under the existing smooth model to a power loss 120 seconds before the last radio time. Compare with full endurance to radio time, and ±3% fuel flow. Compare model prediction to the published table and identify every extrapolation axis before assessing plausibility. Require numerical convergence, continuity at the waypoint, synthetic recoveries and mismatched controls. No aircraft identification or publication.

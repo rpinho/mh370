@@ -1,0 +1,11 @@
+same orbit early validation HAM 0 N 20 raw min med max 348.0 358.0 837.0 extrapolation count 30608 max error 1.3797430582940251e-05 p99 5.291340752222595e-07
+focus overlap 111 bounds [[351. 350. 353.]
+ [354. 355. 355.]] [[364. 364. 364.]
+ [362. 365. 363.]]
+all overlap 118 both flanks [[ True  True  True]
+ [ True  True  True]]
+focus error 3.517800202246235e-07
+same orbit early validation HAM 1 N 20 raw min med max 349.0 358.0 494.0 extrapolation count 30804 max error 4.976716590832098e-06 p99 3.379992802621252e-07
+focus overlap 113 bounds [[355. 354. 354.]
+ [354. 355. 355.]] [[362. 360. 361.]
+ [362. 363. 360.]]

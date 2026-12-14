@@ -1,0 +1,12 @@
+full 101 columns corrected 0 0.9979605053611544 0.9981050568350417
+full 101 columns corrected 1 0.9978286499480541 0.9980454044428705
+Independent direct 31-column and 101-column aligned crops agree
+scan 54 raw spike, NASA same, cosets 50 50 corr 0.9664684163045859
+scan 100 raw spike, NASA same, cosets 97 4 corr 0.9192559735031274
+scan 101 raw spike, NASA same, cosets 63 63 corr 0.9401160969994085
+DN abs 2.0 rounding interval 1.0 3.0
+DN abs 5.0 rounding interval 4.0 6.0
+DN abs 3.5 rounding interval 2.5 4.5
+DN abs 24.0 rounding interval 23.0 25.0
+DN abs 9.0 rounding interval 8.0 10.0
+raw lower / center interval 0.32 0.43478260869565216

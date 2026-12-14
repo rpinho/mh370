@@ -1,0 +1,8 @@
+connector three five seven ten Hz 0 8 67 71 first shift range [-26.301 -10.215]
+max difference Hz 6e-06
+pressure three five seven ten Hz 20 53 67 71 first shift range [-26.301 -10.215]
+max difference Hz 6e-06
+groundcomp three five seven ten Hz 0 55 66 71 first shift range [-26.269  -9.128]
+ACK shift [104.9328 120.8095]
+feasible assigned warmup including first under +/-7 0
+possible signed effect at end if earlier exponential began at request [16.753 19.288]

@@ -1,0 +1,13 @@
+# Does reducing the time step rescue the proposed origin test?
+
+No. All nine integration settings agree on every scored 119.87 km comparison at 90 days across 16 common drifters. Adding Stokes waves to currents picked the true starting point half the time. Wind plus currents or currents alone gave 62.5%. Each score averages two opposite displacements per drifter. The 32 directional trials are dependent. Fewer than the required 20 drifters survived the test.
+
+The calculations change dramatically for some individual tracks. For 19 common valid 90-day endpoints, switching from six-hour midpoint to 22.5-minute fourth-order Runge–Kutta produced median pairwise position shifts under 1 km for all three models. The maximum shifts were 412 km for currents, 300 km for wind and 476 km for waves. At 22.5 minutes, the two integrators differed by up to 2.84, 0.57 and 13.84 km respectively. The wave median distance to the actual buoy remained about 601 km. Agreement between numerical methods does not validate the ocean data.
+
+At the shortest 0.816 km test separation, six of 19 current-only drifters changed at least one directional win between the six-hour and fine fourth-order integrations. The score fell from 52.6% to 42.1%. Comparing small differences between candidate sites is unreliable. At 28.94 km, the wave score went from 55.3% to 47.4%. All outcomes in scores.csv, including 30-day checks. Columns minFine and maxFine allow either outcome when any of the four finest solutions differ. The spread covers numerical differences only. No airplane contact or site ranking follows.
+
+## Private reproduction
+
+Run sh replay.sh using the pinned Python packages and a C compiler. Inputs are unchanged from flaphold 85cb9b5. See BACKGROUND.md for inherited data sources and caveats, and the flaphold archive for upstream processing. No diffusion or extra flaperon drift term here. The ERA5 surface Stokes archive was processed by flapwave using Google ARCO ERA5. Wind is 1.2% of 10 m reanalysis wind. Valid paths require the sampled cells to remain in domain and wet. The 40 starting IDs, field subsampling and decoy orientations were chosen earlier. No new buoy observations. Both solvers share field interpolation. A separate earlier Python implementation provides the midpoint references. Only the end-of-step positions are retained in the current summary. A dry stop can vary across methods.
+
+The synthetic checks include a time-varying flow, an exact exponential solution, dry and off-grid failures, 5,280 comparisons to the prior Python integration and exchanged true/decoy endpoint labels. One stopped trajectory does not count as evidence for its alternative. This is a numerical check on a coarse forcing model.

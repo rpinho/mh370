@@ -1,0 +1,3 @@
+# Island float test
+
+Five Argo WMO 1901793 GPS surface intervals, cycles 25 to 29, June and July 2015. Positions and times seen, no comparison yet. Use delayed-mode endpoints and check against real-time. Never join across dives. Compare WGS84 observed displacement to BRAN2023 at 2.5 m and HYCOM near surface during each short window via linear interpolation at start location. Require full valid corners, actual time and spatial support. Compare stationary, nearest sparse grid and coherent date shifts ±1..5 days. Score mean vector error in m/s and distance in m, review each event. Stress positioning and timing. This is one float, not five independent instruments. No flaperon leeway assumptions.

@@ -1,0 +1,14 @@
+2376d900b8ab6fd2aaf98b75fcad4cdcc77f7e3dfc8209dff389f3710dae8070  ../raw/coarse-both.npz
+f538872a740112c656226fb98647c042358a2c0e41cf45975a5989a3eb28f1ea  ../raw/coarse-cur.npz
+6068013973e7e5198ed476df4d83358eaf3928b3a9cf36984bad6253498009fd  ../raw/coarse-high.npz
+a8cfe288bb575eda93d5bede988da078f1e2025cc035d95e823164c3dc5a193b  ../raw/coarse-replica.npz
+95208674ff2a29635218ce8b0cbcf28f1ccbe615ec0ac05ca80bafae73f32208  ../raw/coarse-wave.npz
+4900a9474b3f774ef42612de76ea70b8e9e1198fefe2dad74209f22af51479fa  ../raw/coarse-wind.npz
+3dbd0403cabdbf2146b6be006ca4922a126eafa33ff0bb7dd60554ab4021fe52  ../raw/fine-both.npz
+d2c077ad57b7fdbc6614bfa3273dc27ea28b0703cf7dcab4312630d51d22235e  ../raw/fine-cur.npz
+77cd3084deb96697cac355e10b27ac8fa172114f8379941f452686aee4aa40f8  ../raw/fine-high.npz
+2ba4e24108ed600941aa25a5ff096cfb10ad2e567f9a31736d4efc5841dbb2d7  ../raw/fine-replica.npz
+53d9ac390bbf537aae8b7930ab4e594375e4f5f1a9d9494f9f7d00b5dcba99df  ../raw/fine-wave.npz
+a8045922eb87608d00e0bc77d1e09703b9495165cbab712cc037a5c1fcd82374  ../raw/fine-wind.npz
+1589f54b2375e8e981b3031c2691d5b49f39dd0f8799320cedb90feb7d203398  ../raw/lengths.npy
+c688a93174d82496e4daa9ff7e55846f2c137d9386fb14b9d67005d2349cf5fe  ../raw/pts.npy

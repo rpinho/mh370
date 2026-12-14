@@ -1,0 +1,35 @@
+4096 planted masks, zero masks, shifted coordinates and depth planes checked
+tiles 0 91
+tiles 1 78
+positive AUV control 0 212
+paired control 266 {'auv': 0, 'dt': 194}
+paired control 273 {'auv': 0, 'dt': 207}
+paired control 302 {'auv': 0, 'dt': 195}
+paired control 304 {'auv': 0, 'dt': 208}
+paired control 325 {'auv': 0, 'dt': 165}
+paired control 327 {'auv': 0, 'dt': 0}
+overview false positive 327 nearest native pixel m 12.037 422
+paired control 358 {'auv': 0, 'dt': 191}
+paired control 361 {'auv': 0, 'dt': 246}
+paired control 384 {'auv': 0, 'dt': 231}
+sample 50 blank centers 50 blank 1km 39
+rows with visible pixels within 100,250,500,1000
+auv 0 0 0 0
+dt 0 3 5 11
+finite depth 47 full7 45 range -3934.2 -3518.7
+nearest pin 33.363
+sample 37 blank centers 37 blank 1km 36
+rows with visible pixels within 100,250,500,1000
+auv 0 0 0 0
+dt 0 0 0 1
+finite depth 34 full7 32 range -3934.2 -3518.7
+nearest pin 33.363
+sample 13 blank centers 13 blank 1km 3
+rows with visible pixels within 100,250,500,1000
+auv 0 0 0 0
+dt 0 3 5 10
+finite depth 13 full7 13 range -3766.6 -3598.1
+nearest pin 34.475
+group Counter({(1, 1, 'left', '20'): 6, (1, 1, 'left', '30'): 6, (1, 1, 'right', '80'): 6, (1, 1, 'right', '90'): 6, (1, 1, 'right', '100'): 6, (0, 0, 'left', '30'): 4, (1, 1, 'left', '40'): 4, (0, 0, 'right', '90'): 2, (0, 1, 'left', '40'): 2, (0, 0, 'left', '10'): 2, (0, 0, 'right', '70'): 2, (1, 1, 'right', '110'): 2, (1, 0, 'right', '110'): 1, (0, 1, 'right', '110'): 1})
+nearest [(103.244, 33), (227.43, 243), (249.134, 116), (365.104, 204), (371.228, 326), (576.67, 414), (578.874, 93), (582.85, 178), (705.511, 303), (756.913, 181), (888.55, 391)]
+joint sample 29 missing depth [(207, np.int64(12)), (386, np.int64(19)), (417, np.int64(17))]

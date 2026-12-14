@@ -1,0 +1,7 @@
+108 90 90
+unmatched by independent extraction []
+other screen extra starts, within 1km, ends ashore 18 10 4
+wet 12 6.398959282621919
+prev 12 5.044227548395922
+zero 12 7.280855307497456
+max discrepancy in observed displacement 0.045608779536539856

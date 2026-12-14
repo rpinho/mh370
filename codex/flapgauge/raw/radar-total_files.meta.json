@@ -1,0 +1,9 @@
+{
+  "key": "radar-total_files",
+  "source": "https://s3.waw3-1.cloudferro.com/mdl-native-03?list-type=2&max-keys=1000&prefix=native/INSITU_GLO_PHY_UV_DISCRETE_MY_013_044/cmems_obs-ins_glo_phy-cur_my_radar-total_irr_202611/history",
+  "status": 200,
+  "url": "https://s3.waw3-1.cloudferro.com/mdl-native-03?list-type=2&max-keys=1000&prefix=native/INSITU_GLO_PHY_UV_DISCRETE_MY_013_044/cmems_obs-ins_glo_phy-cur_my_radar-total_irr_202611/history",
+  "ctype": "application/xml",
+  "length": 14959,
+  "sha256": "d46ec1039d4f9436fbb22bc971ee6e8f5900bd33bbc1a567feed2f3b5301c7fe"
+}

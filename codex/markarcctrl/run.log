@@ -1,0 +1,20 @@
+4096 location recoveries, timing pass 4096 frequency pass 4096 swapped timing rejects 4054 disjoint rejects 4096 reversal rejects 4096
+off-arc rejects 90.0 4096
+off-arc rejects 270.0 4096
+range km 742.3227202623403 613.6994570596513
+fit time max 0.5492618683015957 center 0.5492618682681573 [[ 17.94999957 -27.72415346]
+ [ 17.64498019 -27.95000023]] time passes 4097
+fit 0.0 broad 42 tight 0 runs half open [-20  22] span 13.235060047890633 distance >=100,250,500 [np.int64(0), np.int64(0), np.int64(0)]
+fit -0.1 broad 41 tight 0 runs half open [-62 -21] span 12.960539176166018 distance >=100,250,500 [np.int64(0), np.int64(0), np.int64(0)]
+fit 0.1 broad 45 tight 0 runs half open [21 66] span 14.151223430911696 distance >=100,250,500 [np.int64(0), np.int64(0), np.int64(0)]
+fit -1.0 broad 23 tight 0 runs half open [-438 -415] span 7.390326595410674 distance >=100,250,500 [np.int64(23), np.int64(0), np.int64(0)]
+fit 1.0 broad 61 tight 0 runs half open [394 455] span 18.705994172938986 distance >=100,250,500 [np.int64(61), np.int64(0), np.int64(0)]
+chart time max 0.549271835957312 center 0.5492718331565327 [[ 19.87229649 -29.3953856 ]
+ [ 19.56727705 -29.62123235]] time passes 4097
+chart 0.0 broad 0 tight 0 runs half open [] span None distance >=100,250,500 [np.int64(0), np.int64(0), np.int64(0)]
+chart -0.1 broad 0 tight 0 runs half open [] span None distance >=100,250,500 [np.int64(0), np.int64(0), np.int64(0)]
+chart 0.1 broad 0 tight 0 runs half open [] span None distance >=100,250,500 [np.int64(0), np.int64(0), np.int64(0)]
+chart -1.0 broad 0 tight 0 runs half open [] span None distance >=100,250,500 [np.int64(0), np.int64(0), np.int64(0)]
+chart 1.0 broad 0 tight 0 runs half open [] span None distance >=100,250,500 [np.int64(0), np.int64(0), np.int64(0)]
+witness east-west translate 90.0 0
+witness east-west translate 270.0 0

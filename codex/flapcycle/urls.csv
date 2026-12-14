@@ -1,0 +1,9 @@
+name,url,sha256
+axes,"https://tds.hycom.org/thredds/dodsC/GLBv0.08/expt_53.X/data/2015.ascii?depth,lat,lon,time",adbe84afa3d6307993761c29690221ae67c429f685d96bf91501d8261d4c4255
+meta,https://tds.hycom.org/thredds/dodsC/GLBv0.08/expt_53.X/data/2015.das,23ebaff99935dc993c76b8ad028a0fa59db4d01d47e4ebf0897c457adaa44c9f
+hy1241,"https://tds.hycom.org/thredds/dodsC/GLBv0.08/expt_53.X/data/2015.dods?water_u.water_u[1241:1:1320][0:1:2][1220:1:1240][2930:1:2963],water_v.water_v[1241:1:1320][0:1:2][1220:1:1240][2930:1:2963]",1a169673307adddb91bf2e0ab90f555ffc714c6c9c956a7317699795fcc171aa
+hy1321,"https://tds.hycom.org/thredds/dodsC/GLBv0.08/expt_53.X/data/2015.dods?water_u.water_u[1321:1:1400][0:1:2][1220:1:1240][2930:1:2963],water_v.water_v[1321:1:1400][0:1:2][1220:1:1240][2930:1:2963]",8fbb248e4331daf7b4471b783a5f52bbdd554334fe8ad8a265c055fca27cbce1
+hy1401,"https://tds.hycom.org/thredds/dodsC/GLBv0.08/expt_53.X/data/2015.dods?water_u.water_u[1401:1:1480][0:1:2][1220:1:1240][2930:1:2963],water_v.water_v[1401:1:1480][0:1:2][1220:1:1240][2930:1:2963]",d5f0d71bce80642997fe835eb91215c47b3d7601681284f19aad78e3b3e4737b
+hy1481,"https://tds.hycom.org/thredds/dodsC/GLBv0.08/expt_53.X/data/2015.dods?water_u.water_u[1481:1:1560][0:1:2][1220:1:1240][2930:1:2963],water_v.water_v[1481:1:1560][0:1:2][1220:1:1240][2930:1:2963]",8080fe0b5bc27bf933fe0186ef807c5a2721edc620b30d78940c929b30ca1042
+hy1561,"https://tds.hycom.org/thredds/dodsC/GLBv0.08/expt_53.X/data/2015.dods?water_u.water_u[1561:1:1640][0:1:2][1220:1:1240][2930:1:2963],water_v.water_v[1561:1:1640][0:1:2][1220:1:1240][2930:1:2963]",3dd07eeb7668a2dd02fc62ca687f6131ce405dcd61d26d5aa7fe0e7ac256e89a
+hy1641,"https://tds.hycom.org/thredds/dodsC/GLBv0.08/expt_53.X/data/2015.dods?water_u.water_u[1641:1:1659][0:1:2][1220:1:1240][2930:1:2963],water_v.water_v[1641:1:1659][0:1:2][1220:1:1240][2930:1:2963]",b33d79ad9a4af29184ec25db985794096461af21d83200b60548a0463f6a4b9f

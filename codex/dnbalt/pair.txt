@@ -1,0 +1,18 @@
+valid hgs scans 203 [202]
+2 48 start-index 0 23 end-index 24 47 max time error s 1.3e-05
+3 48 start-index 25 0 end-index 72 47 max time error s 1.6e-05
+0 47 start-index 73 0 end-index 119 46 max time error s 1.7e-05
+1 48 start-index 120 0 end-index 167 47 max time error s 2.5e-05
+2 48 start-index 168 0 end-index 201 33 max time error s 1.8e-05
+HAM (array([[0, 0],
+       [1, 1]]), array([101, 101])) flags (array([0], dtype=uint8), array([326432])) rad range 1.8078786e-10 2.0468238e-07
+valid hgs scans 203 []
+2 48 start-index 0 2 end-index 45 47 max time error s 2.1e-05
+3 48 start-index 46 0 end-index 93 47 max time error s 1.8e-05
+0 48 start-index 94 0 end-index 141 47 max time error s 1.7e-05
+1 48 start-index 142 0 end-index 189 47 max time error s 1.6e-05
+2 48 start-index 190 0 end-index 202 12 max time error s 1.5e-05
+HAM (array([[  0,   0],
+       [  1,   1],
+       [128,   0],
+       [129,   1]]), array([20, 20, 82, 81])) flags (array([0, 1], dtype=uint8), array([ 64688, 263360])) rad range -4.374967e-10 4.3416424e-07

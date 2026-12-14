@@ -1,0 +1,1 @@
+Correction before model extraction. The independently provided original work/flapmemory/src/jan.das confirms epoch midnight, variable Time quantity mean and U units/missing/scale. Use noon UTC daily midpoint as primary, alternate +12h origin explicitly rejected but retained as sensitivity. Time bounds themselves not archived in the subset.

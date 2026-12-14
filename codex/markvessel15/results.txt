@@ -1,0 +1,17 @@
+4096 irregular samples matched direct enumeration at both separations
+4096 recoveries per planted consecutive, separated and combined type. No false hits in 12288 absence or broken controls
+4096 geodesic offsets agree exactly between prefilter and dense calculation
+random-index family Bonferroni 163 of 4096
+random-index family common minimum 203 of 4096
+all-censored ties returned one, planted unique minimum recovered
+Hourly UTC positions 3182 2018-01-19 15:00Z 2018-06-09 08:00Z spacing hours {1: 3176, 79: 1, 86: 1, 16: 1, 2: 1, 18: 1}
+longitude top increments in 1e-5 degree [(275, 174), (274, 84), (549, 79)]
+latitude top increments in 1e-5 degree [(226, 46), (227, 46), (228, 31)]
+annulus minimum km 1.20844 smallest unadjusted, Bonferroni, family 0.000366 0.010985 0.154888
+annulus pseudo-index adjusted hits per 4096 135 206
+corridor minimum km 1.20844 smallest unadjusted, Bonferroni, family 0.000122 0.003662 0.116929
+corridor pseudo-index adjusted hits per 4096 107 195
+passing both designs []
+Hourly UTC positions 3182 2018-01-19 15:00Z 2018-06-09 08:00Z spacing hours {1: 3176, 79: 1, 86: 1, 16: 1, 2: 1, 18: 1}
+longitude top increments in 1e-5 degree [(275, 174), (274, 84), (549, 79)]
+latitude top increments in 1e-5 degree [(226, 46), (227, 46), (228, 31)]

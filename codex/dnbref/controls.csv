@@ -1,0 +1,10 @@
+kind,N,detected,strongNeighbor,strongGain,goodFit,both,medianRSS,med_gain
+one pixel forced center,11134,11119,9,14,4850,0,22.89,0.378
+one pixel fixed amplitude,11134,11119,9,14,4859,0,22.889,0.378
+shifted null,11134,0,0,0,0,0,23.18,0.279
+target-like point,11134,11118,4933,6275,5319,2988,21.959,23.579
+random point,11134,10013,4939,5513,4752,2571,22.02,35.819
+broad gaussian,11134,11118,11117,11118,0,0,118.296,104.338
+two adjacent impulses,11134,11118,5569,6582,4996,2966,22.54,24.256
+permuted double,11134,11118,1835,1074,894,496,43.637,1.238
+five pixel line,11134,11107,11107,11107,0,0,119.248,86.704

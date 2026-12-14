@@ -1,0 +1,17 @@
+case,model,n,ground,auc,brier
+copy,motion,412,96,0.806533,0.141972
+copy,start_current,412,96,0.672172,0.16814
+copy,direction,412,96,0.679688,0.170158
+copy,shore,412,96,0.668513,0.168487
+lag48,motion,309,72,0.726266,0.160534
+lag48,start_current,309,72,0.549695,0.182256
+lag48,direction,309,72,0.671472,0.169014
+lag48,shore,309,72,0.564932,0.177595
+end10,motion,392,76,0.788308,0.130738
+end10,start_current,392,76,0.659394,0.150219
+end10,direction,392,76,0.652149,0.151225
+end10,shore,392,76,0.669221,0.148084
+inbound_age,motion,375,95,0.801391,0.151249
+inbound_age,start_current,375,95,0.687932,0.177947
+inbound_age,direction,375,95,0.654774,0.182436
+inbound_age,shore,375,95,0.694737,0.176654

@@ -1,0 +1,2 @@
+n,bto_us,model_range_km,raw_min_difference_km,raw_max_difference_km,worst_case_rounding_km,sim_min_km,sim_max_km,n_zero_crossing
+5000,18400,37861.965874628,3.011596582,3.022035123,0.626292781,2.779691508,3.25392043,0

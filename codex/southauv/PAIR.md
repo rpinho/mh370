@@ -1,0 +1,3 @@
+# Direct georeferencing test after observing positive AUV displays
+
+Pair each Deep Tow native zero with the AUV cell whose footprint contains its center. Even if all selected AUV cells were populated, an edge cell centered outside the coarse footprint could be empty. Count all pairs, repeated AUV matches and any uncovered DT centers in each group. Repeat shifting the AUV assignments by one cell each way, including diagonals. Report missing tile data separately. Compare spherical-distance nearest assignment to analytical assignment on a sample. The shift is a sensitivity check and the true navigation error is unknown.

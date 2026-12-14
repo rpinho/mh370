@@ -1,0 +1,3 @@
+4096 synthetic groundings and impostors, no errors. Shuffled rate gap 0.005859375
+wet min/max fraction, mask flips 0.8837065637065638 0.8837065637065638 0
+shared IDs 202

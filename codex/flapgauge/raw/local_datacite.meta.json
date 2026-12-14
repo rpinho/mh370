@@ -1,0 +1,9 @@
+{
+  "key": "local_datacite",
+  "source": "https://api.datacite.org/dois?query=ADCP&geo-bbox=54.5,-22.5,58.5,-19&page[size]=25",
+  "status": 200,
+  "url": "https://api.datacite.org/dois?query=ADCP&geo-bbox=54.5,-22.5,58.5,-19&page%5Bsize%5D=25",
+  "ctype": "application/json; charset=utf-8",
+  "length": 110536,
+  "sha256": "ed006ca54d725e57d424f3a43ded497ecb68808c80fb29cabd32e24307028830"
+}

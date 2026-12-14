@@ -1,0 +1,132 @@
+90352babb0a6c567ac2f1800302cd1ea525b9f56 2026-12-14T00:00:49Z
+b746364fd449564b0837f5e4586c4ac66b7f5e69 2026-12-14T00:31:20Z
+ellipsoid 4096 2
+sphere 4096 3
+nm 4096 0
+injections, far, scrambled pass 4096 4096 11
+marker edits []
+fixes, maximum implied km/h 385 17.63715955184479 2026-12-14 00:00:00+00:00
+improved 0
+0 22 minimum sampled and bound 14.45705910679271 1.9572601883473197
+1 0 0 22 sphere disagrees 0
+5 0 17 5 sphere disagrees 0
+10 0 19 3 sphere disagrees 0
+25 22 0 0 sphere disagrees 0
+22 48 minimum sampled and bound 265.2292391300538 252.755965421724
+1 0 0 26 sphere disagrees 0
+5 0 0 26 sphere disagrees 0
+10 0 0 26 sphere disagrees 0
+25 0 0 26 sphere disagrees 0
+48 53 minimum sampled and bound 279.46675863939174 267.0134136567383
+1 0 0 5 sphere disagrees 0
+5 0 0 5 sphere disagrees 0
+10 0 0 5 sphere disagrees 0
+25 0 0 5 sphere disagrees 0
+4096 planted, 8192 negative pairs, 4096 swapped axes
+ellipsoid [9.27988 9.5233 ] [80.17676 80.63635]
+5 prior 7 382 new 1 permuted final 1 median count 0.0
+6 prior 6 382 new 1 permuted final 0 median count 0.0
+sphere [9.26029 9.5031 ] [80.13355 80.59507]
+5 prior 7 382 new 1 permuted final 1 median count 0.0
+6 prior 6 382 new 1 permuted final 0 median count 0.0
+nm [9.25404 9.49668] [80.13355 80.59507]
+5 prior 7 382 new 1 permuted final 1 median count 0.0
+6 prior 6 382 new 1 permuted final 0 median count 0.0
+1273 [227.67804 286.56593 270.74129 286.62649] improvements 0 0
+4096 injected routes maximum nm error 4.547473508864641e-13
+['WGS84', 65, 'any', '13 19:30', 2.6563, '11 02:30', 4.1114, '12062', np.float64(65.0), 167.7961, 3.355921, 4.2166]
+['WGS84', 65, 'any', '13 20:00', 3.2603, '11 03:00', 5.6892, '12062', np.float64(65.0), 169.4485, 3.388969, 3.7658]
+['WGS84', 65, 'any', '13 20:30', 3.4713, '11 03:30', 5.5015, '12062', np.float64(65.0), 170.9159, 3.418319, 3.3654]
+['WGS84', 65, 'any', '13 21:00', 3.4619, '11 04:00', 2.8256, '12062', np.float64(65.0), 171.0797, 3.421594, 3.3207]
+['WGS84', 65, 'any', '13 21:30', 0.599, '11 04:30', 1.6611, '12062', np.float64(65.0), 171.6601, 3.433201, 3.1623]
+['WGS84', 65, 'any', '13 22:00', 0.1996, '11 05:00', 0.1098, '12062', np.float64(65.0), 171.7221, 3.434442, 3.1454]
+['WGS84', 65, 'any', '13 22:30', 6.2094, '11 05:30', 0.9879, '12062', np.float64(65.0), 169.1823, 3.383646, 3.8384]
+['WGS84', 65, 'any', '13 23:00', 9.3362, '11 06:00', 3.4879, '12062', np.float64(65.0), 166.5098, 3.330195, 4.5676]
+['WGS84', 65, 'any', '13 23:30', 9.2799, '11 06:30', 3.1096, 'A', np.float64(65.0), 163.7467, 3.274934, 5.3215]
+['WGS84', 65, 'any', '14 00:00', 9.5233, '11 07:00', 0.0052, 'A', np.float64(65.0), 159.3669, 3.187338, 6.5165]
+['WGS84', 65, 3, '13 19:30', 2.6563, '11 04:00', 2.8256, '12062', np.float64(63.5), 174.5496, 3.598961, 0.8739]
+['WGS84', 65, 3, '13 20:00', 3.2603, '', '', '', '', '', '', '']
+['WGS84', 65, 3, '13 20:30', 3.4713, '', '', '', '', '', '', '']
+['WGS84', 65, 3, '13 21:00', 3.4619, '', '', '', '', '', '', '']
+['WGS84', 65, 3, '13 21:30', 0.599, '11 04:30', 1.6611, '12062', np.float64(65.0), 171.6601, 3.433201, 3.1623]
+['WGS84', 65, 3, '13 22:00', 0.1996, '11 05:00', 0.1098, '12062', np.float64(65.0), 171.7221, 3.434442, 3.1454]
+['WGS84', 65, 3, '13 22:30', 6.2094, '', '', '', '', '', '', '']
+['WGS84', 65, 3, '13 23:00', 9.3362, '', '', '', '', '', '', '']
+['WGS84', 65, 3, '13 23:30', 9.2799, '', '', '', '', '', '', '']
+['WGS84', 65, 3, '14 00:00', 9.5233, '', '', '', '', '', '', '']
+first A launch cap 999 2026-12-11 07:00:00+00:00 radius km, approach km, min pickup kt, signed spare km [158.82052 -36.12397 -39.01076  44.23146]
+first 12062 launch cap 999 2026-12-11 07:00:00+00:00 radius km, approach km, min pickup kt, signed spare km [161.87912 -36.12075 -39.00728  44.20256]
+first A launch cap 3 2026-12-11 07:00:00+00:00 radius km, approach km, min pickup kt, signed spare km [158.82052 -36.12397 -39.01076  44.23146]
+first 12062 launch cap 3 2026-12-11 07:00:00+00:00 radius km, approach km, min pickup kt, signed spare km [161.87912 -36.12075 -39.00728  44.20256]
+ellipsoid 4096 2
+sphere 4096 3
+nm 4096 0
+injections, far, scrambled pass 4096 4096 11
+fixes, maximum implied km/h 385 17.63715955184479 2026-12-14 00:00:00+00:00
+improved 0
+0 22 minimum sampled and bound 14.45705910679271 1.9572601883473197
+1 0 0 22 sphere disagrees 0
+5 0 17 5 sphere disagrees 0
+10 0 19 3 sphere disagrees 0
+25 22 0 0 sphere disagrees 0
+22 48 minimum sampled and bound 265.2292391300538 252.755965421724
+1 0 0 26 sphere disagrees 0
+5 0 0 26 sphere disagrees 0
+10 0 0 26 sphere disagrees 0
+25 0 0 26 sphere disagrees 0
+48 53 minimum sampled and bound 279.46675863939174 267.0134136567383
+1 0 0 5 sphere disagrees 0
+5 0 0 5 sphere disagrees 0
+10 0 0 5 sphere disagrees 0
+25 0 0 5 sphere disagrees 0
+4096 planted, 8192 negative pairs, 4096 swapped axes
+ellipsoid [9.27988 9.5233 ] [80.17676 80.63635]
+5 prior 7 382 new 1 permuted final 1 median count 0.0
+6 prior 6 382 new 1 permuted final 0 median count 0.0
+sphere [9.26029 9.5031 ] [80.13355 80.59507]
+5 prior 7 382 new 1 permuted final 1 median count 0.0
+6 prior 6 382 new 1 permuted final 0 median count 0.0
+nm [9.25404 9.49668] [80.13355 80.59507]
+5 prior 7 382 new 1 permuted final 1 median count 0.0
+6 prior 6 382 new 1 permuted final 0 median count 0.0
+1273 [227.67804 286.56593 270.74129 286.62649] improvements 0 0
+4096 injected routes maximum nm error 4.547473508864641e-13
+['WGS84', 65, 'any', '13 19:30', 2.6563, '11 02:30', 4.1114, '12062', np.float64(65.0), 167.7961, 3.355921, 4.2166]
+['WGS84', 65, 'any', '13 20:00', 3.2603, '11 03:00', 5.6892, '12062', np.float64(65.0), 169.4485, 3.388969, 3.7658]
+['WGS84', 65, 'any', '13 20:30', 3.4713, '11 03:30', 5.5015, '12062', np.float64(65.0), 170.9159, 3.418319, 3.3654]
+['WGS84', 65, 'any', '13 21:00', 3.4619, '11 04:00', 2.8256, '12062', np.float64(65.0), 171.0797, 3.421594, 3.3207]
+['WGS84', 65, 'any', '13 21:30', 0.599, '11 04:30', 1.6611, '12062', np.float64(65.0), 171.6601, 3.433201, 3.1623]
+['WGS84', 65, 'any', '13 22:00', 0.1996, '11 05:00', 0.1098, '12062', np.float64(65.0), 171.7221, 3.434442, 3.1454]
+['WGS84', 65, 'any', '13 22:30', 6.2094, '11 05:30', 0.9879, '12062', np.float64(65.0), 169.1823, 3.383646, 3.8384]
+['WGS84', 65, 'any', '13 23:00', 9.3362, '11 06:00', 3.4879, '12062', np.float64(65.0), 166.5098, 3.330195, 4.5676]
+['WGS84', 65, 'any', '13 23:30', 9.2799, '11 06:30', 3.1096, 'A', np.float64(65.0), 163.7467, 3.274934, 5.3215]
+['WGS84', 65, 'any', '14 00:00', 9.5233, '11 07:00', 0.0052, 'A', np.float64(65.0), 159.3669, 3.187338, 6.5165]
+['WGS84', 65, 3, '13 19:30', 2.6563, '11 04:00', 2.8256, '12062', np.float64(63.5), 174.5496, 3.598961, 0.8739]
+['WGS84', 65, 3, '13 20:00', 3.2603, '', '', '', '', '', '', '']
+['WGS84', 65, 3, '13 20:30', 3.4713, '', '', '', '', '', '', '']
+['WGS84', 65, 3, '13 21:00', 3.4619, '', '', '', '', '', '', '']
+['WGS84', 65, 3, '13 21:30', 0.599, '11 04:30', 1.6611, '12062', np.float64(65.0), 171.6601, 3.433201, 3.1623]
+['WGS84', 65, 3, '13 22:00', 0.1996, '11 05:00', 0.1098, '12062', np.float64(65.0), 171.7221, 3.434442, 3.1454]
+['WGS84', 65, 3, '13 22:30', 6.2094, '', '', '', '', '', '', '']
+['WGS84', 65, 3, '13 23:00', 9.3362, '', '', '', '', '', '', '']
+['WGS84', 65, 3, '13 23:30', 9.2799, '', '', '', '', '', '', '']
+['WGS84', 65, 3, '14 00:00', 9.5233, '', '', '', '', '', '', '']
+bounds.csv: OK
+centres.csv: OK
+contacts.csv: OK
+edges.csv: OK
+positions.csv: OK
+samples.csv: OK
+sites.csv: OK
+southern.csv: OK
+timing.csv: OK
+fixes.npz: OK
+edits.txt: OK
+source.txt: OK
+sensitivity.py: OK
+sensitivity.txt: OK
+first A launch cap 999 2026-12-11 07:00:00+00:00 radius km, approach km, min pickup kt, signed spare km [158.82052 -36.12397 -39.01076  44.23146]
+first 12062 launch cap 999 2026-12-11 07:00:00+00:00 radius km, approach km, min pickup kt, signed spare km [161.87912 -36.12075 -39.00728  44.20256]
+first A launch cap 3 2026-12-11 07:00:00+00:00 radius km, approach km, min pickup kt, signed spare km [158.82052 -36.12397 -39.01076  44.23146]
+first 12062 launch cap 3 2026-12-11 07:00:00+00:00 radius km, approach km, min pickup kt, signed spare km [161.87912 -36.12075 -39.00728  44.20256]
+CLEAN_REPLAY_DONE

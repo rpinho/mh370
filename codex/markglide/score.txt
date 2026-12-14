@@ -1,0 +1,16 @@
+ellipsoid 4096 2
+sphere 4096 3
+nm 4096 0
+new speed and heading [9.51401971] [78.99191084]
+mean 195.1 195.5 True
+recent 202.7 202.6 True
+stop 8810.0 8791.7 False
+half 4437.3 4428.2 False
+last 5 kt [9.33619501 9.27988069 9.52330429 9.65477895 9.51401971] last 5 headings [79.99804803 80.17676487 80.63635349 79.99398734 78.99191084]
+10 max stop per half hour at ±150m 3.132 across interior fix 6.096
+12.2 max stop per half hour at ±150m 7.977 across interior fix 15.816
+15 max stop per half hour at ±150m 12.088 across interior fix 24.064
+18 max stop per half hour at ±150m 15.073 across interior fix 30.053
+20 max stop per half hour at ±150m 16.566 across interior fix 33.048
+25 max stop per half hour at ±150m 19.253 across interior fix 38.438
+30 max stop per half hour at ±150m 21.044 across interior fix 42.032

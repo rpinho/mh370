@@ -1,0 +1,13 @@
+file,positions,near,utm_disagreements,refined_disagreements
+coarse-both,2008154,44,1,0
+coarse-cur,16180,0,0,0
+coarse-high,1556194,36,1,0
+coarse-replica,1009069,18,0,0
+coarse-wave,984784,15,0,0
+coarse-wind,1088754,37,0,0
+fine-both,1447290,21,0,0
+fine-cur,26215,0,0,0
+fine-high,1483938,38,0,0
+fine-replica,886842,12,1,0
+fine-wave,893899,12,0,0
+fine-wind,960300,38,2,0

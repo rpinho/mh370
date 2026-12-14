@@ -1,0 +1,10 @@
+2014 U NCEP-NCAR Reanalysis 1, created 2013/12 by Hoop (netCDF2.3), Individual Obs, float32, 2014-01-01T00..2014-12-31T18
+2015 U NCEP-NCAR Reanalysis 1, created 2013/12 by Hoop (netCDF2.3), Individual Obs, float32, 2015-01-01T00..2015-12-31T18
+U valid 00/12 UTC omitted by cache. midpoint interpolation on omitted timestamps, rms 1.48529 m/s, median 0.85000 m/s, p90 2.30000 m/s.
+2014 V NCEP-NCAR Reanalysis 1, created 2013/12 by Hoop (netCDF2.3), Individual Obs, float32, 2014-01-01T00..2014-12-31T18
+2015 V NCEP-NCAR Reanalysis 1, created 2013/12 by Hoop (netCDF2.3), Individual Obs, float32, 2015-01-01T00..2015-12-31T18
+V valid 00/12 UTC omitted by cache. midpoint interpolation on omitted timestamps, rms 1.69177 m/s, median 0.90000 m/s, p90 2.55000 m/s.
+2014-03-08T00 12h index 3/4, valid 2014-03-07T18 / 2014-03-08T06, ref 2014-03-07T12 / 2014-03-08T00. Exact 6h index 1.
+2015-01-01T00 12h index 601/602, valid 2014-12-31T18 / 2015-01-01T06, ref 2014-12-31T12 / 2015-01-01T00. Exact 6h index 1197.
+2015-07-29T00 12h index 1019/1020, valid 2015-07-28T18 / 2015-07-29T06, ref 2015-07-28T12 / 2015-07-29T00. Exact 6h index 2033.
+All 4144 GRIB messages, global scalar values 74790912, cached scalars 3201120.

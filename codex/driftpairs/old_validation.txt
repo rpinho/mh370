@@ -1,0 +1,9 @@
+wet min/max fraction, mask flips 0.8837065637065638 0.8837065637065638 0
+30 current 26 303.26 5 closer than shortcut 7
+30 shortcut 26 217.65 8 closer than shortcut 0
+30 current_wave 26 193.71 5 closer than shortcut 12
+30 wave 26 298.76 2 closer than shortcut 7
+90 current 24 562.32 3 closer than shortcut 11
+90 shortcut 24 684.94 1 closer than shortcut 0
+90 current_wave 24 465.82 1 closer than shortcut 16
+90 wave 24 741.82 1 closer than shortcut 13

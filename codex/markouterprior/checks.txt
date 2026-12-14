@@ -1,0 +1,5 @@
+distance controls 0.0 119.99 inside 120 m 4096
+distance controls 120.01 700 inside 120 m 0
+scrambled pairs within threshold 0
+4096 each overlap positives, island negatives, touching negatives
+4096 barriers and reconnects and truncations

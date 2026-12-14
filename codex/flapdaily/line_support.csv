@@ -1,0 +1,4 @@
+panel,visible,scrambled_n,false_positive,injections,detected,accepted
+low,0.6901408451,5000,0,2500,1,False
+high,0.6713615023,5000,0,2500,1,False
+either,0.8356807512,5000,0,2500,1,True

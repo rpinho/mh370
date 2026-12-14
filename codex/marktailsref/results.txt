@@ -1,0 +1,61 @@
+Synthetic projection 8192/8192 exact incl signs, no mismatched radius pairs passed.
+4096 synthetic latitude slopes means null/planted/permuted [-1.300e-03  7.487e-01  2.000e-04]
+Half-step max difference across_nm 2.65e-05
+Half-step max difference along_sw_nm 7.15e-05
+Half-step max difference turn_deg 0.0001985
+Reference 150 original Model A rows matched exactly in across, range, time and flags
+Model C 2000 original scalar-only p05/50/95 NM [ 84.134   98.422  113.3477]
+WGS84 endpoint inverse checks 300/300. No solver flags in original or mirrored runs 0.0 0.0
+positive n 150 exceeding one full unwrapped turn 49
+across_nm min/05/50/95/99/max [ -2.5683   0.3303  11.9079  95.7267 104.4293 115.9955]
+along_sw_nm min/05/50/95/99/max [-10.5201   4.512   21.7933  56.5395  64.9694  68.8971]
+range_nm min/05/50/95/99/max [  3.0192   7.7966  30.4961  99.8659 110.084  116.0021]
+turn_deg min/05/50/95/99/max [ -4.5852  37.0461 259.1958 597.9193 687.6731 729.9973]
+abs tangent 05/50/95 [ 4.7104 21.7933 56.5395] abs tangent > abs projection 90
+cut / count within strip / disk 10 61 16
+cut / count within strip / disk 25 96 64
+cut / count within strip / disk 50 110 93
+Pearson across/along, across/latitude, along/latitude [0.2461 0.154  0.3647]
+abs tangent for |across|<=10 [ 4.2284 14.4283 36.9914] max 54.3991
+negative n 150 exceeding one full unwrapped turn 50
+across_nm min/05/50/95/99/max [ -3.1737  -0.8833  11.598   94.5074 102.4944 115.2852]
+along_sw_nm min/05/50/95/99/max [-80.8728 -73.6034 -35.8237 -17.694  -12.4937  -5.0441]
+range_nm min/05/50/95/99/max [ 14.6525  19.7779  44.8119 102.7533 116.1065 117.9519]
+turn_deg min/05/50/95/99/max [-734.277  -597.7941 -261.2756  -38.7282  -13.2711   -4.7921]
+abs tangent 05/50/95 [17.694  35.8237 73.6034] abs tangent > abs projection 117
+cut / count within strip / disk 10 68 0
+cut / count within strip / disk 25 99 20
+cut / count within strip / disk 50 111 78
+Pearson across/along, across/latitude, along/latitude [-0.2227  0.1819  0.2329]
+abs tangent for |across|<=10 [17.4231 30.234  58.4669] max 63.87
+equal n 300 exceeding one full unwrapped turn 99
+across_nm min/05/50/95/99/max [ -3.1737  -0.2161  11.6755  95.5901 103.5441 115.9955]
+along_sw_nm min/05/50/95/99/max [-80.8728 -68.2078  -7.7821  53.6896  62.7342  68.8971]
+range_nm min/05/50/95/99/max [  3.0192   8.8037  37.8873 101.5107 115.694  117.9519]
+turn_deg min/05/50/95/99/max [-734.277  -554.639    -4.6887  551.3975  678.9777  729.9973]
+abs tangent 05/50/95 [ 5.2878 30.1702 68.3527] abs tangent > abs projection 207
+cut / count within strip / disk 10 129 16
+cut / count within strip / disk 25 195 84
+cut / count within strip / disk 50 221 171
+Pearson across/along, across/latitude, along/latitude [0.0301 0.1678 0.1416]
+abs tangent for |across|<=10 [ 5.0438 26.0121 54.6977] max 63.87
+across_nm array of site means for positive/negative signs [[24.351 25.386 30.118 26.493 27.518 27.499]
+ [24.528 24.678 27.696 24.498 25.336 24.741]]
+balanced signs [24.44  25.032 28.907 25.495 26.427 26.12 ]
+mean paired south minus north differences by sign [3.147 0.213]
+along_sw_nm array of site means for positive/negative signs [[ 33.076  29.488  25.08   21.884  18.084  16.087]
+ [-30.165 -33.013 -38.73  -39.384 -42.33  -44.136]]
+balanced signs [  1.455  -1.763  -6.825  -8.75  -12.123 -14.025]
+mean paired south minus north differences by sign [-16.989 -13.971]
+range_nm array of site means for positive/negative signs [[47.13  44.565 43.791 39.032 36.983 35.774]
+ [44.637 46.903 52.742 51.779 54.542 55.838]]
+balanced signs [45.884 45.734 48.266 45.406 45.762 45.806]
+mean paired south minus north differences by sign [-11.356  11.201]
+Matched endpoint separations p05/50/95 NM [ 26.1018  54.919  129.7355]
+SW 40S minus 20S, mean/95% paired MC bootstrap -15.47995 [-15.8713 -15.1052]
+SW per northward degree mean slope/95% MC bootstrap 0.77126 [0.7532 0.7898]
+8192 scrambled sites 95% slope interval, count as extreme [-0.0666  0.0685] 0
+Calm endpoints max abs sign-balanced SW (nm) 3.304023721284466e-13
+Paired actual median and disk <=25 37.88726 84
+8192 within-site pair shuffles 2.5/50/97.5 median and disk counts [43.1442 45.8275 48.7383] [57. 66. 75.]
+shuffled median <= actual, counts >= actual 0 0

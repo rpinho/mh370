@@ -1,0 +1,31 @@
+{
+  "": {
+    "url": "https://oceandata.sci.gsfc.nasa.gov/opendap/VIIRS/L3SMI/",
+    "status": 200,
+    "children": [
+      "2011",
+      "2012",
+      "2013",
+      "2014",
+      "2015",
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+    ]
+  },
+  "2011/": {
+    "url": "https://oceandata.sci.gsfc.nasa.gov/opendap/VIIRS/L3SMI/2011/",
+    "status": 200,
+    "children": [
+      "1221"
+    ]
+  }
+}

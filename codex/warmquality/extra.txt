@@ -1,0 +1,35 @@
+synthetic control counts rough 3,2,5 then step 30,20,45, strict 30 and relative smooth 390170
+unmodified [0 0 0 0 0 0 0 0]
+flat [4096 4096 4096    0    0    0    0 4096]
+blur1 [4096 4096 4096    0    0    0    0 3986]
+blur2 [4096 4096 4096    0    0    0    0 4072]
+scrambled blur2 [4096 4096 4096    0    0    0    0    0]
+step60 [   0    0    0 4096 4096 4096 4096    0]
+step20 [   0    0    0   16 2262    0   12    0]
+diagonal60 [0 0 0 0 0 0 0 0]
+scrambled step [  0   0   0  51 142  10   1   0]
+synthetic control counts rough 3,2,5 then step 30,20,45, strict 30 and relative smooth 230124
+unmodified [0 0 0 0 0 0 0 0]
+flat [4096 4096 4096    0    0    0    0 4096]
+blur1 [4096 4096 4096    0    0    0    0 3985]
+blur2 [4096 4096 4096    0    0    0    0 4069]
+scrambled blur2 [4096 4096 4096    0    0    0    0    0]
+step60 [   0    0    0 4096 4096 4096 4096    0]
+step20 [   0    0    0   16 2276    0   15    0]
+diagonal60 [0 0 0 0 0 0 0 0]
+scrambled step [  0   0   0  66 154  20   2   0]
+resampled matched neighbors
+unmodified [2 0 6 0 0 0 0 2]
+flat [4096 4096 4096    0    0    0    0 4096]
+blur1 [4096 4071 4096    0    1    0    0 3657]
+blur2 [4096 4096 4096    0    0    0    0 3772]
+scrambled blur2 [3220 2548 3703    0    1    0    0    0]
+step60 [  62   45  119 4096 4096 4092 4096   36]
+step20 [   2    0    6   30 2334    0   21    2]
+diagonal60 [ 65  49 112   0   0   0   0  39]
+scrambled step [ 14   9  19  50 171  12   0   1]
+metrics clip flat dark stripe smooth3 smooth2 smooth5 step30 step20 step45 strict relative
+center [0 0 0 0 0 0 0 0 0 0 0 0] matched [0 0 0 0 2 0 7 0 0 0 0 1]
+center min rough max edge 6.0 14.0
+all min rough max edge 3.0 17.0
+shifts of 729 >= center [729 729 729 729 729 729 729 729 729 729 729 729] nonzero [  0   0   0   0 162   0 405   0   0   0   0  81] max [0 0 0 0 1 0 3 0 0 0 0 1]

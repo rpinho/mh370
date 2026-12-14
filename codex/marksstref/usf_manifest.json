@@ -1,0 +1,58 @@
+{
+  "All_Drifters_Simulated_Trajectories_fromApr5.csv": {
+    "file_id": "758d2e02-e5b9-4287-8a20-ca6d01f4b2d0",
+    "sha256": "3fa54216924b292cf8b2a47ffb3c2ba09a5af2d58293baf83c35c3d8b116a8aa"
+  },
+  "All_Drifters_Simulated_Trajectories_fromFeb25.csv": {
+    "file_id": "b38d27f7-5f4e-4bd6-926f-20335f32d343",
+    "sha256": "0a51063fbd2eddc022b8393c8fe2eae7983ba690418a3fc1c1f7bba21d5821e1"
+  },
+  "All_Drifters_Simulated_Trajectories_fromJan17.csv": {
+    "file_id": "6611c1af-f03f-4d3c-8ba2-f71c8c082b06",
+    "sha256": "ebb086d9178270bbada440642102cf3041b0e468e8bf6f566683a8e6039784c6"
+  },
+  "DTWscore_fromApr5.csv": {
+    "file_id": "4019201a-7891-492f-b8f9-2cd7e1c5a274",
+    "sha256": "d7463139f88e06188ebacd1297d802e4b8bbfbffe44f389c560c197d4f24de8a"
+  },
+  "DTWscore_fromFeb25.csv": {
+    "file_id": "52895c04-3263-4c5c-a1f3-66e12fb7f678",
+    "sha256": "badcb62f8cef43ab317b20d9339f3baa31faa6571e2787edd6ba7064f771d294"
+  },
+  "DTWscore_fromJan17.csv": {
+    "file_id": "c2f8b1ad-93fd-495f-9092-a8adcfd48a92",
+    "sha256": "b7aef88071686a7e60ecd55e7b6c9a62a2a4887d4603fb88d26f287634674845"
+  },
+  "Feb25_animation.mp4": {
+    "file_id": "a5a21a93-1546-4bf2-86a8-267555afeb55",
+    "sha256": "8fdfb02c9abbc26209ec0bf913f2b28e799536f2af0ef466cc49f849f2ce9589"
+  },
+  "Isotope_day_interpolate.csv": {
+    "file_id": "a0c09585-a09b-4c18-9ae8-291af1eb0f64",
+    "sha256": "bc9806f071e54697811ae3bf91c0ff481d598a5792d579bae03f9a1c8a32e194"
+  },
+  "Isotope_day2.csv": {
+    "file_id": "0788a0aa-a8b4-4d35-9fc1-4cdbd1c4222e",
+    "sha256": "5539161374130f143f6f822e658119ea0eb174e96fc27d4f3fc2991c926f4f29"
+  },
+  "Lepas supplemental Commons.docx": {
+    "file_id": "4a5032eb-4776-41a2-a2b4-5642c20b1157",
+    "sha256": "b0f120ea056d93db861416e38737fc01c8f545b4b7dc7aa88db118ba91d17340"
+  },
+  "ReadMe dynamic time warping.docx": {
+    "file_id": "cf7a5888-87b6-4403-9404-7cfbfe0b23ed",
+    "sha256": "0662a32c050c5ba283a8584b99dae4611ab110cf336ddbb394d43d89660c534c"
+  },
+  "ReadMe isotope temperature.docx": {
+    "file_id": "c19b7154-694b-4532-a9ce-0c9245069a5e",
+    "sha256": "61220ef88c35aecccdaace67e8c97ec97449aa915a2b385d1ad44834c2e64fe6"
+  },
+  "ReadMe simulated trajectories.docx": {
+    "file_id": "4c8088a0-16a8-42d5-94bc-6b6c76eaf351",
+    "sha256": "5b50f4cda762407a4a4a25b1b863d1bf7170f1fd7952caa79511c73319822e08"
+  },
+  "ReadMe supplemental files.docx": {
+    "file_id": "51f7e5d3-1a35-45c5-a17d-480264da5109",
+    "sha256": "6e622addcca076c63a89b0940fc68c71de321e3c992c8bc340abb7cd62df1965"
+  }
+}

@@ -1,0 +1,16 @@
+3 1 3672 min scale 2.9803 frequency matches 181 joint minimum 4.48
+3 2 3672 min scale 2.9669 frequency matches 164 joint minimum 4.48
+3 4 3600 min scale 2.9669 frequency matches 81 joint minimum 4.4825
+4 1 1944 min scale 3.169 frequency matches 0 joint minimum 9999.0
+4 2 1800 min scale 3.1813 frequency matches 0 joint minimum 9999.0
+4 4 1692 min scale 3.1813 frequency matches 0 joint minimum 9999.0
+5 1 1296 min scale 2.508 frequency matches 403 joint minimum 3.875
+5 2 1224 min scale 2.5106 frequency matches 416 joint minimum 3.875
+5 4 1224 min scale 2.5106 frequency matches 415 joint minimum 3.875
+6 1 1476 min scale 3.6099 frequency matches 0 joint minimum 9999.0
+6 2 1548 min scale 3.5978 frequency matches 0 joint minimum 9999.0
+6 4 1548 min scale 3.5978 frequency matches 0 joint minimum 9999.0
+10 1 1836 min scale 4.0048 frequency matches 0 joint minimum 9999.0
+10 2 1836 min scale 4.0155 frequency matches 0 joint minimum 9999.0
+10 4 1836 min scale 4.0155 frequency matches 0 joint minimum 9999.0
+30204 0

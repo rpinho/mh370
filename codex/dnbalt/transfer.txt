@@ -1,0 +1,33 @@
+April raw counts >4095 2 nonfinite 0
+scans excluded invalid 1
+0 0 held-out n 80800 absolute errors med,99,max [2.65536073e-08 2.78949963e-07 1.50169867e-05] over 1e-4 0
+focus errors all rows ±5 cols [2.37399087e-08 2.20783826e-07 4.09253277e-07]
+counterfactual Mar7 using Apr24 slope/intercept [[0.16796779 0.9137239  0.11262035]
+ [0.19874906 0.47688574 0.28369391]]
+bg,scale,center and lower and fmean z [ 0.22375   0.059772 11.543453  4.235029 -1.396243]
+0 1 held-out n 80800 absolute errors med,99,max [2.85585324e-08 2.85940695e-07 4.20035727e-06] over 1e-4 0
+focus errors all rows ±5 cols [2.50618282e-08 2.74418117e-07 9.54274523e-07]
+counterfactual Mar7 using Apr24 slope/intercept [[0.16796779 0.91372392 0.11262031]
+ [0.19874906 0.47688573 0.28369388]]
+bg,scale,center and lower and fmean z [ 0.22375   0.059772 11.543456  4.235029 -1.396244]
+0 None all n 161600 absolute errors med,99,max [2.78805743e-08 2.82870571e-07 1.57402891e-06] over 1e-4 0
+focus errors all rows ±5 cols [2.37883304e-08 2.39408049e-07 8.57100048e-07]
+counterfactual Mar7 using Apr24 slope/intercept [[0.16796779 0.91372391 0.11262034]
+ [0.19874906 0.47688574 0.28369391]]
+bg,scale,center and lower and fmean z [ 0.22375   0.059772 11.543456  4.23503  -1.396244]
+in training range of April counts 5 of 121
+threshold levels excess fraction fmean 0.366877 -0.120955
+bounds [[361. 363. 363.]
+ [363. 364. 364.]] [[387. 389. 392.]
+ [384. 394. 431.]]
+gain [[0.02778225 0.02778225 0.02778225]
+ [0.02773377 0.02773377 0.02773377]] offset [[350.95413351 350.11123886 349.94632096]
+ [350.83368088 350.80487217 350.77081327]]
+wrong row, col, time abs >.01 0.8978589108910892 0.8937252475247525 0.903285891089109
+scans excluded invalid 1
+1 0 held-out n 80800 absolute errors med,99,max [2.87701516e-08 2.06874833e-07 5.15223347e-06] over 1e-4 0
+focus errors all rows ±5 cols [2.82403896e-08 1.59688902e-07 2.30535409e-07]
+1 1 held-out n 80800 absolute errors med,99,max [2.81800645e-08 2.08615407e-07 2.05868612e-05] over 1e-4 0
+focus errors all rows ±5 cols [2.87878716e-08 1.69082882e-07 6.80730048e-07]
+1 None all n 161600 absolute errors med,99,max [2.83515780e-08 2.05456272e-07 1.05565872e-06] over 1e-4 0
+focus errors all rows ±5 cols [2.82709305e-08 1.59811129e-07 3.51072009e-07]

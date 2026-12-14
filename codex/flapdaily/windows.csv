@@ -1,0 +1,9 @@
+start,end,calendar,kind,aircraft_track,POD,cells,km2,south_km2
+2014-03-28,2014-03-29,chart labels,conditional first visible interval,False,,299,7785.71594,0
+2014-03-28,2014-03-30,chart labels,conditional first visible interval,False,,272,7069.604637,0
+2014-03-28,2014-03-31,chart labels,conditional first visible interval,False,,10,260.5956877,0
+2014-03-28,2014-04-01,chart labels,conditional first visible interval,False,,23,598.5565313,0
+2014-03-29,2014-04-01,chart labels,conditional first visible interval,False,,265,6838.952546,0.05512820649
+2014-03-30,2014-03-31,chart labels,conditional first visible interval,False,,161,4201.258059,0
+2014-03-30,2014-04-01,chart labels,conditional first visible interval,False,,1518,39176.1567,1756.385343
+2014-03-31,2014-04-01,chart labels,conditional first visible interval,False,,466,11802.76402,11648.61075

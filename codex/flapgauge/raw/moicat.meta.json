@@ -1,0 +1,5 @@
+{
+  "key": "moicat",
+  "source": "https://moigeonetwork.mu/",
+  "error": "HTTPSConnectionPool(host='moigeonetwork.mu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='moigeonetwork.mu', port=443) at 0x10728caa0>, 'Connection to moigeonetwork.mu timed out. (connect timeout=30)'))"
+}

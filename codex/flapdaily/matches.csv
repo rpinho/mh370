@@ -1,0 +1,8 @@
+tolerance,permutations,calendar_order
+0.05,0,False
+0.1,0,False
+0.2,0,False
+0.3,0,False
+0.5,108,False
+0.6,720,True
+0.8,720,True

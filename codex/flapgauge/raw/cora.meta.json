@@ -1,0 +1,9 @@
+{
+  "key": "cora",
+  "source": "https://data.marine.copernicus.eu/product/INSITU_GLO_PHY_UV_DISCRETE_MY_013_044/description",
+  "status": 200,
+  "url": "https://data.marine.copernicus.eu/product/INSITU_GLO_PHY_UV_DISCRETE_MY_013_044/description",
+  "ctype": "text/html; charset=utf-8",
+  "length": 138157,
+  "sha256": "a6eb9d44d8e7edbbfd570e06ef4df2e4667070855a0c1fdbc546b4cf60180dc5"
+}

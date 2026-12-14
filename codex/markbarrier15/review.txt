@@ -1,0 +1,9 @@
+Fine mid crossings at 2 cm samples [[16, '653150', 787.1310348, np.float64(3731.0), 29, 1, np.float64(94.20950655058076), np.float64(-34.27501501908678)], [16, '653150', 787.1310348, np.float64(3732.0), 29, 1, np.float64(94.20951419987243), np.float64(-34.27500862021019)], [16, '653150', 787.1310348, np.float64(3733.0), 30, 1, np.float64(94.20952184916294), np.float64(-34.27500222133312)]]
+line direct clearances [(1, 124.88), (5, 124.44), (9, 617.76), (14, 110.87), (15, 110.87), (16, 97.06), (17, 168.51), (18, 124.44)]
+midline 64 max bound 36
+midline 32 max bound 42
+midline 16 max bound 61
+midline crossings total 40 distinct 39
+four run census [41308.   883.  1338.   625.   362.   209.] 1247.5
+eight run census [40776.   853.  1308.   613.   362.   209.] 1247.5
+all run census [45423.  1621.  2924.  1769.  1229.   469.] 2237.5

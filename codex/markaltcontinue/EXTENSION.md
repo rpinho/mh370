@@ -1,0 +1,3 @@
+# Adaptive challenge to the 180 s low traverse
+
+The first grid in link.py admitted case 4 at free chart phase, but only after holding level at about 15.5 m for minutes. An exact height rounding stress nearly passed at 303.5 s. Try replacing the hold with an unpowered zoom climb, explicitly keeping positive lift, wing-level attitude after roll-out, speed and force bounds. Test a straight path first and then turning during climb if needed. Compare both clocks. Supplement the inherited ±0.499 ft PCHIP test by common yaw, then ±0.5° separate perturbations if required. Independently check a selected example against the two radio channels and both orbits. Keep the free-phase and edited-input results separate.

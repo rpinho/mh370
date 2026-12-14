@@ -1,0 +1,7 @@
+# Private primary-source audit
+
+Freeze a single example at longitude 92.4070625 E, latitude 35.8235625 S. Prior mark18sources records a 240 m chart-edge coincidence. Contrast a genuinely accepted 2018 sonar observation at the example against aggregate completion or an incidental surface visit covering neither precise navigation nor quality. Do not refit chart geometry.
+
+Search the primary national 2018 investigation and appendices, project records from the operator and public technical or archival releases. Search both for affirmative and negative dispositions. Treat weekly charts, site boxes, reused or modified versions and vessel positions as dependent context. No direct evidence unless 2018 acquisition, a localizable underwater footprint and an explicit quality disposition for that footprint can all be linked. Distinguish technical and administrative acceptance. Identify weaker individual observations separately. Check false friends against the earlier campaign and outside-site examples. No inference from absence of a public hit to absence of a pass.
+
+Catalogue candidate records and URLs, hash, page count and check operative passages visually. Use two independent text or document searches and test candidate recognition and coordinate conversion on at least 4096 injections, scrambled and displaced controls. Preserve negatives and blind spots. Replay from a local clone with frozen source hashes. Local-only, no reports released or contacts.

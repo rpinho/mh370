@@ -1,0 +1,13 @@
+geometric control 0 4096 1643
+geometric control 0.3333333333333333 4096 1864
+affine 10 0 (7629, (-3.961631580651215e-05, (np.int64(496), np.int64(562), np.int64(9), np.int64(3))))
+affine 10 0.3333333333333333 (-999, (-0.8233232704095137, (np.int64(496), np.int64(562), np.int64(9), np.int64(3))))
+affine 12 0 (5266, (-3.287902407222987e-05, (np.int64(496), np.int64(562), np.int64(9), np.int64(3))))
+affine 12 0.3333333333333333 (-999, (-0.4595215423513004, (np.int64(496), np.int64(562), np.int64(9), np.int64(3))))
+affine 15 0 (2275, (-8.904086171312997e-05, (np.int64(497), np.int64(562), np.int64(9), np.int64(3))))
+affine 15 0.3333333333333333 (8856, (-4.674356156542103e-05, (np.int64(497), np.int64(562), np.int64(9), np.int64(3))))
+affine 20 0 (-1, (0.40275891265785546, (np.int64(497), np.int64(562), np.int64(9), np.int64(3))))
+affine 20 0.3333333333333333 (8546, (-6.773671486470789e-05, (np.int64(497), np.int64(562), np.int64(9), np.int64(3))))
+event departure required m 1 3949.43
+event departure required m 32 6702.34
+event departure required m 256 6724.934

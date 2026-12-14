@@ -1,0 +1,9 @@
+file,url,bytes,sha256,day0,day1,exact
+u201403,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_u_2014_03.nc.dods?u[0:1:30][0:1:0][269:1:789][299:1:1219],59512453,821bc16950b1685442603710a2844ec491ee74b775772f36bea5af68ed01fdd2,-6.5,23.5,332871
+v201403,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_v_2014_03.nc.dods?v[0:1:30][0:1:0][269:1:789][299:1:1219],59512453,bf7bd077bd0435c7235095396b391537b4df7302d9af4072110ab955e3673553,-6.5,23.5,332871
+u201404,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_u_2014_04.nc.dods?u[0:1:29][0:1:0][269:1:789][299:1:1219],57593081,16ab04cb7622079ea370eb1ec29646cb2eff9dd075c7369fc753e46f8d48583c,24.5,53.5,302610
+v201404,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_v_2014_04.nc.dods?v[0:1:29][0:1:0][269:1:789][299:1:1219],57593081,6ea655dffc85e5e310c918078c4ad66f6e79fa0d6ae5d43e90f2202681610c65,24.5,53.5,302610
+u201405,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_u_2014_05.nc.dods?u[0:1:30][0:1:0][269:1:789][299:1:1219],59512453,efbd38553410ee458f32e9f7c37ac3bae6e2c9c0217de54f9a2ac62b02961845,54.5,84.5,332871
+v201405,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_v_2014_05.nc.dods?v[0:1:30][0:1:0][269:1:789][299:1:1219],59512453,f2b3773da82f0ccedf5e1d40293f1a3ab5d0747ebabd71b6e356197a06346cc6,54.5,84.5,332871
+u201406,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_u_2014_06.nc.dods?u[0:1:29][0:1:0][269:1:789][299:1:1219],57593081,0868909a75766bd4fae8979f34c9c8eda53e54379bb3324b1c45fbb4fc297039,85.5,114.5,302610
+v201406,https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_v_2014_06.nc.dods?v[0:1:29][0:1:0][269:1:789][299:1:1219],57593081,95704b743c0aff2c27dabc53651b34c1a2328e5f86b1c12d42b37c9edc335aea,85.5,114.5,302610

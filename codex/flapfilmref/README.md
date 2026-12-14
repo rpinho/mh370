@@ -1,0 +1,36 @@
+# Independent movie check, 8 February 2017
+
+**The flaperon moved about 10 cm/s faster than the undrogued proxy in each half. Subtracting the two velocity vectors instead yields almost 12 cm/s. Their directions differ.** Report Fig 2.3.1 shows the measured flaperon leeway left of the wave proxy in both halves and right of downwind in the second. Fig 3.1 describes applying the modeling angle to an extra vector left of downwind. Conflating these three angles changes both speed and direction.
+
+Private field-test audit. The modified part was a second genuine Boeing 777 flaperon cut to resemble the recovered one. This trial did not use the recovered part. No trajectory inference or independent oceanic validation. Only two sources, archived copies of work/flapfieldtrial/raw/fieldfilm.mp4 and work/flapsorties/src/raw/drift2.pdf, Griffin, Oke and Jones (2017), The search for MH370 and ocean surface drift – Part II. No other work or results used. Pre-extraction protocols daaecd4, 77b4da3, and the explicitly later report-aligned timing addition bbd320e.
+
+## Results
+
+Let F, U and D be ground velocity of the modified genuine flaperon, the three red undrogued buoy mean and the three blue 1 m drogued buoy mean. L=F−D estimates total leeway relative to shallow water. W=U−D is a wave/Stokes drift proxy. E=F−U=L−W is the extra vector. Bearings indicate direction **toward**, clockwise from true north. Relative angles here are positive left as in Fig 2.3.1. The reference wind points downwind. A meteorological from-direction must first be reversed.
+
+|Report-aligned field interval UTC+10|12:14–12:34|12:34–12:54|
+|---|---:|---:|
+|L speed, bearing|21.43 cm/s, 208.6°|23.51 cm/s, 220.4°|
+|W speed, bearing|11.90 cm/s, 234.2°|12.58 cm/s, 236.1°|
+|Scalar speed increment, magnitude L minus magnitude W|9.52 cm/s|10.93 cm/s|
+|E speed, bearing|11.86 cm/s, 183.0°|11.90 cm/s, 203.8°|
+|L left of W|25.6°|15.7°|
+|E left of W|51.2°|32.3°|
+|L left of downwind, report Fig 2.3.1|about +7°|about −14°|
+|L left of downwind, cyan circle minus D proxy|+4.4°|−11.5°|
+|E left of downwind, cyan circle minus D proxy|+30.1°|+5.1°|
+
+The report gives the best available local wind reference. The magenta points at trial 12.2.1 and 12.2.2 indicate winds ~7.2 and 9.0 m/s at 3 m. Its reconstructed leeway speeds are 21.35 and 23.48 cm/s and offsets from W about 27° and 15°. Marker overlap and finite figure resolution warrant roughly 2° tolerance. The movie's sparse cyan wind arrows give L offsets of +8.2° and −9.7°, with obscured arrowheads and changing wind. Arrows are a diagnostic only. The displayed single mean 8.4 m/s cannot recover either half. There was no direct measurement of the wave field (report p. 8), and the measured W includes differences among instruments and regions of flow. A narrow surface-current shear layer would also affect these subtractions. The two adjacent halves share a midpoint and conditions.
+
+## Why applying 20° to the wrong vector matters
+
+The report describes angle of total L against U−D in Fig 2.3.1 panel 3, while its Fig 3.1 caption explicitly applies the modeled angle to the extra leeway relative to the wind. For a model with water current D and a separate baseline W, the latter interpretation gives D + W + 0.10 R_left(20°) unit(downwind), in m/s. If currents already include the baseline, adding it again double counts it. When downwind points west, a left rotation points south of west. Applying 20° directly to total water-relative speed, or using a wave direction instead of downwind, gives different vectors. A scalar increment of 10 cm/s is exactly the magnitude of the extra vector only for aligned nonzero vectors.
+
+A check from the film's cyan model markers gives 9.48 and 9.58 cm/s for square minus circle, about 18° and 21° left of the circle-minus-D direction. Square minus D turns only about 9°–10° left of that reference. Marker displacements remove their different starting locations. The circle models 1 m current plus 1.2% wind. It is distinct from the actual red buoy mean. Using observed W as a baseline and the circle-based wind direction, an extra 10 cm/s at 20° left of wind leads to errors 2.67 and 3.41 cm/s vs L. Rotating the extra relative to W gives 6.15 and 3.01 cm/s. Applying 20° to the entire magnitude |W|+0.10 relative to wind gives 5.89 and 12.56 cm/s. Rotating that entire magnitude from W instead yields 2.16 and 1.97 cm/s. These in-sample checks use information from the same trial and do not select a universal law. The literal cyan square prediction uses its own modeled baseline and differs from L by 4.10 and 8.76 cm/s.
+
+## Timing, checks and limits
+
+* Presentation is 30 frames at 10 fps. Frame 0 through 18 display 12:10–12:55 at 150 s steps. 19–28 hold the last time and 29 resets. Report Fig 2.2.1 identifies 12.2 as 12:14–12:54, interpolated to indices 1.6, 9.6 and 17.6. The edge glyphs are hollow, warranting separate fully colored estimates. Primary complete-color intervals 2–9 and 9–16 give L speeds 21.26 and 23.88 cm/s, W speeds 11.83 and 12.64, left angles 25.57° and 16.18°. Same intervals from component-based marker extraction give 25.46° and 16.34°. Report-aligned OLS gives 25.96° and 15.90°. Full padded halves 0–9 and 9–18 give 27.87° and 15.65°.
+* WGS84 x scale 2.0392 m per pixel and y −2.0322. Direct endpoint inverse-geodesic check agrees below 0.01 cm/s. Varying each marker coordinate uniformly within ±2 pixels 20,000 times gives central 95% sensitivity ranges 23.34°–27.83° and 13.59°–17.76° for L left of W. Scalar increments span 8.88–10.15 and 10.31–11.57 cm/s. At ±4 pixels the angular ranges expand to 21.09°–30.08° and 11.61°–19.86°. Omitting any one drogued and any one undrogued buoy gives 20.83°–29.87° and 8.19°–20.06°. Shifting each end by up to one displayed frame gives 23.19°–28.43° and 15.44°–16.02°. These are perturbations, not physical confidence intervals. The first two red tracks merge near frames 15–16. Their identities across overlap are provisional. Their mean is insensitive to swapping.
+* 5,000 injected trajectories with a known 20° offset and jitter returned a 95th absolute error of 1.89° and 0.56 cm/s in the scalar increment. Identical offset-only tracks, stationary objects and sign tests check coordinate arithmetic. Across 5,000 time permutations the fitted E norm 99.5th percentile was 8.20 cm/s vs 11.80 cm/s true ordering. This checks sensitivity to temporal order, not a test against a physical null.
+* Offline replay via `sh replay.sh`, Python 3.12.13 with direct requirements.txt. manual.csv fixes raw per-frame pixel centers, identified with magnified frame inspection and component measurements. Columns G,R,U1–3,D1–3,C,S are genuine, replica, undrogued, drogued, model circle and square. estimates.csv and details.csv show complete-color and timing variants. timed.csv gives report-matched and alternate timebases. individual.csv gives each reference buoy, indices 2–4 undrogued, 5–7 drogued. centroids.csv and arrows.csv are independent extraction checks on the same frames. fig231.csv is a separate graphic readout from the same experiment. stress.csv and windbounds.csv preserve uncertainty and predictions.csv lists model alternatives. Tables use m/s and degrees throughout.

@@ -1,0 +1,20 @@
+# Could the terrain hide a point from two sides?
+
+**The apparent obstruction at sample 13102 depends on survey direction.** Five [catalogue records](headings.csv) within 65 km list nearly parallel headings. Looking across those headings gives 139–141° modulo 180°. Among the tested overlapping passes, no pair loses both views at those angles, even allowing ten degrees each way. The nearest record is 15.73 km away. Nothing places these specific tracks over 13102.
+
+At 34.95072°S, 92.40658°E, terrain blocks both lines of sight in **608 of 1,926** modeled configurations across all angles. None of the other 21 points has such a configuration under the same assumptions. At 50° across-track, both views are blocked for all ten tested offsets within range. At 140° both are never blocked together. These counts depend on our choices of observer height, offset and direction. They cannot measure the likelihood of an actual search miss. The point also failed the earlier [short flight test](../inequality25/REPORT.md) under its assumed deadline and still air. We have no evidence of a wreck here.
+
+## Geometry and challenges
+
+We used the [Phase 1 grid](https://pid.geoscience.gov.au/dataset/ga/122551), 150 projected metres between cell centres. For each profile we compute the observer height needed for a straight line from the seabed to clear intervening relief. Along a projected line across each bilinear cell the elevation is quadratic. We test the limiting slope at the target, grid crossings and interior extrema. For A, B and 12062 none of 360 bearings is blocked at 100 m altitude for the 500, 800 and 1,000 m horizontal offsets. At 13102, 249 bearings are blocked at 1,000 m. [Single directions](central.csv)
+
+The [second test](PAIR.md) models two vehicles or passes on opposite sides at 100 m altitude, 1,700 m apart. We sampled 180 orientations with offsets every 25 m, requiring both slant ranges within 1 km. The [ATSB report, page 59](https://www.atsb.gov.au/sites/default/files/media/5773565/operational-search-for-mh370_final_3oct2017.pdf#page=68) describes nominal deep tow spacing and shorter ranges for some AUV work. Paired coverage is hypothetical. We lack the navigation and acceptance records. Neither clear sight nor line overlap guarantees useful imagery.
+
+* Raising the target 2 m leaves 501 of 1,928 configurations blocked at 13102. Reducing spacing to 1,400 m leaves 517 of 4,086 blocked at bed level. [Results](paired.csv)
+* A cubic surface gives 681 of 1,927 blocked. Moving 100 m in 24 directions always retains some blocked pairs. Moving 250 m eliminates them in 11 of 24 directions. [Position and interpolation](attack.csv)
+* The geodesic check sampled every two metres initially disagreed on seven of 23,760 classifications. Adding evaluations near grid boundaries and close to the target brought disagreements to zero, with peak height difference 0.02003 m. [Refined comparison](refined.csv)
+* The terrain grid can miss a narrow ridge, and a spline can introduce artificial relief. Sound bending, actual height and timing, image processing, slope-dependent returns, overlapping surveys, and the size of any object remain unresolved. The [contact geometry](catalogue.csv) uses listed ranges as horizontal distances for illustration only. FE0196 has a listed range shorter than its height.
+
+## Replay
+
+Run `sh replay.sh` with Python 3, NumPy, PyProj, SciPy and shasum. All 4,096 planted ridge heights recovered. One shuffled pairing matched within a micrometre. Tests include reversed axes, tilted beds, missing cells and a saddle. For new crops, pass the path to the original grid without its .tif extension to extract.py. Source credit goes to Geoscience Australia, Governments of Australia, Malaysia and the People's Republic of China, 2017 and 2018. [Grid archive](https://files.ausseabed.gov.au/survey/Southern%20Indian%20Ocean%20(MH370)%20Bathymetry%202017%20150m.zip) · [Contact register](https://services1.arcgis.com/wfNKYeHsOyaFyPw3/arcgis/rest/services/MH370_Phase_2_contacts/FeatureServer/0) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Local crops and derived geometry are for research only.

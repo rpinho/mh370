@@ -1,0 +1,37 @@
+round trips 4096, false matches among 4096 shuffled 0
+segment 1 P, ISA T, inferred T, implied GS, distance/time, temp required to bring TAS to 500kt-equivalent 238.423 218.808 218.944 492.0 486.944 199.977
+segment 2 P, ISA T, inferred T, implied GS, distance/time, temp required to bring TAS to 500kt-equivalent 238.423 218.808 219.012 489.0 482.609 193.339
+segment 3 P, ISA T, inferred T, implied GS, distance/time, temp required to bring TAS to 500kt-equivalent 300.896 228.714 228.926 523.0 522.222 237.954
+segment 4 P, ISA T, inferred T, implied GS, distance/time, temp required to bring TAS to 500kt-equivalent 300.896 228.714 228.621 516.0 510.294 230.547
+segment 5 P, ISA T, inferred T, implied GS, distance/time, temp required to bring TAS to 500kt-equivalent 300.896 228.714 228.851 503.0 504.348 223.258
+clock-derived segment 4 GS, along-track TAS 498.4836392657622 484.4836392657622
+ncep.reanalysis FL350 17:06:43 approx 5N 102.5E -44.861
+ncep.reanalysis 3 T K, equivalent knots, Mach 241.9679 242.2668 495.5296 495.8356 0.8408 0.8414
+ncep.reanalysis 4 T K, equivalent knots, Mach 242.171 242.6596 487.3617 487.8531 0.827 0.8278
+box 0 241.973 243.149 494.63 495.83 28 of 28
+box 1 241.968 242.661 495.127 495.836 28 of 28
+box 2 241.364 242.755 495.031 496.456 28 of 28
+ncep.reanalysis2 FL350 17:06:43 approx 5N 102.5E -44.857
+ncep.reanalysis2 3 T K, equivalent knots, Mach 242.1616 242.9616 494.8205 495.6372 0.8396 0.841
+ncep.reanalysis2 4 T K, equivalent knots, Mach 242.6689 243.0689 486.9511 487.3523 0.8263 0.827
+box 0 242.265 243.352 494.423 495.532 28 of 28
+box 1 241.96 243.57 494.202 495.844 28 of 28
+box 2 242.16 243.549 494.223 495.639 28 of 28
+ncep.reanalysis FL350 Mach 510 on ISA 0.88477 vs peninsula 0.86467 0.86663 vs region 0.86333 0.86688
+ncep.reanalysis2 FL350 Mach 510 on ISA 0.88477 vs peninsula 0.86517 0.86639 vs region 0.86341 0.86665
+ncep.reanalysis 300 225 0.85013 0.85775 0 over .87 out of 6
+ncep.reanalysis 300 240 0.85 0.86127 0 over .87 out of 6
+ncep.reanalysis 300 255 0.85067 0.86486 0 over .87 out of 6
+ncep.reanalysis 300 270 0.85215 0.86826 0 over .87 out of 6
+ncep.reanalysis 350 225 0.86273 0.87231 2 over .87 out of 6
+ncep.reanalysis 350 240 0.86101 0.87012 1 over .87 out of 6
+ncep.reanalysis 350 255 0.85979 0.87152 1 over .87 out of 6
+ncep.reanalysis 350 270 0.86044 0.87411 2 over .87 out of 6
+ncep.reanalysis2 300 225 0.84901 0.85561 0 over .87 out of 6
+ncep.reanalysis2 300 240 0.84975 0.85914 0 over .87 out of 6
+ncep.reanalysis2 300 255 0.8502 0.86279 0 over .87 out of 6
+ncep.reanalysis2 300 270 0.8515 0.86631 0 over .87 out of 6
+ncep.reanalysis2 350 225 0.86282 0.87387 3 over .87 out of 6
+ncep.reanalysis2 350 240 0.85984 0.8729 2 over .87 out of 6
+ncep.reanalysis2 350 255 0.85884 0.87292 2 over .87 out of 6
+ncep.reanalysis2 350 270 0.85989 0.87393 2 over .87 out of 6

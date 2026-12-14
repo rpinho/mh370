@@ -1,0 +1,19 @@
+codes 2717986025 584726415 0 255
+1 distinct 753336 positive 741637 exterior 0 interior 11699
+2 distinct 723446 positive 723199 exterior 0 interior 247
+3 distinct 678247 positive 651338 exterior 0 interior 26909
+4 distinct 656642 positive 630441 exterior 0 interior 26201
+5 distinct 713644 positive 702981 exterior 0 interior 10663
+6 distinct 759559 positive 739038 exterior 16667 interior 3854
+7 distinct 699630 positive 698784 exterior 0 interior 846
+8 distinct 646393 positive 645902 exterior 0 interior 491
+9 distinct 654673 positive 586902 exterior 11373 interior 56398
+10 distinct 759884 positive 748970 exterior 10320 interior 594
+11 distinct 758891 positive 722729 exterior 26249 interior 9913
+12 distinct 762170 positive 728441 exterior 33294 interior 435
+13 distinct 681080 positive 644199 exterior 34879 interior 2002
+14 distinct 671079 positive 664748 exterior 0 interior 6331
+15 distinct 601367 positive 595666 exterior 0 interior 5701
+16 distinct 763771 positive 597418 exterior 132420 interior 33933
+17 distinct 761955 positive 749847 exterior 0 interior 12108
+18 distinct 684521 positive 680807 exterior 0 interior 3714

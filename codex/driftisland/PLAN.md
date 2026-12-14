@@ -1,0 +1,5 @@
+# Prospective historical linkage test
+
+Use first 1990–2024 NOAA six-hourly fix by ID in each 50 km WGS84 circle at 313 hypothetical water contacts. Check Réunion center (21.1°S,55.5°E) within 300 km in days 0–508 inclusive (8 March 2014 through recovery 29 July 2015). Count observed hits, censor incomplete negatives. Report ranges per trajectory mode and pooled independent ID counts (one earliest entry across circles). Inspect first encounter, closest approach, complete follow-up, Feb–Apr start with drogue already lost, 25 km source and 100 km destination sensitivity. No timing inference from recovery date beyond upper bound. No identification of aircraft location or likelihoods. Benchmarks are historical buoys only, including different seasons and deployment conditions.
+
+Check date arithmetic, independently recover synthetic hits, censoring and impossible controls by thousands before scoring, verify origin counts against driftwide, repeat distance calculations on sphere. Query only missing tracks using NOAA ERDDAP, compare original fixes. Reproduce offline from clean clone.

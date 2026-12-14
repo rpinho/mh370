@@ -1,0 +1,10 @@
+{
+  "n": 32768,
+  "constant_cos_failed": 32768,
+  "wrong_latitude_failed": 32768,
+  "truncation_outside_half_foot": 16365,
+  "adjacent_correlation": -0.4976354528990606,
+  "integrated_eight_over_one_rms": 0.9981612961852137,
+  "independent_outside": 0.3929443359375,
+  "reference_parameter_deg": 37.000000000000014
+}

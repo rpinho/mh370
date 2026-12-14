@@ -1,0 +1,53 @@
+hot injected 8192 all pass, reversed all fail, shuffled fails 2914
+both orbits, phase endpoints and perturbed corners 409600 Cartesian max error 1e-10 cell margin Hz 0.112381
+tight sector corners enclosed 40960 wrong-order rejections 40960
+contact m 0 seconds 15.7960055 xy m [1636.6906  4128.94476] norm m 4441.50211
+contact m 10 seconds 13.4153758 xy m [1409.39542 3567.07099] norm m 3835.41274
+expected combinations 96
+1 all sites padded [13.1388 11.7828 10.8493 10.9883 11.1777]
+2 all sites padded [22.7605 19.3197 17.3351 21.9285 22.6205]
+3 all sites padded [15.8611 13.9483 13.0134 14.2191 14.3275]
+4 all sites padded [132.7179 129.868  128.4405 131.174  131.5806]
+5 all sites padded [46.0215 44.1929 43.005  44.3373 44.3485]
+6 all sites padded [85.1574 83.2717 82.0537 82.7763 83.0135]
+7 all sites padded [15.2244 12.8421 11.895  13.4267 13.6331]
+8 all sites padded [36.7666 34.9224 33.4575 34.6757 35.7081]
+9 all sites padded [30.5648 29.2115 28.2852 28.6807 28.418 ]
+10 all sites padded [125.1758 123.7462 122.5597 122.9153 123.0108]
+independent lower than original upper 120 of 120
+pull 96 43 0 131.86100903475216
+free 36 17 4 133.16108639134666
+tile upper 131.875068
+earliest clock unresolved []
+[75, 'hermite', 164.047785, 0, inf]
+[205, 'hermite', 163.9738787, 0, inf]
+[206, 'hermite', 163.9738787, 0, inf]
+[431, 'hermite', inf, 0, inf]
+[600, 'hermite', inf, 0, inf]
+[603, 'hermite', 164.13391, 0, inf]
+[671, 'hermite', 164.0034412, 0, inf]
+[674, 'hermite', 164.0034412, 0, inf]
+[723, 'hermite', 164.0034412, 0, inf]
+[725, 'hermite', 164.0034412, 0, inf]
+[931, 'hermite', 164.0182225, 0, inf]
+[935, 'hermite', 164.0182225, 0, inf]
+[1357, 'hermite', inf, 0, inf]
+[1606, 'hermite', 164.0330037, 0, inf]
+[1670, 'hermite', 164.0330037, 0, inf]
+[75, 'linear', 164.0625662, 0, inf]
+[205, 'linear', 163.98866, 0, inf]
+[206, 'linear', 163.98866, 0, inf]
+[431, 'linear', inf, 0, inf]
+[600, 'linear', inf, 0, inf]
+[603, 'linear', 164.1486912, 0, inf]
+[671, 'linear', 164.0182225, 0, inf]
+[674, 'linear', 164.0182225, 0, inf]
+[723, 'linear', 164.0182225, 0, inf]
+[725, 'linear', 164.0182225, 0, inf]
+[931, 'linear', 164.0330037, 0, inf]
+[935, 'linear', 164.0330037, 0, inf]
+[1357, 'linear', inf, 0, inf]
+[1606, 'linear', 164.047785, 0, inf]
+[1670, 'linear', 164.047785, 0, inf]
+GeoJSON test max abs difference m 557.964 flags agree
+all keyed checks passed

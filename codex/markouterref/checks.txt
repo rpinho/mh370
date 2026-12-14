@@ -1,0 +1,9 @@
+base 350 geodesic triangle lower 122.69 m [-1, 0, 0, 0]
+base 351 geodesic triangle lower 122.97 m [-1, 0, 0, 0]
+base 355 geodesic triangle lower 135.03 m [-1, 0, 0, 0]
+base 373 geodesic triangle lower 348.51 m [-1, -1, 0, 0]
+base distinct enclosed 4
+alt 314 geodesic triangle lower 660.0 m [-1, 256, 0, 0]
+alt 323 geodesic triangle lower 348.51 m [-1, -1, 0, 0]
+alt distinct enclosed 2
+upper m for extra full coarse cells 96 115.406 unresolved 0

@@ -1,0 +1,23 @@
+Holland Table II | inferred off minutes, conditional on power loss
+1 23rd Feb. 23:57Z 381 442 After scheduled A1 maintenance check, some non-zero BERs
+2 26th Feb. 14:11Z 295 354 
+3 5th Mar. 03:06Z 35 95 
+4 6th Mar. 13:29Z 43 103 
+5 6th Mar. 15:02Z 35 92 
+6 7th Mar. 12:50Z 228 288 Some non-zero BERs
+7 7th Mar. 18:25Z 20 78 First point untrustworthy
+Public ground station log UTC | 2 requests, 8 acknowledgements
+(datetime.datetime(2014, 3, 7, 18, 25, 27, 421000), '0x10', 'IOR-R600-0-36E1', 142, 39) (datetime.datetime(2014, 3, 7, 18, 25, 34, 461000), '0x15', 'IOR-R1200-0-36ED', 273, 39) interval 7.040 s, total observed drop -131 Hz
+(datetime.datetime(2014, 3, 8, 0, 19, 29, 416000), '0x10', 'IOR-R600-0-36F8', 182, 41) (datetime.datetime(2014, 3, 8, 0, 19, 37, 443000), '0x15', 'IOR-R1200-0-36F6', -2, 41) interval 8.027 s, total observed drop 184 Hz
+Last pre-request ACK to final request 509.488 s (no power telemetry)
+Fig.8 #7 control 6.968 s, -130.859 Hz
+Fig.8 #2 projected ACK 7.097 s | apparent request 6.003 Hz
+  center jitter ±0.5 px gives 6.503..7.716 s (model sensitivity)
+  center jitter ±1.0 px gives 6.168..8.077 s (model sensitivity)
+Constant-slope illustration only, 6 Hz / 7.097 s scaled to 8.027 s = 6.786 Hz
+Assumed thermal difference 0 0 Hz -> nonthermal model difference 138 230 Hz
+Assumed thermal difference 0 6 Hz -> nonthermal model difference 132 230 Hz
+Assumed thermal difference -113 119 Hz -> nonthermal model difference 19 343 Hz
+Hypothetical tau 60 s, request 100 Hz, ACK 87.478 Hz, drop 12.522 Hz
+Hypothetical tau 150 s, request 100 Hz, ACK 94.789 Hz, drop 5.211 Hz
+Seeded controls 16384, next above max of six 0.13928, IID continuous benchmark 0.14286

@@ -1,0 +1,37 @@
+magenta synthetic 5000 positive, 5000 scrambled
+32746 rms, max, C7 holdout shift km [0.0581 0.1501 0.0438] C7, center [547.55 691.64] [927.87 450.99]
+distance to nearest magenta center px 0.574
+offset to red dot km 0.014
+32747 rms, max, C7 holdout shift km [0.0866 0.2175 0.0641] C7, center [547.55 691.68] [927.8  451.01]
+distance to nearest magenta center px 0.556
+offset to red dot km 0.022
+affine rms, max, C7 holdout shift km [0.2791 0.5279 0.0713] C7, center [547.25 694.08] [927.76 453.23]
+distance to nearest magenta center px 0.265
+offset to red dot km 0.245
+bilinear rms, max, C7 holdout shift km [0.0479 0.1093 0.0279] C7, center [547.54 694.  ] [927.83 453.18]
+distance to nearest magenta center px 0.457
+offset to red dot km 0.239
+km per px 0.1092 scale bar 30 km 29.822
+RGB [213.  33. 166.]
+30 nearest km 0.0627 px 548 692 lon,lat [ 94.855257 -33.415193] count <=1km 59
+jitter at <= 1 px, 3px 4096 4096
+uniform viewport control hits 1px, 3px 11 48
+blob 64 [ 94.851952 -33.412134] center km 0.396
+blob 13 [ 94.86195  -33.425034] center km 1.315
+60 nearest km 0.0627 px 548 692 lon,lat [ 94.855257 -33.415193] count <=1km 37
+jitter at <= 1 px, 3px 4096 4096
+uniform viewport control hits 1px, 3px 5 8
+blob 18 [ 94.848468 -33.409344] center km 0.843
+blob 22 [ 94.85515  -33.415104] center km 0.049
+blob 4 [ 94.862311 -33.42528 ] center km 1.356
+90 nearest km 0.0627 px 548 692 lon,lat [ 94.855257 -33.415193] count <=1km 22
+jitter at <= 1 px, 3px 4096 4096
+uniform viewport control hits 1px, 3px 2 6
+blob 8 [ 94.848354 -33.409413] center km 0.845
+blob 14 [ 94.855005 -33.414842] center km 0.026
+ring 0 244 0.6783
+ring 5 2422 8.8318
+ring 10 5023 18.1355
+ring 20 10321 36.2614
+ring 40 5123 72.5638
+dot estimated [927.95 451.17]

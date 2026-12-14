@@ -1,0 +1,14 @@
+regional candidate segments 151942 tiny valid rings <0.02deg in both axes 1233
+random paths 40000 hits 675 different first/last 252 max fraction error both directions 2.476e-14
+moderate paths 10000 hits 833 different first/last 322 max fraction error both directions 6.550e-15
+injected coast normals paths 19998 hits 19998 different first/last 11034 max fraction error both directions 1.054e-11
+just before first coast paths 19997 hits 0 different first/last 0 max fraction error both directions 0.000e+00
+displaced coast normals paths 19998 hits 139 different first/last 22 max fraction error both directions 8.386e-14
+tiny island entry exit paths 8192 hits 8192 different first/last 8192 max fraction error both directions 6.123e-14
+interior exit paths 8192 hits 8192 different first/last 4454 max fraction error both directions 1.225e-13
+south-north off-grid paths 1800 hits 1088 different first/last 551 max fraction error both directions 2.220e-16
+west-east off-grid paths 1800 hits 1438 different first/last 1111 max fraction error both directions 2.220e-16
+exact domain edges and diagonals paths 6 hits 4 different first/last 4 max fraction error both directions 1.110e-16
+8192 stationary boundary, 8192 overlap and 8192 departing vertex controls passed
+rounded starts and ends on coast with random other endpoint 151928
+rounded fractional starts and collinear endpoints checked 151928 in both directions plus stationary

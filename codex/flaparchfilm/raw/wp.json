@@ -1,0 +1,12 @@
+{
+  "name": "wp",
+  "requested": "https://archive.org/wayback/available?url=https://www.marine.csiro.au/~griffin/MH370/fieldwork/",
+  "status": 200,
+  "url": "https://archive.org/wayback/available?url=https://www.marine.csiro.au/~griffin/MH370/fieldwork/",
+  "headers": {
+    "Date": "Mon, 14 Dec 2026 00:52:47 GMT",
+    "Content-Type": "application/json"
+  },
+  "bytes": 164,
+  "sha256": "555d4f84616ad22b1b03649647a555b36514c80db1f26281cdf16bf48a720e5a"
+}

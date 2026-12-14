@@ -1,0 +1,13 @@
+WGS84 84 witness maxima independently checked
+cap, opening and closing seconds past 17:30, spare km at both ends, max allowed slow minutes
+11.911906 611.996569 611.996569 5.52482 5.52482 20.0
+12.2 574.04343 649.198374 5.394783 5.652282 21.252582
+necessary minimum peak speed change rate (m/s^2) 0.062975
+sphere 84 witness maxima independently checked
+cap, opening and closing seconds past 17:30, spare km at both ends, max allowed slow minutes
+11.885967 611.458539 611.458539 5.981295 5.981295 20.0
+12.2 570.106553 652.028273 5.839614 6.120295 21.365362
+necessary minimum peak speed change rate (m/s^2) 0.057773
+southern minimum necessary kt, life 65 overhead 9 5.131403 contact 132 interval starts 09 07:00 11 23:30
+southern minimum necessary kt, life 76 overhead 9 4.29301 contact 132 interval starts 08 02:30 11 06:30
+southern minimum necessary kt, life 76 overhead 0 3.784627 contact 132 interval starts 08 02:30 11 06:30

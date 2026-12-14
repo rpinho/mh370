@@ -1,0 +1,42 @@
+synthetic simulations 8192 extra correctly chosen 1.0 total correctly chosen 1.0 shifted 30-330 accepted (<1 cm/s) 0.0
+scale m/px 2.0392228562239696 2.0322071885166753
+per step shifted by 0/1 RMSE [cm/s] 3.318 1.571
+scrambles <= matched RMSE 0
+windows (cm/s except angle in deg)
+frames 2-17: wind arrows mean heading -123.66, implied -121.88
+animated 1.2%, Q, total, U, F, replica, F-U. speed and angle vs implied wind [(9.61, -0.0), (9.53, 19.25), (18.87, 9.59), (12.29, -23.41), (22.44, -2.98), (17.79, -17.06), (11.73, 18.48)]
+omit one red, leave one drogue out angle range for observed F-U vs implied proxy wind [10.61 24.58]
+paired error magnitude 2.201
+proxy errors red, F [5.16 5.74]
+model gaps extra, total [integrated arrows, proxy angle only] [0.18 3.17 0.48 3.57]
+leave out one drogue. extra delta, total delta, angle of Q vs inferred wind [(0.18, 3.4, 22.41), (0.18, 3.09, 18.85), (0.18, 3.04, 16.15)]
+under assumed errors upper extra and lower total 1.8168836559424897 1.3376856545837947
+adversarial margin (cm/s) with ±px 1 0.363
+adversarial margin (cm/s) with ±px 1.5 0.0809
+adversarial margin (cm/s) with ±px 2 -0.2023
+OLS speeds (+angles), observed F,U,F-U [(22.74, -7.71), (12.47, -27.41), (11.77, 13.22)]
+10 blue+1.2% turn increment vs turn both [4.18 5.45]
+10 red turn increment vs turn both [2.87 1.03]
+20 blue+1.2% turn increment vs turn both [5.57 8.59]
+20 red turn increment vs turn both [2.16 3.58]
+frames 2-9: wind arrows mean heading -127.64, implied -125.16
+animated 1.2%, Q, total, U, F, replica, F-U. speed and angle vs implied wind [(8.21, -0.0), (9.49, 18.52), (17.47, 9.94), (12.02, -18.47), (21.15, 7.34), (16.0, -16.17), (11.58, 34.2)]
+omit one red, leave one drogue out angle range for observed F-U vs implied proxy wind [24.77 40.28]
+paired error magnitude 3.542
+proxy errors red, F [4.97 3.78]
+model gaps extra, total [integrated arrows, proxy angle only] [0.17 2.69 0.57 3.21]
+leave out one drogue. extra delta, total delta, angle of Q vs inferred wind [(0.17, 3.04, 22.49), (0.17, 2.58, 19.48), (0.17, 2.45, 12.64)]
+frames 9-17: wind arrows mean heading -120.24, implied -119.72
+animated 1.2%, Q, total, U, F, replica, F-U. speed and angle vs implied wind [(10.85, 0.0), (9.61, 20.56), (20.13, 9.64), (12.54, -26.97), (23.81, -10.61), (19.37, -17.51), (12.29, 6.08)]
+omit one red, leave one drogue out angle range for observed F-U vs implied proxy wind [-0.7  12.98]
+paired error magnitude 3.836
+proxy errors red, F [5.7  8.53]
+model gaps extra, total [integrated arrows, proxy angle only] [0.19 3.6  0.41 3.77]
+leave out one drogue. extra delta, total delta, angle of Q vs inferred wind [(0.19, 3.73, 22.93), (0.19, 3.55, 19.31), (0.19, 3.55, 19.31)]
+frames 0-18: wind arrows mean heading -121.95, implied -120.46
+animated 1.2%, Q, total, U, F, replica, F-U. speed and angle vs implied wind [(9.63, 0.0), (9.51, 19.47), (18.87, 9.67), (12.28, -24.64), (22.16, -3.45), (17.58, -18.52), (11.59, 19.06)]
+omit one red, leave one drogue out angle range for observed F-U vs implied proxy wind [11.91 24.61]
+paired error magnitude 2.088
+proxy errors red, F [5.34 5.71]
+model gaps extra, total [integrated arrows, proxy angle only] [0.18 3.2  0.5  3.55]
+leave out one drogue. extra delta, total delta, angle of Q vs inferred wind [(0.18, 3.43, 22.26), (0.18, 3.12, 19.67), (0.18, 3.07, 16.18)]

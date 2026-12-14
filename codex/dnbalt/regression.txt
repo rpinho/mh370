@@ -1,0 +1,65 @@
+4096 channels, 32768 exact predictions, all shifted channels rejected
+mirror 0 A tr,te 49 51 errors 82416 median,99%,max [1.62032130e-08 1.12872263e-07 2.87536283e-07] n over 1e-5 0
+center ±5 columns max error 1.7849391475976972e-07
+wrongRows absolute errors >0.01 fraction 0.871651
+shifted absolute errors >0.01 fraction 0.875946
+mirror 0 B tr,te 51 49 errors 79184 median,99%,max [1.58304303e-08 1.14064010e-07 3.59998898e-07] n over 1e-5 0
+center ±5 columns max error 1.9075577739613436e-07
+wrongRows absolute errors >0.01 fraction 0.870403
+shifted absolute errors >0.01 fraction 0.874356
+mirror 0 target tr,te 100 1 errors 1616 median,99%,max [2.07322657e-08 9.84164019e-08 1.78907069e-07] n over 1e-5 0
+center ±5 columns max error 1.3282174471385133e-07
+detector 9 at 1309-1311, raw, observed, predicted, slope, implied DN0
+[357. 383. 354.]
+[0.1949935 0.9893913 0.1508603]
+[0.1949935 0.9893913 0.1508603]
+[0.0294221 0.0294221 0.0294221]
+[350.3725584 349.3725582 348.8725584]
+fixed center gain & intercept, predicted neighbors [0.224416 0.989391 0.136149]
+detector 10 at 1309-1311, raw, observed, predicted, slope, implied DN0
+[358. 368. 361.]
+[0.2395211 0.5477628 0.3275901]
+[0.2395211 0.5477627 0.3275901]
+[0.0293563 0.0293563 0.0293563]
+[349.8409115 349.340911  349.8409115]
+fixed center gain & intercept, predicted neighbors [0.254199 0.547763 0.342268]
+wrongRows absolute errors >0.01 fraction 0.889851
+shifted absolute errors >0.01 fraction 0.86448
+mirror 1 A tr,te 50 51 errors 82416 median,99%,max [1.31843159e-08 1.09725986e-07 2.47678123e-07] n over 1e-5 0
+center ±5 columns max error 1.7131593033070658e-07
+wrongRows absolute errors >0.01 fraction 0.871263
+shifted absolute errors >0.01 fraction 0.877524
+mirror 1 B tr,te 51 50 errors 80800 median,99%,max [1.32175906e-08 1.06787867e-07 2.18022990e-07] n over 1e-5 0
+center ±5 columns max error 1.7108710181901188e-07
+wrongRows absolute errors >0.01 fraction 0.873663
+shifted absolute errors >0.01 fraction 0.875334
+orientation ±50 aligned 0 diagonal mean 0.9297835644948238 row max mean 0.9297835644948238
+orientation ±50 aligned 1 diagonal mean 0.9300632302491814 row max mean 0.9300632302491814
+orientation ±50 opposite 0 diagonal mean -0.004503617253021493 row max mean 0.017862464025272133
+orientation ±50 opposite 1 diagonal mean 1.6356530416447232e-05 row max mean 0.04163332165238664
+HGS ring 359.0 2.9652
+values 9 [357. 383. 354.] minus pooled [-2. 24. -5.] flanks in pooled scales -1.1803588290840417
+side width 5 bg 359.0 minus row median [-2. 24. -5.] mean flanks minus row -3.5
+side width 10 bg 359.0 minus row median [-2. 24. -5.] mean flanks minus row -3.5
+side width 15 bg 358.5 minus row median [-1.5 24.5 -4.5] mean flanks minus row -3.0
+side width 25 bg 358.0 minus row median [-1. 25. -4.] mean flanks minus row -2.5
+side width 50 bg 358.0 minus row median [-1. 25. -4.] mean flanks minus row -2.5
+values 10 [358. 368. 361.] minus pooled [-1.  9.  2.] flanks in pooled scales 0.1686226898691488
+side width 5 bg 359.0 minus row median [-1.  9.  2.] mean flanks minus row 0.5
+side width 10 bg 357.5 minus row median [ 0.5 10.5  3.5] mean flanks minus row 2.0
+side width 15 bg 358.0 minus row median [ 0. 10.  3.] mean flanks minus row 1.5
+side width 25 bg 358.0 minus row median [ 0. 10.  3.] mean flanks minus row 1.5
+side width 50 bg 358.0 minus row median [ 0. 10.  3.] mean flanks minus row 1.5
+NASA ring 0.26582466783331427 0.05761352522559715
+values 9 [0.19499354 0.98939135 0.15086031] minus pooled [-0.07083113  0.72356668 -0.11496436] flanks in pooled scales -1.6124294545125784
+side width 5 bg 0.2979710506112454 minus row median [-0.10297752  0.6914203  -0.14711074] mean flanks minus row -0.12504412782998742
+side width 10 bg 0.27590439655167387 minus row median [-0.08091086  0.71348695 -0.12504409] mean flanks minus row -0.10297747377041588
+side width 15 bg 0.2538378812699804 minus row median [-0.05884435  0.73555347 -0.10297757] mean flanks minus row -0.08091095848872243
+side width 25 bg 0.2464822096426289 minus row median [-0.05148867  0.74290914 -0.0956219 ] mean flanks minus row -0.07355528686137092
+side width 50 bg 0.24294180556161393 minus row median [-0.04794827  0.74644954 -0.0920815 ] mean flanks minus row -0.07001488278035595
+values 10 [0.2395211  0.54776284 0.32759015] minus pooled [-0.02630357  0.28193817  0.06176548] flanks in pooled scales 0.30775682486404154
+side width 5 bg 0.26887744808412606 minus row median [-0.02935635  0.27888539  0.0587127 ] mean flanks minus row 0.014678175341842348
+side width 10 bg 0.2321820097295202 minus row median [0.00733909 0.31558083 0.09540814] mean flanks minus row 0.05137361369644822
+side width 15 bg 0.23218198197394457 minus row median [0.00733912 0.31558085 0.09540817] mean flanks minus row 0.05137364145202383
+side width 25 bg 0.24686017119357473 minus row median [-0.00733907  0.30090266  0.08072998] mean flanks minus row 0.03669545223239368
+side width 50 bg 0.23952112515601698 minus row median [-2.77555756e-08  3.08241710e-01  8.80690243e-02] mean flanks minus row 0.04403449826995143

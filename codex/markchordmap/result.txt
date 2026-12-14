@@ -1,0 +1,30 @@
+4096 injection and scramble trials. Direct kernel worst error 8.470329472543003e-22 random root kept [41. 52. 63. 75. 89.] leader rec weight retained [0.0488 0.097  0.1461 0.1989 0.2657]
+root RMS minimum [12.8556 13.0475 13.4968 13.9393 14.2433] gap m [6365.4919 6669.5361 7309.442  7993.6527 8416.9191]
+root angles percentiles [-80.6967 -78.7958 -75.0102 -70.4261 -68.4458]
+baseline remain rec root 2907 432 top1 recovery/root retention 1.0 1.0 rank mass ten overlap 1 0.0182453 0.1443406 10
+remove_root remain rec root 2475 0 top1 recovery/root retention 0.114809 0.0 rank mass ten overlap 118 0.0026244 0.0926979 5
+no_recovery remain rec root 0 0 top1 recovery/root retention 0.0 0.0 rank mass ten overlap 365 0.0002626 0.103168 3
+rms_only remain rec root 813 0 top1 recovery/root retention 0.1138206 0.0 rank mass ten overlap 59 0.0042734 0.1003713 3
+normal remain rec root 426 0 top1 recovery/root retention 0.0 0.0 rank mass ten overlap 389 0.0002487 0.0976778 3
+fine remain rec root 423 0 top1 recovery/root retention 0.0 0.0 rank mass ten overlap 388 0.0002489 0.0977733 3
+9.81 300 normal bounded air excluded RMS cone combined 2094 2404 2481 median gap m 3507.407 max retained turn deg 40.025
+9.81 300 dive bounded air excluded RMS cone combined 1974 2319 2404 median gap m 3128.598 max retained turn deg 43.468
+initial_dive remain rec root 503 0 top1 recovery/root retention 0.0 0.0 rank mass ten overlap 394 0.0002457 0.0965088 3
+9.81 300 noturn bounded air excluded RMS cone combined 0 501 856 median gap m -424.276 max retained turn deg 90.0
+release_turn remain rec root 2051 89 top1 recovery/root retention 0.2926701 0.2009297 rank mass ten overlap 22 0.0069752 0.0985127 4
+straight_glide remain rec root 2903 432 top1 recovery/root retention 0.0011921 0.0 rank mass ten overlap 433 0.000128 0.0714769 1
+straight_glide_screened remain rec root 2047 89 top1 recovery/root retention 0.0006842 0.0 rank mass ten overlap 420 0.0001493 0.0764753 2
+9.81 300 midpoint bounded air excluded RMS cone combined 2096 2448 2552 median gap m 3355.786 max retained turn deg 40.025
+actual_midpoint remain rec root 355 0 top1 recovery/root retention 0.0 0.0 rank mass ten overlap 385 0.0002526 0.0992437 3
+9.81 300 normal full air excluded RMS cone combined 2087 2354 2444 median gap m 3345.618 max retained turn deg 43.468
+full_pressure remain rec root 463 0 top1 recovery/root retention 0.0 0.0 rank mass ten overlap 391 0.0002475 0.0972267 3
+9.81 340 normal bounded air excluded RMS cone combined 2094 2295 2317 median gap m 3471.423 max retained turn deg 45.131
+relax_speed remain rec root 590 0 top1 recovery/root retention 0.0245102 0.0 rank mass ten overlap 213 0.0011448 0.0969237 3
+14.715 300 normal bounded air excluded RMS cone combined 305 1854 1963 median gap m 442.102 max retained turn deg 59.571
+relax_accel remain rec root 944 0 top1 recovery/root retention 0.1138206 0.0 rank mass ten overlap 64 0.0041629 0.0977772 3
+14.715 340 normal bounded air excluded RMS cone combined 305 1180 1262 median gap m -344.5 max retained turn deg 73.783
+relax_both remain rec root 1645 0 top1 recovery/root retention 0.1138206 0.0 rank mass ten overlap 80 0.0035707 0.0838718 3
+19.62 340 normal bounded air excluded RMS cone combined 0 353 366 median gap m -1420.409 max retained turn deg 89.455
+loose remain rec root 2541 432 top1 recovery/root retention 1.0 1.0 rank mass ten overlap 1 0.0206013 0.1435295 8
+24.525 340 normal bounded air excluded RMS cone combined 0 0 0 median gap m -1920.519 max retained turn deg 90.0
+extreme remain rec root 2907 432 top1 recovery/root retention 1.0 1.0 rank mass ten overlap 1 0.0182453 0.1443406 10

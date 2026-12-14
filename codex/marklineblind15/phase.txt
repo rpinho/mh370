@@ -1,0 +1,17 @@
+groups 12 thin 11
+group alternatives full contrast half_pitch mid 0.79143 0.01525 0.7878 0.00012 0.00073
+group alternatives trim contrast half_pitch mid 0.7722 0.0156 0.76849 0.00012 0.00098
+group alternatives full contrast single members 0.69914 -0.4967 -0.69899 0.00012 0.0083
+group alternatives trim contrast single mid 0.69734 0.46722 -0.6826 0.00085 0.00891
+group multiples trim contrast 1x mid 0.94426 -0.47961 -0.93653 0.00012 0.00012
+group multiples trim contrast 1x members 0.91583 -0.4799 -0.90854 0.00012 0.00012
+group multiples trim brightness 1x mid 0.90212 0.02741 0.88878 0.00012 0.00012
+group multiples full contrast 1x mid 0.89917 -0.49391 -0.89851 0.00012 0.00012
+thin alternatives full contrast half_pitch mid 0.7906 -0.0032 0.79044 0.00012 0.00513
+thin alternatives trim contrast half_pitch mid 0.75413 -0.00497 0.75377 0.00049 0.0133
+thin alternatives trim contrast single mid 0.73257 0.46607 -0.71598 0.00171 0.0238
+thin alternatives full contrast single mid 0.72951 0.46576 -0.71269 0.00183 0.02478
+thin multiples full contrast 1x mid 0.96832 -0.48995 -0.96639 0.00012 0.00012
+thin multiples trim contrast 1x mid 0.95283 -0.48215 -0.94684 0.00012 0.00012
+thin multiples full brightness 1x mid 0.937 0.02575 0.92476 0.00012 0.00012
+thin multiples trim contrast 1x members 0.93012 -0.48234 -0.9244 0.00012 0.00012

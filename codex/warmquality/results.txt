@@ -1,0 +1,35 @@
+noise [0 0 0 0 0 0]
+block [   0 4096 4096    0   16    0]
+scrambled_block [0 0 0 0 0 0]
+clip [4096    0    0    0    0    0]
+bar [   0    0    0 4096 4096 4096]
+scrambled_bar [0 0 0 0 0 0]
+all 399 groups 101,25 center,25 all 3 183 87
+flags [0 0 0 0 2 0] [ 0  0  0  0 10  0]
+recover 133 groups 101,25 center,25 all 1 1 1
+flags [0 0 0 0 0 0] [0 0 0 0 0 0]
+left 133 groups 101,25 center,25 all 1 105 42
+flags [0 0 0 0 0 0] [0 0 0 0 2 0]
+right 133 groups 101,25 center,25 all 1 77 44
+flags [0 0 0 0 2 0] [0 0 0 0 8 0]
+center minimum [145.      6.639   6.      0.      1.43    0.699   1.   ]
+center median [204.     11.09   10.      0.      7.261   0.969   4.   ]
+center maximum [233.     32.162  21.      4.     15.709   0.991  15.   ]
+control median [204.     11.072  10.      0.      7.28    0.97    4.   ]
+control min [141.      4.603   3.      0.      1.43    0.658   0.   ]
+matched shifts central or greater [4096 4096 4096 4096 1579 4096]
+1 mean metric as adverse 2864
+2 mean metric as adverse 503
+4 mean metric as adverse 616
+5 mean metric as adverse 506
+6 mean metric as adverse 2863
+matched shifts central or greater [4096 4096 4096 4096 1383 4096]
+1 mean metric as adverse 2542
+2 mean metric as adverse 919
+4 mean metric as adverse 841
+5 mean metric as adverse 503
+6 mean metric as adverse 2970
+dark bars planted on control data, offset beyond baseline, contrast, hits 0 20 4
+dark bars planted on control data, offset beyond baseline, contrast, hits 0 60 4083
+dark bars planted on control data, offset beyond baseline, contrast, hits 4 20 1
+dark bars planted on control data, offset beyond baseline, contrast, hits 4 60 12

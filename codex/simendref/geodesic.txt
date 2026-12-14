@@ -1,0 +1,7 @@
+A linear case 5 individual-only exact residual [2.298 2.709] extra m [158.6 158. ]
+A hermite case 5 individual-only exact residual [2.298 2.709] extra m [158.6 158. ]
+B linear case 5 individual-only exact residual [0.561 6.567] extra m [139.7 198.9]
+B hermite case 5 individual-only exact residual [0.561 6.568] extra m [139.7 198.9]
+both linear case 5 individual-only exact residual [2.298 6.567] extra m [158.6 198.9]
+both hermite case 5 individual-only exact residual [2.298 6.568] extra m [158.6 198.9]
+all single-signal closest arc inversions 180 min and max slack [136.174 231.568]

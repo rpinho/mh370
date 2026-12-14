@@ -1,0 +1,4 @@
+pieces, worst numerical shortfall h 272 -0.0
+relaxed bound in seconds 0 0 -154.46817
+relaxed bound in seconds 142 0 -0.9255
+relaxed bound in seconds 0 18 -4.27636

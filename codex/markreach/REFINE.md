@@ -1,0 +1,2 @@
+# Tighten January upper bounds
+The coarse geometric upper bound gives 3.163 h per stop at 15 kt, or 3.299 at 20 kt, while the best sampled unconstrained start gives 2.7812 h. Refine time bins for 65 h life/3 h overhead. A bound of less than 3 h rules out that one scenario. Otherwise try a geodesic witness going toward one endpoint and rejoining the track within the permitted time. Preserve any unresolved brackets. Include precision of JS track as a geometric ±300 m sensitivity, not an error estimate.

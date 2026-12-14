@@ -1,0 +1,1 @@
+https://gis.ngdc.noaa.gov/arcgis/rest/services/web_mercator/multibeam_dynamic/MapServer/0/query?f=json&geometry=92.8%2C-35.0%2C95.9%2C-32.5&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=SURVEY_YEAR&returnGeometry=true&outSR=4326&where=1%3D1

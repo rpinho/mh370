@@ -1,0 +1,2 @@
+needed blocks 252
+all native 53925815 zero 34228 range [-389.46 -591.84] [375.94 589.63]

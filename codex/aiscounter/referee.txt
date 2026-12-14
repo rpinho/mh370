@@ -1,0 +1,17 @@
+independent 4096 Gaussian responses and 4096 injected omission masks verified
+needed blocks 252
+cross-score discrepancy 0.0
+profile Q90 & MAD [[ 7.133  1.556]
+ [14.267  2.   ]]
+primary all components >= count 84 same sign local 0
+primary 1.5 matched 0 of 143
+primary 2 matched 0 of 143
+primary 3 matched 0 of 143
+random all components >= count 0 same sign local 265
+random 1.5 matched 1710 of 4096
+random 2 matched 2483 of 4096
+random 3 matched 3353 of 4096
+all controls matched 268883 hits 0
+target boundary within 25m at 0..4 corners [1 0 0 0 0] depth relief stats [130.42 130.42 130.42 130.42 130.42] n good 1
+primary boundary within 25m at 0..4 corners [117  26   0   0   0] depth relief stats [139.47 154.82 230.29 261.28 282.08] n good 143
+random boundary within 25m at 0..4 corners [3368  697   31    0    0] depth relief stats [  6.46  19.69  48.13 161.53 303.48] n good 4016

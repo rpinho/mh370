@@ -1,0 +1,114 @@
+pairs 5000 hits 2020 geometry errors 0
+injected 5000 hits 5000 geometry errors 0
+displaced 5000 hits 0 geometry errors 0
+5000 ten-leg speed label controls, accepted intact 5000 scrambled 0
+Generic file duplicate of Phase 2 excluding final whitespace
+max observed leg speed 14.0903
+input/ARMADA 78 06 - Phase 1 - MH370-CAPTION.net.kml 571 2025-02-08 09:00:00+00:00 2025-03-04 17:00:00+00:00 unchanged position 4
+arrive 564 MAE, max, errors >0.1,>1 0.0271 0.0793 0 0
+depart 564 MAE, max, errors >0.1,>1 0.9268 8.7674 431 145
+max observed leg speed 12.8807
+input/ARMADA 78 06 - Phase 2 - MH370-CAPTION.net.kml 798 2025-03-06 09:00:00+00:00 2025-04-08 14:00:00+00:00 unchanged position 1
+arrive 795 MAE, max, errors >0.1,>1 0.0307 0.1007 2 0
+depart 795 MAE, max, errors >0.1,>1 1.284 8.8702 613 305
+max observed leg speed 13.8499
+input/ARMADA 86 05 - Phase 3 - MH370-CAPTION.net.kml 857 2025-12-23 10:00:00+00:00 2026-01-28 02:00:00+00:00 unchanged position 2
+arrive 854 MAE, max, errors >0.1,>1 0.0276 0.0814 0 0
+depart 854 MAE, max, errors >0.1,>1 1.3318 9.0838 649 296
+max observed leg speed 12.078
+input/tracking_MH370-CAPTION.net.kml 1048 2026-11-21 21:30:00+00:00 2026-12-13 17:00:00+00:00 unchanged position 0
+arrive 1045 MAE, max, errors >0.1,>1 0.0286 0.0963 0 0
+depart 1045 MAE, max, errors >0.1,>1 0.5327 9.5936 712 133
+
+BLOCK 39 8 center -34.659420013427734 93.43316650390625 area sq nm 100.25793 OI2526 mean 0.425421 nonzero cells 18
+GAP 2025-02-13T11:00:00+00:00 9.0 2105.49 2103.193 center nmi. min speed to touch block lower bound 466.11
+GAP 2025-02-27T00:00:00+00:00 6.0 18.74 34.917 center nmi. min speed to touch block lower bound 6.81
+GAP 2025-03-03T01:00:00+00:00 2.0 839.544 860.113 center nmi. min speed to touch block lower bound 842.75
+ARMADA 78 06 - Phase 1 nearest fix 2025-02-25T07:00:00+00:00 0.8476 nearest valid leg 2025-02-25T06:00:00+00:00 0.8476 nearest edge 0.0
+20250223 1500 dcenter,dedge,in_nm,kt,az,labels(start,end) 3.505 0.0 3.024 9.359 89.225 9.5 9.3 fix inside False
+20250223 1600 dcenter,dedge,in_nm,kt,az,labels(start,end) 0.866 0.0 9.42 9.42 89.216 9.3 9.4 fix inside True
+20250223 1700 dcenter,dedge,in_nm,kt,az,labels(start,end) 6.086 0.0 0.037 5.936 81.44 9.4 5.9 fix inside True
+20250224 0500 dcenter,dedge,in_nm,kt,az,labels(start,end) 6.796 0.0 0.079 9.227 284.679 3.5 9.2 fix inside False
+20250224 0600 dcenter,dedge,in_nm,kt,az,labels(start,end) 6.992 0.0 0.075 8.291 285.48 9.2 8.3 fix inside True
+20250224 1100 dcenter,dedge,in_nm,kt,az,labels(start,end) 9.588 2.545 0.0 8.873 95.78 2.3 8.8 fix inside False
+20250224 1900 dcenter,dedge,in_nm,kt,az,labels(start,end) 7.552 2.459 0.0 9.783 272.787 10.5 9.8 fix inside False
+20250224 2000 dcenter,dedge,in_nm,kt,az,labels(start,end) 6.134 0.0 1.873 8.623 271.63 9.8 8.6 fix inside False
+20250224 2100 dcenter,dedge,in_nm,kt,az,labels(start,end) 7.443 2.302 0.0 10.082 271.992 8.6 10.1 fix inside False
+20250225 0500 dcenter,dedge,in_nm,kt,az,labels(start,end) 8.249 2.532 0.0 8.049 100.407 10.4 8.0 fix inside False
+20250225 0600 dcenter,dedge,in_nm,kt,az,labels(start,end) 0.848 0.0 4.737 7.605 108.309 8.0 7.6 fix inside False
+20250225 0700 dcenter,dedge,in_nm,kt,az,labels(start,end) 0.848 0.0 0.113 0.113 304.697 7.6 0.1 fix inside True
+20250225 0800 dcenter,dedge,in_nm,kt,az,labels(start,end) 0.894 0.0 2.699 2.699 218.033 0.1 2.7 fix inside True
+20250225 0900 dcenter,dedge,in_nm,kt,az,labels(start,end) 2.536 0.0 5.622 6.078 145.561 2.7 6.1 fix inside True
+20250225 1000 dcenter,dedge,in_nm,kt,az,labels(start,end) 6.46 0.451 0.0 8.561 117.972 6.1 8.5 fix inside False
+20250226 1600 dcenter,dedge,in_nm,kt,az,labels(start,end) 8.631 1.826 0.0 10.003 315.982 3.2 10.0 fix inside False
+20250226 1700 dcenter,dedge,in_nm,kt,az,labels(start,end) 6.917 1.806 0.0 9.659 315.003 10.0 9.7 fix inside False
+20250226 1800 dcenter,dedge,in_nm,kt,az,labels(start,end) 8.25 1.994 0.0 10.276 299.864 9.7 10.3 fix inside False
+20250228 0300 dcenter,dedge,in_nm,kt,az,labels(start,end) 8.948 1.893 0.0 12.737 87.774 11.3 12.7 fix inside False
+inside fix 2025-02-23 16:00:00+00:00 93.36432 -34.64576 9.3
+inside fix 2025-02-23 17:00:00+00:00 93.55458 -34.64346 9.4
+inside fix 2025-02-24 06:00:00+00:00 93.43606 -34.54271 9.2
+inside fix 2025-02-25 07:00:00+00:00 93.42483 -34.64706 7.6
+inside fix 2025-02-25 08:00:00+00:00 93.42296 -34.64599 0.1
+inside fix 2025-02-25 09:00:00+00:00 93.38935 -34.68148 2.7
+ARMADA 78 06 - Phase 2 nearest fix 2025-03-28T15:00:00+00:00 25.3646 nearest valid leg 2025-03-28T15:00:00+00:00 25.1737 nearest edge 18.5872
+ARMADA 86 05 - Phase 3 nearest fix 2026-01-06T09:00:00+00:00 26.3278 nearest valid leg 2026-01-06T08:00:00+00:00 26.3278 nearest edge 21.3241
+tracking_MH370-CAPTION nearest fix 2026-12-05T23:30:00+00:00 24.6584 nearest valid leg 2026-12-05T23:30:00+00:00 24.6582 nearest edge 18.8349
+counts observed 6 direct quadrature centered affine estimate nmi 27.659
+nearest <=5 kt center nmi, start, knots (0.8475915037831737, datetime.datetime(2025, 2, 25, 7, 0, tzinfo=datetime.timezone.utc), np.float64(0.11259251930399673))
+nearest <=5 kt edge nmi, start, knots (0.0, datetime.datetime(2025, 2, 25, 7, 0, tzinfo=datetime.timezone.utc), np.float64(0.11259251930399673))
+shortest excursion via edge, kt, start, hours 8.0036 2025-02-27 00:00:00+00:00 6.0
+contiguous groups 4
+speed <=5 using geodesic ['2025-02-25T07:00:00+00:00', '2025-02-25T08:00:00+00:00'] nmi 2.8119
+speed <=5 using start label ['2025-02-24T05:00:00+00:00', '2025-02-25T08:00:00+00:00', '2025-02-25T09:00:00+00:00'] nmi 8.3995
+speed <=5 using end label ['2025-02-25T07:00:00+00:00', '2025-02-25T08:00:00+00:00'] nmi 2.8119
+total segments 10 nm and hours [27.6781  5.1119]
+kt cutoff 1 nlegs 1 nm 0.1126 hours 1.0 hit cells 1 hits with frac>0 1
+kt cutoff 3 nlegs 2 nm 2.8119 hours 2.0 hit cells 2 hits with frac>0 2
+kt cutoff 5 nlegs 2 nm 2.8119 hours 2.0 hit cells 2 hits with frac>0 2
+kt cutoff 6 nlegs 3 nm 2.8492 hours 2.0063 hit cells 3 hits with frac>0 2
+kt cutoff 8 nlegs 5 nm 13.2079 hours 3.554 hit cells 9 hits with frac>0 7
+kt cutoff 10 nlegs 10 nm 27.6781 hours 5.1119 hit cells 15 hits with frac>0 11
+kt cutoff 20 nlegs 10 nm 27.6781 hours 5.1119 hit cells 15 hits with frac>0 11
+cell frac [[0.08 0.93 1.   0.46 0.  ]
+ [0.23 1.   1.   0.67 0.  ]
+ [0.42 1.   1.   0.49 0.  ]
+ [0.15 0.94 0.95 0.22 0.  ]
+ [0.   0.05 0.05 0.   0.  ]] hit [[1 0 0 1 1]
+ [1 1 1 1 0]
+ [1 1 1 0 0]
+ [0 0 1 1 0]
+ [1 0 0 1 1]]
+
+BLOCK 43 8 center -34.19192123413086 94.01051330566406 area sq nm 100.08972 OI2526 mean 0.0 nonzero cells 0
+GAP 2025-02-13T11:00:00+00:00 9.0 2125.776 2123.456 center nmi. min speed to touch block lower bound 470.61
+GAP 2025-02-27T00:00:00+00:00 6.0 48.672 70.51 center nmi. min speed to touch block lower bound 17.75
+GAP 2025-03-03T01:00:00+00:00 2.0 810.16 830.707 center nmi. min speed to touch block lower bound 813.35
+ARMADA 78 06 - Phase 1 nearest fix 2025-02-28T06:00:00+00:00 18.7435 nearest valid leg 2025-02-28T05:00:00+00:00 18.4096 nearest edge 11.3344
+ARMADA 78 06 - Phase 2 nearest fix 2025-03-28T19:00:00+00:00 8.9613 nearest valid leg 2025-03-28T18:00:00+00:00 8.96 nearest edge 2.3564
+20250328 1900 dcenter,dedge,in_nm,kt,az,labels(start,end) 8.961 2.356 0.0 9.846 21.211 10.1 9.9 fix inside False
+ARMADA 86 05 - Phase 3 nearest fix 2026-01-12T21:00:00+00:00 26.7034 nearest valid leg 2026-01-12T20:00:00+00:00 26.7034 nearest edge 20.9569
+tracking_MH370-CAPTION nearest fix 2026-12-05T17:30:00+00:00 18.6783 nearest valid leg 2026-12-05T17:30:00+00:00 18.6718 nearest edge 13.0264
+counts observed 0 direct quadrature centered affine estimate nmi 0.0
+nearest <=5 kt center nmi, start, knots (23.139848911028924, datetime.datetime(2025, 2, 24, 14, 0, tzinfo=datetime.timezone.utc), np.float64(4.843924448590643))
+nearest <=5 kt edge nmi, start, knots (16.197710300700933, datetime.datetime(2025, 2, 24, 14, 0, tzinfo=datetime.timezone.utc), np.float64(4.843924448590643))
+shortest excursion via edge, kt, start, hours 11.1936 2025-03-28 19:00:00+00:00 1.0
+shortest excursion via edge, kt, start, hours 13.8543 2025-03-28 18:00:00+00:00 1.0
+shortest excursion via edge, kt, start, hours 18.2878 2025-02-27 00:00:00+00:00 6.0
+
+BLOCK 45 9 center -34.07196807861328 94.43709564208984 area sq nm 99.72866 OI2526 mean 0.0 nonzero cells 0
+GAP 2025-02-13T11:00:00+00:00 9.0 2144.567 2142.238 center nmi. min speed to touch block lower bound 474.79
+GAP 2025-02-27T00:00:00+00:00 6.0 71.059 87.935 center nmi. min speed to touch block lower bound 24.5
+GAP 2025-03-03T01:00:00+00:00 2.0 788.837 809.376 center nmi. min speed to touch block lower bound 792.04
+ARMADA 78 06 - Phase 1 nearest fix 2025-02-28T08:00:00+00:00 25.2422 nearest valid leg 2025-02-28T07:00:00+00:00 24.8728 nearest edge 17.8333
+ARMADA 78 06 - Phase 2 nearest fix 2025-03-28T20:00:00+00:00 9.3057 nearest valid leg 2025-03-28T20:00:00+00:00 8.2561 nearest edge 1.6738
+20250328 1900 dcenter,dedge,in_nm,kt,az,labels(start,end) 9.306 2.388 0.0 9.846 21.211 10.1 9.9 fix inside False
+20250328 2000 dcenter,dedge,in_nm,kt,az,labels(start,end) 8.256 1.674 0.0 9.663 21.168 9.9 9.7 fix inside False
+ARMADA 86 05 - Phase 3 nearest fix 2026-01-21T08:00:00+00:00 16.3334 nearest valid leg 2026-01-21T08:00:00+00:00 16.3334 nearest edge 10.8107
+tracking_MH370-CAPTION nearest fix 2026-12-05T13:30:00+00:00 24.1155 nearest valid leg 2026-12-05T13:30:00+00:00 24.1131 nearest edge 18.0252
+counts observed 0 direct quadrature centered affine estimate nmi 0.0
+nearest <=5 kt center nmi, start, knots (16.333391884581637, datetime.datetime(2026, 1, 21, 7, 0, tzinfo=datetime.timezone.utc), np.float64(0.8844491340644456))
+nearest <=5 kt edge nmi, start, knots (10.810734874502488, datetime.datetime(2026, 1, 21, 8, 0, tzinfo=datetime.timezone.utc), np.float64(2.3114361583027017))
+shortest excursion via edge, kt, start, hours 10.5218 2025-03-28 20:00:00+00:00 1.0
+shortest excursion via edge, kt, start, hours 14.0586 2025-03-28 19:00:00+00:00 1.0
+shortest excursion via edge, kt, start, hours 14.7121 2025-03-28 21:00:00+00:00 1.0
+shortest excursion via edge, kt, start, hours 24.7233 2025-02-27 00:00:00+00:00 6.0

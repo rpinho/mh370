@@ -1,0 +1,34 @@
+(92, -32) 133 23 -10.6
+(94, -32) 335 23 -22.9
+(96, -32) 537 27 -90.5
+(92, -34) 135 261 -15.6
+(96, -34) 530 266 -19.8
+(92, -36) 138 499 -31.8
+(94, -36) 330 499 -19.8
+(96, -36) 524 503 -11.2
+u10 km/pixel [0.935 0.932]
+utm loo km rms,max,shift [0.693 1.186 0.129] pix [253.91 327.37] rgb [164 196 183] nearest opposite shade [0.93, 0.93, 1.32]
+B-R over 45,60,75 distance km [3.96, 4.67, 6.26]
+RGB NW, site, SE every 2px [[165, 198, 187], [168, 199, 193], [172, 201, 196], [164, 196, 183], [107, 143, 141], [77, 112, 140], [69, 108, 151]]
+apparent inside distances at 0-3 px closing [0.93, 1.32, 3.37, 4.18]
+jitter 4096x2 recovered, 4096 cyclic controls rejected, target passes RGB45 2907
+quadratic loo km rms,max,shift [1.144 1.321 0.492] pix [253.26 327.71] rgb [157 191 174] nearest opposite shade [-0.93, 0.93, 1.32]
+bilinear loo km rms,max,shift [1.719 2.276 0.582] pix [253.89 328.55] rgb [100 134 118] nearest opposite shade [-1.87, -0.93, -0.93]
+affine loo km rms,max,shift [5.666 8.527 2.031] pix [253.39 328.55] rgb [153 187 171] nearest opposite shade [-0.93, 0.93, 0.93]
+(92, -32) 101 18 -4.9
+(94, -32) 253 18 -11.2
+(96, -32) 404 20 -24.4
+(92, -34) 103 191 -6.4
+(96, -34) 399 194 -6.1
+(92, -36) 105 364 -8.3
+(94, -36) 249 364 -5.3
+(96, -36) 394 367 -5.3
+u18 km/pixel [1.247 1.282]
+utm loo km rms,max,shift [0.649 1.127 0.13 ] pix [191.91 239.21] rgb [156 181 188] nearest opposite shade [-1.26, 1.26, 1.26]
+B-R over 45,60,75 distance km [2.83, 4.56, 6.81]
+RGB NW, site, SE every 2px [[159, 192, 181], [169, 201, 190], [177, 204, 195], [156, 181, 188], [114, 149, 168], [77, 115, 151], [81, 123, 171]]
+apparent inside distances at 0-3 px closing [1.26, 1.26, 1.26, 1.26]
+jitter 4096x2 recovered, 4096 cyclic controls rejected, target passes RGB45 3651
+quadratic loo km rms,max,shift [1.342 1.789 0.661] pix [191.91 239.47] rgb [156 181 188] nearest opposite shade [-1.26, 1.26, 1.26]
+bilinear loo km rms,max,shift [1.452 2.167 0.518] pix [191.91 240.04] rgb [ 88 118 126] nearest opposite shade [-1.79, -1.26, -1.26]
+affine loo km rms,max,shift [5.914 8.641 2.042] pix [191.52 240.07] rgb [ 88 118 126] nearest opposite shade [-1.79, -1.26, -1.26]

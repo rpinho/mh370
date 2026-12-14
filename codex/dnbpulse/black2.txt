@@ -1,0 +1,5 @@
+blank 1 0 0
+positive 4096 4065 3985
+offset 1 0 0
+scrambled 2631 2349 16
+pairs 1

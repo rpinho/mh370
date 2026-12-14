@@ -1,0 +1,17 @@
+2-5 n 8 train and LOO rms, LOO max px
+0 [0.667 0.889 1.727]
+1 [0.626 0.968 1.71 ]
+2 [0.559 1.493 2.357]
+5-33 n 8 train and LOO rms, LOO max px
+0 [0.494 0.663 1.12 ]
+1 [0.47  0.765 1.258]
+2 [0.382 1.044 1.7  ]
+7-33 n 6 train and LOO rms, LOO max px
+0 [0.398 0.644 1.032]
+1 [0.315 0.628 0.918]
+2 [0.264 1.936 2.236]
+8-36 n 6 train and LOO rms, LOO max px
+0 [0.26  0.393 0.506]
+1 [0.254 0.485 0.604]
+2 [0.243 1.785 2.062]
+Controls per map 4000 injections and 4000 nonidentity pair permutations. Color controls 4000 patches and 4000 isolated specks.

@@ -1,0 +1,36 @@
+injected range 0 99.9 hits<=100m 4096
+injected range 100.1 500 hits<=100m 0
+injected range 501 1000 hits<=100m 0
+scrambled 4096 hits at 100 and 500m 0 0
+4096 barrier and 4096 connected controls agree
+entries (includes repeats) {'sim': 82, 'oldauto': 287, 'marks': 10, 'chart': 36, 'contacts': 47, 'previous': 705, 'local': 6694, 'simmap': 80, 'coveragechecks': 18, 'south': 20}
+vector interior rings 34727
+75 - all-4 row 18 - - 0.3991 False
+205 C7 partner all-4 row 62 4 new5 0.1319 False
+206 C7 native all-4 row 54 5 new6 0.1306 False
+431 - - - - 2.4694 False
+600 C3 shape - - - 1.4851 False
+603 C10 shape - - - 0.1908 False
+671 - - - - 0.1175 False
+674 - - - - 0.0902 False
+723 C8 partner - - - 0.1217 False
+725 C8 native - - - 0.13 False
+931 C5 native - - - 0.3982 False
+935 C6 native - - - 0.43 False
+1357 - - - - 0.4106 False
+1606 C1 overview - - - 5.7329 False
+1670 C2 overview - - - 1.6394 False
+threshold sim [7, 10, 10, 10, 10, 10]
+threshold oldauto [0, 2, 2, 3, 3, 3]
+threshold marks [0, 2, 2, 2, 2, 2]
+threshold chart [1, 1, 2, 2, 2, 2]
+threshold contacts [0, 0, 0, 0, 0, 0]
+threshold previous [0, 0, 0, 0, 0, 0]
+threshold local [1, 2, 2, 2, 2, 2]
+threshold simmap [0, 0, 0, 0, 0, 0]
+threshold coveragechecks [0, 0, 0, 0, 0, 0]
+threshold south [0, 0, 0, 0, 0, 0]
+4096 displaced sets counting 100m matches sim total 3 max per set 1
+4096 displaced sets counting 100m matches oldauto total 33 max per set 1
+4096 displaced sets counting 100m matches marks total 8 max per set 1
+4096 displaced sets counting 100m matches contacts total 1 max per set 1

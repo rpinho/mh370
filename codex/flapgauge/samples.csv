@@ -1,0 +1,23 @@
+file,region,source,records,region_n,first,last,window_n,params
+GL_PR_AD_FABB.nc,local,research vessel,461904,4010,2006-07-14 04:49:09,2010-04-13 12:53:56,0,EWCT NSCT
+GL_PR_AD_FABB.nc,control,research vessel,461904,8142,2006-07-12 22:59:36,2010-04-14 10:12:07,0,EWCT NSCT
+GL_TS_GL_1800956.nc,local,sub-surface gliders,5135,213,2019-01-22 07:38:58,2019-03-28 09:21:37,0,EWCT NSCT
+GL_TS_GL_1800956.nc,control,sub-surface gliders,5135,680,2019-01-22 07:38:58,2019-03-28 09:21:37,0,EWCT NSCT
+GL_TS_GL_5800970.nc,local,sub-surface gliders,4118,0,,,0,EWCT NSCT
+GL_TS_GL_5800970.nc,control,sub-surface gliders,4118,0,,,0,EWCT NSCT
+GL_TS_GL_6800954.nc,local,sub-surface gliders,5662,298,2019-01-22 06:55:57,2019-03-21 16:27:58,0,EWCT NSCT
+GL_TS_GL_6800954.nc,control,sub-surface gliders,5662,626,2019-01-22 06:55:57,2019-03-21 16:27:58,0,EWCT NSCT
+new_GL_PR_CT_FNFP.nc,local,research vessel,22214,0,,,0,EWCT NSCT HCSP HCDT
+new_GL_PR_CT_FNFP.nc,control,research vessel,22214,0,,,0,EWCT NSCT HCSP HCDT
+new_GL_PR_CT_FNIN.nc,local,ship,4829,1,2021-07-01 11:18:19,2021-07-01 11:18:19,0,EWCT NSCT HCSP HCDT
+new_GL_PR_CT_FNIN.nc,control,ship,4829,13,1985-04-04 21:32:00,2021-07-02 10:57:43,0,EWCT NSCT HCSP HCDT
+new_GL_PR_CT_FZVN.nc,local,research vessel,6099,0,,,0,EWCT NSCT
+new_GL_PR_CT_FZVN.nc,control,research vessel,6099,0,,,0,EWCT NSCT
+new_GL_TS_TG_GaletsTG_60minute.nc,local,land/onshore structure,321888,321888,1967-02-27 20:00:00,2026-09-30 22:00:00,11616,SLEV
+new_GL_TS_TG_GaletsTG_60minute.nc,control,land/onshore structure,321888,321888,1967-02-27 20:00:00,2026-09-30 22:00:00,11616,SLEV
+new_GL_TS_TS_SHIP.nc,local,ship,30833,0,,,0,HCSP HCDT
+new_GL_TS_TS_SHIP.nc,control,ship,30833,3,2022-05-12 10:37:00,2024-09-30 00:00:00,0,HCSP HCDT
+new_GL_PR_AD_FABB.nc,local,research vessel,461904,4010,2006-07-14 04:49:09,2010-04-13 12:53:56,0,EWCT NSCT
+new_GL_PR_AD_FABB.nc,control,research vessel,461904,8142,2006-07-12 22:59:36,2010-04-14 10:12:07,0,EWCT NSCT
+new_GL_PR_AD_FNCM.nc,local,research vessel,2415210,23343,2006-03-25 17:11:35,2014-12-03 10:52:45,224,EWCT NSCT
+new_GL_PR_AD_FNCM.nc,control,research vessel,2415210,44563,2006-03-24 22:14:39,2014-12-03 10:52:45,1418,EWCT NSCT

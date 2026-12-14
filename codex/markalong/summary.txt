@@ -1,0 +1,79 @@
+upstream both none strip gaussian 12.277 11.953 -0.323 9-8 1.272 0.0 40.39
+upstream both none outline gaussian 7.903 13.299 5.396 9-8 1.417 0.0 45.002
+upstream both all strip gaussian 24.153 20.383 -3.77 43-8 1.094 0.0 38.475
+upstream both all outline gaussian 15.506 25.846 10.34 63-15 1.009 0.0 48.869
+upstream both no_barnacle strip gaussian 20.751 16.277 -4.474 34-8 1.117 0.0 39.059
+upstream both no_barnacle outline gaussian 13.44 19.842 6.401 30-8 0.877 0.0 47.688
+paired both none strip across 10.44 10.763 0.323 9-8 1.221 0.0 49.348
+paired both none strip joint 10.486 10.889 0.403 9-8 1.18 3.373 49.265
+paired both none outline across 6.338 11.939 5.601 9-8 1.357 0.0 54.821
+paired both none outline joint 6.361 12.104 5.742 9-8 1.313 3.752 54.846
+paired both all strip across 22.071 19.521 -2.549 43-8 1.14 0.0 43.62
+paired both all strip joint 21.543 19.933 -1.61 43-8 1.105 2.526 43.971
+paired both all outline across 12.934 24.824 11.89 63-15 0.963 0.0 55.557
+paired both all outline joint 12.572 25.248 12.676 63-15 0.954 2.938 55.803
+paired both no_barnacle strip across 18.531 15.288 -3.244 34-8 1.13 0.0 45.411
+paired both no_barnacle strip joint 18.359 15.528 -2.831 34-8 1.112 2.374 45.586
+paired both no_barnacle outline across 11.086 18.647 7.561 30-8 0.885 0.0 55.471
+paired both no_barnacle outline joint 10.969 18.943 7.974 30-8 0.841 2.782 55.707
+crossed both none strip across 10.843 10.98 0.137 9-8 1.26 0.0 47.37
+crossed both none strip joint 10.85 11.069 0.219 9-8 1.215 2.609 47.307
+crossed both none outline across 6.639 12.238 5.599 9-8 1.407 0.0 52.873
+crossed both none outline joint 6.625 12.353 5.728 9-8 1.358 2.881 52.875
+crossed both all strip across 22.588 19.698 -2.89 43-8 1.159 0.0 42.392
+crossed both all strip joint 22.037 20.016 -2.022 43-8 1.126 2.008 42.455
+crossed both all outline across 13.396 25.188 11.793 63-15 0.978 0.0 54.293
+crossed both all outline joint 12.984 25.489 12.506 63-15 0.965 2.318 54.156
+crossed both no_barnacle strip across 19.084 15.492 -3.592 34-8 1.16 0.0 43.91
+crossed both no_barnacle strip joint 18.865 15.668 -3.197 34-8 1.143 1.867 43.949
+crossed both no_barnacle outline across 11.561 19.017 7.456 30-8 0.914 0.0 53.98
+crossed both no_barnacle outline joint 11.383 19.222 7.839 30-8 0.867 2.164 54.001
+local both none strip across 10.857 10.997 0.14 9-8 1.277 0.0 47.258
+local both none strip joint 10.878 11.085 0.207 9-8 1.224 3.235 47.193
+local both none outline across 6.629 12.26 5.631 9-8 1.426 0.0 52.76
+local both none outline joint 6.625 12.378 5.753 9-8 1.368 3.579 52.776
+local both all strip across 22.608 19.724 -2.884 43-8 1.162 0.0 42.223
+local both all strip joint 22.039 20.033 -2.006 43-8 1.125 2.729 42.198
+local both all outline across 13.366 25.242 11.875 63-15 0.98 0.0 54.12
+local both all outline joint 12.949 25.528 12.579 63-15 0.967 3.213 53.864
+local both no_barnacle strip across 19.108 15.516 -3.592 34-8 1.164 0.0 43.734
+local both no_barnacle strip joint 18.881 15.685 -3.196 34-8 1.143 2.502 43.756
+local both no_barnacle outline across 11.539 19.058 7.518 30-8 0.916 0.0 53.796
+local both no_barnacle outline joint 11.362 19.255 7.893 30-8 0.872 2.927 53.799
+primary, gaps in percentage points, by bootstrap and shuffle
+paired both none strip 0.08 0.044 0.117 0.049 0.036 0.062
+paired both none outline 0.141 0.104 0.18 0.063 0.045 0.08
+paired both all strip 0.939 0.739 1.148 0.241 0.174 0.306
+paired both all outline 0.786 0.601 0.978 0.276 0.2 0.35
+paired both no_barnacle strip 0.413 0.311 0.517 0.132 0.095 0.167
+paired both no_barnacle outline 0.414 0.313 0.518 0.16 0.116 0.203
+paired positive all strip -0.176 -0.298 -0.058 -0.04 -0.096 0.017
+paired negative all strip 1.88 1.484 2.293 0.469 0.314 0.623
+crossed both none strip 0.082 0.038 0.127 0.055 0.048 0.061
+crossed both none outline 0.129 0.086 0.175 0.064 0.055 0.072
+crossed both all strip 0.868 0.643 1.109 0.236 0.203 0.267
+crossed both all outline 0.713 0.503 0.942 0.272 0.234 0.307
+crossed both no_barnacle strip 0.395 0.274 0.522 0.136 0.118 0.153
+crossed both no_barnacle outline 0.382 0.264 0.51 0.163 0.14 0.184
+crossed positive all strip 0.013 -0.098 0.113 0.042 0.017 0.067
+crossed negative all strip 1.596 1.176 2.034 0.395 0.324 0.463
+local both none strip 0.067 0.022 0.113 0.055 0.037 0.071
+local both none outline 0.122 0.079 0.167 0.065 0.043 0.085
+local both all strip 0.879 0.651 1.12 0.232 0.148 0.312
+local both all outline 0.704 0.492 0.933 0.272 0.175 0.363
+local both no_barnacle strip 0.396 0.273 0.526 0.135 0.089 0.179
+local both no_barnacle outline 0.375 0.256 0.502 0.163 0.106 0.218
+local positive all strip 0.005 -0.104 0.103 0.041 -0.019 0.106
+local negative all strip 1.621 1.197 2.063 0.389 0.203 0.562
+site settings all + strip
+paired both all strip 21.543 19.933 -1.61 43-8 1.105 2.526 43.971
+paired positive all strip 22.382 19.686 -2.697 43-8 1.181 2.558 42.703
+paired negative all strip 20.838 20.141 -0.697 43-8 1.042 5.025 45.036
+crossed both all strip 22.037 20.016 -2.022 43-8 1.126 2.008 42.455
+local both all strip 22.039 20.033 -2.006 43-8 1.125 2.729 42.198
+site40 both all strip 21.949 20.082 -1.866 43-8 1.118 3.007 42.318
+site38 both all strip 21.971 20.058 -1.912 43-8 1.133 2.719 42.689
+site34 both all strip 22.048 20.036 -2.012 43-8 1.126 2.699 42.162
+site30 both all strip 21.983 19.994 -1.989 43-8 1.117 2.624 43.022
+site25 both all strip 22.118 19.972 -2.146 43-8 1.134 2.083 42.374
+site20 both all strip 22.161 19.948 -2.213 43-8 1.126 1.573 42.162

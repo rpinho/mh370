@@ -1,0 +1,12 @@
+{
+  "name": "cdx",
+  "requested": "https://web.archive.org/cdx/search/cdx?url=www.marine.csiro.au/~griffin/MH370/fieldwork/*&output=json&collapse=urlkey",
+  "status": 200,
+  "url": "https://web.archive.org/cdx/search/cdx?url=www.marine.csiro.au/~griffin/MH370/fieldwork/*&output=json&collapse=urlkey",
+  "headers": {
+    "Date": "Mon, 14 Dec 2026 00:52:49 GMT",
+    "Content-Type": "application/json"
+  },
+  "bytes": 489,
+  "sha256": "6fb7a9b20d6e542069cc5d95d659c5533e37083ad286e0544499b5d26693f070"
+}

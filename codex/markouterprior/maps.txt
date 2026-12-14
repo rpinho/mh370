@@ -1,0 +1,16 @@
+AGY raw area km2 570.1013 target 570.1 components 1463
+official sss_deeptow valid False polygons 6758
+official sas_dhj valid True polygons 4
+official sas_gophoenix valid True polygons 1
+subpixel point exceptions 1 max m2 51.85320959608631
+AGY total, invalid, extended, unique, full km2, outer km2, area eligible 1463.0 0.0 523.0 523.0 570.101 94.273 74.0
+ATSBmap total, invalid, extended, unique, full km2, outer km2, area eligible 40.0 0.0 24.0 24.0 819.357 398.765 24.0
+ATSBoutline total, invalid, extended, unique, full km2, outer km2, area eligible 1.0 0.0 0.0 0.0 4.562 0.0 0.0
+approx_auv total, invalid, extended, unique, full km2, outer km2, area eligible 144.0 0.0 125.0 125.0 3350.665 3041.622 125.0
+approx_deeptow total, invalid, extended, unique, full km2, outer km2, area eligible 20.0 0.0 7.0 7.0 587.947 439.154 7.0
+approx_dhj total, invalid, extended, unique, full km2, outer km2, area eligible 1.0 0.0 1.0 1.0 3.986 3.986 1.0
+approx_gophoenix total, invalid, extended, unique, full km2, outer km2, area eligible 1.0 0.0 0.0 0.0 4.117 0.0 0.0
+gap2018 total, invalid, extended, unique, full km2, outer km2, area eligible 18.0 0.0 1.0 1.0 8183.167 24.89 1.0
+gap2018strong total, invalid, extended, unique, full km2, outer km2, area eligible 10.0 0.0 0.0 0.0 5294.349 0.0 0.0
+sss_deeptow total, invalid, extended, unique, full km2, outer km2, area eligible 34727.0 3104.0 30832.0 30832.0 725.088 722.953 41.0
+links Counter({('AGY', 'sss_deeptow'): 274, ('AGY', 'approx_deeptow'): 8, ('ATSBmap', 'sss_deeptow'): 7, ('ATSBmap', 'AGY'): 6, ('ATSBmap', 'approx_deeptow'): 4, ('sss_deeptow', 'approx_deeptow'): 1})

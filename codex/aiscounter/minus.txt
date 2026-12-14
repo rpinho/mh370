@@ -1,0 +1,4 @@
+needed blocks 252
+-5 n total 403235 eligible 347316 distinct 2km cells 265
+model mean primary,secondary,strict [184 621   0] random [1 9 0] 2km [ 6 31  0] maximum 5.1909
+strips n 20562 hits [16 42  0]

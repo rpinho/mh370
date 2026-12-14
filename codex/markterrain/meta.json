@@ -1,0 +1,48 @@
+{
+  "source": "https://files.ausseabed.gov.au/survey/Southern%20Indian%20Ocean%20(MH370)%20Bathymetry%202017%20150m.zip",
+  "sha256zip": "17b310edaf77859159947b8791bacd39e547246a5b3db2e7398d6f53b3b7480c",
+  "sha256tiff": "247f4be9f1044eb1ca9305369fc117be9ab9f375632f2772c3af788c1794094e",
+  "link": "http://pid.geoscience.gov.au/dataset/ga/100315",
+  "tilecols": 53,
+  "blocks": {
+    "1930": [
+      0,
+      92564887,
+      356388,
+      "9b1abef5ef6efba4604c3a567321419aa1421b448c8a42d9746528ad284e0661"
+    ],
+    "1931": [
+      356388,
+      92921283,
+      834174,
+      "ce415d9598109cdec29f4d0bd09474a0ef34b64b6bc52cd0b776178664340472"
+    ],
+    "1983": [
+      1190562,
+      104097505,
+      800682,
+      "aeda19103b6cffbc32b64472fac9444c70ca46b1516da7eea8478d7a7582297b"
+    ],
+    "1984": [
+      1991244,
+      104898195,
+      716101,
+      "82a242c0255497b5010677c74f6d963b65e3977e95587f1385724963ededcab7"
+    ]
+  },
+  "bounds": [
+    18943,
+    11341,
+    462,
+    440
+  ],
+  "transform": [
+    150.0,
+    0.0,
+    8835300.0,
+    0.0,
+    -150.0,
+    -1065000.0
+  ],
+  "sha256subset": "f2da02855ded7e2bee3414841947e5bd6db512d6b17581ca1437ba6cc01eea25"
+}

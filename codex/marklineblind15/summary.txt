@@ -1,0 +1,28 @@
+full brightness basis [1531.2 1606.3 1606.3 1622.2 1780.9]
+4th harmonic prediction within 1% of band 10 within .1 of trough 11
+0.5 brightness median power 0.00505 positive 17 agreement 15
+0.5 contrast median power 5e-05 positive 15 agreement 7
+1 brightness median power 0.01972 positive 17 agreement 17
+1 contrast median power 0.00164 positive 16 agreement 10
+2 brightness median power 0.01284 positive 16 agreement 14
+2 contrast median power 0.00047 positive 13 agreement 10
+3 brightness median power 0.00433 positive 15 agreement 11
+3 contrast median power 0.00116 positive 16 agreement 14
+4 brightness median power 0.00512 positive 18 agreement 16
+4 contrast median power 0.00659 positive 14 agreement 13
+5 brightness median power 0.00085 positive 16 agreement 13
+5 contrast median power 0.00069 positive 14 agreement 11
+trim brightness basis [1517.  1568.  1606.3 1622.2 1724.6]
+4th harmonic prediction within 1% of band 6 within .1 of trough 14
+0.5 brightness median power 0.01116 positive 16 agreement 15
+0.5 contrast median power 0.00023 positive 17 agreement 14
+1 brightness median power 0.02816 positive 17 agreement 16
+1 contrast median power 0.00156 positive 16 agreement 15
+2 brightness median power 0.01827 positive 16 agreement 14
+2 contrast median power 0.00081 positive 16 agreement 11
+3 brightness median power 0.01406 positive 17 agreement 16
+3 contrast median power 0.00077 positive 16 agreement 13
+4 brightness median power 0.00204 positive 17 agreement 13
+4 contrast median power 0.00333 positive 15 agreement 9
+5 brightness median power 0.00101 positive 16 agreement 13
+5 contrast median power 0.00123 positive 12 agreement 6

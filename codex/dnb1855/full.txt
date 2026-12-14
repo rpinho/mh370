@@ -1,0 +1,5 @@
+2014-03-07 18:55:37.341188 scan duration [0.56379998]
+ring, peak and pair 159 11.67441 4.54894
+ring, peak and pair 159 11.67441 4.54894
+other nights max peak1 and pair1 1.9180185 1.5764232
+raw cells 6378750

@@ -1,0 +1,44 @@
+4096 clocks, injected changes, reversed and displaced controls
+origins 1 [('nom', 1071.7), ('tight', 1071.1), ('aff', 1067.1), ('free4', 1052.1)]
+origins 2 [('nom', 1069.7), ('tight', 1069.1), ('aff', 1064.9), ('free4', 1074.1)]
+origins 3 [('nom', 126.4), ('tight', 126.1), ('aff', 123.4), ('free4', 115.1)]
+origins 4 [('nom', 124.4), ('tight', 125.0), ('aff', 133.1), ('free4', 129.9)]
+origins 5 [('nom', 849.6), ('nomalt', 1534.7), ('tight', 848.9), ('tightalt', 1533.6), ('aff', 846.0), ('affalt', 1528.2), ('free4', 849.0), ('free4alt', 1522.9)]
+origins 6 [('nom', 122.6), ('tight', 122.1), ('aff', 119.0), ('free4', 111.7)]
+origins 7 [('nom', 1077.1), ('tight', 1076.4), ('aff', 1072.2), ('free4', 1080.6)]
+origins 8 [('nom', 879.6), ('tight', 878.9), ('aff', 875.6), ('free4', 890.0)]
+origins 9 [('nom', 798.8), ('tight', 798.3), ('aff', 795.1), ('free4', 784.0)]
+origins 10 [('nom', 126.9), ('tight', 126.9), ('aff', 127.3), ('free4', 132.0)]
+nom 160
+150 4 nom pchip 71.3363 1.8687 []
+180 4 nom pchip 138.00983 -214.59151 [4]
+220 6 nom w1 332.27554 -252.91767 [6]
+240 6 nom w1 333.52363 -564.94458 [4, 6]
+delay132 4 nom w1 167.10682
+paired132 4 nom w1 167.10682
+delay152 6 nom w2 210.37159
+paired152 6 nom w1 213.87159
+delay184 6 nom w1 211.87159
+paired184 6 nom w1 213.87159
+common 640
+150 4 aff w4 105.51059 1.8687 []
+180 4 nom pchip 138.00983 -275.08301 [4]
+220 6 nom w1 332.27554 -252.91767 [6]
+240 6 nom w1 333.52363 -564.94458 [4, 6]
+delay132 4 aff w1 158.4214
+paired132 4 aff w1 158.4214
+delay152 6 nom w2 210.37159
+paired152 6 nom w1 213.87159
+delay184 6 nom w1 211.87159
+paired184 6 nom w1 213.87159
+all 704
+150 5 nomalt pchip 123.60132 1.8687 []
+180 5 nomalt pchip 146.91007 -275.08301 [4]
+220 6 nom w1 332.27554 -252.91767 [6]
+240 6 nom w1 333.52363 -564.94458 [4, 6]
+delay132 4 aff w1 158.4214
+paired132 4 aff w1 158.4214
+delay152 6 nom w2 210.37159
+paired152 6 nom w1 213.87159
+delay184 6 nom w1 211.87159
+paired184 6 nom w1 213.87159

@@ -1,0 +1,9 @@
+import Spec
+#check BitVec.getLsbD_eq_false
+#check BitVec.getLsbD_ge
+#check BitVec.getLsbD_of_ge
+#check BitVec.getLsbD_of_not_lt
+#check BitVec.shiftLeft_zero
+#check BitVec.ushiftRight_xor
+#check BitVec.xor_left_comm
+#check BitVec.xor_ushiftRight

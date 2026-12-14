@@ -1,0 +1,12 @@
+4096 each clean, center, edge, constant, indexing and shifted controls
+maximum center distance m 3.44725
+center, edge, any blank, constant 0 0 0 0 range 42 255
+pixels, distinct, duplicated, shared, extra, union 4070199 1063126 3007073 190616 872510 1385387
+shuffled brightness disagreements 179014
+distinct centers, overlap groups 399 3
+tiles 23
+straddling tile x, y, either, both 49 92 133 8
+left 466463 54102 1 42 255
+recover 152494 85704 1 120 255
+right 444169 50810 1 87 255
+independent pairwise checks 2717

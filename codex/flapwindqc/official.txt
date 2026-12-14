@@ -1,0 +1,2 @@
+ecCodes 2.44.1 verified 124 U 10 m records. First ref 20140501 0000, last valid 2014-06-01 00:00:00 UTC. Every validity time equals data time + 6 hours.
+ecCodes 2.44.1 verified 124 V 10 m records. First ref 20140501 0000, last valid 2014-06-01 00:00:00 UTC. Every validity time equals data time + 6 hours.

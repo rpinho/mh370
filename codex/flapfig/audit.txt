@@ -1,0 +1,20 @@
+100000 blind color injections covered, shuffled agreement 0.01578
+1056 indexed, shifted and rendered color ranks agree
+legend endpoint sensitivity percent 47.55 49.66 max non-saturated interval width 3.066
+right-censored cells (zero-based) [[24, 3]]
+floor-color counts 179 of 1056
+equal-bin means 33 35 weighted 34.262 35.335 39.235 OND 35.910 37.007 41.268
+equal-bin means 35 36 weighted 20.585 21.440 22.359 OND 21.998 22.861 23.816
+equal-bin means 36 37 weighted 32.351 33.383 34.729 OND 33.681 34.733 36.128
+equal-bin means 37 39 weighted 17.161 17.990 18.820 OND 18.356 19.198 20.059
+equal-bin means 39 42 weighted 27.425 28.384 29.553 OND 29.351 30.327 31.553
+row/month shift -1 -1 lower contrast in pp 10.891 4.452
+row/month shift -1 0 lower contrast in pp 9.707 3.581
+row/month shift -1 1 lower contrast in pp 7.455 3.226
+row/month shift 0 -1 lower contrast in pp 12.196 10.955
+row/month shift 0 0 lower contrast in pp 11.903 9.992
+row/month shift 0 1 lower contrast in pp 9.450 8.863
+row/month shift 1 -1 lower contrast in pp 7.173 8.110
+row/month shift 1 0 lower contrast in pp 7.577 7.144
+row/month shift 1 1 lower contrast in pp 6.060 6.418
+5000 row-column shuffles maximum match fraction 0.15814

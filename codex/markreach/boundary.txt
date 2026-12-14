@@ -1,0 +1,19 @@
+sc1 9f31099ff4aa7a3f24b0f856f0cd7caf12098b15803161db592a8e668625fde4
+sc2 a292b95a9aa9cb7c6dbb94c4f1987ccc05eba228a9215ebed24de4bbfb15b1c9
+sc3 9f953f670222b5bca755f5fc2a6c6a9d1d9c5e0c762145d4e9c7b64a93ccec04
+sc4 e3611f100979cd094095e75c9a519a101abefe61314c8e3221a5608e2eb4e233
+phase1 54efcdc5e6196da3f618d0dc9ac1cef87d7347241d618d9da2f3d8751918d40a
+phase2 e2dc0a50476bb3a7fcb68132ec3152c4e09a2801ee2cd0dba65a6629200430a5
+phase2 e2dc0a50476bb3a7fcb68132ec3152c4e09a2801ee2cd0dba65a6629200430a5
+phase2 e2dc0a50476bb3a7fcb68132ec3152c4e09a2801ee2cd0dba65a6629200430a5
+phase2 3 incoming 0.40486 extra pairs 34 best h per stop -2.671239 extra feasible at 3h 0
+phase2 5 incoming 0.40486 extra pairs 40 best h per stop -2.671239 extra feasible at 3h 0
+phase2 20 incoming 0.40486 extra pairs 62 best h per stop -2.671239 extra feasible at 3h 0
+phase3 474a90f05801bc7d06c54168ede7bb2eb1817915daa37e9b384e4fa1910fd4a9
+phase3 474a90f05801bc7d06c54168ede7bb2eb1817915daa37e9b384e4fa1910fd4a9
+phase3 3 incoming 1.45111 extra pairs 34 best h per stop -2.360023 extra feasible at 3h 0
+phase3 5 incoming 1.45111 extra pairs 48 best h per stop -2.146826 extra feasible at 3h 0
+phase3 20 incoming 1.45111 extra pairs 62 best h per stop -2.146826 extra feasible at 3h 0
+tracking 4fd9f2abb274fbd65c96ca834dc18f74d414d425bd52896c426b90ccc2a5a1f6
+tracking 4fd9f2abb274fbd65c96ca834dc18f74d414d425bd52896c426b90ccc2a5a1f6
+tracking 20 incoming 9.3266 extra pairs 124 best h per stop -29.940557 extra feasible at 3h 0

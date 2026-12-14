@@ -1,0 +1,9 @@
+context references, groups 210 100
+Southern ring labels and distinct rings 20 17 2
+representatives sss_deeptow 41 zero, conservative 10 4
+representatives AGY 523 zero, conservative 31 27
+representatives ATSBmap 24 zero, conservative 24 11
+representatives named_site 5 zero, conservative 5 5
+12062 neighborhood 3 connection to named anchors ['A', 'B', '12062', 'C12', 'C13'] clipped 1
+12062 neighborhood 2 connection to named anchors ['A', 'B', '12062', 'C12', 'C13'] clipped 1
+anchors 23

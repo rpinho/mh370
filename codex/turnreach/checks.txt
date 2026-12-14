@@ -1,0 +1,93 @@
+8192 injected routes and scrambled destinations, 128 exhaustive random series passed
+atsb intersections 383 minimum distance to containing box lower bound km 0
+oi18 intersections 0 minimum distance to containing box lower bound km 166.99615794399966
+oi25 intersections 0 minimum distance to containing box lower bound km 66.45615794399951
+lon lat extremes [ 87.95288823 -38.49693501] [ 89.80837239 -37.16414689]
+blank_inside 13 all display-neighbors blank 3 all ATSB neighbors out 0
+blank_outside 37 all display-neighbors blank 36 all ATSB neighbors out 29
+visible 370 all display-neighbors blank 0 all ATSB neighbors out 0
+WGS84 60 False fixed witnesses 0 max slack km -50.150913266218595
+WGS84 60 True fixed witnesses 0 max slack km -50.150913266218595
+WGS84 65 False fixed witnesses 0 max slack km -20.6655283377346
+WGS84 65 True fixed witnesses 0 max slack km -22.034901502875982
+WGS84 76 False fixed witnesses 60 max slack km 46.877491545356406
+WGS84 76 True fixed witnesses 59 max slack km 46.15516708851294
+sphere 60 False fixed witnesses 0 max slack km -50.46838386451884
+sphere 60 True fixed witnesses 0 max slack km -50.46838386451884
+sphere 65 False fixed witnesses 0 max slack km -20.963295140501145
+sphere 65 True fixed witnesses 0 max slack km -22.331022104159956
+sphere 76 False fixed witnesses 59 max slack km 46.74631280558435
+sphere 76 True fixed witnesses 59 max slack km 46.01853956657567
+WGS84 50 76 0 8 8 [(np.int64(163), np.float64(0.445)), (np.int64(192), np.float64(5.61)), (np.int64(193), np.float64(9.771)), (np.int64(194), np.float64(5.928)), (np.int64(373), np.float64(3.229)), (np.int64(402), np.float64(5.989)), (np.int64(403), np.float64(10.058)), (np.int64(404), np.float64(6.095))]
+WGS84 50 76 5 6 6 [(np.int64(192), np.float64(1.904)), (np.int64(193), np.float64(6.065)), (np.int64(194), np.float64(2.222)), (np.int64(402), np.float64(2.283)), (np.int64(403), np.float64(6.351)), (np.int64(404), np.float64(2.389))]
+WGS84 50 76 10 2 2 [(np.int64(193), np.float64(2.358)), (np.int64(403), np.float64(2.644))]
+WGS84 50 65 0 4 4 [(np.int64(193), np.float64(3.027)), (np.int64(194), np.float64(1.462)), (np.int64(403), np.float64(3.347)), (np.int64(404), np.float64(1.668))]
+WGS84 31.484 76 0 2 2 [(np.int64(193), np.float64(0.505)), (np.int64(403), np.float64(0.791))]
+sphere 50 76 0 8 8 [(np.int64(163), np.float64(0.289)), (np.int64(192), np.float64(5.354)), (np.int64(193), np.float64(9.633)), (np.int64(194), np.float64(5.907)), (np.int64(373), np.float64(3.081)), (np.int64(402), np.float64(5.734)), (np.int64(403), np.float64(9.921)), (np.int64(404), np.float64(6.076))]
+sphere 50 76 5 6 6 [(np.int64(192), np.float64(1.648)), (np.int64(193), np.float64(5.927)), (np.int64(194), np.float64(2.201)), (np.int64(402), np.float64(2.028)), (np.int64(403), np.float64(6.215)), (np.int64(404), np.float64(2.37))]
+sphere 50 76 10 2 2 [(np.int64(193), np.float64(2.219)), (np.int64(403), np.float64(2.508))]
+sphere 50 65 0 4 4 [(np.int64(193), np.float64(2.728)), (np.int64(194), np.float64(1.278)), (np.int64(403), np.float64(3.049)), (np.int64(404), np.float64(1.485))]
+sphere 31.484 76 0 2 2 [(np.int64(193), np.float64(0.366)), (np.int64(403), np.float64(0.654))]
+WGS84 18.52 0 62 62 unclear []
+WGS84 18.52 5 62 62 unclear []
+WGS84 18.52 10 62 62 unclear []
+WGS84 18.52 15 62 62 unclear []
+WGS84 18.52 20 62 62 unclear []
+WGS84 18.52 25 62 62 unclear []
+WGS84 18.52 30 62 62 unclear []
+WGS84 22.5944 0 65 65 unclear []
+WGS84 22.5944 5 64 64 unclear []
+WGS84 22.5944 10 62 62 unclear []
+WGS84 22.5944 15 62 62 unclear []
+WGS84 22.5944 20 62 62 unclear []
+WGS84 22.5944 25 62 62 unclear []
+WGS84 22.5944 30 62 62 unclear []
+WGS84 31.484 0 70 70 unclear []
+WGS84 31.484 5 69 69 unclear []
+WGS84 31.484 10 66 66 unclear []
+WGS84 31.484 15 62 62 unclear []
+WGS84 31.484 20 62 62 unclear []
+WGS84 31.484 25 62 62 unclear []
+WGS84 31.484 30 62 62 unclear []
+WGS84 50 0 76 76 unclear []
+WGS84 50 5 73 73 unclear []
+WGS84 50 10 71 71 unclear []
+WGS84 50 15 69 69 unclear []
+WGS84 50 20 64 64 unclear []
+WGS84 50 25 62 62 unclear []
+WGS84 50 30 62 62 unclear []
+sphere 18.52 0 62 62 unclear []
+sphere 18.52 5 62 62 unclear []
+sphere 18.52 10 62 62 unclear []
+sphere 18.52 15 62 62 unclear []
+sphere 18.52 20 62 62 unclear []
+sphere 18.52 25 62 62 unclear []
+sphere 18.52 30 62 62 unclear []
+sphere 22.5944 0 64 64 unclear []
+sphere 22.5944 5 62 62 unclear []
+sphere 22.5944 10 62 62 unclear []
+sphere 22.5944 15 62 62 unclear []
+sphere 22.5944 20 62 62 unclear []
+sphere 22.5944 25 62 62 unclear []
+sphere 22.5944 30 62 62 unclear []
+sphere 31.484 0 70 70 unclear []
+sphere 31.484 5 67 67 unclear []
+sphere 31.484 10 64 64 unclear []
+sphere 31.484 15 62 62 unclear []
+sphere 31.484 20 62 62 unclear []
+sphere 31.484 25 62 62 unclear []
+sphere 31.484 30 62 62 unclear []
+sphere 50 0 76 76 unclear []
+sphere 50 5 73 73 unclear []
+sphere 50 10 71 71 unclear []
+sphere 50 15 68 68 unclear []
+sphere 50 20 63 63 unclear []
+sphere 50 25 62 62 unclear []
+sphere 50 30 62 62 unclear []
+8192 cone tests, including clamped crossing, and 48 LP comparisons passed
+WGS84 76 0 374 LP upper bound for previously unresolved pairs -0.078276
+WGS84 65 5 403 LP upper bound for previously unresolved pairs -0.355096
+sphere 76 0 374 LP upper bound for previously unresolved pairs -0.112596
+sphere 65 5 403 LP upper bound for previously unresolved pairs -1.621702
+offgrid verified witness count 44
+extra verified witness count 289

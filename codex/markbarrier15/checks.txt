@@ -1,0 +1,3 @@
+4096 full-mask streaming component checks matched independent labeling at 4 and 8 connectivity
+verified partial strips, complete crossings and row-edge run splitting
+4096 signed depletion >.1 planted, shuffled, null [4096    0    0]

@@ -1,0 +1,22 @@
+injections 8192 shuffled rejects 8018
+injections 8192 shuffled rejects 8042
+spline 0 3 110 17999 12500
+spline 0 4 164 10857 5372
+spline 0 5 124 7356 1853
+spline 0 6 22 13659 8163
+spline 0 10 0 None None
+spline 10 3 118 17949 12449
+spline 10 4 180 10857 5372
+spline 10 5 140 7342 1840
+spline 10 6 26 13598 8102
+spline 10 10 0 None None
+linear 0 3 110 17998 12499
+linear 0 4 156 10857 5372
+linear 0 5 120 7355 1853
+linear 0 6 22 13659 8162
+linear 0 10 0 None None
+linear 10 3 118 17948 12449
+linear 10 4 168 10857 5372
+linear 10 5 136 7342 1839
+linear 10 6 26 13597 8101
+linear 10 10 0 None None

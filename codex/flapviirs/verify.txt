@@ -1,0 +1,4 @@
+synthetic max hits, pair injection error, shuffled rank mean and rank-one count 4096 3.122502256758253e-17 7.9580078125 274
+products complete 690 missing []
+matched cells 3974400 max ellipsoid change 0.002211229893333666
+30 individual mean ranks independently reproduced

@@ -1,0 +1,36 @@
+lattice gross, fuel, gross incl EHM 40 100 40
+delta gross kg, fuel kg, discrepancy kg
+16:41:43 16:46:43 1505.927 1400 +105.927
+16:41:43 16:51:43 2848.560 2700 +148.560
+16:41:43 16:56:43 3937.182 3800 +137.182
+16:41:43 17:01:43 4826.223 4700 +126.223
+16:41:43 17:06:43 5406.821 5400 +6.821
+16:46:43 16:51:43 1342.633 1300 +42.633
+16:46:43 16:56:43 2431.255 2400 +31.255
+16:46:43 17:01:43 3320.296 3300 +20.296
+16:46:43 17:06:43 3900.894 4000 -99.106
+16:51:43 16:56:43 1088.622 1100 -11.378
+16:51:43 17:01:43 1977.663 2000 -22.337
+16:51:43 17:06:43 2558.261 2700 -141.739
+16:56:43 17:01:43 889.041 900 -10.959
+16:56:43 17:06:43 1469.639 1600 -130.361
+17:01:43 17:06:43 580.598 700 -119.402
+inferred Z kg 174203.314 174097.387 174054.754 174066.132 174077.091 174196.493
+Z span, required total kg half-width 148.5601 74.28
+gross grid lb, grid fits, common Z interval widths kg (negative for gap), last pair and full series 0 True -19.4018 -48.5601
+gross grid lb, grid fits, common Z interval widths kg (negative for gap), last pair and full series 10 True -14.8658 -44.0242
+gross grid lb, grid fits, common Z interval widths kg (negative for gap), last pair and full series 20 True -10.3299 -39.4882
+gross grid lb, grid fits, common Z interval widths kg (negative for gap), last pair and full series 40 True -1.2581 -30.4164
+gross grid lb, grid fits, common Z interval widths kg (negative for gap), last pair and full series 100 False 25.9575 -3.2008
+EHM elapsed, gross change lb, flow implied lb, difference lb
+15 200 193.062 6.938
+38 360 331.117 28.883
+curve change per endpoint lb 29.706615107 40.377778462 minimum change to last burn kg 26.949
+curve 0 lb, max abs fuel difference kg 75.314 passes 0
+curve 30 lb, max abs fuel difference kg 82.101 passes 4
+curve 50 lb, max abs fuel difference kg 91.173 passes 8
+smooth change per endpoint lb 47.972993456 57.478991041 minimum change to last burn kg 43.52
+smooth 0 lb, max abs fuel difference kg 75.314 passes 0
+smooth 30 lb, max abs fuel difference kg 82.101 passes 0
+smooth 50 lb, max abs fuel difference kg 91.173 passes 4
+4096 synthetic consistent, 4096 shuffles and 4096 corrupted pass expected outcomes

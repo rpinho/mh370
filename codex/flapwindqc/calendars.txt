@@ -1,0 +1,4 @@
+2014 uwnd 12000 independent calendar, grid and packed scalar checks passed. Shuffled chance match 0.00475.
+2015 uwnd 12000 independent calendar, grid and packed scalar checks passed. Shuffled chance match 0.00458.
+2014 vwnd 12000 independent calendar, grid and packed scalar checks passed. Shuffled chance match 0.00675.
+2015 vwnd 12000 independent calendar, grid and packed scalar checks passed. Shuffled chance match 0.00683.

@@ -1,0 +1,17 @@
+new5 distances [787.9587527944268, 25.174272103740787]
+new6 distances [76.62903490159108, 874.8441612426298]
+C5 zero both strict 2921 non-reflected 1460 best 0.32184336262388513
+C5 last both strict 2919 non-reflected 1460 best 0.3231879982904115
+C5 inward both strict 2911 non-reflected 1456 best 0.302074671122295
+C6 zero both strict 2918 non-reflected 1459 best 0.32942471392341255
+C6 last both strict 2917 non-reflected 1458 best 0.3278350745920677
+C6 inward both strict 2914 non-reflected 1457 best 0.30664050453586156
+C7 zero both strict 0 non-reflected 0 best 1.0551742716906733
+C7 last both strict 0 non-reflected 0 best 1.053987031872291
+C7 inward both strict 14 non-reflected 6 best 0.9940373633406125
+C8 zero both strict 2908 non-reflected 1455 best 0.3273650895106913
+C8 last both strict 2908 non-reflected 1455 best 0.32458183174373495
+C8 inward both strict 2906 non-reflected 1454 best 0.3098462597469713
+C10 zero both strict 0 non-reflected 0 best 1.3465333221286224
+C10 last both strict 0 non-reflected 0 best 1.2636392353936874
+C10 inward both strict 0 non-reflected 0 best 1.1637839092198556

@@ -1,0 +1,1 @@
+https://erddap.aoml.noaa.gov/gdp/erddap/tabledap/drifter_6hour_qc.csv?ID,time,latitude,longitude,drogue_lost_date,typedeath,end_lat,end_lon,end_date,deploy_date&time%3E=1990-01-01T00:00:00Z&time%3C=2024-12-31T18:00:00Z&latitude%3E=-35&latitude%3C=-22&longitude%3E=110&longitude%3C=116

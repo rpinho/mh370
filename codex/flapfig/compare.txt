@@ -1,0 +1,6 @@
+latitude 39.833333 spatial range [37.302,54.762] vs day-weighted [30.772,33.084]
+latitude 40.166667 spatial range [30.952,50.0] vs day-weighted [28.738,30.933]
+latitude 40.500000 spatial range [32.54,45.312] vs day-weighted [28.989,31.198]
+latitude 40.833333 spatial range [35.714,40.625] vs day-weighted [32.141,34.535]
+10000 spatial injections pass, scrambled match 0.0159
+Cross-check: 188 mapped cells with fully matching alternate center samples.

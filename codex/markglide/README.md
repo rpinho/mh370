@@ -1,0 +1,7 @@
+# Surface reconstruction at 01:00 UTC Dec 14
+
+The fixed four-chord forecast at c3c06ea, recorded before retrieval of the next public update, missed by 195 m. The last-chord forecast missed by 203 m, a negligible distinction. The latest half-hour displacement is equivalent to 9.514 kt toward 78.99°. It extends a fast, straight segment. [Public source snapshot](https://github.com/trise5631/trise5631.github.io/commit/7a9ae518370004e258ad90f750f6d75a7ff4756d). The sample time precedes the forecast. This tests a held-back reconstruction, not a forecast made before the ship moved. Retain the failed earlier slow-motion prediction. The only prior qualifying fast segment missed the 1.5 km tolerance.
+
+A conditional bound on a 20-minute stop anywhere inside 22:30–01:00 follows from the five observed chord lengths. Under a 12.2 kt cap and 150 m error at each fix, even subtracting 300 m from each required leg independently leaves at most 15.82 minutes across any interior fix, and less within one half-hour. At 15 kt this loose bound admits 24.06 minutes. This does not rule out operations outside the interval, shorter stops, or a different cap. Assumes accurate timestamps and no interpolation artifact. No direct sonar evidence.
+
+Run sh replay.sh in a sibling clone. See [pinned public update and replay](../../fix01/fetch.log). No closer sampled position for any of 1,326 checks. No inference of wreckage or destination.

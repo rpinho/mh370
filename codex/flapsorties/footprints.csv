@@ -1,0 +1,4 @@
+start,end,figure,source,kind,track,POD,area_km2,table_km2,margin_km,west,south,east,north,intersect_km2
+2014-03-18,2014-03-18,11,AMSA via ATSB,reported_area_searched,False,,71489.13975,65938,35,83.77595972,-40.70484581,87.57709251,-35.24229075,49117.1258
+2014-03-19,2014-03-19,12,AMSA via ATSB,reported_area_searched,False,,309297.3506,320855,35,83.70044053,-43.37319069,92.91378225,-36.90371303,190186.9166
+2014-03-28,2014-04-02,17,AMSA via ATSB,southern_lobe_only_cumulative_through_April_2,False,,32035.95204,,35,91.91275168,-35.69127517,95.53691275,-32.95302013,32035.95204

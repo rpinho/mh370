@@ -1,0 +1,15 @@
+4096 positive and 16384 negative control pairs verified
+12288 independent interval checks
+all 1 -13 13 total 5169 timing 5169 none 255 coupled 912 intersection 30 early 0
+ack Hz and sink ranges m/s [ 17.     96.588  24.44   47.258  77.846 106.204]
+0 255; 5 258; 10 259; 17 263; 30 226; 61 101; 105 0; 
+all 0.5 -6.5 6.5 total 5169 timing 3524 none 39 coupled 262 intersection 0 early 0
+ack Hz and sink ranges m/s [17.    73.781 26.279 42.745 79.919 97.892]
+all 1 -28 18 total 5169 timing 5169 none 759 coupled 1907 intersection 312 early 14
+ack Hz and sink ranges m/s [ 17.    111.588  20.209  47.39   73.287 112.116]
+selected 1 -13 13 total 39 timing 39 none 39 coupled 0 intersection 0 early 0
+0 39; 5 39; 10 25; 17 0; 30 0; 61 0; 105 0; 
+selected 0.5 -6.5 6.5 total 39 timing 39 none 39 coupled 0 intersection 0 early 0
+selected 1 -28 18 total 39 timing 39 none 39 coupled 39 intersection 39 early 0
+ack Hz and sink ranges m/s [17.    31.854 21.627 25.198 75.157 78.173]
+coupled implied drop Hz without noise 178.0 184.0 with independent bounded noise 132.0 230.0

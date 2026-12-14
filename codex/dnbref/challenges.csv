@@ -1,0 +1,13 @@
+axis,method,target,smallerPeer,smallerBroad,broadN,smallerAll,allN,smallerChannel
+fixed_columns,median,-1.612429,0,0,630,0,561,201
+fixed_columns,sameLine,-2.170395,0,1,630,0,561,49
+fixed_columns,absolute,-0.092898,0,3,630,0,561,371
+fixed_columns,relative,-0.128389,1,1,630,1,561,5945
+fixed_rows,median,2.307454,308,543,630,441,561,11111
+fixed_rows,sameLine,2.729881,320,567,630,465,561,11123
+fixed_rows,absolute,0.132941,292,511,630,399,561,11075
+fixed_rows,relative,0.183729,309,557,630,497,561,6168
+lower_of_axes,median,-1.612429,0,0,630,0,561,373
+lower_of_axes,sameLine,-2.170395,1,2,630,2,561,107
+lower_of_axes,absolute,-0.092898,4,9,630,6,561,722
+lower_of_axes,relative,-0.128389,2,3,630,2,561,8305

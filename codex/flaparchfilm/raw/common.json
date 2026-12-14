@@ -1,0 +1,12 @@
+{
+  "name": "common",
+  "requested": "https://index.commoncrawl.org/CC-MAIN-2018-05-index?url=www.marine.csiro.au%2F~griffin%2FMH370%2Ffieldwork%2F*&output=json",
+  "status": 504,
+  "url": "https://index.commoncrawl.org/CC-MAIN-2018-05-index?url=www.marine.csiro.au%2F~griffin%2FMH370%2Ffieldwork%2F*&output=json",
+  "headers": {
+    "Date": "Mon, 14 Dec 2026 00:53:47 GMT",
+    "Content-Type": "text/html"
+  },
+  "bytes": 168,
+  "sha256": "59203edb6070211f375d3a51db2cf94bb4a1a8fd3cfc28bde72f0de9d2217061"
+}

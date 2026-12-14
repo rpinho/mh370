@@ -1,0 +1,17 @@
+grid,policy,site,n,switched,near,first,late,anytouch,dryNearNoTouch,added
+coarse,base,A,32768,0,1945,199,155,199,188,0
+coarse,base,SE,32768,0,2168,246,243,248,251,0
+coarse,zero,A,32768,339,1945,359,302,363,0,160
+coarse,zero,SE,32768,446,2168,459,451,463,0,213
+coarse,nearest,A,32768,339,1945,348,291,351,0,149
+coarse,nearest,SE,32768,446,2168,444,436,448,0,198
+coarse,corner,A,32768,339,1945,343,286,345,0,144
+coarse,corner,SE,32768,446,2168,438,430,441,0,192
+native,base,A,32768,0,2408,29,20,29,514,0
+native,base,SE,32768,0,2311,24,18,24,484,0
+native,zero,A,32768,543,2408,434,371,434,0,405
+native,zero,SE,32768,508,2311,394,320,394,0,370
+native,nearest,A,32768,543,2408,397,338,397,0,368
+native,nearest,SE,32768,508,2311,341,277,341,0,317
+native,corner,A,32768,543,2408,402,343,402,0,373
+native,corner,SE,32768,508,2311,351,288,351,0,327

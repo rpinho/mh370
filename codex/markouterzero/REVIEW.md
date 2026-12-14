@@ -1,0 +1,3 @@
+# Follow-up analysis after initial edge checks
+
+Near A the zero region runs out of a local crop. Near B the area appears enclosed and the nearest positive samples are faint. Verify using complete 4-connected labeling across raw 512-pixel seams. Independently repeat local ring statistics using 8-connectivity. Classify a zero region as exterior only if it touches the raster boundary or a pixel carrying explicit code 256. Compare edge positive values to exterior components and other enclosed components, with several size cutoffs. 1–5, 1–14 and ≥250 bins are exploratory. Compare full native and local mixed patches. A connected component describes coded pixels, not a classification of acquisition status.

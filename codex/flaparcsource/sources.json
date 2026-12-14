@@ -1,0 +1,42 @@
+{
+ "arc.json": {
+  "source": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/7thArc_SingleLine/FeatureServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&f=json",
+  "digest": "7f5a06177a3acee0aa121873f4e740b4a7a1e861358c925eb358d11e38614b0c"
+ },
+ "geo.json": {
+  "source": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/7thArc_SingleLine/FeatureServer/0/query?where=1%3D1&returnGeometry=true&outSR=4326&f=geojson",
+  "digest": "cabf5f39beb698f06ad6b98ecd06dab00d6c8d6117d9df7b510679d118d4ce13"
+ },
+ "inmarsat.pdf": {
+  "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D2D1C4C99E7BFDE35841CFD70081114A/S037346331400068Xa.pdf/the-search-for-mh370.pdf",
+  "digest": "2ff0f10c1cf0bad299e5398ad9019a113963f6a5bd86b96bf4d04d330bc08028"
+ },
+ "item.json": {
+  "source": "https://www.arcgis.com/sharing/rest/content/items/4c94d33cfc144f7d8b78943dee56e29b?f=json",
+  "digest": "bcfb79f77b90d1e9eaf3763acd05c987dc6236fe282869659b879d4e695c28a3"
+ },
+ "layer.json": {
+  "source": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/7thArc_SingleLine/FeatureServer/0?f=json",
+  "digest": "18b3821ee7b3c8669e0524cdadb81d88436715ed6774ca9841524f1f522d6460"
+ },
+ "operational.pdf": {
+  "source": "https://www.atsb.gov.au/sites/default/files/media/5773565/operational-search-for-mh370_final_3oct2017.pdf",
+  "digest": "bb6ccea27d83d42caeaea2dfaad9c8b0b8e9e12c7e75c103fbf0e09628509bf3"
+ },
+ "org.json": {
+  "source": "https://www.arcgis.com/sharing/rest/portals/wfNKYeHsOyaFyPw3?f=json",
+  "digest": "f730faacd62e585dcdcd716f34141e6cfdb61986cde13386f95c78ffec54ea6e"
+ },
+ "precision.json": {
+  "source": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/7thArc_SingleLine/FeatureServer/0/query?where=FID%3D1&outFields=FID&geometryPrecision=9&returnGeometry=true&outSR=4326&f=pjson",
+  "digest": "c03e3f1615c0f8eb35669a782cace9fbff16a2f51900ff105c776b95cf50429c"
+ },
+ "search.json": {
+  "source": "https://www.arcgis.com/sharing/rest/search?q=%28title%3A%227th%22+OR+title%3A%22seventh%22+OR+title%3A%22MH370%22%29+AND+orgid%3AwfNKYeHsOyaFyPw3&f=json&num=100",
+  "digest": "4b09a9f27d88b8802bc48d4f307c746416d823646d7a9a2977bb9700ece3334b"
+ },
+ "service.json": {
+  "source": "https://services1.arcgis.com/wfNKYeHsOyaFyPw3/ArcGIS/rest/services/7thArc_SingleLine/FeatureServer?f=json",
+  "digest": "b21c111338ecc18d94162dc4ade11b6433526c5c64fde0c416bca5e19eda4bae"
+ }
+}

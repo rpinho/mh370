@@ -1,0 +1,2 @@
+sector,shift,method,file,scan,HAM,seq,det,k,center,scale,pred,succ,flank,A,B
+SV,8,mean,22,75,1,16,6,5,14.0,1.4826,0.5,9.5,-2.75,25.0,0.0

@@ -1,0 +1,23 @@
+source,product,interpretation,caveat
+GA2022_fig3,points,registered original mirror Figure 3 examples,sampled symbols only
+surveygap_mark,points,alternate digitization,related Figure 3 material
+GA2022_local_grid,points,previous local automatic holes,illustrative subset
+ATSBmap,outer,third-party MH370 Map 2014–17 gap patches,derived threshold layer
+ATSBoutline,outer,ring of the derived MH370 Map outline,not a labelled patch
+gap2018,outer,estimated 2018 gap polygon,later survey with uncertain extent
+gap2018strong,outer,restrictive estimate under same model,shares reconstruction
+AGY,outer,regenerated coarse morphological holidays,aggregate only and shared input imagery
+sss_deeptow,outer,Deep Tow raw coverage ring index,invalids repaired singly and infill possible
+buffered,repair_large,Deep Tow whole outline buffer zero variant,large rings only and topology dependent
+approx_deeptow,outer,approximate single-product outline hole,infills possible
+approx_auv,outer,approximate single-product outline hole,infills possible
+approx_dhj,outer,approximate single-product outline hole,infills possible
+approx_gophoenix,outer,approximate single-product outline hole,infills possible
+DT_ring_label,points,existing local Deep Tow label,depends on buffer zero
+DT_AUV_fill,points,known AUV infills,negative controls
+prior_image,anchors,explicit earlier local common image reference,aliases retained
+named_site,anchors,earlier named map and image investigation,possibly open corridor
+strip_origin,anchors,prior diagonal blank axis origin,point only
+context_model,points,model and endpoint context,not gap claims
+swath,context,earlier SAS model pockets,includes rectangle artifacts
+armada,context,earlier modeled residual pockets,context only

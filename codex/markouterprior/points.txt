@@ -1,0 +1,19 @@
+groups [(('DT_AUV_fill', 'outer'), 3), (('DT_ring_label', 'outer'), 20), (('GA2022_fig3', 'GP'), 10), (('GA2022_local_grid', 'GP'), 287), (('context_model', 'GP'), 12), (('context_model', 'outer'), 210), (('named_site', 'outer'), 5), (('prior_image', 'GP'), 72), (('prior_image', 'outer'), 17), (('strip_origin', 'outer'), 1), (('surveygap_mark', 'GP'), 10)]
+explicit prior image references 17
+outer1 native_1 87.827917 -37.941546 366.7 sss_deeptow-4051.27157
+outer1 C4 87.8255255 -37.9385447 348.1 sss_deeptow-4051.27157
+outer2 C12 92.6628007 -34.863253 115.1 AGY-S34_35.434
+outer2 C13 92.6801457 -34.8505983 156.3 AGY-S34_35.426
+outer1 overview_0_1_4 87.8255255 -37.9385447 348.1 sss_deeptow-4051.27157
+outer1 overview_0_0_4 87.8255255 -37.9385447 348.1 sss_deeptow-4051.27157
+outer1 overview_0.5_1_4 87.8257479 -37.9387308 345.9 sss_deeptow-4051.27157
+outer2 overview_0.5_1_11 92.6628007 -34.863253 115.1 AGY-S34_35.434
+outer1 overview_0.5_0_4 87.8257479 -37.9387308 345.9 sss_deeptow-4051.27157
+outer2 overview_0.5_0_10 92.6801457 -34.8505983 156.3 AGY-S34_35.426
+outer2 overview_0.5_0_12 92.6628007 -34.863253 115.1 AGY-S34_35.434
+outer1 native_0 87.827921 -37.941536 365.8 sss_deeptow-4051.27157
+outer1 utm1 87.825802 -37.938748 342.9 sss_deeptow-4051.27157
+outer1 utm2 87.825802 -37.938748 342.9 sss_deeptow-4051.27157
+outer1 ori1 87.825526 -37.938545 348.1 sss_deeptow-4051.27157
+outer1 ori2 87.825526 -37.938545 348.1 sss_deeptow-4051.27157
+outer1 patch 87.8265914 -37.9400483 336.0 sss_deeptow-4051.27157

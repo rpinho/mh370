@@ -1,0 +1,21 @@
+Perth 115.86 -31.95 mainland,island inside + km 1 0 1.182 2.270
+Albany 117.883 -35.019 mainland,island inside + km 1 0 1.362 6.565
+Kalgoorlie 121.46 -30.74 mainland,island inside + km 1 0 340.949 344.956
+Rottnest 115.52 -32 mainland,island inside + km 0 1 20.516 1.174
+Barrow 115.4 -20.78 mainland,island inside + km 0 1 62.117 4.788
+Dirk_Hartog 113.05 -25.75 mainland,island inside + km 0 1 36.306 1.684
+deep_ocean 110.5 -31.5 mainland,island inside + km 0 0 448.398 432.489
+100000 seeded points mask union and 900000 threshold comparisons pass
+near-threshold <=11m mainland 10 inside 989 of 2048
+near-threshold <=11m mainland 50 inside 1039 of 2048
+near-threshold <=11m mainland 100 inside 1007 of 2048
+near-threshold <=11m islands 10 inside 1035 of 2048
+near-threshold <=11m islands 50 inside 1047 of 2048
+near-threshold <=11m islands 100 inside 1025 of 2048
+near-threshold <=11m all 10 inside 1013 of 2048
+near-threshold <=11m all 50 inside 1021 of 2048
+near-threshold <=11m all 100 inside 1042 of 2048
+segments 157238 max span metres 3389.5
+28 dual full projections max absolute residual metres 0.0000
+8192 independent dense mainland residual min/max metres -0.00000 11.87259
+8192 independent dense islands residual min/max metres -0.00000 4.24114

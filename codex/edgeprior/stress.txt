@@ -1,0 +1,23 @@
+earlier delay by us for -25 NM offset 12192.0 123.10432278308872 127.10445230916957
+earlier delay by us for -25 NM offset 0 71.80479150071187 75.79661230001147
+93 s rightward proxy, k 0 count 15 cases [4, 10]
+kt 458.09 498.52
+at_31 22110.0 26340.0
+min TAS m/s if 5.6 deg and no vertical wind at +31s 1151.01
+93 s rightward proxy, k 11 count 12 cases [4, 10]
+kt 457.64 496.62
+at_31 22110.0 26340.0
+min TAS m/s if 5.6 deg and no vertical wind at +31s 1151.01
+93 s rightward proxy, k 21 count 8 cases [10]
+kt 460.85 492.22
+at_31 22110.0 25620.0
+min TAS m/s if 5.6 deg and no vertical wind at +31s 1151.01
+7 1 54 158.5
+7 2 55 158.0
+7 4 55 158.0
+8 1 55 158.5
+8 2 56 158.0
+8 4 56 158.0
+9 1 56 158.5
+9 2 57 158.0
+9 4 57 158.0

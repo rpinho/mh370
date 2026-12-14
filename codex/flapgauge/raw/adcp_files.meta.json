@@ -1,0 +1,9 @@
+{
+  "key": "adcp_files",
+  "source": "https://s3.waw3-1.cloudferro.com/mdl-native-03?list-type=2&max-keys=1000&prefix=native/INSITU_GLO_PHY_UV_DISCRETE_MY_013_044/cmems_obs-ins_glo_phy-cur_my_adcp_irr_202611/history",
+  "status": 200,
+  "url": "https://s3.waw3-1.cloudferro.com/mdl-native-03?list-type=2&max-keys=1000&prefix=native/INSITU_GLO_PHY_UV_DISCRETE_MY_013_044/cmems_obs-ins_glo_phy-cur_my_adcp_irr_202611/history",
+  "ctype": "application/xml",
+  "length": 19086,
+  "sha256": "e4bf34cd44108c7d65a7f842aa7f15e2e3cf800111f4e03e82eb01a62a29bc14"
+}

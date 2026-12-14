@@ -1,0 +1,19 @@
+stop [497, 9, 0.3420193, 0.6753526, 9259.711, np.float64(9175.122), 9335.982, 41.274995]
+stop [562, 3, 0.2235454, 0.5568787, 9094.415, np.float64(7433.097), 9449.529, 43.967506]
+shortest 31.20912980519839
+10 0 7 32 excluded m 6968
+10 0 7 2048 excluded m 8658
+10 0.3333333333333333 32 impossible with no midpoint cap
+10 0.3333333333333333 2048 impossible with no midpoint cap
+12 0 29 32 excluded m 4540
+12 0 29 2048 excluded m 5339
+12 0.3333333333333333 32 impossible with no midpoint cap
+12 0.3333333333333333 2048 impossible with no midpoint cap
+15 0 65 32 excluded m 1800
+15 0 65 2048 excluded m 2475
+15 20 65 32 excluded m 8601
+15 20 65 2048 excluded m 8854
+20 0 347 32 excluded m -1
+20 0 347 2048 excluded m -1
+20 20 347 32 excluded m 8601
+20 20 347 2048 excluded m 8601

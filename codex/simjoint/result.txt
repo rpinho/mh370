@@ -1,0 +1,33 @@
+4096 circle placements and misses, erroneous radii recovered after scramble 0
+['nom'] 0 60
+px132 73.2602 10 1 nom spline
+px152 73.2602 10 1 nom spline
+px184 73.2602 10 1 nom spline
+hz10 27.5694 6 1 nom spline
+hz40 120.6876 5 1 nom spline
+hz60 120.6876 5 1 nom spline
+hz80 364.7802 10 1 nom spline
+['nom'] 8.027 60
+px132 72.3761 5 2 nom spline
+px152 73.2602 10 1 nom spline
+px184 73.2602 10 1 nom spline
+hz10 34.5327 6 1 nom spline
+hz40 120.6876 5 1 nom spline
+hz60 120.6876 5 1 nom spline
+hz80 364.7802 10 1 nom spline
+['nom', 'tight', 'aff', 'free4'] 0 240
+px132 64.7627 10 1 free4 spline
+px152 64.7627 10 1 free4 spline
+px184 64.7627 10 1 free4 spline
+hz10 27.5694 6 1 nom spline
+hz40 120.6876 5 1 nom spline
+hz60 120.6876 5 1 nom spline
+hz80 364.7802 10 1 nom spline
+['nom', 'tight', 'aff', 'free4'] 8.027 240
+px132 64.7627 10 1 free4 spline
+px152 64.7627 10 1 free4 spline
+px184 64.7627 10 1 free4 spline
+hz10 34.5327 6 1 nom spline
+hz40 120.6876 5 1 nom spline
+hz60 120.6876 5 1 nom spline
+hz80 364.7802 10 1 nom spline

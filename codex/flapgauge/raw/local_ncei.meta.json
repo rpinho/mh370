@@ -1,0 +1,7 @@
+{
+  "key": "local_ncei",
+  "source": "https://www.ncei.noaa.gov/access/services/search/v1/datasets?text=ADCP&startDate=2014-03-01&endDate=2015-07-31&boundingBox=-19,54.5,-22.5,58.5",
+  "status": 400,
+  "url": "https://www.ncei.noaa.gov/access/services/search/v1/datasets?text=ADCP&startDate=2014-03-01&endDate=2015-07-31&boundingBox=-19,54.5,-22.5,58.5",
+  "ctype": "application/json"
+}

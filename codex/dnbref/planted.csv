@@ -1,0 +1,13 @@
+pool,width,n,selected,low,high,both
+detectorMatched,0.0,11134,11119,201,5569,91
+detectorMatched,0.15,11134,11119,196,2841,43
+detectorMatched,0.2,11134,11119,157,8417,116
+detectorMatched,0.25,11134,11119,63,4932,17
+detectorMatched,0.3,11134,11119,14,8477,8
+detectorMatched,0.35,11134,11119,4,6166,1
+arrayControl,0.0,12076,12053,160,6010,71
+arrayControl,0.15,12076,12053,158,3143,43
+arrayControl,0.2,12076,12053,118,9169,88
+arrayControl,0.25,12076,12053,53,5305,20
+arrayControl,0.3,12076,12053,4,9240,0
+arrayControl,0.35,12076,12053,0,6756,0

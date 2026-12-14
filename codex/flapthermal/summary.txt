@@ -1,0 +1,30 @@
+A 150 q5 2 3 30 {'overlap': 22, 'edge': 1, 'small': 6, 'alias': 1}
+A 150 q5 2 0 150 {'small': 42, 'overlap': 99, 'common': 2, 'edge': 1, 'alias': 6}
+A 75 q5 2 3 30 {'overlap': 23, 'alias': 2, 'small': 2, 'pass': 2, 'edge': 1}
+A 75 q5 2 0 150 {'overlap': 106, 'pass': 12, 'small': 16, 'alias': 10, 'plane': 2, 'edge': 4}
+A 100 q5 2 3 30 {'overlap': 22, 'edge': 2, 'small': 2, 'pass': 1, 'plane': 1, 'zero': 1, 'alias': 1}
+A 100 q5 2 0 150 {'small': 19, 'overlap': 100, 'common': 2, 'edge': 8, 'alias': 7, 'pass': 8, 'plane': 3, 'weak': 1, 'zero': 2}
+A 200 q5 2 3 30 {'small': 8, 'overlap': 22}
+A 200 q5 2 0 150 {'small': 49, 'overlap': 98, 'common': 1, 'alias': 2}
+A 150 smooth 2 3 30 {'overlap': 22, 'edge': 1, 'small': 5, 'alias': 2}
+A 150 smooth 2 0 150 {'small': 38, 'overlap': 99, 'common': 1, 'edge': 1, 'pass': 1, 'alias': 10}
+A 150 q4 2 3 30 {'overlap': 22, 'edge': 1, 'small': 6, 'alias': 1}
+A 150 q4 2 0 150 {'small': 42, 'overlap': 99, 'common': 2, 'edge': 1, 'alias': 6}
+A 150 clear 2 3 30 {'overlap': 29, 'small': 1}
+A 150 clear 2 0 150 {'overlap': 140, 'small': 7, 'common': 3}
+G 150 q5 2 3 26 {'small': 5, 'overlap': 19, 'alias': 2}
+G 150 q5 2 0 130 {'overlap': 102, 'small': 15, 'edge': 6, 'pass': 1, 'alias': 5, 'weak': 1}
+G 75 q5 2 3 26 {'small': 2, 'overlap': 19, 'edge': 3, 'alias': 1, 'plane': 1}
+G 75 q5 2 0 130 {'overlap': 103, 'small': 7, 'weak': 3, 'edge': 14, 'common': 1, 'alias': 1, 'plane': 1}
+G 100 q5 2 3 26 {'small': 1, 'overlap': 19, 'edge': 2, 'alias': 1, 'weak': 2, 'plane': 1}
+G 100 q5 2 0 130 {'overlap': 103, 'small': 6, 'edge': 14, 'weak': 4, 'alias': 2, 'plane': 1}
+G 200 q5 2 3 26 {'small': 6, 'overlap': 19, 'alias': 1}
+G 200 q5 2 0 130 {'overlap': 103, 'small': 21, 'alias': 3, 'edge': 3}
+G 150 smooth 2 3 26 {'small': 3, 'overlap': 19, 'alias': 3, 'edge': 1}
+G 150 smooth 2 0 130 {'overlap': 102, 'small': 10, 'edge': 5, 'alias': 11, 'pass': 1, 'common': 1}
+G 150 q4 2 3 26 {'small': 5, 'overlap': 19, 'edge': 2}
+G 150 q4 2 0 130 {'overlap': 101, 'small': 19, 'edge': 8, 'pass': 1, 'alias': 1}
+G 150 clear 2 3 26 {'small': 2, 'overlap': 23, 'edge': 1}
+G 150 clear 2 0 130 {'overlap': 117, 'small': 7, 'common': 3, 'edge': 3}
+G 150 q5 6 3 26 {'small': 5, 'overlap': 19, 'alias': 2}
+G 150 q5 6 0 130 {'overlap': 102, 'small': 15, 'edge': 6, 'pass': 1, 'alias': 5, 'weak': 1}

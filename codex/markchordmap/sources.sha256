@@ -1,0 +1,12 @@
+6f3a945d8f0177df396beecce25b63f1b375d89d98543fb6035f2acc37190ccb  ../../markchord/src/certificates.csv
+9094e24f18949b6830d48a6c3cd5f7ed4e6189d2883faaa9dea65e5316d38b48  ../../markchord/src/certify.py
+f5953567600bbd8c6767cd377b1add6fd94305cbbf66e6b5246d5c5de5e807e0  ../../markchord/src/checks.py
+2eeaefbf929e6cda5fb3753cb4f53233b8bb915777db4487e2da9e1b007f8130  ../../markchord/src/inputs.py
+dedceacf73114cb1d57a9e8539bae3fb3f2e806d6b5ae614e1ec1c8baa5b0f9b  ../../markchord/src/run.py
+2533813b961843f7a0a61ecf6dce5f2d4a8804f7d25ef94a9ded5cabe17520c3  ../../markgrid/src/INPUTS.sha256
+b342bf00702ca5ee3b81adadfd037f760282140c61584130c2a1c0809e307182  ../../markgrid/src/grid.py
+730615efc3f8bb46e79b70defe03f0b62ad9c0494d111b8c0d0fea404a7d1930  ../../markgrid/src/seeds/s0_0.npz
+83818347921a5d000761e32271fa8c11f0c7980a5be8db9d4b026ce95bd25621  ../../markgrid/src/seeds/s0_1.npz
+850c650cc015c338643a1bbb5bf05cd94b55d08507089f8898176f48c7986c76  ../../markgrid/src/angles.npy
+7a19a6aa414c58a1ad39acf2d77082d7684b9a893b6ff3348437d3e7e20361ae  ../../markgrid/src/class2a_full_glide.npz
+3ef61dd8c9d29877d843a19c2537656f88fbcf549366224138e6a3f8e7f145d5  ../../markgrid/src/class2b_rec_glide.npz

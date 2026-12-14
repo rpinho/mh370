@@ -1,0 +1,7 @@
+# Difference check, specified after the initial radius bisection
+
+The individual frequency envelopes allow different translation errors in the two bursts. A common miss must also satisfy the 132 Hz minimum difference. For the three nominated locations, test all cases surviving the initial ±60 s chart screen under a common displacement of up to 10.12 km, including site uncertainty. Use an upper bound on the frequency difference that separates velocity change from the change in projection during 8.027 seconds. Retain the existing secant position rounding and yaw tolerances. Report any submodel that still survives. Do not infer a fit from survival. Verify with randomized exact endpoints including rounding, and independent coordinate checks. Preserve the earlier results as conservative outer bounds.
+
+## Post-record counterexample
+
+Independently generated case 4 path in markvelocity15 reaches the datum after 4.44 km. Test its actual vector, including the 10 m contact point, instead of an equal-radius translation. Subtract that vector from both chart positions before applying the common rotation and optional reflection. Include 120 m free residual in addition to the inherited 1% displacement and derivative allowances. Check all 15 centers for the nominal ±60 s clock and test the three focal centers with doubled timing tolerances. This is a conditional exclusion test. Also check ±90 s as a clock sensitivity. Test shifted coordinate enclosures separately before evaluating locations.

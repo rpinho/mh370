@@ -1,0 +1,4 @@
+verified all original interpolation cells 3601 hermite
+hermite tight bounds 4096 positive 8157 of 8192 shuffled individual frequencies rejected
+verified all original interpolation cells 3601 linear
+linear tight bounds 4096 positive 8160 of 8192 shuffled individual frequencies rejected

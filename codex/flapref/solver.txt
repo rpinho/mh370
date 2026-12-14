@@ -1,0 +1,4 @@
+coarse original midpoint max lon/lat error 2.771e-11
+daily original midpoint max lon/lat error 9.663e-12
+spatial original midpoint max lon/lat error 7.252e-10
+native original midpoint max lon/lat error 5.762e-10

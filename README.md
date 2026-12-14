@@ -1,6 +1,6 @@
 # MH370 Open-Science Forensic Checks, Verified Nulls & Audits
 
-This repository is the central hub for **63 reproducible open-science checks** on Malaysia Airlines Flight 370 (28 new studies inside [`studies/`](studies/) plus 35 standalone public repositories indexed below).
+This repository is the central hub for **63 reproducible open-science checks** on Malaysia Airlines Flight 370 (28 new studies inside [`studies/`](studies/), 35 standalone public repositories indexed below, and 225 refereed Codex studies in [`codex/`](codex/INDEX.md)).
 
 Most of this work rules out dead ends, logs our own self-falsifications and bug fixes, and narrows the remaining sonar blind spots and open technical checks along the 7th Arc. **We make no wreckage discovery claim.** All seabed coordinates listed here are sonar coverage blanks, steep-slope acoustic shadow zones, or historical records-check targets.
 
@@ -158,11 +158,11 @@ On 14 December I had every MH370 result from Gemini, Claude and Codex re-reviewe
 - **Repo 7 (end point from BTO/BFO):** its constant-heading starting points at 19:41 can't be reached from the 18:22 radar fix (they need 1,150-1,640 km/h). With a 1,000 km/h limit, the 95% range is 40.7-26.1°S, not 43.1-26.1°S. The constant-magnetic-heading result no longer holds. A corrected version is being prepared.
 - **New versions with citation fixes** (no headline result changed): seismic v1.1.0 (doi:10.5281/zenodo.25210486), log-on v1.1.0 (doi:10.5281/zenodo.25210421), radar v2.2 (doi:10.5281/zenodo.25210434), contrail v1.1.0 (doi:10.5281/zenodo.25210439). The debris repo's correction is in review.
 
-## Section 7 — Work not released yet
+## Section 7 — Codex studies and work not released yet
 
-This work exists but has not been through a referee for release, so I'm only describing it here. None of it locates the aircraft.
+None of this locates the aircraft.
 
-- **Codex: 258 MH370 studies, not public.** An independent re-review found none broken and about 16 weaker than worded. The findings that matter for other work:
+- **Codex: 225 refereed studies are now in [`codex/`](codex/INDEX.md).** I had all 259 refereed blind before publishing. 28 are held because their data licence (mostly AMSA vessel positions) doesn't allow redistribution, and 6 are not published (failed the referee or not MH370). The [index](codex/INDEX.md) lists all of them. An independent re-review found none broken and about 16 weaker than worded. The findings that matter for other work:
   - **Master grid errors:** block (45,9) is stored as 27.9% imaged but is 72.4% imaged (1,168 cells). The filled 2018 coverage mask claims about 48,500 km² more than the mapped strips.
   - **Unstable leaders:** leading squares move 38-468 km under seeds, priors, masks or winds.
   - **Drift launch points** sit 39-85 km east of the 7th arc.

@@ -1,0 +1,6 @@
+excluded role 0 first,1 second,2 joint 0 r 8480 error m 0 depth 12
+excluded role 0 first,1 second,2 joint 1 r 8450 error m 0 depth 14
+excluded role 0 first,1 second,2 joint 2 r 8850 error m 0 depth 11
+excluded role 0 first,1 second,2 joint 0 r 7980 error m 300 depth 11
+excluded role 0 first,1 second,2 joint 1 r 7950 error m 300 depth 11
+excluded role 0 first,1 second,2 joint 2 r 8750 error m 300 depth 10

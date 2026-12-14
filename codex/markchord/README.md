@@ -1,0 +1,35 @@
+# Private conditional kinematic check
+
+Run `PYTHONDONTWRITEBYTECODE=1 ../../flaphold/env/bin/python run.py > result.txt` from this checkout or its sibling clone. The seed, two upstream Python modules, and NCEP file remain external. SHA-256 values and package versions appear in result.txt. No ranks or scores enter the calculation. The 2,907 distinct vectors can be correlated and have no probability interpretation.
+
+## Target and assumptions
+
+The class2b_rec_glide branch sets the displacement by one 45 s Euler step from Arc 7, holding the old ground track, computing Mach 0.8 at the recovery flight level using the initial position and time. The target distance is expressed using the step's initial WGS-84 local scale. The altitude loss is 30.48 times the flight-level difference. Replaying the original subsequent glide from this point agrees with stored endpoint positions to 0.057 m or better.
+
+The upstream step does not specify a continuous maneuver. This test asks what would be required if the aircraft entered that step at the cruise horizontal velocity, zero initial sink, and left it already on the new track at the density-scaled glide horizontal speed evaluated at recovery altitude, sink speed equal to that speed divided by L/D. Wind corrections use the source's specified ground-track rule. The literal first glide layer evaluates at 15/16 of recovery FL, tested separately. The dive sensitivity adds 20.32 m/s down to initial horizontal velocity. Other variants remove the turn, set final sink to zero, or retain the nominal Mach 0.8 horizontal airspeed magnitude at exit with the new track. These are choices, not inferred recorded velocities. If a turn occurs later, or the duration changes, the main bound need not hold.
+
+The air-relative velocity components (local east, north, down) are absolutely continuous with total norm at most S and derivative norm at most A. These are illustrative caps in SI units. A is a net vector acceleration in the specified coordinates, not a structural load factor. No drag, thrust, energy, vertical air motion, bank, attitude, or BFO constraints are imposed. The optional ground variant bounds the derivative of ground velocity in the same local components and subtracts a constant midpoint wind. Its speed cap is enlarged by the largest wind-box radius to cover all allowed air-relative speeds.
+
+## Environment enclosure
+
+Use the supplied NCEP multilinear interpolation, including pressure clamping (2,508 exits above 400 hPa in pressure). With S at most 400 and grid wind norms below 61 m/s, horizontal path length is under 20,745 m. WGS-84 radii in the source's rates bound latitude excursion by 0.19 degrees and longitude by 0.24 degrees in this band. Over latitude within 36 degrees of the equator, the absolute log derivative per radian of meridional radius is below 0.011 and of prime vertical radius times cos(latitude) below 0.73. Hence integrated local components may differ from the step's coordinate displacement by at most 2 m north and 60 m east, using 20745 times expm1 of each derivative bound times 0.19 degrees in radians. This uses the engine's surface metric throughout.
+
+The wind component extrema on a ±0.25 degree box and 45 s interval occur at subdivision vertices in time, pressure, latitude and longitude by multilinearity. All intervening knots are included. Main runs confine altitude to the starting and recovery interval. The full-pressure sensitivity allows any altitude in the clamped model. Treat components independently at their most favorable values and widen each by 0.001 m/s. No claim is made about true weather error. Random independent interpolation checks exercise 16,384 points.
+
+## Proof of the bounds
+
+Normalize time to s in [0,1]. Write x,y for endpoint velocity vectors, B=45A, v for intermediate velocity, d for target mean velocity minus midpoint wind and r for component wind radii plus coordinate allowances divided by time. Any feasible mean velocity lies in d ± r componentwise. For every q with horizontal dot product 1 against the original unit bearing, its projection must be at least q·d − |q|·r, where absolute value is componentwise.
+
+* Scalar cone. Project v on q/‖q‖. At time s this cannot exceed the minimum of S, the projection of x plus Bs, and the projection of y plus B(1−s). Integrate exactly using the lengths of both sloped pieces and the constant piece.
+* Joint dual. For any continuous piecewise linear vector p, integrate by parts to obtain
+  q·∫v = p(0)·x − p(1)·y + ∫[(q+p′)·v + p·v′].
+  The last integral is at most S∫‖q+p′‖ + B∫‖p‖. The first norm integrates exactly on each piece. Convexity bounds the second integral from above by trapezoids. The velocity itself has no discretization. Subtracting the smaller upper support from the required projection and multiplying by 45 gives a directional gap. Subtract that gap from the target horizontal distance for an upper bound along the old track conditional on the same cross-track displacement and altitude loss. This is not a three-dimensional closest-approach distance. Negative upper bounds can arise when even a nonnegative distance is impossible.
+* Independent RMS check. Orthogonally project v′ onto 1 and sqrt(12)(1/2−s). Bessel's inequality implies B² ≥ ‖y−x‖² + 12‖∫v−(x+y)/2‖². Use distance from the endpoint midpoint to the box for the second norm.
+
+Any trial q,p gives a valid bound. Finite gradient search may miss exclusions. For instance scalar counts can vary nonmonotonically with S, and 20 dual intervals recover three more exclusions than the primary 12. Combined counts take the better scalar or joint witness on each row. Use >1 m directional margin to exclude with ordinary double precision. This is an analytic inequality with numerical evaluation, not interval arithmetic. A row passing all tests has no demonstrated flyable trajectory.
+
+## Checks and failure modes
+
+Independent synthetic piecewise linear trajectories respect both caps by projection onto the speed ball, which is nonexpansive. A ramp to S over half the interval saturates the scalar bound exactly. Increasing that mean by 1 m/s violates it. For arbitrary endpoint pairs, displacing the midpoint by B/4+5 in a random direction violates the endpoint cones. Tests use the displacement from the midpoint as bearing for that check. An earlier version used the full target bearing, which can point opposite the separating direction and miss impossible pairs. Scrambling arbitrary valid displacements need not make every pair invalid. The measured rejection count is a regression check. A separate 4,096-point quadrature tests the scalar formula. Results and sensitivity counts are in result.txt. Percentiles are minimum, 5th, 50th, 95th, maximum. The per-row file uses zero-based source order.
+
+The 200 hPa knot must be inverted using the stratospheric exponential. A first pass used the tropospheric formula, returning 200.289 hPa. A round-trip test now guards all three internal pressure knots. This correction leaves the main exclusion count unchanged and reduces the unrestricted-pressure sensitivity by one to 2,444.

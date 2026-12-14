@@ -1,0 +1,28 @@
+input 1418 {'idx': '1731468', 'time': '2014-12-01T11:38:54Z', 'longitude': '48.00155', 'latitude': '-25.39456'} {'idx': '1732885', 'time': '2014-12-03T10:52:45Z', 'longitude': '55.2521', 'latitude': '-20.92704'}
+DataCite 2014 publications, Atalante, boxes covering all positions rounded to 0.1 deg 201 12 ['10.17600/14001100']
+Restricted access 201400110055.nvi CONTROLLED DATA 78 MB NetCDF or Shapefile
+Restricted access 14001100_215118-1_OS38WT_0_osite.nc RAW DATA 158 MB NETCDF OceanSite
+Restricted access 14001100_215119-1_OS38WT_1E_fhv1.nc CONTROLLED DATA 158 MB NETCDF OceanSite
+Restricted access 14001100_215119-2_OS38WT_figures.tar CONTROLLED DATA 3 MB TAR
+nav filenames, by day 1 33 0066_D20141201_T002230.nav 0067_D20141201_T233309.nav
+nav filenames, by day 2 28 0067_D20141202_T002406.nav 0067_D20141202_T235344.nav
+nav filenames, by day 3 11 0067_D20141203_T003803.nav AT0067_D20141203_T093722.nav
+JASADCP 2569 Atalante starts ['1993/01/02', '1993/02/14', '1995/01/13', '1995/02/22', '2004/01/29']
+JASADCP date overlaps 6 [('FALKOR', '2014/11/11', '2014/12/08', '144.46E-145.03E', '11.44N-13.45N'), ('LAURENCE M. GOULD', '2014/11/28', '2014/12/20', '067.98W-052.48W', '65.01S-52.77S'), ('LAURENCE M. GOULD', '2014/11/28', '2014/12/20', '067.99W-052.48W', '65.01S-52.77S'), ('M.V. OLEANDER (COM', '2014/01/11', '2014/12/31', '074.08W-064.45W', '32.47N-40.65N'), ('ROGER REVELLE', '2014/11/28', '2014/12/20', '142.49E-145.65E', '12.92N-22.18N')]
+FRESH FNCM 73188 ['2014-01-11 22:23:06.999997', '2014-06-12 11:34:50.999997']
+FRESH FNCM 660 ['2014-08-08 14:59:04.000002', '2014-08-09 07:29:15.000003']
+FRESH FNCM 123139 ['2015-01-01 01:04:11.261861', '2015-06-16 04:05:03.251329']
+ICOADS id, n, km min median max 16537 18 [292.891 376.976 501.914]
+ICOADS id, n, km min median max 1901324 1 [175.753 175.753 175.753]
+ICOADS id, n, km min median max 1901605 1 [105.691 105.691 105.691]
+ICOADS id, n, km min median max 4069 42 [0.116 0.502 0.682]
+ICOADS id, n, km min median max 8851 43 [ 12.72  382.554 830.883]
+ICOADS id, n, km min median max BATFR08 16 [523.567 656.346 854.034]
+ICOADS id, n, km min median max BATFR53 42 [0.667 3.999 7.225]
+ICOADS id, n, km min median max D5CL4 2 [ 73.92 366.08 658.24]
+ICOADS id, n, km min median max MASKSTID 1 [337.331 337.331 337.331]
+ICOADS id, n, km min median max ONFX 1 [692.614 692.614 692.614]
+ICOADS id, n, km min median max VREI4 2 [238.614 287.973 337.331]
+ICOADS id, n, km min median max VRFO2 2 [746.427 755.406 764.385]
+4069 UTC first/last ['2014-12-01 11:45:00', '2014-12-03 05:41:24'] null passes, synthetic recoveries per 2000 0 2000
+BATFR53 UTC first/last ['2014-12-01 12:00:00', '2014-12-03 10:00:00'] null passes, synthetic recoveries per 2000 0 2000

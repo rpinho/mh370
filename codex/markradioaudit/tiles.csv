@@ -1,0 +1,5 @@
+ep,center,count,upper_Hz,survivors
+linear,671,101,131.87506844,0
+linear,674,101,131.85300051,0
+hermite,671,101,131.79643908,0
+hermite,674,101,131.77437011,0

@@ -1,0 +1,5 @@
+source,total,bad,local,local_uv,control,control_uv,wrap_control
+fixed,90026,0,202,6,309,6,9
+adcp_index,55,0,1,1,1,1,5
+glider_index,62,0,3,3,3,3,0
+radar-total_index,40,0,0,0,0,0,0

@@ -1,0 +1,8 @@
+injections 3000 rejects 12000
+NCI retired April 2025. Live iy57 index has no dataset or catalogRef.
+Archive root folders 15 GIS contacts,coverage,data_holidays,tracklines nav groups 6 manifest 432.2 MB listing only
+Layer titles matching MH370 in both WFS and WMS 5
+ACQUISITIONS rows 3295 related 3 target mission tokens 0
+COMPILATIONS rows 62 related 6 target mission tokens 0
+AUV archive 714618713 uncompressed bytes. Inner directory ['Autonomous_Underwater_Vehicle_Side_Scan_Sonar_2015-2017_5m_Unknown_cog.tif', 'metadata.txt'] metadata http://pid.geoscience.gov.au/dataset/ga/120969 recovered DEFLATE block offset 792
+Cached control also has only one COG and the identical metadata URL.

@@ -1,0 +1,4 @@
+model,n,median,medians_le14,medians_ge80
+mask,4096,113.0,0,4096
+smoothed_mask,4096,1.0,4096,0
+floor_clip,4096,3.0,4096,0

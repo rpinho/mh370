@@ -1,0 +1,30 @@
+[
+  {
+    "ACOUSTIC_S": "8282_tM165_001_SSL_20170109_111438_Eq_HuginES7_GA4426_P_compressed.xtf",
+    "BLOCK_NO": "13C",
+    "CONTACT_NA": "Contact_E_REP_0316",
+    "CONTACT_RE": "FE0194",
+    "FID": 42,
+    "FISH_HEIGH": 102.3150571,
+    "HEADING_D": 49.88584965,
+    "OBJECTID": 1277,
+    "PING_NO": 115900,
+    "RANGE_CONT": 829.6075784,
+    "Reacquisit": " ",
+    "TIME": "09/01/2017 12:11 PM"
+  },
+  {
+    "ACOUSTIC_S": "8377_M167_004_SSL_20170112_042826_Eq_HuginES7_GA4426_P_compressed.xtf",
+    "BLOCK_NO": "13A",
+    "CONTACT_NA": "Contact_E_REP_0323",
+    "CONTACT_RE": "FE0196",
+    "FID": 43,
+    "FISH_HEIGH": 101.5280182,
+    "HEADING_D": 50.71040065,
+    "OBJECTID": 1280,
+    "PING_NO": 87831,
+    "RANGE_CONT": 55.52491666,
+    "Reacquisit": " ",
+    "TIME": "12/01/2017 05:04 AM"
+  }
+]

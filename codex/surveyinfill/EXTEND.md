@@ -1,0 +1,3 @@
+# Four-site extension registered after 0884d0f
+
+Use only previously pinned sources or newly identified public quality masks, no restricted sources, communication, publication or exclusion claims. Coordinates C5 (93.8291459,-34.168172), C6 (93.8358171,-34.1730105), C8 (94.0564109,-33.9884), C7 (94.8547292,-33.4148418). Same geometry prereg and controls. Apply the frozen UTM and alternative fits, RGB 20/45/75, B−R>60 masks, a morphological close of 2 px and a 2-pixel erosion. Report even disagreements. Same time-window ship and GFW minima plus nominal slow segments ≤2, 3 and 5 kt. Distinguish data sources from analyses. Some of C5–C8 may lie in the same pixel or near the masked central cross at 94 E and 34 S. No ranking by unsupported location probabilities.

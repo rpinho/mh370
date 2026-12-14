@@ -1,0 +1,17 @@
+products complete 690 missing []
+anchor Kd_490 50 0 wins 12 13
+anchor Kd_490 50 0.1 wins 9 10
+anchor Kd_490 50 0.25 wins 5 5
+anchor Kd_490 50 0.5 wins 1 1
+anchor Kd_490 64 0 wins 13 13
+anchor Kd_490 64 0.1 wins 9 9
+anchor Kd_490 64 0.25 wins 6 6
+anchor Kd_490 64 0.5 wins 3 3
+anchor poc 50 0 wins 13 13
+anchor poc 50 0.1 wins 10 10
+anchor poc 50 0.25 wins 5 5
+anchor poc 50 0.5 wins 1 1
+anchor poc 64 0 wins 13 13
+anchor poc 64 0.1 wins 9 9
+anchor poc 64 0.25 wins 6 6
+anchor poc 64 0.5 wins 3 3

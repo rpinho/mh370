@@ -1,0 +1,16 @@
+S2 injections, max mean error m/s, scrambled sets passed of 2000 3000 0.0000013053 0
+Momentum m2 1275 lag vs lead relative residual, lag vs lead alignment 0.32418 1.97962 0.95386 -0.73648
+Momentum s2 1275 lag vs lead relative residual, lag vs lead alignment 0.13953 1.86546 0.99356 -0.80069
+Momentum k1 1275 lag vs lead relative residual, lag vs lead alignment 0.95253 2.99657 0.8309 -0.36304
+Momentum o1 1275 lag vs lead relative residual, lag vs lead alignment 0.58479 1.56801 0.84377 -0.43641
+Cycle 25 max component difference m/s, alternative astronomy/binary, same astronomy/binary, finer quadrature 0.000034827 0.000000125 0.000000126
+Cycle 26 max component difference m/s, alternative astronomy/binary, same astronomy/binary, finer quadrature 0.000041403 0.000000050 0.000000049
+Cycle 27 max component difference m/s, alternative astronomy/binary, same astronomy/binary, finer quadrature 0.000034811 0.000000122 0.000000120
+Cycle 28 max component difference m/s, alternative astronomy/binary, same astronomy/binary, finer quadrature 0.000019010 0.000000113 0.000000113
+Cycle 29 max component difference m/s, alternative astronomy/binary, same astronomy/binary, finer quadrature 0.000035239 0.000000016 0.000000019
+JULD resolution is 1 second, except for measurement codes [700 703] for which JULD resolution is 60 seconds
+Cycle 25 raw-JULD vs supplied, max including endpoint shifts m/s 0.000001204 0.000242076
+Cycle 26 raw-JULD vs supplied, max including endpoint shifts m/s 0.000000190 0.000063709
+Cycle 27 raw-JULD vs supplied, max including endpoint shifts m/s 0.000001395 0.000279259
+Cycle 28 raw-JULD vs supplied, max including endpoint shifts m/s 0.000000243 0.000245999
+Cycle 29 raw-JULD vs supplied, max including endpoint shifts m/s 0.000000115 0.000057886

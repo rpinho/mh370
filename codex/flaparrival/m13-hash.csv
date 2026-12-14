@@ -1,0 +1,6 @@
+file,sha256
+../raw/13-1-1-coarse.npy,77311ce4c3bef9b056a605c4a53177a1b7f4e818df8ebc8f4c8b4c8eb38475ad
+../raw/13-1-1-switch180.npy,0dcb9ca07ff90571bc6eb2c8754d3713c2fcbb2547dd550f255204197c178cbe
+../raw/13-1-1-switch30.npy,960567fe51edff215cf98abb3c30a393d7f3443edf13afbdfd17efc0da38a141
+../raw/13-1-1-switch360.npy,d708b817006f5b81b5692eee55dd62b6c4f52e3fbeaf5b7bda38424b64aaff20
+../raw/13-1-1-switch90.npy,82e28e3dba34e57582d1739614bab2ba9fd1aa8728cbde9ad5d7176452ea171f

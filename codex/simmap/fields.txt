@@ -1,0 +1,8 @@
+linear True True 4096 positive and reversed negative, random-pair rejects 2282
+linear True False 4096 positive and reversed negative, random-pair rejects 0
+linear False True 4096 positive and reversed negative, random-pair rejects 1474
+linear False False 4096 positive and reversed negative, random-pair rejects 0
+hermite True True 4096 positive and reversed negative, random-pair rejects 2253
+hermite True False 4096 positive and reversed negative, random-pair rejects 0
+hermite False True 4096 positive and reversed negative, random-pair rejects 1473
+hermite False False 4096 positive and reversed negative, random-pair rejects 0

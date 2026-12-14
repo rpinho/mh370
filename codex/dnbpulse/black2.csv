@@ -1,0 +1,17 @@
+sector,shift,method,group,n,vertical,dark,joint,targetDir,targetDet6
+BB,0,mean,ALL,0,0,0,0,0,0
+BB,0,mean,both,0,0,0,0,0,0
+BB,0,min,ALL,0,0,0,0,0,0
+BB,0,min,both,0,0,0,0,0,0
+BB,8,mean,ALL,0,0,0,0,0,0
+BB,8,mean,both,0,0,0,0,0,0
+BB,8,min,ALL,0,0,0,0,0,0
+BB,8,min,both,0,0,0,0,0,0
+SV,0,mean,ALL,313,25,2,0,0,0
+SV,0,mean,both,271,23,2,0,0,0
+SV,0,min,ALL,264,20,5,0,0,0
+SV,0,min,both,264,20,5,0,0,0
+SV,8,mean,ALL,333,26,6,1,0,1
+SV,8,mean,both,49,6,1,0,0,0
+SV,8,min,ALL,4,0,0,0,0,0
+SV,8,min,both,4,0,0,0,0,0

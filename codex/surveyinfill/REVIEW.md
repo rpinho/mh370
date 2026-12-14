@@ -1,0 +1,3 @@
+# Follow-up review registration
+
+Figures 1 to 3 from Geoscience Australia (GA), 2022 MH370 Data Review. Exploratory, after a thumbnail suggested the presence of nearby magenta regions around C7. Register by graticule frame ticks assuming an affine transform in UTM 46S, compare EPSG 32747, geographic and bilinear alternatives by leave-one-tick-out errors. Check against the red center location and range rings with held-out radii. Extract magenta by red and blue exceeding green by 60 or more, compare 30 and 90. Treat absent or sparse symbols as inconclusive, not firm negatives. Chart resolution and stroke limits apply. Do not extrapolate earlier-search data coverage to 2018 or later.

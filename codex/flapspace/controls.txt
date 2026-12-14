@@ -1,0 +1,2 @@
+4096 each of uniform, cluster, isolated and missing-neighbor controls passed
+Independent-year resampling (synthetic), trials 4096 reference top by change 247 any five or more firsts 31 at least five firsts in reference neighborhood 0

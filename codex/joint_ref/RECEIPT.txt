@@ -1,0 +1,17 @@
+2048 coordinate injections and mismatches, Doppler passes and outliers
+R1_tas timing [-53.2811  13.145   25.0201 -34.9895 -18.7351] frequency [-7.7853  0.5617  1.7821  0.7571  3.1738] call min/max [3.2368 8.9439] max up 0.045540589858319436 ref delta 0.0002012154336199501 resolution 4.054367309436202e-05 0.0005060434341430664
+R1_mach timing [-53.2946  14.3224  31.5385 -23.8723 -16.5435] frequency [-7.8232  0.4779  1.7416  0.8343  3.2328] call min/max [3.3252 9.0322] max up 0.045405473388200335 ref delta 0.00025810668411097026 resolution 1.5559489838778973e-05 0.0005266070365905762
+R2_tas timing [-53.0158  11.0493  13.6972 -47.6308 -19.4662] frequency [-7.6505  0.6362  1.7538  0.4743  3.1595] call min/max [3.1119 8.8155] max up 0.042130937699766946 ref delta 0.0003819596325911334 resolution 2.104713348671794e-05 0.0007070600986480713
+R2_mach timing [-53.064   12.5114  18.7699 -39.579  -17.7205] frequency [-7.6978  0.6065  1.7142  0.5537  3.2061] call min/max [3.1662 8.8702] max up 0.04205038486816193 ref delta 0.00022519506979179482 resolution 3.081030445173383e-05 0.0006611645221710205
+2048 valid versus mismatched identity and terminal altitude, bias and corrupted range
+R1_mach freq pair-only minimax 7.2692405 all-bursts minimax 8.427708500000001 all-call mean 7.96025072413793 last 6.715234 offset interval 0.8232470000000003 0.2847660000000003
+R1_tas freq pair-only minimax 7.2061295 all-bursts minimax 8.364589500000001 all-call mean 7.8718593793103455 last 6.626934 offset interval 0.7853250000000003 0.3730659999999997
+R2_mach freq pair-only minimax 7.129098 all-bursts minimax 8.2840195 all-call mean 7.800377137931035 last 6.560351 offset interval 0.697845 0.4396490000000002
+R2_tas freq pair-only minimax 7.0785325 all-bursts minimax 8.2329805 all-call mean 7.746012758620688 last 6.506612 offset interval 0.6504529999999997 0.4933880000000004
+primary water contacts 286 distinct seeds 93 times 399.247943431 617.2451465
+selected water contacts 36 distinct seeds 4 times 594.567650992 602.959417643
+R1_tas derivative error 7e-07 slope before cutoff -0.05279 height 11999.03 RMS selected 4.4472
+R1_mach derivative error 8e-07 slope before cutoff -0.05553 height 11998.99 RMS selected 4.4853
+R2_tas derivative error 7e-07 slope before cutoff -0.04275 height 11999.17 RMS selected 4.3695
+R2_mach derivative error 8e-07 slope before cutoff -0.05622 height 11999.14 RMS selected 4.4005
+VERIFIED

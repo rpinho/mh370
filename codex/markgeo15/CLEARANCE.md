@@ -1,0 +1,3 @@
+# Additional sensitivity after direct overlay
+
+Ten GP dyads have two upper clearance estimates under 120 m. Most are too elongated for the conservative diameter proxy to include. Quantify this as a separate post hoc stratum of the identical tight GP4 80–1000 m screen, requiring both upper estimates under 120 m. Use the same exclusions and corrections over 1044 windows, with an extra four-screen sensitivity penalty for the three diameter screens plus clearance. Also test the alternate DHJ-zero rule on the union grid. Audit precision by passing full centroid accuracy to the narrow analysis and checking whether counts change. This does not convert an exploratory observation into a prospectively validated test.

@@ -1,0 +1,22 @@
+4096 position, rounding and time controls
+GA CSW titles 24
+alternate SJ45 0 [206 416]
+SJ45 0 pixel size 116.32 center color [206 416] neighborhood [7 0 0 8 0]
+alternate SJ45 1 [206 416]
+SJ45 1 pixel size 135.73 center color [206 416] neighborhood [8 0 0 9 0]
+UTM target range 801 [(8.853, 9.821), (7.716, 8.595), (1.296, 1.53)]
+smallest margin 4.559
+UTM target range 804 [(33.524, 35.498), (32.095, 34.331), (1.395, 1.768)]
+smallest margin 28.705000000000002
+reports 10490763 regional 2329
+ship PT 0–5 13
+206 ship 110.303 2015-01 75479 0 0 0 0
+206 all 47.933 2015-01 2854149 0 0 0 898
+207 ship 96.271 2015-01 75479 0 0 0 1
+207 all 45.628 2015-01 2854149 0 0 0 988
+386 ship 112.669 2015-01 75479 0 0 0 0
+386 all 45.668 2015-01 2825773 0 0 0 1040
+416 ship 110.013 2015-01 75479 0 0 0 0
+416 all 48.001 2015-01 2854149 0 0 0 896
+417 ship 95.968 2015-01 75479 0 0 0 1
+417 all 45.729 2015-01 2854149 0 0 0 988

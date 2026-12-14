@@ -1,0 +1,41 @@
+gp.tif None (57020, 57922) at query 0 inside True
+dhj_full.tif 256.0 (98355, 135439) at query 37 inside True
+phase0.tif None (152585, 185000) at query 0 inside True
+phase1.tif 0.0 (156384, 195122) at query 207 inside True
+4 connectivity 693397 center [ 95.15537655 -33.21364162] offset m 5513.904
+bbox W S E N [ 95.09585842 -33.26469866  95.21410814 -33.16277188] local-plane area m2 17506441.838
+equivalent D major minor az [ 4721.2174 16803.5388  1392.8521    44.2077]
+edt m and bracket [621.762  616.9554 626.5686] best grid center [ 95.19659268 -33.17798652]
+8 connectivity 693400 center [ 95.15537678 -33.21364142] offset m 5513.8729
+bbox W S E N [ 95.09585842 -33.26469866  95.21410814 -33.16277188] local-plane area m2 17506517.58
+equivalent D major minor az [ 4721.2276 16803.6089  1392.8499    44.2077]
+edt m and bracket [621.762  616.9554 626.5686] best grid center [ 95.19659268 -33.17798652]
+WGS84 GP area m2 17499447.928 D 4720.2743
+individual WGS84 coverage percent 99.938885964
+individual WGS84 coverage percent 0.0
+individual WGS84 coverage percent 47.789515878
+union WGS84 coverage percent 99.999855618 missing m2 25.26605
+missing rectangles 16 distance of rectangle midpoints to query m [7753.665 7758.507]
+independent GEOS missing m2 25.26605
+GPcenters atoms 693397
+dhj outside 256 zero active [0.00000000e+00 0.00000000e+00 5.97060600e-02 9.99402939e+01] active min max unique [1, 100, 97]
+phase0 outside 256 zero active [  0.   0. 100.   0.] active min max unique []
+phase1 outside 256 zero active [ 0.          0.         52.21063835 47.78936165] active min max unique [118, 251, 123]
+primary / DHJ zero present missing fraction [1.442175e-06 0.000000e+00]
+nativearea atoms 10885885
+dhj outside 256 zero active [0.00000000e+00 0.00000000e+00 6.11075000e-02 9.99388925e+01] active min max unique [1, 100, 97]
+phase0 outside 256 zero active [  0.   0. 100.   0.] active min max unique []
+phase1 outside 256 zero active [ 0.          0.         52.21221146 47.78778854] active min max unique [118, 251, 124]
+primary / DHJ zero present missing fraction [1.444098e-06 0.000000e+00]
+local-plane primary missing m2, area-equivalent radius upper 25.28102 2.83676
+GP prior {'source': 'gp4', 'id': '95203', 'edge': '0', 'lon': '95.15537654872', 'lat': '-33.21364162183', 'pixels': '693397', 'D': '4720.27453055673', 'major': '16800.27900088416', 'minor': '1392.56591065526', 'axis': '44.19572908188', 'nearest_m': '35084.71640926648'}
+details []
+overlay []
+primary 27 nearest 183 4081.02 m
+from query 183 5080.16 m
+primary 15 nearest 75 35084.72 m
+from query 75 29571.61 m
+dhj0valid 25 nearest 75 35084.72 m
+from query 75 29571.61 m
+dhj0valid 15 nearest 75 35084.72 m
+from query 75 29571.61 m

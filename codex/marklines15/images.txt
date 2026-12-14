@@ -1,0 +1,8 @@
+intensity positive 18 median 25.4546
+clusters 10 contrast 24.6055 two-sided randomization 1.53e-05
+clusters 5 contrast 21.9726 two-sided randomization 1.53e-05
+clusters 1 contrast 24.6969 two-sided randomization 0.0387415
+texture positive 8 median -0.1753
+clusters 10 contrast 0.5716 two-sided randomization 0.2841906
+clusters 5 contrast 0.9762 two-sided randomization 0.1681493
+clusters 1 contrast 0.5488 two-sided randomization 0.4337397

@@ -1,0 +1,10 @@
+Independent scipy comparison 4096 queries and 12-step tracks, max field and degree errors 2.1e-15 7.1e-15
+8192 pairs per group. Injected hit fractions 1.0 0.0 null gap 0.001220703125 scramble gap 0.001708984375
+Diffusion variance vs 2Kt [1.0143997 0.9999276]
+Mask, boundary, timing and seed regressions passed
+complex reference, rotating total vs additional term, calm, directional controls passed 12 x 4096
+20 -2 0 4 day errors in deg 5.329070518200751e-15
+20 0 20 4 day errors in deg 1.021405182655144e-14
+0 0 0 4 day errors in deg 7.105427357601002e-15
+10 0 -20 4 day errors in deg 2.042810365310288e-14
+independent exact dry and gate times, midpoint stops, shifted successes, shuffled timing matches, still successes 4096 2001 0 28 0

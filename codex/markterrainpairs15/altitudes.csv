@@ -1,0 +1,7 @@
+altitude,both,one,neither,reg_any,reg_all,geodesic_both_lift0,geodesic_both_lift1,geodesic_both_lift5,geodesic_both_lift10
+10,3,8,7,7,1,3,2,0,0
+20,2,5,11,6,0,2,1,0,0
+40,1,2,15,3,0,1,0,0,0
+60,0,1,17,1,0,0,0,0,0
+80,0,1,17,1,0,0,0,0,0
+120,0,0,18,1,0,0,0,0,0

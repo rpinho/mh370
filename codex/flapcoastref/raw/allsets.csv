@@ -1,0 +1,13 @@
+datasetID,title
+,
+allDatasets,* The List of All Active Datasets in this ERDDAP *
+drifter_hourly_qc,Global Drifter Program - 1 Hour Interpolated QC Drifter Data
+drifter_6hour_qc,Global Drifter Program - 6 Hour Interpolated QC Drifter Data
+drifter_annualmeans,Global Drifter Program - Climatology - Annual Means
+drifter_currentvariance,Global Drifter Program - Climatology - Current Variance
+drifter_monthlymeans,Global Drifter Program - Climatology - Monthly Means
+drifter_loopers,Global Drifter Program - Looper Trajectories
+drifter_nonloopers,Global Drifter Program - Nonlooper Trajectories
+OSMC_RealTime,OSMC flattened observations from GTS
+SBD_RealTime,Real-Time Raw SBD Drifter Data
+RAFOS_SOFAR_Floats,Subsurface Floats

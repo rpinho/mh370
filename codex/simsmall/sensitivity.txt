@@ -1,0 +1,10 @@
+C5 uniform relative bearing alone surviving of 4096 672 84
+C5 within 5 degrees 4096 1767
+C7 uniform relative bearing alone surviving of 4096 623 92
+C7 within 5 degrees 4096 1683
+C8 uniform relative bearing alone surviving of 4096 636 90
+C8 within 5 degrees 4096 1754
+all [14482    31 38766  3812  8055    76    74   697  8676]
+initial [12278    19 28682  2439  7998    65    63   584  8517]
+pairs [ 1272     0 15112   492   286     0     0   143   429]
+expected primary, tail, clock and native checks reproduced

@@ -1,0 +1,2 @@
+4096 positive and negative sides recovered each. Displaced and blank false 0. Per-row shuffled retained 38
+included 885 raw candidates 45829

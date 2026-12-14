@@ -1,0 +1,40 @@
+linear 0 timing ratio 0.9924982 rejected shifts 1260
+linear 1 timing ratio 0.9924978 rejected shifts 1294
+hermite 0 timing ratio 0.9924982 rejected shifts 1299
+hermite 1 timing ratio 0.9924978 rejected shifts 1279
+1 weak 0 A cases 3/4/5/6/10 7895.8 8482.9 5061.7 10852.3 7280.2 minimum 5 pch linear 1798.5
+1 weak 0 B cases 3/4/5/6/10 9676.4 10649.4 7219.0 13243.6 9244.5 minimum 5 pch linear 1798.5
+1 weak 0 both cases 3/4/5/6/10 9676.4 10649.4 7219.0 13243.6 9244.5 minimum 5 pch linear 1798.5
+1 weak -500 A cases 3/4/5/6/10 7493.4 8080.6 4659.3 10449.9 6877.8 minimum 5 pch linear 1798.5
+1 weak -500 B cases 3/4/5/6/10 9274.0 10247.1 6816.6 12841.2 8842.1 minimum 5 pch linear 1798.5
+1 weak -500 both cases 3/4/5/6/10 9274.0 10247.1 6816.6 12841.2 8842.1 minimum 5 pch linear 1798.5
+1 weak 500 A cases 3/4/5/6/10 8298.2 8885.2 5464.2 11254.7 7682.5 minimum 5 pch linear 1798.5
+1 weak 500 B cases 3/4/5/6/10 10078.8 11051.8 7621.5 13646.0 9646.8 minimum 5 pch linear 1798.5
+1 weak 500 both cases 3/4/5/6/10 10078.8 11051.8 7621.5 13646.0 9646.8 minimum 5 pch linear 1798.5
+1 both 0 A cases 3/4/5/6/10 15804.0 8482.9 5061.7 99999 7280.2 minimum 5 pch linear 1798.5
+1 both 0 B cases 3/4/5/6/10 17820.7 10649.4 7219.0 99999 9244.5 minimum 5 pch linear 1798.5
+1 both 0 both cases 3/4/5/6/10 17820.7 10649.4 7219.0 99999 9244.5 minimum 5 pch linear 1798.5
+1 both -500 A cases 3/4/5/6/10 15401.6 8080.6 4659.3 99999 6877.8 minimum 5 pch linear 1798.5
+1 both -500 B cases 3/4/5/6/10 17418.3 10247.1 6816.6 99999 8842.1 minimum 5 pch linear 1798.5
+1 both -500 both cases 3/4/5/6/10 17418.3 10247.1 6816.6 99999 8842.1 minimum 5 pch linear 1798.5
+1 both 500 A cases 3/4/5/6/10 16206.4 8885.2 5464.2 99999 7682.5 minimum 5 pch linear 1798.5
+1 both 500 B cases 3/4/5/6/10 18223.1 11051.8 7621.5 99999 9646.8 minimum 5 pch linear 1798.5
+1 both 500 both cases 3/4/5/6/10 18223.1 11051.8 7621.5 99999 9646.8 minimum 5 pch linear 1798.5
+2 weak 0 A cases 3/4/5/6/10 1116.3 1703.4 -1717.7 4072.8 500.7 minimum 5 pch linear 1798.5
+2 weak 0 B cases 3/4/5/6/10 4220.9 5193.9 1763.5 7788.1 3789.0 minimum 5 pch linear 1798.5
+2 weak 0 both cases 3/4/5/6/10 4220.9 5193.9 1763.5 7788.1 3789.0 minimum 5 pch linear 1798.5
+2 weak -500 A cases 3/4/5/6/10 713.9 1301.1 -2120.1 3670.4 98.3 minimum 5 pch linear 1798.5
+2 weak -500 B cases 3/4/5/6/10 3818.5 4791.6 1361.1 7385.7 3386.6 minimum 5 pch linear 1798.5
+2 weak -500 both cases 3/4/5/6/10 3818.5 4791.6 1361.1 7385.7 3386.6 minimum 5 pch linear 1798.5
+2 weak 500 A cases 3/4/5/6/10 1518.7 2105.8 -1315.3 4475.2 903.0 minimum 5 pch linear 1798.5
+2 weak 500 B cases 3/4/5/6/10 4623.3 5596.3 2166.0 8190.5 4191.3 minimum 5 pch linear 1798.5
+2 weak 500 both cases 3/4/5/6/10 4623.3 5596.3 2166.0 8190.5 4191.3 minimum 5 pch linear 1798.5
+2 both 0 A cases 3/4/5/6/10 9024.5 1703.4 -1717.7 99999 500.7 minimum 5 pch linear 1798.5
+2 both 0 B cases 3/4/5/6/10 12365.2 5193.9 1763.5 99999 3789.0 minimum 5 pch linear 1798.5
+2 both 0 both cases 3/4/5/6/10 12365.2 5193.9 1763.5 99999 3789.0 minimum 5 pch linear 1798.5
+2 both -500 A cases 3/4/5/6/10 8622.1 1301.1 -2120.1 99999 98.3 minimum 5 pch linear 1798.5
+2 both -500 B cases 3/4/5/6/10 11962.8 4791.6 1361.1 99999 3386.6 minimum 5 pch linear 1798.5
+2 both -500 both cases 3/4/5/6/10 11962.8 4791.6 1361.1 99999 3386.6 minimum 5 pch linear 1798.5
+2 both 500 A cases 3/4/5/6/10 9427.0 2105.8 -1315.3 99999 903.0 minimum 5 pch linear 1798.5
+2 both 500 B cases 3/4/5/6/10 12767.6 5596.3 2166.0 99999 4191.3 minimum 5 pch linear 1798.5
+2 both 500 both cases 3/4/5/6/10 12767.6 5596.3 2166.0 99999 4191.3 minimum 5 pch linear 1798.5

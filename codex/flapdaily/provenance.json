@@ -1,0 +1,12 @@
+{
+  "public_article": "https://os.copernicus.org/articles/14/387/2018/os-14-387-2018.pdf",
+  "article_local": "raw/nesterov.pdf",
+  "public_supplement": "https://os.copernicus.org/articles/14/387/2018/os-14-387-2018-supplement.zip",
+  "zip_sha256": "51c9ad2919e1e547ff3ca77f007c1b9ba04ff1ad0d334d9b29129f15979d3832",
+  "member": "S1.mp4",
+  "member_local": "raw/S1.mp4",
+  "pdf_source_note": "ATSB and CSIRO originals copied unchanged from our flapsorties/src/raw PDF cache. See sources.json for the original links and prior workspace cache metadata.",
+  "amsa_timeline_manual": "https://www.amsa.gov.au/safety-navigation/search-and-rescue/search-malaysia-airlines-flight-mh370",
+  "atsb_notice_manual": "https://www.atsb.gov.au/statements/2022/search-operation-malaysia-airlines-aircraft-no-1",
+  "jacc_timeline_manual": "https://www.infrastructure.gov.au/infrastructure-transport-vehicles/vehicles/aviation/joint-agency-coordination-centre/timeline"
+}

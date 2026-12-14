@@ -1,0 +1,55 @@
+samples 39837 38603 20721 window km2 1593.48
+2019 ETO px [313.05 451.69] km_per_px [2.9 2.9] fold max km 0.92
+all 73 NCC 0.567 km to tiles [ 211.2 1123.8] error km median p95 max [ 1.69  4.26 11.18]
+nearest5 5 NCC 0.457 km to tiles [211.2 327.5] error km median p95 max [2.17 3.37 3.42]
+score>.30 73 NCC 0.567 km to tiles [ 211.2 1123.8] error km median p95 max [ 1.69  4.26 11.18]
+target older, OI, unknown [85.85  7.7   6.44]
+trace_and_outline older, OI, unknown [ 0.34 88.65 11.01]
+outline_only older, OI, unknown [75.93 13.94 10.12]
+2 km grey min OI max unknown max [81.23 12.83  9.58]
+5 km grey min OI max unknown max [73.51 20.54 11.87]
+10 km grey min OI max unknown max [60.75 33.28 13.1 ]
+20 km grey min OI max unknown max [35.17 58.87 12.76]
+2019 GMT px [313.18 450.92] km_per_px [2.9  2.89] fold max km 1.3
+all 73 NCC 0.393 km to tiles [ 212.1 1121.8] error km median p95 max [ 1.92  7.75 47.1 ]
+nearest5 5 NCC 0.26 km to tiles [212.1 326.8] error km median p95 max [ 4.69 39.06 47.1 ]
+score>.30 56 NCC 0.455 km to tiles [ 316.  1121.8] error km median p95 max [1.82 6.4  7.72]
+target older, OI, unknown [87.41  4.16  8.42]
+trace_and_outline older, OI, unknown [3.000e-02 9.224e+01 7.730e+00]
+outline_only older, OI, unknown [75.12 10.97 13.91]
+2 km grey min OI max unknown max [84.37  9.27 11.73]
+5 km grey min OI max unknown max [76.96 16.99 11.85]
+10 km grey min OI max unknown max [64.19 29.77 12.14]
+20 km grey min OI max unknown max [38.63 55.34 12.06]
+2024 ETO px [493.54 310.31] km_per_px [0.98 0.98] fold max km 1.65
+all 33 NCC 0.566 km to tiles [ 82.1 559.4] error km median p95 max [ 2.05 25.18 30.58]
+nearest5 5 NCC 0.446 km to tiles [ 82.1 250.9] error km median p95 max [ 2.64 27.   27.91]
+score>.30 31 NCC 0.571 km to tiles [167.4 559.4] error km median p95 max [ 2.03 19.77 30.58]
+target older, OI, unknown [49.58  0.81 49.61]
+trace_and_outline older, OI, unknown [ 0.45 82.77 16.78]
+outline_only older, OI, unknown [63.38  1.19 35.42]
+2 km grey min OI max unknown max [48.04  5.39 50.38]
+5 km grey min OI max unknown max [46.43 12.88 52.05]
+10 km grey min OI max unknown max [40.7  25.66 51.77]
+20 km grey min OI max unknown max [22.61 51.22 48.63]
+2024 GMT px [492.75 306.58] km_per_px [0.98 0.98] fold max km 1.44
+all 33 NCC 0.458 km to tiles [ 85.4 557.3] error km median p95 max [ 2.21 25.06 30.74]
+nearest5 5 NCC 0.212 km to tiles [ 85.4 251.5] error km median p95 max [21.63 25.3  25.42]
+score>.30 27 NCC 0.476 km to tiles [231.1 557.3] error km median p95 max [ 2.04 15.58 30.74]
+target older, OI, unknown [49.7  0.  50.3]
+trace_and_outline older, OI, unknown [ 0.41 84.07 15.52]
+outline_only older, OI, unknown [63.13  1.43 35.43]
+2 km grey min OI max unknown max [48.44  0.78 51.5 ]
+5 km grey min OI max unknown max [43.16  8.15 52.23]
+10 km grey min OI max unknown max [35.89 20.33 50.97]
+20 km grey min OI max unknown max [19.96 45.61 47.48]
+two map comparison off target: jointly readable, agreement there (%) 74.51 99.62
+2019 planted 4096, exact 4096 within 1px 4096 max error px 0.0
+2024 planted 4096, exact 3916 within 1px 3990 max error px 1.41
+Report 2 hypothetical zone 46S, first northing corrected punctuation [[93.0335, -35.4048], [91.8924, -35.295]] km to center [153.58 222.94]
+vessel rows 3182 inside 30 dates ['2018-02-25', '2018-03-10', '2018-03-11', '2018-03-14', '2018-03-15', '2018-03-28']
+2024 vs photo, SIFT ratio .75 RANSAC 5px inliers/initial 1157 1212 span px [1032.8  691. ] median error px 0.53
+GoPhoenix publisher polygon equals a box, skip as contact-level evidence
+target older footprint % 99.99
+trace_and_outline older footprint % 8.14
+outline_only older footprint % 88.03

@@ -1,0 +1,51 @@
+N per set 4096 retained feasible 4096 retained exact boundary 4096 excluded overshoot 4096 excluded impossible random pairs 4096 excluded scrambled 3872 cone midpoint max error m/s 3.576e-06
+python 3.12.13 numpy 2.5.5 scipy 1.18.1
+s0_1.npz 83818347921a5d000761e32271fa8c11f0c7980a5be8db9d4b026ce95bd25621
+ncep_r2_20140307_08.npz bc944d63c8fe73de877c1d608a80f0dd721e2c49359916d3777ca1bf3e9a4c6a
+physics.py 5bdac72b4464f9154b5b25aa1747281c80407b8a4658c8c2b08c970178348f8e
+engines.py ea05e7b2462c6c190a68c3990918450327d19c9edf660d64c600ac7b8c6c9960
+glide endpoint check max m 0.056261
+wind samples enclosed 16384
+target_m [10667.9755 10737.9782 11055.9196 11251.2146 11353.9281]
+loss_m [2300.8091 2812.2101 3886.8658 4666.8105 5359.212 ]
+turn_deg [4.14000e-02 1.56736e+01 6.66224e+01 8.94838e+01 9.00000e+01]
+initial_horizontal_TAS [238.1909 241.422  242.9429 244.8034 245.9894]
+terminal_horizontal_TAS [164.7017 168.0695 176.5711 187.9351 191.2475]
+FL recovery above 400 hPa in pressure 2508
+9.81 300 normal bounded air excluded RMS cone combined 2094 2404 2481 median gap m 3507.407 max retained turn deg 40.025
+acceleration lower bound m/s2 [ 4.8575  7.394  11.5153 15.2584 15.5597] gap m [-1255.6816  -410.6579  3507.4067  9867.018  11566.2384]
+gap > 1 2481
+gap > 10 2474
+gap > 100 2431
+gap > 500 2283
+gap > 1000 2147
+gap > 3000 1612
+excluded at turn >=45 2145 of 2145
+fine dual exclusions 2484 either 2484
+4.905 280 normal bounded air excluded RMS cone combined 2905 2907 2907 median gap m 12383.661 max retained turn deg None
+4.905 300 normal bounded air excluded RMS cone combined 2905 2907 2907 median gap m 12212.957 max retained turn deg None
+4.905 340 normal bounded air excluded RMS cone combined 2905 2907 2907 median gap m 11987.697 max retained turn deg None
+7.3575 280 normal bounded air excluded RMS cone combined 2766 2847 2849 median gap m 7352.515 max retained turn deg 24.28
+7.3575 300 normal bounded air excluded RMS cone combined 2766 2832 2843 median gap m 7251.75 max retained turn deg 24.28
+7.3575 340 normal bounded air excluded RMS cone combined 2766 2835 2835 median gap m 7122.969 max retained turn deg 24.28
+9.81 280 normal bounded air excluded RMS cone combined 2094 2765 2806 median gap m 3593.145 max retained turn deg 34.309
+9.81 340 normal bounded air excluded RMS cone combined 2094 2295 2317 median gap m 3471.423 max retained turn deg 45.131
+12.2625 280 normal bounded air excluded RMS cone combined 1156 2680 2715 median gap m 1575.668 max retained turn deg 43.468
+12.2625 300 normal bounded air excluded RMS cone combined 1156 2106 2147 median gap m 1267.178 max retained turn deg 53.36
+12.2625 340 normal bounded air excluded RMS cone combined 1156 1788 1855 median gap m 919.029 max retained turn deg 58.365
+14.715 280 normal bounded air excluded RMS cone combined 305 2344 2370 median gap m 956.81 max retained turn deg 52.127
+14.715 300 normal bounded air excluded RMS cone combined 305 1854 1963 median gap m 442.102 max retained turn deg 59.571
+14.715 340 normal bounded air excluded RMS cone combined 305 1180 1262 median gap m -344.5 max retained turn deg 73.783
+19.62 280 normal bounded air excluded RMS cone combined 0 2119 2126 median gap m 382.471 max retained turn deg 53.36
+19.62 300 normal bounded air excluded RMS cone combined 0 1137 1185 median gap m -256.12 max retained turn deg 76.622
+19.62 340 normal bounded air excluded RMS cone combined 0 353 366 median gap m -1420.409 max retained turn deg 89.455
+24.525 280 normal bounded air excluded RMS cone combined 0 1843 1854 median gap m 115.557 max retained turn deg 67.133
+24.525 300 normal bounded air excluded RMS cone combined 0 834 870 median gap m -615.739 max retained turn deg 84.506
+24.525 340 normal bounded air excluded RMS cone combined 0 0 0 median gap m -1920.519 max retained turn deg 90.0
+9.81 300 midpoint bounded air excluded RMS cone combined 2096 2448 2552 median gap m 3355.786 max retained turn deg 40.025
+9.81 300 noturn bounded air excluded RMS cone combined 0 501 856 median gap m -424.276 max retained turn deg 90.0
+9.81 300 fast bounded air excluded RMS cone combined 2120 2247 2264 median gap m 6661.508 max retained turn deg 40.053
+9.81 300 level bounded air excluded RMS cone combined 2113 2487 2635 median gap m 3954.985 max retained turn deg 40.025
+9.81 300 dive bounded air excluded RMS cone combined 1974 2319 2404 median gap m 3128.598 max retained turn deg 43.468
+9.81 300 normal full air excluded RMS cone combined 2087 2354 2444 median gap m 3345.618 max retained turn deg 43.468
+9.81 300 normal bounded ground excluded RMS cone combined 2181 2439 2515 median gap m 4326.912 max retained turn deg 40.025

@@ -1,0 +1,15 @@
+{
+  "n": 4096,
+  "max_loss_recovery_error_m": 4.969706424162723e-08,
+  "scrambled_within_mm": 0,
+  "independent_within_mm": 0,
+  "noise_detection": 0.071533203125,
+  "null_detection": 0.04736328125,
+  "mean_gs_ms": 236.77475136520442,
+  "mean_sink_nominal_ms": 20.44508601865984,
+  "altitude_us_per_km_loss": 4.182524617660214,
+  "track_us_per_km": 3.687400243055293,
+  "right_us_per_km": -3.6624730819314473,
+  "mean_nominal_timing_residual_us": 29.54567489675894,
+  "sigma43_ground_equiv_km": 8.273449143289215
+}

@@ -1,0 +1,3 @@
+# Receiver correction and actual Deep Tow pixels
+
+Before reading new native intensities, lock all 399 warm-start output rows and recover 101 × 101 native Deep Tow cells centered at the containing pixel. The overview already indicated full coverage. Use independent geodetic checks, cell overlap inside this set and against the earlier 105, cap no-data at zero only for this layer and also check flat areas, zero at centers and the outer ring separately. Count union pixels and connected footprint groups. Check shuffles and 4096 synthetic masked, seam and indexing failures. Reuse original 15 range hashes first. The 399 states depend on common trajectories. Their proximity and intensity do not demonstrate quality or seabed inspection. Private only.

@@ -1,0 +1,3 @@
+# Extra validation after first analysis
+
+December's 617 withheld half-hour positions had no 8.85 km displacements. Include November 21–30 UTC from the identical JS tracker file as a separate evaluation period. Exclude windows crossing the boundary. Report the full and conditional samples matched to Jan 20–23's handling chord speeds within ±0.5 kt, including the strict and loose cases and area cut. These are calendar controls. No assumption that wet-season weather, mission status or smoothing is the same. Check the >8.85 km bound independently with a closed-form lower envelope. Tighten 10/15/20 kn cases and account for the maximum chord in the full time window. Keep private.

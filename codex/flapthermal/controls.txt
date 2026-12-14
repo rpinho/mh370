@@ -1,0 +1,8 @@
+source days screened for controls 16
+4096 Counter({'perfect_detect': 4096, 'noisy_raw': 3707, 'noisy_pass': 2534, 'noisy_recover': 2519, 'stationary_false': 8, 'scramble_false': 0})
+plane edge
+front edge
+date scramble A 150 real 0 null mean 0.14990234375 null p>=count 1.0
+date scramble A 75 real 2 null mean 1.7958984375 null p>=count 0.57080078125
+date scramble G 150 real 0 null mean 0.044189453125 null p>=count 1.0
+date scramble G 75 real 0 null mean 0.0 null p>=count 1.0

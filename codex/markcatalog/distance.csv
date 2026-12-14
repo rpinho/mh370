@@ -1,0 +1,151 @@
+id,source,label,meters,same_blank
+75,sim,C7 shape,70761.43,False
+75,oldauto,all-4 row 18,168.98,True
+75,marks,1,32743.32,False
+75,chart,new2,5121.91,False
+75,contacts,row 47,5902.36,False
+75,previous,core row 362,83128.0,False
+75,local,3508,174059.66,False
+75,simmap,17,147227.7,False
+75,coveragechecks,13,96939.78,False
+75,south,2,502618.77,False
+205,sim,C7 partner,42.15,True
+205,oldauto,all-4 row 62,41.4,True
+205,marks,4,42.15,True
+205,chart,new5,56.44,True
+205,contacts,row 28,31715.68,False
+205,previous,core row 362,17820.27,False
+205,local,690,103484.82,False
+205,simmap,17,80194.39,False
+205,coveragechecks,13,31715.68,False
+205,south,2,431857.76,False
+206,sim,C7 native,1.57,True
+206,oldauto,all-4 row 54,36.72,True
+206,marks,5,35.6,True
+206,chart,new6,15.28,True
+206,contacts,row 28,31188.98,False
+206,previous,core row 362,18590.81,False
+206,local,690,103496.3,False
+206,simmap,17,79880.67,False
+206,coveragechecks,13,31188.98,False
+206,south,2,431897.54,False
+431,sim,C3 overview,37988.11,False
+431,oldauto,all-4 row 192,8416.02,False
+431,marks,9,28264.68,False
+431,chart,new10,28228.47,False
+431,contacts,row 28,8987.89,False
+431,previous,contacts row 28,8987.89,False
+431,local,11523,74900.57,False
+431,simmap,17,46280.68,False
+431,coveragechecks,13,8987.89,False
+431,south,2,405132.22,False
+600,sim,C3 shape,11.64,True
+600,oldauto,all-8 row 200,38256.93,False
+600,marks,9,47185.59,False
+600,chart,GA_11,45958.87,False
+600,contacts,row 28,37979.98,False
+600,previous,core row 318,1641.52,False
+600,local,3508,41021.87,False
+600,simmap,17,22606.12,False
+600,coveragechecks,13,37979.98,False
+600,south,2,370013.05,False
+603,sim,C10 shape,1.98,True
+603,oldauto,all-8 row 200,40763.65,False
+603,marks,9,49333.65,False
+603,chart,GA_11,47459.17,False
+603,contacts,row 28,40900.7,False
+603,previous,core row 317,1840.21,False
+603,local,2304,38618.49,False
+603,simmap,17,23220.73,False
+603,coveragechecks,13,40900.7,False
+603,south,2,367420.09,False
+671,sim,overview row 31,15197.22,False
+671,oldauto,all-8 row 200,55206.34,False
+671,marks,9,62897.33,False
+671,chart,GA_11,59299.27,False
+671,contacts,row 28,56009.36,False
+671,previous,core row 276,4501.91,False
+671,local,690,24771.14,False
+671,simmap,17,27467.11,False
+671,coveragechecks,13,56009.36,False
+671,south,2,353223.07,False
+674,sim,overview row 31,14895.35,False
+674,oldauto,all-8 row 200,55103.39,False
+674,marks,9,62902.73,False
+674,chart,GA_11,59447.57,False
+674,contacts,row 28,55776.09,False
+674,previous,core row 276,4893.48,False
+674,local,690,24819.81,False
+674,simmap,17,26683.89,False
+674,coveragechecks,13,55776.09,False
+674,south,2,353251.77,False
+723,sim,C8 partner,39.8,True
+723,oldauto,all-8 row 200,75252.49,False
+723,marks,9,82050.62,False
+723,chart,GA_11,76936.26,False
+723,contacts,row 28,76691.99,False
+723,previous,core row 272,4942.14,False
+723,local,8,7074.74,False
+723,simmap,24,37026.9,False
+723,coveragechecks,13,76691.99,False
+723,south,2,334414.13,False
+725,sim,C8 native,2.14,True
+725,oldauto,all-8 row 200,75045.38,False
+725,marks,9,81929.93,False
+725,chart,GA_11,76918.42,False
+725,contacts,row 28,76394.19,False
+725,previous,core row 272,5404.97,False
+725,local,8,7454.48,False
+725,simmap,24,36246.7,False
+725,coveragechecks,13,76394.19,False
+725,south,2,334455.88,False
+931,sim,C5 native,6.03,True
+931,oldauto,all-8 row 200,103717.31,False
+931,marks,9,110932.38,False
+931,chart,GA_11,105974.81,False
+931,contacts,row 28,104399.21,False
+931,previous,core row 218,8205.05,False
+931,local,4680,47.7,True
+931,simmap,24,50047.32,False
+931,coveragechecks,13,104399.21,False
+931,south,2,305377.71,False
+935,sim,C6 native,3.0,True
+935,oldauto,all-8 row 200,103829.6,False
+935,marks,9,111108.12,False
+935,chart,GA_11,106226.55,False
+935,contacts,row 28,104438.86,False
+935,previous,core row 218,8764.87,False
+935,local,5038,4.42,True
+935,simmap,24,49649.75,False
+935,coveragechecks,13,104438.86,False
+935,south,2,305147.51,False
+1357,sim,overview row 29,6123.07,False
+1357,oldauto,all-8 row 200,126092.49,False
+1357,marks,9,135288.03,False
+1357,chart,GA_11,133007.35,False
+1357,contacts,row 43,104441.13,False
+1357,previous,core row 140,1955.74,False
+1357,local,43293,5427.54,False
+1357,simmap,24,57378.25,False
+1357,coveragechecks,17,104441.13,False
+1357,south,2,284549.6,False
+1606,sim,C1 overview,41.84,True
+1606,oldauto,all-8 row 200,175845.39,False
+1606,marks,9,183041.5,False
+1606,chart,GA_11,177695.37,False
+1606,contacts,row 43,41759.24,False
+1606,previous,core row 146,11349.93,False
+1606,local,17049,54501.81,False
+1606,simmap,19,42608.21,False
+1606,coveragechecks,17,41759.24,False
+1606,south,2,233893.59,False
+1670,sim,C2 overview,8.68,True
+1670,oldauto,all-8 row 200,178699.83,False
+1670,marks,9,185908.61,False
+1670,chart,GA_11,180569.2,False
+1670,contacts,row 43,39145.27,False
+1670,previous,core row 146,13693.69,False
+1670,local,17049,57363.92,False
+1670,simmap,19,39809.71,False
+1670,coveragechecks,17,39145.27,False
+1670,south,2,231024.49,False

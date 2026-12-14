@@ -1,0 +1,4 @@
+primary prior knots 0.2987 2.6189 hours 65.0 transit nm 129.5856 available h 26.642
+slower prior knots 0.0242 0.3134 hours 65.0 transit nm 136.0296 available h 24.884
+earlier prior knots 0.2079 0.033 hours 64.0 transit nm 137.1946 available h 23.566
+both_slow prior knots 0.2987 0.033 hours 61.0 transit nm 136.1548 available h 20.85

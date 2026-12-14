@@ -1,0 +1,124 @@
+injections 4096/4096, offset and wrong-axis nulls 0/4096 each; arbitrary shuffled false local crossings 1003 full-run acceleration screened 1
+pair centers m in NE,SE frame [[  11.08  389.6 ]
+ [ -11.1  -389.61]]
+2014-12 1128319 848 47 date only skipped 0
+within 10 NM 2014-12-24T01:19:02 0.87 27
+cross 2.5 2014-12-10T09:31:55 offset m 3189.7 course and kt 224.97 1.7 dt 5.13 n 2 good False valid False
+    2014-12-09T20:15:13 [22.5687  1.9009] [225.1   1.7]
+    2014-12-10T03:52:39 [9.6076 1.7976] [226.    1.7]
+    2014-12-10T05:01:05 [7.6729 1.7849] [225.9   1.7]
+    2014-12-10T06:39:45 [4.8777 1.765 ] [224.8   1.7]
+    2014-12-10T08:28:37 [1.794  1.7371] [225.8   1.7]
+    2014-12-10T13:36:26 [-6.9279  1.6649] [225.2   1.8]
+    2014-12-10T15:12:46 [-9.6573  1.6444] [225.6   1.8]
+    2014-12-10T16:45:02 [-12.2743   1.6259] [226.7   1.8]
+    2014-12-10T19:04:15 [-16.2236   1.5963] [224.6   1.8]
+    2014-12-10T21:41:05 [-20.6596   1.5485] [225.    1.8]
+cross 3.5 2014-12-10T09:31:55 offset m 3189.7 course and kt 224.97 1.7 dt 5.13 n 2 good False valid False
+cross 2.5 2014-12-14T07:07:38 offset m 1601.1 course and kt 44.97 1.82 dt 46.266 n 2 good False valid False
+    2014-12-14T00:02:55 [-13.1593   0.7544] [45.2  1.9]
+    2014-12-14T01:40:55 [-9.8909  0.7898] [45.3  2.1]
+    2014-12-14T03:04:35 [-7.3196  0.8045] [44.4  1.8]
+    2014-12-14T04:11:43 [-5.3027  0.8221] [46.3  2. ]
+    2014-12-14T05:51:35 [-2.3061  0.8458] [45.2  1.9]
+    2014-12-16T04:07:32 [81.8591  1.5293] [43.9  1.8]
+    2014-12-16T05:56:54 [85.1423  1.5616] [45.2  1.9]
+    2014-12-16T07:46:45 [88.4449  1.5957] [0. 0.]
+    2014-12-16T09:31:06 [91.5777  1.6215] [45.8  1.9]
+    2014-12-16T13:43:47 [99.1689  1.6767] [44.6  1.9]
+cross 3.5 2014-12-14T07:07:38 offset m 1601.1 course and kt 44.97 1.82 dt 46.266 n 2 good False valid False
+cross 2.5 2014-12-20T05:22:23 offset m -7.7 course and kt 224.94 1.8 dt 1.489 n 7 good True valid True
+    2014-12-19T19:47:31 [17.2391  0.1268] [223.2   1.8]
+    2014-12-19T23:48:20 [10.014   0.0725] [224.7   1.9]
+    2014-12-20T01:25:50 [7.0961 0.0554] [225.3   1.9]
+    2014-12-20T03:05:30 [4.1022 0.0275] [225.3   1.9]
+    2014-12-20T04:42:40 [1.1904 0.0049] [225.8   1.8]
+    2014-12-20T06:12:01 [-1.4866 -0.0155] [224.7   1.8]
+    2014-12-20T07:53:22 [-4.5248 -0.0433] [225.2   1.9]
+    2014-12-20T09:37:52 [-7.658  -0.0658] [224.1   1.9]
+    2014-12-20T13:54:02 [-15.3353  -0.1307] [225.    1.8]
+    2014-12-20T15:03:20 [-17.4141  -0.1442] [225.9   1.8]
+cross 3.5 2014-12-20T05:22:23 offset m -7.7 course and kt 224.94 1.8 dt 1.489 n 7 good True valid True
+cross 2.5 2014-12-24T01:17:22 offset m -1609.3 course and kt 44.91 1.8 dt 1.592 n 14 good True valid True
+    2014-12-23T17:06:51 [-14.7121  -0.9933] [45.6  1.8]
+    2014-12-23T18:46:20 [-11.7274  -0.9725] [45.8  1.8]
+    2014-12-23T20:24:11 [-8.7939 -0.9492] [44.9  1.8]
+    2014-12-23T22:04:40 [-5.7836 -0.9252] [45.4  1.9]
+    2014-12-23T23:43:31 [-2.8181 -0.889 ] [45.4  1.8]
+    2014-12-24T01:19:02 [ 0.0498 -0.8686] [45.8  1.8]
+    2014-12-24T02:41:01 [ 2.5063 -0.8539] [43.3  1.8]
+    2014-12-24T03:59:12 [ 4.8473 -0.8308] [45.3  1.9]
+    2014-12-24T05:01:42 [ 6.7236 -0.8175] [45.4  1.8]
+    2014-12-24T06:27:03 [ 9.2803 -0.7953] [45.1  1.8]
+cross 3.5 2014-12-24T01:17:22 offset m -1609.3 course and kt 44.91 1.8 dt 1.592 n 14 good True valid True
+cross 2.5 2014-12-25T00:21:42 offset m -1610.6 course and kt 224.97 1.81 dt 8.865 n 2 good False valid False
+    2014-12-24T09:44:52 [15.2098 -0.7438] [49.7  1.8]
+    2014-12-24T14:24:23 [17.7281 -0.7299] [224.9   1.8]
+    2014-12-24T16:04:31 [14.7982 -0.7482] [224.6   1.7]
+    2014-12-24T17:35:42 [12.1229 -0.7738] [225.2   1.8]
+    2014-12-24T19:20:00 [ 9.0981 -0.7952] [225.3   1.9]
+    2014-12-25T04:11:55 [-6.9423 -0.9265] [225.8   1.8]
+    2014-12-25T05:24:10 [-9.1272 -0.9455] [225.3   1.8]
+    2014-12-25T07:37:23 [-13.1914  -0.9772] [225.1   1.9]
+    2014-12-25T09:23:32 [-16.5916  -1.0067] [225.4   2. ]
+    2014-12-25T13:54:42 [-25.0185  -1.0734] [225.4   1.7]
+cross 3.5 2014-12-25T00:21:42 offset m -1610.6 course and kt 224.97 1.81 dt 8.865 n 2 good False valid False
+2014-11 1118005 858 42 date only skipped 0
+within 10 NM 2014-11-21T02:41:51 2.743 18
+within 10 NM 2014-11-21T12:50:35 3.334 1
+cross 2.5 2014-11-05T16:51:17 offset m 9586.4 course and kt 225.14 1.79 dt 2.014 n 4 good True valid False
+cross 3.5 2014-11-05T16:51:17 offset m 9586.4 course and kt 225.14 1.79 dt 2.014 n 4 good True valid False
+cross 2.5 2014-11-11T13:21:06 offset m 7995.2 course and kt 44.99 1.8 dt 3.778 n 2 good False valid False
+cross 3.5 2014-11-11T13:21:06 offset m 7995.2 course and kt 44.99 1.8 dt 3.778 n 2 good False valid False
+cross 2.5 2014-11-17T09:21:43 offset m 6400.5 course and kt 224.98 1.8 dt 5.608 n 2 good False valid False
+cross 3.5 2014-11-17T09:21:43 offset m 6400.5 course and kt 224.98 1.8 dt 5.608 n 2 good False valid False
+cross 2.5 2014-11-21T02:12:07 offset m 4789.9 course and kt 44.95 1.8 dt 8.102 n 2 good False valid False
+cross 3.5 2014-11-21T02:12:07 offset m 4789.9 course and kt 44.95 1.8 dt 8.102 n 2 good False valid False
+cross 2.5 2014-11-21T13:09:28 offset m 4641.6 course and kt 105.84 16.86 dt 1.597 n 2 good False valid False
+2015-01 1118740 914 50 date only skipped 0
+within 10 NM 2015-01-23T10:02:19 8.669 5
+within 10 NM 2015-01-27T13:51:50 4.853 1
+cross 2.5 2015-01-14T21:39:41 offset m 14393.2 course and kt 224.98 1.9 dt 6.594 n 2 good False valid False
+cross 3.5 2015-01-14T21:39:41 offset m 14393.2 course and kt 224.98 1.9 dt 6.594 n 2 good False valid False
+cross 2.5 2015-01-23T09:36:42 offset m 15984.3 course and kt 44.83 1.8 dt 1.722 n 14 good True valid False
+cross 3.5 2015-01-23T09:36:42 offset m 15984.3 course and kt 44.83 1.8 dt 1.722 n 14 good True valid False
+cross 2.5 2015-01-27T14:30:08 offset m 15976.1 course and kt 114.36 18.69 dt 1.149 n 2 good False valid False
+common trajectory for all December candidates True
+all knots 1.7988 course 224.9587 stamp 2014-12-20T05:22:24 across m -9.07 max residual m along/across [7.  6.5]
+bracket excluded knots 1.7988 course 224.9599 stamp 2014-12-20T05:22:25 across m -9.72 max residual m along/across [6.6 6.9]
+arbitrary lane phase within observed, 50 and 150 m [35, 230, 733]
+uniform angle within observed and 10 deg 17 427
+angles within 1 degree of lane hitting observed or better 1783
+transverse excursion m 0 inside approx 150m half-band [True, True] both centroid ranges at most m 397.34
+transverse excursion m 50 inside approx 150m half-band [True, True] both centroid ranges at most m 447.34
+transverse excursion m 100 inside approx 150m half-band [True, True] both centroid ranges at most m 497.34
+transverse excursion m 150 inside approx 150m half-band [False, True] both centroid ranges at most m 547.34
+transverse excursion m 300 inside approx 150m half-band [False, False] both centroid ranges at most m 697.34
+transverse excursion m 500 inside approx 150m half-band [False, False] both centroid ranges at most m 897.34
+transverse excursion m 750 inside approx 150m half-band [False, False] both centroid ranges at most m 1147.34
+assumed along-track lag km 0 crossing UTC 2014-12-20T05:22:23 lag min 0.0
+assumed along-track lag km 2 crossing UTC 2014-12-20T05:58:26 lag min 36.04
+assumed along-track lag km 4 crossing UTC 2014-12-20T06:34:28 lag min 72.08
+assumed along-track lag km 6 crossing UTC 2014-12-20T07:10:29 lag min 108.1
+assumed along-track lag km 7 crossing UTC 2014-12-20T07:28:30 lag min 126.11
+assumed along-track lag km 8 crossing UTC 2014-12-20T07:46:31 lag min 144.13
+assumed along-track lag km 9 crossing UTC 2014-12-20T08:04:32 lag min 162.14
+assumed along-track lag km 10 crossing UTC 2014-12-20T08:22:32 lag min 180.14
+time to traverse 911–920 m in min [16.42 16.58]
+bracket reports course/speed [[225.8   1.8]
+ [224.7   1.8]]
+independent WGS84 bearing, speed, perpendicular m 224.926 1.798 7.737
+seven point reported course/speed ranges [[224.1   1.8]
+ [225.8   1.9]]
+nearby November–December offsets m conditional long gaps [ 9.5864e+03  7.9952e+03  6.4005e+03  4.7899e+03  3.1897e+03  1.6011e+03
+ -7.7000e+00 -1.6093e+03 -1.6106e+03] spacings [-1.5912e+03 -1.5947e+03 -1.6106e+03 -1.6003e+03 -1.5885e+03 -1.6089e+03
+ -1.6015e+03 -1.4000e+00]
+apparent 20 Dec aligned residuals m [ 1.05 10.44  0.9   0.   -0.   -8.8  -6.37]
+ETOPO1 m below sea level at midpoint 4697.7
+illustrative cable km, straight max horizontal if sensor at bottom, km 8 6.475
+illustrative cable km, straight max horizontal if sensor at bottom, km 9 7.677
+ATSB page 64 tokens verified ['8,000 m', '9,000 m', 'catenary']
+ATSB page 65 tokens verified ['currents', '50 m']
+ATSB page 68 tokens verified ['1.8 knots', '2,000 m', 'nadir']
+ATSB page 221 tokens verified ['04 December 2014', '30 December 2014']
+pages explicitly dated 19–21 December 2014 []

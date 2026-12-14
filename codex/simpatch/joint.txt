@@ -1,0 +1,21 @@
+16384 random request frequencies and shuffles with nominal spline
+spline 0 3 88 12863
+spline 0 4 94 10857
+spline 0 5 86 7290
+spline 0 6 35 13470
+spline 0 10 10 18997
+spline 10 3 100 12863
+spline 10 4 102 10857
+spline 10 5 96 7264
+spline 10 6 39 13404
+spline 10 10 12 18918
+linear 0 3 88 12863
+linear 0 4 90 10857
+linear 0 5 84 7289
+linear 0 6 35 13470
+linear 0 10 10 18997
+linear 10 3 100 12863
+linear 10 4 98 10857
+linear 10 5 94 7263
+linear 10 6 39 13403
+linear 10 10 12 18918

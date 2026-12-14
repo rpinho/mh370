@@ -1,0 +1,2 @@
+base 15 (961, 1013) 8-enclosed False 8-exterior True 4-exterior True
+alt 15 (961, 1013) 8-enclosed False 8-exterior True 4-exterior True

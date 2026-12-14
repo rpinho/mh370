@@ -1,0 +1,15 @@
+import Spec
+#check List.Nodup.length_le_of_subset
+#check List.Nodup.subperm
+#check List.Subperm.length_le
+#check List.Nodup.length_le
+#check List.length_le_of_subset
+#check List.Nodup.length_le_card
+#check List.Subset.refl
+#check List.subset_cons_of_subset
+#check List.contains_iff_mem
+#check Bool.eq_false_iff
+#check List.nodup_cons
+#check List.erase
+#check List.length_erase_of_mem
+#check List.mem_erase_of_ne

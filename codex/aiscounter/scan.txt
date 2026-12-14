@@ -1,0 +1,25 @@
+4096 planted steps and negative profiles, shuffled within short range survived 1097
+4096 occupancy tests
+needed blocks 252
+reference [[ 4.00403348e+00  4.03265021e+00  1.83158601e+01  1.12838899e+01]
+ [-4.00403348e+00 -4.03265021e+00  1.83158601e+01 -1.12838899e+01]
+ [ 2.98748263e-01 -1.11257919e+00  5.66589904e+00 -1.12838899e+01]
+ [ 3.92800000e+03  4.07600000e+03  3.92200000e+03  4.07400000e+03]]
+0 n total 492093 eligible 436082 distinct 2km cells 316
+model mean primary,secondary,strict [143 602   0] random [2 7 0] 2km [ 2 39  0] maximum 2.1103
+strips n 25582 hits [6 9 0]
+rank quantile [0.1723 0.205  0.2982 0.3398 0.4601 0.7415 2.1103]
+width 375 target 0.2091 hits vs 745 m reference [ 298 1003    0]
+width 550 target 0.2469 hits vs 745 m reference [266 789   3]
+width 645 target 1.0 hits vs 745 m reference [226 670   0]
+width 695 target 1.0 hits vs 745 m reference [186 625   0]
+width 795 target 1.0 hits vs 745 m reference [116 570   0]
+width 845 target 0.8601 hits vs 745 m reference [ 94 529   1]
+width 995 target 0.3574 hits vs 745 m reference [ 28 411   0]
+width 1500 target 0.2551 hits vs 745 m reference [ 12 319   0]
+model median primary,secondary,strict [ 175 7072    0] random [ 3 62  0] 2km [ 22 243   0] maximum 2.6532
+strips n 25582 hits [  0 103   0]
+model first primary,secondary,strict [  551 85912     1] random [  7 810   1] 2km [ 18 302   1] maximum 3.9089
+strips n 25582 hits [  30 4393    0]
+model last primary,secondary,strict [  483 38539     1] random [  6 384   0] 2km [ 26 311   1] maximum 3.2195
+strips n 25582 hits [   8 1166    0]

@@ -1,0 +1,10 @@
+{
+ "0pr.xml": "https://noaa-jpss.s3.amazonaws.com/?list-type=2&delimiter=/&prefix=SNPP/VIIRS/",
+ "1pr.xml": "https://noaa-nesdis-snpp-pds.s3.amazonaws.com/?list-type=2&delimiter=/&prefix=reprocessed/",
+ "class.html": "https://www.class.noaa.gov/search/RPVIIRSSDR",
+ "VIIRScoll.json": "https://cmr.earthdata.nasa.gov/search/collections.json?short_name=*VIIRS*&options%5Bshort_name%5D%5Bpattern%5D=true&page_size=2000",
+ "VNPcoll.json": "https://cmr.earthdata.nasa.gov/search/collections.json?short_name=*VNP*&options%5Bshort_name%5D%5Bpattern%5D=true&page_size=2000",
+ "DNBcoll.json": "https://cmr.earthdata.nasa.gov/search/collections.json?short_name=*DNB*&options%5Bshort_name%5D%5Bpattern%5D=true&page_size=2000",
+ "L1Acoll.json": "https://cmr.earthdata.nasa.gov/search/collections.json?short_name=*L1A*&options%5Bshort_name%5D%5Bpattern%5D=true&page_size=2000",
+ "SNPPcoll.json": "https://cmr.earthdata.nasa.gov/search/collections.json?short_name=*SNPP*&options%5Bshort_name%5D%5Bpattern%5D=true&page_size=2000"
+}

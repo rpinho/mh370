@@ -1,0 +1,3 @@
+# Sensitivity after the half-degree grid
+
+Coarse grid appears to favor latitudes near 37°–37.5°S for a single geodesic at 38,000 ft. Check 0.05° steps from 33°–40°S under 30,000, 38,000 and 42,000 ft, the same reported corrected position in each case to isolate altitude effects, and timing windows of 29 and 58 μs. Preserve both branches of 19:41. Stress the ambiguous 18:27 reading against its neighboring timestamp. Compare sequential interval propagation and independent optimizer for near-boundary cases, with controls. Timing windows and speed bounds remain illustrative. No search area inference.

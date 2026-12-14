@@ -1,0 +1,13 @@
+id,mode,narrow,low_m,high_m,passed,reversed,total
+671,zero,False,0,120,4096,0,4096
+671,zero,False,500,15000,1824,0,4096
+671,linear,False,0,120,4096,0,4096
+671,linear,False,500,15000,1776,0,4096
+671,inward,False,0,120,4096,0,4096
+671,inward,False,500,15000,1758,0,4096
+674,zero,False,0,120,4096,0,4096
+674,zero,False,500,15000,1751,0,4096
+674,linear,False,0,120,4096,0,4096
+674,linear,False,500,15000,1784,0,4096
+674,inward,False,0,120,4096,0,4096
+674,inward,False,500,15000,1761,0,4096

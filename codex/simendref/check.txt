@@ -1,0 +1,19 @@
+A -500 5000 after prefilter [5] sectors 2593440 passing [] minimum margin 1.6301646
+A -500 10000 after prefilter [4, 5, 10] sectors 32549760 passing [4] minimum margin -4.9757849
+A 0 5000 after prefilter [] sectors 0 passing [] minimum margin None
+A 0 10000 after prefilter [4, 5, 10] sectors 32549760 passing [4] minimum margin -2.8803581
+A 500 5000 after prefilter [] sectors 0 passing [] minimum margin None
+A 500 10000 after prefilter [4, 5, 10] sectors 22615920 passing [] minimum margin 0.2908994
+B -500 5000 after prefilter [] sectors 2593440 passing [] minimum margin 7.895016
+B -500 10000 after prefilter [5, 10] sectors 32549760 passing [] minimum margin 0.4885915
+B 0 5000 after prefilter [] sectors 0 passing [] minimum margin None
+B 0 10000 after prefilter [5, 10] sectors 32549760 passing [] minimum margin 0.5742273
+B 500 5000 after prefilter [] sectors 0 passing [] minimum margin None
+B 500 10000 after prefilter [5, 10] sectors 22615920 passing [] minimum margin 0.7098755
+both -500 5000 after prefilter [] sectors 2593440 passing [] minimum margin 7.895016
+both -500 10000 after prefilter [5, 10] sectors 32549760 passing [] minimum margin 0.4885915
+both 0 5000 after prefilter [] sectors 0 passing [] minimum margin None
+both 0 10000 after prefilter [5, 10] sectors 32549760 passing [] minimum margin 0.5742273
+both 500 5000 after prefilter [] sectors 0 passing [] minimum margin None
+both 500 10000 after prefilter [5, 10] sectors 22615920 passing [] minimum margin 0.7098755
+tail 1.25x checks and shift examples consistent

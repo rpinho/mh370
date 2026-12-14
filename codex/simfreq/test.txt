@@ -1,0 +1,11 @@
+4096 independently computed Hz, max discrepancy < 1e-5
+4096 independently computed Hz, max discrepancy < 1e-5
+4096 positives, 8192 negatives, chance retained after shuffling offsets 1092
+4096 positives, 8192 negatives, chance retained after shuffling offsets 1788
+3 13 1 144 543.5 550.375 25.473 16
+4 13 0 39 408.25 409.125 36.723 10
+4 13 1 7 409.125 409.25 35.848 4
+5 13 0 144 1866.375 1868.375 16.598 16
+5 13 1 144 1867.125 1873.875 15.848 16
+5 6.5 1 96 1869.125 1873.0 13.848 16
+verified row witnesses 574 nominal screen lost 73

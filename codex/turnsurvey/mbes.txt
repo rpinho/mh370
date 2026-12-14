@@ -1,0 +1,12 @@
+4096 synthetic sentinel and numeric zero controls
+sample 1 center, any 100/1000/3000, outline disagreements 31 32 35 37 1
+sample 0 center, any 100/1000/3000, outline disagreements 11 11 11 11 0
+sample control center, any 100/1000/3000, outline disagreements 9 9 9 9 0
+{'row': '205', 'sample': '1', 'center': 0, 'intensity': '', 'near9': 0, 'outline': 0, 'nearest_m': 365.61, 'n100': 0, 'all100': 54, 'n1000': 563, 'all1000': 5544, 'n3000': 17394, 'all3000': 49856}
+{'row': '206', 'sample': '1', 'center': 0, 'intensity': '', 'near9': 0, 'outline': 0, 'nearest_m': '', 'n100': 0, 'all100': 55, 'n1000': 0, 'all1000': 5534, 'n3000': 0, 'all3000': 49717}
+{'row': '207', 'sample': '1', 'center': 0, 'intensity': '', 'near9': 0, 'outline': 0, 'nearest_m': 1917.01, 'n100': 0, 'all100': 56, 'n1000': 0, 'all1000': 5514, 'n3000': 4236, 'all3000': 49610}
+{'row': '385', 'sample': '1', 'center': 0, 'intensity': '', 'near9': 3, 'outline': 1, 'nearest_m': 25.6, 'n100': 34, 'all100': 56, 'n1000': 5255, 'all1000': 5536, 'n3000': 44159, 'all3000': 49877}
+{'row': '386', 'sample': '1', 'center': 0, 'intensity': '', 'near9': 0, 'outline': 0, 'nearest_m': 161.64, 'n100': 0, 'all100': 58, 'n1000': 1915, 'all1000': 5524, 'n3000': 21318, 'all3000': 49759}
+{'row': '415', 'sample': '1', 'center': 0, 'intensity': '', 'near9': 0, 'outline': 0, 'nearest_m': 616.02, 'n100': 0, 'all100': 54, 'n1000': 213, 'all1000': 5538, 'n3000': 15673, 'all3000': 49847}
+{'row': '416', 'sample': '1', 'center': 0, 'intensity': '', 'near9': 0, 'outline': 0, 'nearest_m': '', 'n100': 0, 'all100': 54, 'n1000': 0, 'all1000': 5527, 'n3000': 0, 'all3000': 49719}
+{'row': '417', 'sample': '1', 'center': 0, 'intensity': '', 'near9': 0, 'outline': 0, 'nearest_m': 1969.26, 'n100': 0, 'all100': 58, 'n1000': 0, 'all1000': 5512, 'n3000': 3836, 'all3000': 49621}

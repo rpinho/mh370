@@ -1,0 +1,718 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -25.0,
+    "lon_east_deg": 101.99077214426016,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 141,
+    "vertex_1": 142,
+    "lat_span_deg": 0.55126953125,
+    "pchip_deg": 101.99162759241078,
+    "spline_deg": 101.99162353568829,
+    "geodesic_deg": 101.9910159925539,
+    "spread_m": 86.35756803770941
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.99077214426016,
+     -25.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -25.5,
+    "lon_east_deg": 101.67686068923834,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 142,
+    "vertex_1": 143,
+    "lat_span_deg": 0.5467529296875,
+    "pchip_deg": 101.6772737004251,
+    "spline_deg": 101.6772708403914,
+    "geodesic_deg": 101.67698164971422,
+    "spread_m": 41.5232046832593
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.67686068923834,
+     -25.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -26.0,
+    "lon_east_deg": 101.35209511656645,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 142,
+    "vertex_1": 143,
+    "lat_span_deg": 0.5467529296875,
+    "pchip_deg": 101.35220690560708,
+    "spline_deg": 101.35220763529092,
+    "geodesic_deg": 101.3521283612165,
+    "spread_m": 11.265117556531457
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.35209511656645,
+     -26.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -26.5,
+    "lon_east_deg": 101.01548445852212,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 143,
+    "vertex_1": 144,
+    "lat_span_deg": 0.5421447753906001,
+    "pchip_deg": 101.01606157411041,
+    "spline_deg": 101.01606479733094,
+    "geodesic_deg": 101.01566003815066,
+    "spread_m": 57.85402987685331
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.01548445852212,
+     -26.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -27.0,
+    "lon_east_deg": 100.66739054528402,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 144,
+    "vertex_1": 145,
+    "lat_span_deg": 0.5373229980468999,
+    "pchip_deg": 100.66833632958927,
+    "spline_deg": 100.66834099245838,
+    "geodesic_deg": 100.66768668060831,
+    "spread_m": 94.3365299500591
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     100.66739054528402,
+     -27.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -27.5,
+    "lon_east_deg": 100.30736283644806,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 145,
+    "vertex_1": 146,
+    "lat_span_deg": 0.5324096679687003,
+    "pchip_deg": 100.30860024200558,
+    "spline_deg": 100.30860383419669,
+    "geodesic_deg": 100.30775964236815,
+    "spread_m": 122.62564049972002
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     100.30736283644806,
+     -27.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -28.0,
+    "lon_east_deg": 99.93485948059445,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 146,
+    "vertex_1": 147,
+    "lat_span_deg": 0.5272827148437997,
+    "pchip_deg": 99.93632043964746,
+    "spline_deg": 99.93632477123187,
+    "geodesic_deg": 99.93533924895081,
+    "spread_m": 144.12872421763322
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     99.93485948059445,
+     -28.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -28.5,
+    "lon_east_deg": 99.54931293274804,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 147,
+    "vertex_1": 148,
+    "lat_span_deg": 0.5220336914062003,
+    "pchip_deg": 99.5509426561009,
+    "spline_deg": 99.55094670995152,
+    "geodesic_deg": 99.54986086417561,
+    "spread_m": 159.95350902944298
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     99.54931293274804,
+     -28.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -29.0,
+    "lon_east_deg": 99.15012007715123,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 148,
+    "vertex_1": 149,
+    "lat_span_deg": 0.5166015625,
+    "pchip_deg": 99.1518755620856,
+    "spline_deg": 99.15187676082166,
+    "geodesic_deg": 99.15072425740517,
+    "spread_m": 171.1693389282242
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     99.15012007715123,
+     -29.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -29.5,
+    "lon_east_deg": 98.73664194797517,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 149,
+    "vertex_1": 150,
+    "lat_span_deg": 0.5110473632812997,
+    "pchip_deg": 98.73849846225966,
+    "spline_deg": 98.73850190257619,
+    "geodesic_deg": 98.73729351737902,
+    "spread_m": 180.35288900037102
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.73664194797517,
+     -29.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -30.0,
+    "lon_east_deg": 98.30814392539615,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 150,
+    "vertex_1": 151,
+    "lat_span_deg": 0.5052490234375,
+    "pchip_deg": 98.31007464002161,
+    "spline_deg": 98.31007610983147,
+    "geodesic_deg": 98.3088362759145,
+    "spread_m": 186.42928892036394
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     98.30814392539615,
+     -30.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -30.5,
+    "lon_east_deg": 97.86387643882281,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 151,
+    "vertex_1": 152,
+    "lat_span_deg": 0.4993591308593004,
+    "pchip_deg": 97.86586826523677,
+    "spline_deg": 97.86586996611696,
+    "geodesic_deg": 97.86460438205455,
+    "spread_m": 191.3764817925801
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     97.86387643882281,
+     -30.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -31.0,
+    "lon_east_deg": 97.40299930579593,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 152,
+    "vertex_1": 153,
+    "lat_span_deg": 0.49322509765629974,
+    "pchip_deg": 97.40503262454644,
+    "spline_deg": 97.40503556902163,
+    "geodesic_deg": 97.40375685211741,
+    "spread_m": 194.47181736369205
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     97.40299930579593,
+     -31.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -31.5,
+    "lon_east_deg": 96.92462063917448,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 153,
+    "vertex_1": 154,
+    "lat_span_deg": 0.48696899414060013,
+    "pchip_deg": 96.92666969875874,
+    "spline_deg": 96.92667029843344,
+    "geodesic_deg": 96.92539812305779,
+    "spread_m": 194.72238815142046
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     96.92462063917448,
+     -31.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -32.0,
+    "lon_east_deg": 96.42776987385321,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 154,
+    "vertex_1": 155,
+    "lat_span_deg": 0.4804992675780966,
+    "pchip_deg": 96.4297917901776,
+    "spline_deg": 96.42979574771275,
+    "geodesic_deg": 96.42854928186682,
+    "spread_m": 191.43118592628466
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     96.42776987385321,
+     -32.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -32.5,
+    "lon_east_deg": 95.9113584719769,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 155,
+    "vertex_1": 156,
+    "lat_span_deg": 0.4738464355469034,
+    "pchip_deg": 95.91326784911266,
+    "spline_deg": 95.91327065774956,
+    "geodesic_deg": 95.91210704271509,
+    "spread_m": 179.7010239049253
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.9113584719769,
+     -32.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -33.0,
+    "lon_east_deg": 95.37423772262858,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 156,
+    "vertex_1": 157,
+    "lat_span_deg": 0.4670104980469034,
+    "pchip_deg": 95.3758989340377,
+    "spline_deg": 95.37590311843148,
+    "geodesic_deg": 95.37489871740021,
+    "spread_m": 155.6365916043971
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     95.37423772262858,
+     -33.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -33.5,
+    "lon_east_deg": 94.81512828870689,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 157,
+    "vertex_1": 158,
+    "lat_span_deg": 0.4599914550780966,
+    "pchip_deg": 94.81631612482637,
+    "spline_deg": 94.8163192529354,
+    "geodesic_deg": 94.81560874993845,
+    "spread_m": 110.66742558873635
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.81512828870689,
+     -33.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -34.0,
+    "lon_east_deg": 94.23268205807629,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 158,
+    "vertex_1": 159,
+    "lat_span_deg": 0.4527893066405966,
+    "pchip_deg": 94.23305767610222,
+    "spline_deg": 94.23305857115659,
+    "geodesic_deg": 94.2328357367646,
+    "spread_m": 34.78408038915132
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     94.23268205807629,
+     -34.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -34.5,
+    "lon_east_deg": 93.62354430684286,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 160,
+    "vertex_1": 161,
+    "lat_span_deg": 0.437744140625,
+    "pchip_deg": 93.62437697020714,
+    "spline_deg": 93.62437405706834,
+    "geodesic_deg": 93.62389442377074,
+    "spread_m": 76.4717878901691
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     93.62354430684286,
+     -34.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -35.0,
+    "lon_east_deg": 92.98639470959448,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 161,
+    "vertex_1": 162,
+    "lat_span_deg": 0.4299621582030966,
+    "pchip_deg": 92.98835846316804,
+    "spline_deg": 92.9883550239149,
+    "geodesic_deg": 92.9872315424081,
+    "spread_m": 179.26746936378723
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.98639470959448,
+     -35.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -35.5,
+    "lon_east_deg": 92.32011686170841,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 162,
+    "vertex_1": 163,
+    "lat_span_deg": 0.42193603515629974,
+    "pchip_deg": 92.32287149002867,
+    "spline_deg": 92.32287312458939,
+    "geodesic_deg": 92.32130037878677,
+    "spread_m": 250.0740537567987
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     92.32011686170841,
+     -35.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -36.0,
+    "lon_east_deg": 91.62248229755353,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 163,
+    "vertex_1": 164,
+    "lat_span_deg": 0.4136962890625,
+    "pchip_deg": 91.62533223878603,
+    "spline_deg": 91.62533137964755,
+    "geodesic_deg": 91.62372100381295,
+    "spread_m": 256.9612115875579
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     91.62248229755353,
+     -36.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -36.5,
+    "lon_east_deg": 90.89115174704763,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 164,
+    "vertex_1": 165,
+    "lat_span_deg": 0.4053039550781037,
+    "pchip_deg": 90.89294212930619,
+    "spline_deg": 90.8929444645259,
+    "geodesic_deg": 90.89193525351638,
+    "spread_m": 160.61153181328953
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.89115174704763,
+     -36.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -37.0,
+    "lon_east_deg": 90.12131504326598,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 166,
+    "vertex_1": 167,
+    "lat_span_deg": 0.3878173828125,
+    "pchip_deg": 90.12229622888147,
+    "spline_deg": 90.12229431372523,
+    "geodesic_deg": 90.12175555347831,
+    "spread_m": 87.3369719093251
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     90.12131504326598,
+     -37.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -37.5,
+    "lon_east_deg": 89.30629197808321,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 167,
+    "vertex_1": 168,
+    "lat_span_deg": 0.3787536621094034,
+    "pchip_deg": 89.3094850373582,
+    "spline_deg": 89.30948562994257,
+    "geodesic_deg": 89.30773142855851,
+    "spread_m": 282.40008409119315
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     89.30629197808321,
+     -37.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -38.0,
+    "lon_east_deg": 88.44687014042799,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 168,
+    "vertex_1": 169,
+    "lat_span_deg": 0.3694763183593963,
+    "pchip_deg": 88.44973274241141,
+    "spline_deg": 88.44973347971843,
+    "geodesic_deg": 88.44816719392698,
+    "spread_m": 251.4941366466559
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     88.44687014042799,
+     -38.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -38.5,
+    "lon_east_deg": 87.53601379819908,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 170,
+    "vertex_1": 171,
+    "lat_span_deg": 0.3503112792968963,
+    "pchip_deg": 87.53739234908954,
+    "spline_deg": 87.53739196370898,
+    "geodesic_deg": 87.5366513938654,
+    "spread_m": 120.25480750310477
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     87.53601379819908,
+     -38.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -39.0,
+    "lon_east_deg": 86.5615029529109,
+    "altitude_ft": 40000,
+    "within_description": true,
+    "vertex_0": 171,
+    "vertex_1": 172,
+    "lat_span_deg": 0.34039306640620026,
+    "pchip_deg": 86.56541399039108,
+    "spline_deg": 86.56541434413873,
+    "geodesic_deg": 86.56331242994354,
+    "spread_m": 338.8297563372644
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     86.5615029529109,
+     -39.0
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -39.5,
+    "lon_east_deg": 85.52427239370282,
+    "altitude_ft": 40000,
+    "within_description": false,
+    "vertex_0": 173,
+    "vertex_1": 174,
+    "lat_span_deg": 0.3199768066405966,
+    "pchip_deg": 85.52501813063976,
+    "spline_deg": 85.52501890068051,
+    "geodesic_deg": 85.52462455110148,
+    "spread_m": 64.20961749616279
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     85.52427239370282,
+     -39.5
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "lat_deg": -40.0,
+    "lon_east_deg": 84.40077712129286,
+    "altitude_ft": 40000,
+    "within_description": false,
+    "vertex_0": 174,
+    "vertex_1": 175,
+    "lat_span_deg": 0.3094177246094034,
+    "pchip_deg": 84.40494291475599,
+    "spline_deg": 84.40493803792481,
+    "geodesic_deg": 84.4027323537859,
+    "spread_m": 355.73317107732095
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     84.40077712129286,
+     -40.0
+    ]
+   }
+  }
+ ]
+}

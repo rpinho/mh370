@@ -1,0 +1,27 @@
+translation on-grid and off-grid 3995 101
+4096 planted points and 4096 random signed translations passed. Wrong signs recovered 16
+both-sign paired 300 RAT retained across/joint 0.99575568 0.98741857
+both-sign crossed 1200 RAT retained across/joint 0.99575568 0.98858156
+both-sign local 1200 RAT retained across/joint 0.99575568 0.99164766
+both-sign site40 200 RAT retained across/joint 0.99575568 0.99242843
+both-sign site38 200 RAT retained across/joint 0.99575568 0.99163927
+both-sign site34 200 RAT retained across/joint 0.99575568 0.98999344
+both-sign site30 200 RAT retained across/joint 0.99575568 0.98833992
+both-sign site25 200 RAT retained across/joint 0.99575568 0.98572651
+both-sign site20 200 RAT retained across/joint 0.99575568 0.98336178
+Independent 14745600-point forward projection TV 0.00060183
+paired 1 disk order flips in 54 scenarios and 5 peak changes
+paired both 0.5 0.25 all strip from/to pp -1.6895 0.0367
+crossed 1 disk order flips in 54 scenarios and 2 peak changes
+crossed both 0.1 0.25 none strip from/to pp -0.0248 0.0097
+local 1 disk order flips in 54 scenarios and 3 peak changes
+local both 0.1 0.25 none strip from/to pp -0.0237 0.0047
+paired joint_minus_across gap/CI pp 0.9395 0.7392 1.1481
+paired joint gap/CI pp -1.6097 -1.9774 -1.2339
+paired joint_rat50 gap/CI pp 0.0367 -0.6341 0.707
+crossed joint_minus_across gap/CI pp 0.8681 0.6426 1.1091
+crossed joint gap/CI pp -2.0218 -2.3962 -1.6376
+crossed joint_rat50 gap/CI pp -0.7279 -1.4214 -0.0284
+local joint_minus_across gap/CI pp 0.8786 0.6508 1.1203
+local joint gap/CI pp -2.0056 -2.3924 -1.6097
+local joint_rat50 gap/CI pp -0.7057 -1.4207 0.01

@@ -1,0 +1,33 @@
+4096 exact both, reversed, timing controls weak False
+4096 exact both, reversed, timing controls weak True
+4096 exact both, reversed, timing controls ordinary False
+4096 exact both, reversed, timing controls ordinary True
+case 3 examples 40
+case 4 examples 130
+case 5 examples 210
+case 6 examples 210
+case 10 examples 210
+0 1 A weak [] [] []
+0 1 A ordinary [] [] []
+0 1 both weak [] [] []
+0 1 both ordinary [] [] []
+0 2 A weak [] [4] [3, 4, 5]
+0 2 A ordinary [] [] [3, 5]
+0 2 both weak [] [] [4]
+0 2 both ordinary [] [] []
+-500 1 A weak [] [] []
+-500 1 A ordinary [] [] []
+-500 1 both weak [] [] []
+-500 1 both ordinary [] [] []
+-500 2 A weak [] [4] [3, 4, 5]
+-500 2 A ordinary [] [] [3, 5]
+-500 2 both weak [] [] [4, 5]
+-500 2 both ordinary [] [] [5]
+500 1 A weak [] [] []
+500 1 A ordinary [] [] []
+500 1 both weak [] [] []
+500 1 both ordinary [] [] []
+500 2 A weak [] [4] [4, 5]
+500 2 A ordinary [] [] [5]
+500 2 both weak [] [] [4]
+500 2 both ordinary [] [] []

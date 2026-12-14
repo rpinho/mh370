@@ -1,0 +1,23 @@
+iid disjoint, expected, same background -0.002226758403088221 0.0 0.33118091343538886
+coupled disjoint, expected, same background -0.08541105061283472 -0.08333333333333333 0.2479966212256424
+iid signed variogram proxy -0.0011412854081083168
+coupled signed variogram proxy -0.13387516450033976
+before/after 7401 7273
+center≥ 0 all 4351 median mean sides DN 0.0 mean≤-3.5 94
+center≥ 3 all 1104 median mean sides DN 0.5 mean≤-3.5 23
+center≥ 5 all 283 median mean sides DN 1.0 mean≤-3.5 7
+center≥ 7 all 49 median mean sides DN 1.0 mean≤-3.5 0
+center≥ 0 trim 4278 median mean sides DN 0.0 mean≤-3.5 92
+center≥ 3 trim 1079 median mean sides DN 0.5 mean≤-3.5 22
+center≥ 5 trim 271 median mean sides DN 1.0 mean≤-3.5 7
+center≥ 7 trim 46 median mean sides DN 1.0 mean≤-3.5 0
+center≥ 0 mode9 582 median mean sides DN 0.0 mean≤-3.5 16
+center≥ 3 mode9 142 median mean sides DN 0.5 mean≤-3.5 4
+center≥ 5 mode9 33 median mean sides DN 0.5 mean≤-3.5 2
+center≥ 7 mode9 4 median mean sides DN 0.0 mean≤-3.5 0
+center≥ 0 day66 494 median mean sides DN 0.5 mean≤-3.5 7
+center≥ 3 day66 133 median mean sides DN 1.0 mean≤-3.5 1
+center≥ 5 day66 28 median mean sides DN 1.0 mean≤-3.5 0
+center≥ 7 day66 6 median mean sides DN 5.25 mean≤-3.5 0
+center≥ 0 66mode9 56 median mean sides DN 0.0 mean≤-3.5 1
+center≥ 3 66mode9 12 median mean sides DN 0.25 mean≤-3.5 0

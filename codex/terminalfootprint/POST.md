@@ -1,0 +1,2 @@
+# Post hoc faster pull-out stress
+All fixed-column 360-second cutoff examples violate the speed screen before a 30 s recovery. Test whether that result survives a 12, 15, 18, 21, or 24 s recovery to 5.6° for the twenty earlier cutoff states only, under the same speed and load limits, with the spatial weather integrator. Retain failed trajectories. This is a challenge to a conditional rejection. It has no prior odds.

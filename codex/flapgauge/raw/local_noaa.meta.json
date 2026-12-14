@@ -1,0 +1,7 @@
+{
+  "key": "local_noaa",
+  "source": "https://www.ncei.noaa.gov/erddap/search/advanced.json?page=1&itemsPerPage=500&searchFor=ADCP&minLon=54.5&minLat=-22.5&maxLon=58.5&maxLat=-19&minTime=2014-03-01T00:00:00Z&maxTime=2015-07-31T23:59:59Z",
+  "status": 404,
+  "url": "https://www.ncei.noaa.gov/erddap/search/advanced.json?page=1&itemsPerPage=500&searchFor=ADCP&minLon=54.5&minLat=-22.5&maxLon=58.5&maxLat=-19&minTime=2014-03-01T00:00:00Z&maxTime=2015-07-31T23:59:59Z",
+  "ctype": "text/plain;charset=UTF-8"
+}

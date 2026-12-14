@@ -1,0 +1,15 @@
+{
+  "name": "csiro",
+  "requested": "https://www.csiro.au/en/news/all/articles/2017/april/mh370",
+  "status": 403,
+  "url": "https://www.csiro.au/en/news/all/articles/2017/april/mh370",
+  "headers": {
+    "Date": "Mon, 14 Dec 2026 00:53:50 GMT",
+    "Content-Type": "text/html; charset=UTF-8"
+  },
+  "bytes": 8,
+  "sha256": "d430997a5e33788948d1dc10118ae4e0f107a81d9bc2eaa6fe93a151b2b2fb0d",
+  "original_bytes": 5656,
+  "original_sha256": "e02e372a4fa33ece1583e1b7f8f2b7095f6f12c687b039f2db8db3510a4b34b9",
+  "redacted": "challenge and error payload shortened to label only"
+}
