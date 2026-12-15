@@ -1,0 +1,13 @@
+uwnd 28ef745a5080ee2da885df54b8805d3c66fe7f06b435d0259f44c2940d5238e5
+vwnd 2aa048f9f4ddb123aab7c113d80e9d7d69554db565253595425f06dc44f79450
+BRAN 2020 min-max m/s -0.578325754031539 0.5484176147729158 max speed 0.616945161245298
+BRAN 2023 min-max m/s -0.4998931847512722 0.5694753862917423 max speed 0.6175791959316891
+uwnd 35e5a2b4a641ec9d69d7bb073cef1bed31090bda27a2e291484b66cc74842ccc
+vwnd 4e2dc55c8554c30202ddf3e03d50da255e0ad0303244e13d0b2561e7705d3167
+HYCOM {'model': 'HYCOM', 'hour': 364, 'FD0078_012_km': np.float64(0.7541), 'min_on_grid_km': np.float64(0.7541), 'min_grid_leeway': np.float64(0.012), 'min_any_grade5_km': np.float64(0.7541)}
+{'model': 'HYCOM', 'n': 4096, 'frames': 976, 'min_to_19_km': np.float64(0.4499), 'target_754m': 4, 'target_5km': 210, 'grade5_754m': 37, 'all_754m': 105, 'grade5_5km': 607, 'grade5_10km': 1414}
+BRAN2020 {'model': 'BRAN2020', 'hour': 364, 'FD0078_012_km': np.float64(263.5884), 'min_on_grid_km': np.float64(237.2965), 'min_grid_leeway': np.float64(0.03), 'min_any_grade5_km': np.float64(234.4247)}
+{'model': 'BRAN2020', 'n': 4096, 'frames': 0, 'min_to_19_km': np.float64(37.8129), 'target_754m': 0, 'target_5km': 0, 'grade5_754m': 0, 'all_754m': 0, 'grade5_5km': 0, 'grade5_10km': 0}
+BRAN2023 {'model': 'BRAN2023', 'hour': 364, 'FD0078_012_km': np.float64(150.7645), 'min_on_grid_km': np.float64(141.8961), 'min_grid_leeway': np.float64(0.03), 'min_any_grade5_km': np.float64(138.1683)}
+{'model': 'BRAN2023', 'n': 4096, 'frames': 0, 'min_to_19_km': np.float64(66.0237), 'target_754m': 0, 'target_5km': 0, 'grade5_754m': 0, 'all_754m': 0, 'grade5_5km': 0, 'grade5_10km': 0}
+HYCOM_daily {'model': 'HYCOM_daily', 'hour': 364, 'FD0078_012_km': np.float64(5.2061), 'min_on_grid_km': np.float64(3.4729), 'min_grid_leeway': np.float64(0.014), 'min_any_grade5_km': np.float64(1.7397)}

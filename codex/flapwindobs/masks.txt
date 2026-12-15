@@ -1,0 +1,5 @@
+201403.npz 12 vector pairs checked for identical masks and no infinite values
+201404.npz 12 vector pairs checked for identical masks and no infinite values
+201405.npz 12 vector pairs checked for identical masks and no infinite values
+201406.npz 12 vector pairs checked for identical masks and no infinite values
+windsat201405.npz 3 vector pairs checked for identical masks and no infinite values

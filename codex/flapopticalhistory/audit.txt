@@ -1,0 +1,2 @@
+Kd_490 pairwise gains dates and full years 103 103 20 20 closest 5-window margin 0.0094423
+adg_443 pairwise gains dates and full years 70 103 16 20 closest 5-window margin -0.002328

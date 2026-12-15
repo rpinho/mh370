@@ -1,0 +1,14 @@
+dailyA67 box, good in box, near 527 512 195
+dailyA68 box, good in box, near 0 0 0
+dailyA69 box, good in box, near 506 485 176
+dailyA70 box, good in box, near 0 0 0
+dailyA71 box, good in box, near 0 0 0
+dailyA72 box, good in box, near 575 569 240
+dailyA73 box, good in box, near 0 0 0
+dailyD67 box, good in box, near 444 443 203
+dailyD68 box, good in box, near 0 0 0
+dailyD69 box, good in box, near 463 451 189
+dailyD70 box, good in box, near 51 51 5
+dailyD71 box, good in box, near 0 0 0
+dailyD72 box, good in box, near 551 545 248
+dailyD73 box, good in box, near 0 0 0

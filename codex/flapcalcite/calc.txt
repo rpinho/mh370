@@ -1,0 +1,2 @@
+shapes (21, 48, 120) all common 46 area fraction 0.008028930419008888
+valid 94439 out of range 0 zeroes 0 valid nonpositive 0

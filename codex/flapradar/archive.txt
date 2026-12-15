@@ -1,0 +1,35 @@
+global CCM 434 local all 570 local CCM 0
+local asf 0 March 2020 85
+RS02 257 intersections 0 lat range -79.12 88.45
+example RS02_SAR_SW_SCW_20140308T043435_20140308T043551_TRS_32522_0000 geography'SRID=4326;POLYGON ((23.26 63.62, 33.53 62.67, 31.03 58.31, 22.07 59.21
+CS00 28 intersections 0 lat range -65.173743 78.95375
+example CS00_SAR_SCW_1C_20140308T084321_20140308T084337_MAT_0_0000.HDF5 geography'SRID=4326;POLYGON ((-62.91391 74.251529, -62.465565 72.925474, -56.707
+TX01 22 intersections 0 lat range 58.545155813316 69.5573476965494
+example TX01_SAR_SC_GEC_20140308T210549_20140308T210618_NSG_020599_9639.TSX geography'SRID=4326;POLYGON ((-50.66814 63.4873550269251, -51.333805 65.28893169
+SMOS L2 10
+SM_REPR_MIR_OSUDP2_20140308T103953_20140308T113307_662_220_1 0
+catds 404
+catds2 404
+catds3 404
+catfr 404
+catprod 404
+catre 404
+catref 404
+catv 404
+cosmo HTTPSConnectionPool(host='catalog.e-geos.it', port
+eo HTTPSConnectionPool(host='eocat.esa.int', port=443
+eocat HTTPSConnectionPool(host='eocat.esa.int', port=443
+eocol HTTPSConnectionPool(host='eocat.esa.int', port=443
+eodrs 401
+eoretry HTTPSConnectionPool(host='eocat.esa.int', port=443
+esac HTTPSConnectionPool(host='eocat.esa.int', port=443
+globalq HTTPSConnectionPool(host='eocat.esa.int', port=443
+gr7 404
+gr7a 404
+l37a 404
+l37ay 404
+radar 401
+re7 404
+tsx HTTPSConnectionPool(host='terrasar-x-archive.terra
+March 7 check 31 radar touching midnight 0
+broad end filter 168597 records including static DEM, truncated to 1000, excluded

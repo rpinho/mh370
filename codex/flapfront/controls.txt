@@ -1,0 +1,11 @@
+injected, shuffled correlation 0.9951224553070501 -0.01146107498236191
+8192 demeaned height recoveries, synthetic preferred over inverted 0.9775390625
+JASADCP records overlapping interval 15 ['068.03W-061.47W', '069.51W-060.57W', '074.08W-064.45W', '079.94W-071.98W', '097.08W-075.65W', '097.08W-083.62W', '114.67W-079.67W', '147.35E-149.17W', '158.36W-157.87W']
+H 8192 interpolation differences 0.0
+B 8192 interpolation differences 0.0
+first within100 FD ('2014-03-14T10:06:05.540879', '69.521742')
+first within100 H ('2014-03-15T00:33:51.794652', '89.155177')
+first within100 B ('2014-03-14T10:06:09.621493', '92.929275')
+FD equal-weight mean H-B, mission drop, single-pass drop interval cm, synthetic label sign share [ 0.03202 -0.02117  0.21213 -0.09492 -0.10172  0.21062  0.45642]
+H equal-weight mean H-B, mission drop, single-pass drop interval cm, synthetic label sign share [1.46874 1.98557 0.92488 1.319   1.06554 1.79747 0.0188 ]
+B equal-weight mean H-B, mission drop, single-pass drop interval cm, synthetic label sign share [0.61269 0.68346 0.18716 1.05613 0.36088 0.77202 0.07947]

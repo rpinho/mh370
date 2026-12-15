@@ -1,0 +1,17 @@
+# A matched-depth comparison of March 2014 drift
+
+BRAN2023 put all **12** additional drogued buoys closer than HYCOM did after 15 days. The median error was 97.51 km for BRAN, 183.30 km for HYCOM and 181.60 km for staying still. The median within-buoy advantage was 79.86 km. Omitting any one ID gave 77.59–82.14 km. A stationary point beat BRAN twice and HYCOM six times. The two earlier controls separately favored BRAN. The original BRAN predictions were available before this comparison. Only the new HYCOM comparison was held back.
+
+## What survives
+
+* The day-15 margins ran from 10.90 to 266.54 km. At day 10, BRAN won 8 of 12. It won 7 of 12 on day 3. Reinitializing at every six-hour observation yielded lower average errors for 10 of 12, by a median paired 0.41 km. Success on an instrument with a 15 m drogue cannot validate a floating object at the surface.
+* Independent geodesic midpoint steps at 7.5 minutes changed the main 30-minute RK4 predictions by at most 30 meters at the recorded horizons. The reanalysis timestamps have two six-hour gaps. Using the actual timestamps, the separate 30-minute geodesic sensitivity calculation gives 12 wins on day 14, 12 one fix before the endpoint, and 11 on the mean of day 1 through 15 errors. Deliberately using a uniform clock for HYCOM kept all 12 final wins. Shifting BRAN interpolation half a day either way left 11 or 12 wins.
+* Grouping the 12 tracks by connected components of any synchronous approach within 150–1,000 km leaves only 8 to 4 groups. All group means favor BRAN at day 15. Of 4,096 label swaps, 64 give a median difference at least as extreme in absolute value. Spatial dependence and possible shared assimilation prevent treating the swaps as a calibrated probability. The tracks are far from the site of interest. They cannot identify debris, validate a local match or locate the aircraft.
+
+## Reproduction
+
+Run sh replay.sh in a fresh clone beside ../raw under work/flapdepth. The signed-off comparison plan is 0acc56c. STRESS.md follows the first look. See tiles.csv for 28 [HYCOM](https://www.hycom.org/dataserver/gofs-3pt1/reanalysis) requests and hashes, upstream.csv for the [NOAA GDP](https://doi.org/10.25921/7ntx-z961) and [BRAN2023](https://doi.org/10.25914/2wxj-vt48) inputs. If needed, run acquire.py for HYCOM. Keep the original two BRAN drogue files in ../../drift_holdout. gdpwide.csv is the March source. gdp.csv is a narrower spatial comparison extract from work/amsa_search. The earlier cohort and predictions come from work/drift_holdout/deliver. The current at 15 m is linearly interpolated from 12.5 and 17.51539 m for BRAN and sampled directly for HYCOM. We assume attached drogues through the reported loss date and omit wind and wave response. No exits or missing paired observations. Time and displacement units are hours and km, check_m is in meters. See paired.csv, summary.csv, regions.csv and stress.csv. This study is private.
+
+## Does the result transfer to surface buoys?
+
+No consistent advantage. After seeing the 12/12 result, surface.py paired the archived work/drift_holdout/deliver surface predictions for all six buoys that had lost their drogues. With current alone, BRAN won 2/6. With 1.2% of the local R1 wind added, BRAN won 3/6 and the median errors were 165.26 km for BRAN and 124.48 km for HYCOM. With 3% added BRAN won 2/6. These are exploratory 360-hour comparisons. See historical.csv and surface.csv. Three ICOADS IDs with unknown attachments are tabulated separately.

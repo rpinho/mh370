@@ -1,0 +1,9 @@
+unavailable dates 11,12,13. WindSat days across observed ASCAT cells q10/50/90 [10. 16. 22.]
+monthly WindSat >=16 days vs dry ASCAT n 47292 bias u,v / vector median p90 rms 0.415 0.280 1.274 2.499 1.614
+monthly WindSat >=16 days vs strict ASCAT n 36860 bias u,v / vector median p90 rms 0.380 0.332 1.479 2.772 1.825
+monthly same dates >=16 n 32947 bias u,v / vector median p90 rms 0.257 0.470 1.101 2.081 1.374
+median absolute angle deg, product magnitude >4 7.37 sample 32265
+median paired vs reverse, permutation, rotate 1.101 12.325 3.729 8.318
+windsat finite pair count 47405
+matched_windsat_ finite pair count 32947
+matched_ascat_ finite pair count 32947

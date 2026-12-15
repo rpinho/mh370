@@ -1,0 +1,702 @@
+{
+  "Q2014067122200.L2_SCI_V5.0": {
+    "sha": "41828f652c2a7a5b96847f6adcb50831bd0c61da3fee3481f3ab47938a9e83c4",
+    "size": 13593256,
+    "url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-protected/AQUARIUS_L2_SSS_V5/Q2014067122200.L2_SCI_V5.0"
+  },
+  "Q2014067122200.L2_SCI_V5.0.cap": {
+    "sha": "77e1f7968af7db4a02b63be1389d41da8915f5d2b6dcb77b163e3ad29af0715c",
+    "size": 1184396,
+    "url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-protected/AQUARIUS_L2_SSS_CAP_V5/Q2014067122200.L2_SCI_V5.0.cap"
+  },
+  "Q2014067221000.L2_SCI_V5.0": {
+    "sha": "f5d219ccd294c9fc92d12ae25defb18f345cd4ad1d8c4c932635175db3851055",
+    "size": 13451008,
+    "url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-protected/AQUARIUS_L2_SSS_V5/Q2014067221000.L2_SCI_V5.0"
+  },
+  "Q2014067221000.L2_SCI_V5.0.cap": {
+    "sha": "90e1cc23aacd98d219b7da84a80b005c7aa26e2a424d70dc89abb527b6008ad4",
+    "size": 1172342,
+    "url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-protected/AQUARIUS_L2_SSS_CAP_V5/Q2014067221000.L2_SCI_V5.0.cap"
+  },
+  "Q2014069212800.L2_SCI_V5.0": {
+    "sha": "64a81bb5a892e754583babdb1d125feaef7b7d3ab2edc1fcc8fadf686f0b2774",
+    "size": 13449408,
+    "url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-protected/AQUARIUS_L2_SSS_V5/Q2014069212800.L2_SCI_V5.0"
+  },
+  "Q2014069212800.L2_SCI_V5.0.cap": {
+    "sha": "0d6d29bd02f480e0ec6b656a70ff09d44a22b2d9a135e8b3ba547ac3b5e4f2b2",
+    "size": 1172342,
+    "url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-protected/AQUARIUS_L2_SSS_CAP_V5/Q2014069212800.L2_SCI_V5.0.cap"
+  },
+  "Q2014070120800.L2_SCI_V5.0": {
+    "sha": "02eb9991ed5cb9e267965c0c67f224e096131c9d4457207aa0924b5dbaebbc6b",
+    "size": 13590408,
+    "url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-protected/AQUARIUS_L2_SSS_V5/Q2014070120800.L2_SCI_V5.0"
+  },
+  "Q2014070120800.L2_SCI_V5.0.cap": {
+    "sha": "9d1c88f135477902bb684bf671313fca4697cf53388f89f476b287a64742cd6a",
+    "size": 1184109,
+    "url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-protected/AQUARIUS_L2_SSS_CAP_V5/Q2014070120800.L2_SCI_V5.0.cap"
+  },
+  "Q2014070215600.L2_SCI_V5.0": {
+    "sha": "a36051354995eb189a12cb218ec8eb1a52b9fdd2d66eeeb439425f6abcf06984",
+    "size": 13453800,
+    "url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-protected/AQUARIUS_L2_SSS_V5/Q2014070215600.L2_SCI_V5.0"
+  },
+  "Q2014070215600.L2_SCI_V5.0.cap": {
+    "sha": "6ce37a5a5d3493cf2bc892deac293aed18e45aac50d9d3536036139ee68e1489",
+    "size": 1172342,
+    "url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-protected/AQUARIUS_L2_SSS_CAP_V5/Q2014070215600.L2_SCI_V5.0.cap"
+  },
+  "Q2014071123600.L2_SCI_V5.0": {
+    "sha": "b4c4f37fb154bef3fe76c48ee9b0eadfd1682a2c19401a7c7da9d5e80be87155",
+    "size": 13590016,
+    "url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-protected/AQUARIUS_L2_SSS_V5/Q2014071123600.L2_SCI_V5.0"
+  },
+  "Q2014071123600.L2_SCI_V5.0.cap": {
+    "sha": "d8e00132c169d3c1e7f9ef32d62aefb84998ba7f7abae4a59171bffc28f9555c",
+    "size": 1184396,
+    "url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-protected/AQUARIUS_L2_SSS_CAP_V5/Q2014071123600.L2_SCI_V5.0.cap"
+  },
+  "Q2014073115400.L2_SCI_V5.0": {
+    "sha": "03dc0238cc0f8b26eb93acd7e6157a681639d82c090448486fb055d75b237599",
+    "size": 13593280,
+    "url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-protected/AQUARIUS_L2_SSS_V5/Q2014073115400.L2_SCI_V5.0"
+  },
+  "Q2014073115400.L2_SCI_V5.0.cap": {
+    "sha": "60052c1df835e08d75a4c133b60aee8fd457d0c08188ab28a0372bf0c4d66902",
+    "size": 1184396,
+    "url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-protected/AQUARIUS_L2_SSS_CAP_V5/Q2014073115400.L2_SCI_V5.0.cap"
+  },
+  "Q2014073214200.L2_SCI_V5.0": {
+    "sha": "030f247aa6f2b644978f4819c044e861ef024c0cd605a80c05c8545fc593f038",
+    "size": 13588344,
+    "url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-protected/AQUARIUS_L2_SSS_V5/Q2014073214200.L2_SCI_V5.0"
+  },
+  "Q2014073214200.L2_SCI_V5.0.cap": {
+    "sha": "a40a5e52ae1e33334f755817fd3af74c797c237be40be8a152bd9452bdd13095",
+    "size": 1184396,
+    "url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-protected/AQUARIUS_L2_SSS_CAP_V5/Q2014073214200.L2_SCI_V5.0.cap"
+  },
+  "allq": {
+    "code": 200,
+    "final": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=AQUARIUS_L2_SSS_V5&page_size=200&temporal=2014-03-08T00:00:00Z,2014-03-14T23:59:59Z",
+    "sha": "e81e52dfa4703267f6220ecf2a9945a977338f339aabc731490cf3af9f234fdc",
+    "size": 1487471,
+    "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=AQUARIUS_L2_SSS_V5&page_size=200&temporal=2014-03-08T00:00:00Z,2014-03-14T23:59:59Z"
+  },
+  "aq": {
+    "code": 200,
+    "final": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=AQUARIUS_L2_SSS_V5&page_size=200&temporal=2014-03-08T00:00:00Z,2014-03-14T23:59:59Z&bounding_box=89,-38,95,-32",
+    "sha": "bd346cb7a0191c68a681d6500b3c869755028caa1a84267cd667f7e719360e10",
+    "size": 85762,
+    "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=AQUARIUS_L2_SSS_V5&page_size=200&temporal=2014-03-08T00:00:00Z,2014-03-14T23:59:59Z&bounding_box=89,-38,95,-32"
+  },
+  "asf": {
+    "code": 200,
+    "final": "https://api.daac.asf.alaska.edu/services/search/param?bbox=89,-38,95,-32&start=2014-03-08T00:00:00Z&end=2014-03-14T23:59:59Z&output=geojson",
+    "sha": "0e48e00525b7d02b53a0cbade537868bcc0fb3450f5131a9591516e37d3cb181",
+    "size": 55,
+    "url": "https://api.daac.asf.alaska.edu/services/search/param?bbox=89,-38,95,-32&start=2014-03-08T00:00:00Z&end=2014-03-14T23:59:59Z&output=geojson"
+  },
+  "asfother": {
+    "code": 200,
+    "final": "https://api.daac.asf.alaska.edu/services/search/param?bbox=-180,-90,180,90&start=2014-03-08T00:00:00Z&end=2014-03-14T23:59:59Z&output=geojson&maxResults=2",
+    "sha": "21ae4aa9276210febd1e27da65a92b0ad7c6eae23817f461f310dccefcafe71d",
+    "size": 57852,
+    "url": "https://api.daac.asf.alaska.edu/services/search/param?bbox=-180,-90,180,90&start=2014-03-08T00:00:00Z&end=2014-03-14T23:59:59Z&output=geojson&maxResults=2"
+  },
+  "asfpos": {
+    "code": 200,
+    "final": "https://api.daac.asf.alaska.edu/services/search/param?bbox=89,-38,95,-32&start=2020-03-08T00:00:00Z&end=2020-03-14T23:59:59Z&output=geojson",
+    "sha": "b4498810e529b928c8271a9f8d86b6c0136083c2f5a7f27c8baf4f815eca288c",
+    "size": 528892,
+    "url": "https://api.daac.asf.alaska.edu/services/search/param?bbox=89,-38,95,-32&start=2020-03-08T00:00:00Z&end=2020-03-14T23:59:59Z&output=geojson"
+  },
+  "bgrid": {
+    "code": 200,
+    "final": "https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_salt_2014_03.nc.dods?salt%5B6:1:14%5D%5B0:1:0%5D%5B329:1:429%5D%5B849:1:989%5D",
+    "sha": "4149121c7fc62f315a85def1191be776d79d20ed16d3b87d4873e5954ef25524",
+    "size": 515076,
+    "url": "https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_salt_2014_03.nc.dods?salt[6:1:14][0:1:0][329:1:429][849:1:989]"
+  },
+  "bgridwide": {
+    "code": 200,
+    "final": "https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_salt_2014_03.nc.dods?salt%5B6:1:14%5D%5B0:1:0%5D%5B329:1:459%5D%5B849:1:989%5D",
+    "sha": "ca9406f6b0256f72c571ffecf2ea053936b13aedff865da2d2b3c69f6052a8a0",
+    "size": 667596,
+    "url": "https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_salt_2014_03.nc.dods?salt[6:1:14][0:1:0][329:1:459][849:1:989]"
+  },
+  "binfo": {
+    "code": 200,
+    "final": "https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_salt_2014_03.nc.das",
+    "sha": "d6f957cb49f2761832e99f3c9d261ea8f803dc0928b2681e213a8ceb98719bc7",
+    "size": 6197,
+    "url": "https://thredds.nci.org.au/thredds/dodsC/gb6/BRAN/BRAN2023/daily/ocean_salt_2014_03.nc.das"
+  },
+  "boundary": {
+    "code": 200,
+    "final": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24top=1000&%24count=true&%24filter=ContentDate/End%20ge%202014-03-08T00:00:00.000Z%20and%20ContentDate/Start%20lt%202014-03-08T00:00:00.000Z%20and%20Collection/Name%20eq%20'CCM'",
+    "sha": "183e75db4538b165c81aa928be178ada6c24b35be833ed00f7ccbe0373af051d",
+    "size": 1157606,
+    "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24top=1000&%24count=true&%24filter=ContentDate/End ge 2014-03-08T00:00:00.000Z and ContentDate/Start lt 2014-03-08T00:00:00.000Z and Collection/Name eq 'CCM'"
+  },
+  "cap": {
+    "code": 200,
+    "final": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=AQUARIUS_L2_SSS_CAP_V5&page_size=200&temporal=2014-03-08T00:00:00Z,2014-03-14T23:59:59Z&bounding_box=89,-38,95,-32",
+    "sha": "8c34ac10b54601e5c70c330c066e675de7b35425cb1607820b6ca6c7d76a9c9b",
+    "size": 31985,
+    "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=AQUARIUS_L2_SSS_CAP_V5&page_size=200&temporal=2014-03-08T00:00:00Z,2014-03-14T23:59:59Z&bounding_box=89,-38,95,-32"
+  },
+  "capdoc": {
+    "code": 200,
+    "final": "https://deotb6e7tfubr.cloudfront.net/s3-edaf5da92e0ce48fb61175c28b67e95d/podaac-ops-cumulus-docs.s3.us-west-2.amazonaws.com/aquarius/open/docs/CAPv5/Aquarius-CAP-User-Guide-v5.0.pdf?A-userid=None&Expires=1797208033&Signature=ITHYipUHXuZnu4uaqxfpAtpC2PPNjHgbnlASJ8sLhL8SnJEyRZcuYbFJoIfiih~cdDC6HTiQkggoJckhVPLUUKOal150FSavB6YHc7r7vq3QtvGKMJPw5J1wJTSEEeeiosPUBITYEd6BZ-RlzqglYt3RHdsEGyyDkP-wvNsmSZvY84KCHkhC1qNKzH8qk8q~fQBgf-imU~XqJC3BAYdm2t9RwbIswFRdJqMTTAFc~b8NDGnDRCcTmCeZsbTrUOY4BJlhbzrpCq7AC8smhEETSKU9TdyXtqfvrw9wrqnXdkEB-iazBAsH4bTWrwHGsmytRpEv1jpc9DRBAGU8artcSQ__&Key-Pair-Id=KM71HR2SDOSQ8",
+    "sha": "aae0c541defa9d47674d5d7faa844127bba49f3c9cb9233526c515f7fa619d40",
+    "size": 3018684,
+    "url": "https://archive.podaac.earthdata.nasa.gov/podaac-ops-cumulus-docs/aquarius/open/docs/CAPv5/Aquarius-CAP-User-Guide-v5.0.pdf"
+  },
+  "capmore": {
+    "code": 200,
+    "final": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=AQUARIUS_L2_SSS_CAP_V5&page_size=200&temporal=2014-03-08T00:00:00Z,2014-03-14T23:59:59Z&bounding_box=88,-39,96,-31",
+    "sha": "57350dbc8ca4c8dc0b2de11fe436c189031dce5cdc7bb07b6bf2d338e29a4708",
+    "size": 42612,
+    "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=AQUARIUS_L2_SSS_CAP_V5&page_size=200&temporal=2014-03-08T00:00:00Z,2014-03-14T23:59:59Z&bounding_box=88,-39,96,-31"
+  },
+  "catdir": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/",
+    "sha": "6ac39a0f59dd73012cc7140274119efe1ff0abaa445a4ebd1ef738ed7e35ea90",
+    "size": 1589,
+    "url": "https://data.catds.fr/cpdc/"
+  },
+  "catds": {
+    "code": 404,
+    "final": "https://data.catds.fr/smos/Products/CPDC/",
+    "sha": "9448f8a1159c9b14e3e1b9d8eab1a6ddf88d26e1f888a34cef430c756e4e6e1e",
+    "size": 236,
+    "url": "https://data.catds.fr/smos/Products/CPDC/"
+  },
+  "catds2": {
+    "code": 404,
+    "final": "https://data.catds.fr/smos/Products/CPDC/RE07/",
+    "sha": "9448f8a1159c9b14e3e1b9d8eab1a6ddf88d26e1f888a34cef430c756e4e6e1e",
+    "size": 236,
+    "url": "https://data.catds.fr/smos/Products/CPDC/RE07/"
+  },
+  "catds3": {
+    "code": 404,
+    "final": "https://data.catds.fr/smos/Products/",
+    "sha": "9448f8a1159c9b14e3e1b9d8eab1a6ddf88d26e1f888a34cef430c756e4e6e1e",
+    "size": 236,
+    "url": "https://data.catds.fr/smos/Products/"
+  },
+  "catfr": {
+    "code": 404,
+    "final": "https://data.catds.fr/Products/CPDC/",
+    "sha": "9448f8a1159c9b14e3e1b9d8eab1a6ddf88d26e1f888a34cef430c756e4e6e1e",
+    "size": 236,
+    "url": "https://data.catds.fr/Products/CPDC/"
+  },
+  "catprod": {
+    "code": 404,
+    "final": "https://data.catds.fr/Products/",
+    "sha": "9448f8a1159c9b14e3e1b9d8eab1a6ddf88d26e1f888a34cef430c756e4e6e1e",
+    "size": 236,
+    "url": "https://data.catds.fr/Products/"
+  },
+  "catre": {
+    "code": 404,
+    "final": "https://data.catds.fr/cpdc/RE07/",
+    "sha": "9448f8a1159c9b14e3e1b9d8eab1a6ddf88d26e1f888a34cef430c756e4e6e1e",
+    "size": 236,
+    "url": "https://data.catds.fr/cpdc/RE07/"
+  },
+  "catref": {
+    "code": 404,
+    "final": "https://data.catds.fr/Products/CPDC/RE07/",
+    "sha": "9448f8a1159c9b14e3e1b9d8eab1a6ddf88d26e1f888a34cef430c756e4e6e1e",
+    "size": 236,
+    "url": "https://data.catds.fr/Products/CPDC/RE07/"
+  },
+  "catroot": {
+    "code": 200,
+    "final": "https://data.catds.fr/",
+    "sha": "afe9ee92872dfaca8d57b085322117b8dd4f6c9e3634f6470760e698a82a271b",
+    "size": 1382,
+    "url": "https://data.catds.fr/"
+  },
+  "catv": {
+    "code": 404,
+    "final": "https://data.catds.fr/cpdc/RE07/MIR_CSF2QA/2014/",
+    "sha": "9448f8a1159c9b14e3e1b9d8eab1a6ddf88d26e1f888a34cef430c756e4e6e1e",
+    "size": 236,
+    "url": "https://data.catds.fr/cpdc/RE07/MIR_CSF2QA/2014/"
+  },
+  "cdall": {
+    "code": 200,
+    "final": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24top=3&%24count=true&%24filter=ContentDate/Start%20ge%202014-03-08T00:00:00.000Z%20and%20ContentDate/Start%20lt%202014-03-15T00:00:00.000Z%20and%20OData.CSC.Intersects(area=geography'SRID=4326;POLYGON((89%20-38,95%20-38,95%20-32,89%20-32,89%20-38))')",
+    "sha": "4962c5029be63626692d124b732ce1366554b4af424bea1bea5afd34007114f8",
+    "size": 61335,
+    "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24top=3&%24count=true&%24filter=ContentDate/Start ge 2014-03-08T00:00:00.000Z and ContentDate/Start lt 2014-03-15T00:00:00.000Z and OData.CSC.Intersects(area=geography'SRID=4326;POLYGON((89 -38,95 -38,95 -32,89 -32,89 -38))')"
+  },
+  "cdallmore": {
+    "code": 200,
+    "final": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24top=1000&%24count=true&%24filter=ContentDate/Start%20ge%202014-03-08T00:00:00.000Z%20and%20ContentDate/Start%20lt%202014-03-15T00:00:00.000Z%20and%20OData.CSC.Intersects(area=geography'SRID=4326;POLYGON((89%20-38,95%20-38,95%20-32,89%20-32,89%20-38))')",
+    "sha": "c9ffda3ae184a96a88924decb931021d06ef97101a91bc1856ba727ed92a08ba",
+    "size": 2183539,
+    "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24top=1000&%24count=true&%24filter=ContentDate/Start ge 2014-03-08T00:00:00.000Z and ContentDate/Start lt 2014-03-15T00:00:00.000Z and OData.CSC.Intersects(area=geography'SRID=4326;POLYGON((89 -38,95 -38,95 -32,89 -32,89 -38))')"
+  },
+  "cdccm": {
+    "code": 200,
+    "final": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24top=3&%24count=true&%24filter=ContentDate/Start%20ge%202014-03-08T00:00:00.000Z%20and%20ContentDate/Start%20lt%202014-03-15T00:00:00.000Z%20and%20Collection/Name%20eq%20'CCM'%20and%20OData.CSC.Intersects(area=geography'SRID=4326;POLYGON((89%20-38,95%20-38,95%20-32,89%20-32,89%20-38))')",
+    "sha": "2c400091d744458bd0deea59021efafbdfc70bcbbef614a13c45e1cbd5a8e6ee",
+    "size": 67,
+    "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24top=3&%24count=true&%24filter=ContentDate/Start ge 2014-03-08T00:00:00.000Z and ContentDate/Start lt 2014-03-15T00:00:00.000Z and Collection/Name eq 'CCM' and OData.CSC.Intersects(area=geography'SRID=4326;POLYGON((89 -38,95 -38,95 -32,89 -32,89 -38))')"
+  },
+  "cdccmmore": {
+    "code": 200,
+    "final": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24top=1000&%24count=true&%24filter=ContentDate/Start%20ge%202014-03-08T00:00:00.000Z%20and%20ContentDate/Start%20lt%202014-03-15T00:00:00.000Z%20and%20Collection/Name%20eq%20'CCM'%20and%20OData.CSC.Intersects(area=geography'SRID=4326;POLYGON((89%20-38,95%20-38,95%20-32,89%20-32,89%20-38))')",
+    "sha": "2c400091d744458bd0deea59021efafbdfc70bcbbef614a13c45e1cbd5a8e6ee",
+    "size": 67,
+    "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24top=1000&%24count=true&%24filter=ContentDate/Start ge 2014-03-08T00:00:00.000Z and ContentDate/Start lt 2014-03-15T00:00:00.000Z and Collection/Name eq 'CCM' and OData.CSC.Intersects(area=geography'SRID=4326;POLYGON((89 -38,95 -38,95 -32,89 -32,89 -38))')"
+  },
+  "cdfull": {
+    "code": 200,
+    "final": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24top=3&%24count=true&%24filter=ContentDate/Start%20ge%202014-03-08T00:00:00.000Z%20and%20ContentDate/Start%20lt%202014-03-15T00:00:00.000Z%20and%20Collection/Name%20eq%20'CCM'",
+    "sha": "ce6d3bc771736cf6fd4a21393da06a1bbf3a04c2a1d0e924b7347ee2ad843682",
+    "size": 3775,
+    "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24top=3&%24count=true&%24filter=ContentDate/Start ge 2014-03-08T00:00:00.000Z and ContentDate/Start lt 2014-03-15T00:00:00.000Z and Collection/Name eq 'CCM'"
+  },
+  "cdfullmore": {
+    "code": 200,
+    "final": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24top=1000&%24count=true&%24filter=ContentDate/Start%20ge%202014-03-08T00:00:00.000Z%20and%20ContentDate/Start%20lt%202014-03-15T00:00:00.000Z%20and%20Collection/Name%20eq%20'CCM'",
+    "sha": "d230d4a24752a6e1ba91cad009ab202c8e0195b17c3a8b3766bc77722b89ae1d",
+    "size": 730584,
+    "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24top=1000&%24count=true&%24filter=ContentDate/Start ge 2014-03-08T00:00:00.000Z and ContentDate/Start lt 2014-03-15T00:00:00.000Z and Collection/Name eq 'CCM'"
+  },
+  "cdtest": {
+    "code": 200,
+    "final": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24top=3&%24count=true&%24filter=ContentDate/Start%20ge%202020-03-08T00:00:00.000Z%20and%20ContentDate/Start%20lt%202020-03-15T00:00:00.000Z%20and%20OData.CSC.Intersects(area=geography'SRID=4326;POLYGON((89%20-38,95%20-38,95%20-32,89%20-32,89%20-38))')",
+    "sha": "2b45d4c5eb54c50e93930e064a5268f143b202cbada7d47fecf2a4320e25418f",
+    "size": 4944,
+    "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24top=3&%24count=true&%24filter=ContentDate/Start ge 2020-03-08T00:00:00.000Z and ContentDate/Start lt 2020-03-15T00:00:00.000Z and OData.CSC.Intersects(area=geography'SRID=4326;POLYGON((89 -38,95 -38,95 -32,89 -32,89 -38))')"
+  },
+  "cmr": {
+    "code": 200,
+    "final": "https://cmr.earthdata.nasa.gov/search/collections.json?keyword=*Aquarius*&page_size=200",
+    "sha": "803ed085020ccc88ffb9ac3ed69a9e706fe941ee29d05fa5f43268027e1f6fec",
+    "size": 1841006,
+    "url": "https://cmr.earthdata.nasa.gov/search/collections.json?keyword=*Aquarius*&page_size=200"
+  },
+  "cmr2": {
+    "code": 200,
+    "final": "https://cmr.earthdata.nasa.gov/search/collections.json?keyword=*radarsat*&page_size=200",
+    "sha": "f67d475796e512a3ac83c8daa9d8bdd9a1452aa630d8e5b7c422ee3c75726299",
+    "size": 315813,
+    "url": "https://cmr.earthdata.nasa.gov/search/collections.json?keyword=*radarsat*&page_size=200"
+  },
+  "cosmo": {
+    "error": "HTTPSConnectionPool(host='catalog.e-geos.it', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='catalog.e-geos.it', port=443) at 0x10ad19b50>, 'Connection to catalog.e-geos.it timed out. (connect timeout=22)'))",
+    "url": "https://catalog.e-geos.it/"
+  },
+  "dailyA67": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/067/SM_RE08_MIR_CSF2QA_20140308T000000_20140308T235959_334_001_7.tgz",
+    "sha": "d7742e7613070e9c032f56184cc17c69ff3145f5b1d19992e628cedd11eb7e04",
+    "size": 5575167,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/067/SM_RE08_MIR_CSF2QA_20140308T000000_20140308T235959_334_001_7.tgz"
+  },
+  "dailyA68": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/068/SM_RE08_MIR_CSF2QA_20140309T000000_20140309T235959_334_001_7.tgz",
+    "sha": "4a2ce1f312af847e711984c4016b6cf1b9491d0ca249ddcd760ad2f3422d20f9",
+    "size": 5428679,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/068/SM_RE08_MIR_CSF2QA_20140309T000000_20140309T235959_334_001_7.tgz"
+  },
+  "dailyA69": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/069/SM_RE08_MIR_CSF2QA_20140310T000000_20140310T235959_334_001_7.tgz",
+    "sha": "8fb8be0301c53cf43bb846bf836f1de489b398dcf31a7893f67fc547a4510ea3",
+    "size": 5522361,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/069/SM_RE08_MIR_CSF2QA_20140310T000000_20140310T235959_334_001_7.tgz"
+  },
+  "dailyA70": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/070/SM_RE08_MIR_CSF2QA_20140311T000000_20140311T235959_334_001_7.tgz",
+    "sha": "5cd395cba58c177652dacaec77de598ad009ea32c4dd376116a97d00a687ac3f",
+    "size": 5451023,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/070/SM_RE08_MIR_CSF2QA_20140311T000000_20140311T235959_334_001_7.tgz"
+  },
+  "dailyA71": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/071/SM_RE08_MIR_CSF2QA_20140312T000000_20140312T235959_334_001_7.tgz",
+    "sha": "99c287b1c1d37f19d4a1a0cc728f4726a093b5b495563ea618dfbb9b75471f8e",
+    "size": 5020738,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/071/SM_RE08_MIR_CSF2QA_20140312T000000_20140312T235959_334_001_7.tgz"
+  },
+  "dailyA72": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/072/SM_RE08_MIR_CSF2QA_20140313T000000_20140313T235959_334_001_7.tgz",
+    "sha": "ec8cc78dcf332aab5f734da03049baf97c805d6a81edf43f1305993b5394625e",
+    "size": 5581618,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/072/SM_RE08_MIR_CSF2QA_20140313T000000_20140313T235959_334_001_7.tgz"
+  },
+  "dailyA73": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/073/SM_RE08_MIR_CSF2QA_20140314T000000_20140314T235959_334_001_7.tgz",
+    "sha": "c8413c832a96dbde92b15ccd44b7770268d0e94538794b8aa47d748ee9ee0442",
+    "size": 5399512,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/073/SM_RE08_MIR_CSF2QA_20140314T000000_20140314T235959_334_001_7.tgz"
+  },
+  "dailyD67": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/067/SM_RE08_MIR_CSF2QD_20140308T000000_20140308T235959_334_001_7.tgz",
+    "sha": "b6d8873572223b221e62e65e92af1914585e3c25e50781ae4c4cb07d5b154857",
+    "size": 5430156,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/067/SM_RE08_MIR_CSF2QD_20140308T000000_20140308T235959_334_001_7.tgz"
+  },
+  "dailyD68": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/068/SM_RE08_MIR_CSF2QD_20140309T000000_20140309T235959_334_001_7.tgz",
+    "sha": "0376446485ec9f49240b34797db2d07acede750eca1d0f9d7853ec474234cea9",
+    "size": 5584498,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/068/SM_RE08_MIR_CSF2QD_20140309T000000_20140309T235959_334_001_7.tgz"
+  },
+  "dailyD69": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/069/SM_RE08_MIR_CSF2QD_20140310T000000_20140310T235959_334_001_7.tgz",
+    "sha": "b2f84a68a0f3c7c29d96fcb7fda507b06557c0250eee58bb20c698a71b3d37ac",
+    "size": 5488558,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/069/SM_RE08_MIR_CSF2QD_20140310T000000_20140310T235959_334_001_7.tgz"
+  },
+  "dailyD70": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/070/SM_RE08_MIR_CSF2QD_20140311T000000_20140311T235959_334_001_7.tgz",
+    "sha": "9cb31cde47efae6645bb005af4df835a7aedadc399f005124b35d449f631c73b",
+    "size": 5421414,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/070/SM_RE08_MIR_CSF2QD_20140311T000000_20140311T235959_334_001_7.tgz"
+  },
+  "dailyD71": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/071/SM_RE08_MIR_CSF2QD_20140312T000000_20140312T235959_334_001_7.tgz",
+    "sha": "75addfcd4d6e58c880fd322b01fc60199e4a62d6b449faccf6efbef7fd6689ff",
+    "size": 5637864,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/071/SM_RE08_MIR_CSF2QD_20140312T000000_20140312T235959_334_001_7.tgz"
+  },
+  "dailyD72": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/072/SM_RE08_MIR_CSF2QD_20140313T000000_20140313T235959_334_001_7.tgz",
+    "sha": "4312a45664b4e0b1bfa22d417d46db8178bee31648c3b7c1c4ca0b9ac685c30b",
+    "size": 5416582,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/072/SM_RE08_MIR_CSF2QD_20140313T000000_20140313T235959_334_001_7.tgz"
+  },
+  "dailyD73": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/073/SM_RE08_MIR_CSF2QD_20140314T000000_20140314T235959_334_001_7.tgz",
+    "sha": "ca0dcace414b2c0b1115b15dce5487af04648102fc9794798b0e9d85e6273fed",
+    "size": 5558403,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/073/SM_RE08_MIR_CSF2QD_20140314T000000_20140314T235959_334_001_7.tgz"
+  },
+  "dlr": {
+    "code": 200,
+    "final": "https://geoservice.dlr.de/eoc/ogc/stac/v1/collections",
+    "sha": "9617754c967fae5838cae3b4706cb153e4eca630616305f2d8412d58e04854bc",
+    "size": 225842,
+    "url": "https://geoservice.dlr.de/eoc/ogc/stac/v1/collections"
+  },
+  "eo": {
+    "error": "HTTPSConnectionPool(host='eocat.esa.int', port=443): Max retries exceeded with url: /eo-catalogue/collections/Radarsat-2/items?bbox=89,-38,95,-32&datetime=2014-03-08T00:00:00Z/2014-03-14T23:59:59Z&limit=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='eocat.esa.int', port=443) at 0x10b33f5f0>, 'Connection to eocat.esa.int timed out. (connect timeout=22)'))",
+    "url": "https://eocat.esa.int/eo-catalogue/collections/Radarsat-2/items?bbox=89,-38,95,-32&datetime=2014-03-08T00:00:00Z/2014-03-14T23:59:59Z&limit=2"
+  },
+  "eocat": {
+    "error": "HTTPSConnectionPool(host='eocat.esa.int', port=443): Max retries exceeded with url: /eo-catalogue/collections/Radarsat-2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='eocat.esa.int', port=443) at 0x10ad187d0>, 'Connection to eocat.esa.int timed out. (connect timeout=22)'))",
+    "url": "https://eocat.esa.int/eo-catalogue/collections/Radarsat-2"
+  },
+  "eocol": {
+    "error": "HTTPSConnectionPool(host='eocat.esa.int', port=443): Max retries exceeded with url: /eo-catalogue/collections?limit=1000 (Caused by ConnectTimeoutError(<HTTPSConnection(host='eocat.esa.int', port=443) at 0x10ad18d40>, 'Connection to eocat.esa.int timed out. (connect timeout=22)'))",
+    "url": "https://eocat.esa.int/eo-catalogue/collections?limit=1000"
+  },
+  "eodms": {
+    "code": 200,
+    "final": "https://www.eodms-sgdot.nrcan-rncan.gc.ca/wes/rapi/collections",
+    "sha": "6b87f69a243531c84540cf6cd34fa56d5332bdbda1e7737e9bb96a96b14cfe4f",
+    "size": 2821,
+    "url": "https://www.eodms-sgdot.nrcan-rncan.gc.ca/wes/rapi/collections"
+  },
+  "eodrs": {
+    "code": 401,
+    "final": "https://www.eodms-sgdot.nrcan-rncan.gc.ca/wes/rapi/collections/Radarsat2",
+    "sha": "67e3ed43c656232e7a61d2942707580dcdaaf20094908efb4efa2b5939eba8cb",
+    "size": 238,
+    "url": "https://www.eodms-sgdot.nrcan-rncan.gc.ca/wes/rapi/collections/Radarsat2"
+  },
+  "eoretry": {
+    "error": "HTTPSConnectionPool(host='eocat.esa.int', port=443): Max retries exceeded with url: /eo-catalogue/collections/Radarsat-2/items?bbox=89,-38,95,-32&datetime=2014-03-08T00:00:00Z/2014-03-14T23:59:59Z&limit=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='eocat.esa.int', port=443) at 0x10b6d9460>, 'Connection to eocat.esa.int timed out. (connect timeout=22)'))",
+    "url": "https://eocat.esa.int/eo-catalogue/collections/Radarsat-2/items?bbox=89,-38,95,-32&datetime=2014-03-08T00:00:00Z/2014-03-14T23:59:59Z&limit=2"
+  },
+  "esac": {
+    "error": "HTTPSConnectionPool(host='eocat.esa.int', port=443): Max retries exceeded with url: /eo-catalogue/collections?httpAccept=application%2Fjson (Caused by ConnectTimeoutError(<HTTPSConnection(host='eocat.esa.int', port=443) at 0x10b36c110>, 'Connection to eocat.esa.int timed out. (connect timeout=22)'))",
+    "url": "https://eocat.esa.int/eo-catalogue/collections?httpAccept=application%2Fjson"
+  },
+  "globalq": {
+    "error": "HTTPSConnectionPool(host='eocat.esa.int', port=443): Max retries exceeded with url: /eo-catalogue/collections/Radarsat-2/items?limit=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='eocat.esa.int', port=443) at 0x10b33fd40>, 'Connection to eocat.esa.int timed out. (connect timeout=22)'))",
+    "url": "https://eocat.esa.int/eo-catalogue/collections/Radarsat-2/items?limit=2"
+  },
+  "gr": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/",
+    "sha": "3d4b18ff9d756b5b8445ee0aa3f89bea051ee1bf39c15e92b84347de1ba2e2b0",
+    "size": 1091,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/"
+  },
+  "gr7": {
+    "code": 404,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/RE07/",
+    "sha": "9448f8a1159c9b14e3e1b9d8eab1a6ddf88d26e1f888a34cef430c756e4e6e1e",
+    "size": 236,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/RE07/"
+  },
+  "gr7a": {
+    "code": 404,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/RE07/MIR_CSF2QA/",
+    "sha": "9448f8a1159c9b14e3e1b9d8eab1a6ddf88d26e1f888a34cef430c756e4e6e1e",
+    "size": 236,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/RE07/MIR_CSF2QA/"
+  },
+  "hgrid": {
+    "code": 200,
+    "final": "https://tds.hycom.org/thredds/dodsC/GLBv0.08/expt_53.X/data/2014.dods?salinity%5B516:1:580%5D%5B0:1:0%5D%5B977:1:1140%5D%5B3325:1:3500%5D",
+    "sha": "b2373b9f4e01984d42ecf904f7133307be0231dba8292dd2998b1f14511c80dc",
+    "size": 7508226,
+    "url": "https://tds.hycom.org/thredds/dodsC/GLBv0.08/expt_53.X/data/2014.dods?salinity[516:1:580][0:1:0][977:1:1140][3325:1:3500]"
+  },
+  "hinfo": {
+    "code": 200,
+    "final": "https://tds.hycom.org/thredds/dodsC/GLBv0.08/expt_53.X/data/2014.das",
+    "sha": "11215938d6a311c5d915ca20b4c9504c5b2aa519bfe658f1f73c3c9a24ae1cfa",
+    "size": 4615,
+    "url": "https://tds.hycom.org/thredds/dodsC/GLBv0.08/expt_53.X/data/2014.das"
+  },
+  "indexA67": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/067/",
+    "sha": "d4b31fb86dad2af350e8613b4f3afce740c627a15bf06620f76f8f0c544ae880",
+    "size": 1396,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/067/"
+  },
+  "indexA68": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/068/",
+    "sha": "fe48cd929ba465ef83887bba830cbe71d7ff080218eca6c62251da371b3d75ba",
+    "size": 1396,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/068/"
+  },
+  "indexA69": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/069/",
+    "sha": "56790f764980b13fb747be828b24f6a331f602ee8be1bfa9230c48dcd4485231",
+    "size": 1396,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/069/"
+  },
+  "indexA70": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/070/",
+    "sha": "f46e41232ef3fa487dd4a62653a6f7b98cdbc37817431c049eaff169a64cebbb",
+    "size": 1396,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/070/"
+  },
+  "indexA71": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/071/",
+    "sha": "cb651a0a9a3d7e5e51717f73e4286afeb6574b67253fb875dea76cfd8fb63e6f",
+    "size": 1396,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/071/"
+  },
+  "indexA72": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/072/",
+    "sha": "953e161aeb44ab5fbba84522f32bbe3e9d3a2e328516148849f80e1217f722e3",
+    "size": 1396,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/072/"
+  },
+  "indexA73": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/073/",
+    "sha": "1e9da46065d7c7198a97b0227906b65d2b792cb7e7ef73aa31c8059b6e5783a0",
+    "size": 1396,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/073/"
+  },
+  "indexD67": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/067/",
+    "sha": "636d3963b24b04014a631503ce1cf130575e404614ef8bb9a77d1b2083c9e907",
+    "size": 1396,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/067/"
+  },
+  "indexD68": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/068/",
+    "sha": "d7483a8cb9846ebeb87a06fdc91ede94dfcc5ca2af4e81b874636e295632c2e8",
+    "size": 1396,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/068/"
+  },
+  "indexD69": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/069/",
+    "sha": "47d112a492f57517a44e0517e79847a11ab7e4800a233b2e62964f899240a457",
+    "size": 1396,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/069/"
+  },
+  "indexD70": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/070/",
+    "sha": "87b209f6f258393548d9e9aea2d9842da1c99b69c13efc2a64ea3d8c5934b614",
+    "size": 1396,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/070/"
+  },
+  "indexD71": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/071/",
+    "sha": "66c6005cc38854a5e870ef6f9c93c5b049a42b2792fd544d312a9b2a31c725dc",
+    "size": 1396,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/071/"
+  },
+  "indexD72": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/072/",
+    "sha": "a823bdd912f7b3dba4a81a7a0daa24ca09b5bb5ca13fd2467f57c8cca0f9a18c",
+    "size": 1396,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/072/"
+  },
+  "indexD73": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/073/",
+    "sha": "3e817c475b1166924ffd3a2159d54bee6e92f90267cbac08c8e476e246262f0b",
+    "size": 1396,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QD/2014/073/"
+  },
+  "l3": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/",
+    "sha": "11a0e4fac999791b39dba8b5a45197bc63ac2335692962dfd238da4d47aa6eff",
+    "size": 1354,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/"
+  },
+  "l37": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE07/",
+    "sha": "d953b4924a255a9d0fff67cac29c59d9a4dae0115eb10b414893ecd502c512e5",
+    "size": 1454,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE07/"
+  },
+  "l37a": {
+    "code": 404,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE07/MIR_CSF2QA/",
+    "sha": "9448f8a1159c9b14e3e1b9d8eab1a6ddf88d26e1f888a34cef430c756e4e6e1e",
+    "size": 236,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE07/MIR_CSF2QA/"
+  },
+  "l37ay": {
+    "code": 404,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE07/MIR_CSF2QA/2014/",
+    "sha": "9448f8a1159c9b14e3e1b9d8eab1a6ddf88d26e1f888a34cef430c756e4e6e1e",
+    "size": 236,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE07/MIR_CSF2QA/2014/"
+  },
+  "l38": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/",
+    "sha": "de4819c13999f47330289c61ac38e3d6a50fcfe06fa3f461e1baeafc4eebbd50",
+    "size": 1454,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/"
+  },
+  "l38a": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/",
+    "sha": "74f6acd36eeb4edbf5f75f796b658ec91e92cf5b41e557f05044629abea12769",
+    "size": 3911,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/"
+  },
+  "l38ay": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/",
+    "sha": "9a89a51dfe63ebda7d40ec906c46b1cd0ff55bf1abbe1afe75f3e47effa9032a",
+    "size": 73617,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/"
+  },
+  "l3op": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/OPER/",
+    "sha": "ab1740edeb114f157edf244a8dfd1bba9d69954c8688b5ab2c2aa7fe38c5dba1",
+    "size": 2945,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/OPER/"
+  },
+  "mda": {
+    "code": 200,
+    "final": "https://gsiportal.mda.space/",
+    "sha": "12c259ceb3583385caf469b96e84196065bfda9df70eaf1c66e67638dcb52516",
+    "size": 1805,
+    "url": "https://gsiportal.mda.space/"
+  },
+  "ocean": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/",
+    "sha": "972a5c195be8922a95e4145e1ae3c33df5cb1823764bb9aefc2be2fa768dead2",
+    "size": 1268,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/"
+  },
+  "overlap": {
+    "code": 200,
+    "final": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24top=1000&%24count=true&%24filter=ContentDate/Start%20ge%202014-03-07T00:00:00.000Z%20and%20ContentDate/Start%20lt%202014-03-08T00:00:00.000Z%20and%20Collection/Name%20eq%20'CCM'",
+    "sha": "5352af756223b9ad7d42652b038eedf57b950e359dc8f24ee2ce0c82292cba18",
+    "size": 36297,
+    "url": "https://catalogue.dataspace.copernicus.eu/odata/v1/Products?%24top=1000&%24count=true&%24filter=ContentDate/Start ge 2014-03-07T00:00:00.000Z and ContentDate/Start lt 2014-03-08T00:00:00.000Z and Collection/Name eq 'CCM'"
+  },
+  "radar": {
+    "code": 401,
+    "final": "https://www.eodms-sgdot.nrcan-rncan.gc.ca/wes/rapi/collections/Radarsat2RawProducts",
+    "sha": "67e3ed43c656232e7a61d2942707580dcdaaf20094908efb4efa2b5939eba8cb",
+    "size": 238,
+    "url": "https://www.eodms-sgdot.nrcan-rncan.gc.ca/wes/rapi/collections/Radarsat2RawProducts"
+  },
+  "re7": {
+    "code": 404,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/RE07/",
+    "sha": "9448f8a1159c9b14e3e1b9d8eab1a6ddf88d26e1f888a34cef430c756e4e6e1e",
+    "size": 236,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/RE07/"
+  },
+  "readme": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/ReadMe.txt",
+    "sha": "e1134a5c632125a535453da880094bda5a1c07734a9d715782c7935462884723",
+    "size": 1035,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/ReadMe.txt"
+  },
+  "smosa": {
+    "code": 200,
+    "final": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/067/",
+    "sha": "d4b31fb86dad2af350e8613b4f3afce740c627a15bf06620f76f8f0c544ae880",
+    "size": 1396,
+    "url": "https://data.catds.fr/cpdc/Ocean_products/GRIDDED/L3OS/RE08/MIR_CSF2QA/2014/067/"
+  },
+  "spec": {
+    "code": 200,
+    "final": "https://salinity.oceansciences.org/docs/AQ-014-PS-0018_AquariusLevel2specification_DatasetVersion5.0.pdf",
+    "sha": "9a074ed4826ef78cf941229c0aac9a3a1d5025839141846af4c5ebed96dbf0f1",
+    "size": 558506,
+    "url": "https://salinity.oceansciences.org/docs/AQ-014-PS-0018_AquariusLevel2specification_DatasetVersion5.0.pdf"
+  },
+  "tsx": {
+    "error": "HTTPSConnectionPool(host='terrasar-x-archive.terrasar.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='terrasar-x-archive.terrasar.com', port=443): Failed to establish a new connection: [Errno 61] Connection refused\"))",
+    "url": "https://terrasar-x-archive.terrasar.com/"
+  },
+  "wide": {
+    "code": 200,
+    "final": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=AQUARIUS_L2_SSS_V5&page_size=200&temporal=2014-03-08T00:00:00Z,2014-03-14T23:59:59Z&bounding_box=88,-39,96,-31",
+    "sha": "5d12a7c7e9b11915407f1859c5373ffac1fafeb0751dec56092213c6ba73d7a4",
+    "size": 114315,
+    "url": "https://cmr.earthdata.nasa.gov/search/granules.json?short_name=AQUARIUS_L2_SSS_V5&page_size=200&temporal=2014-03-08T00:00:00Z,2014-03-14T23:59:59Z&bounding_box=88,-39,96,-31"
+  }
+}

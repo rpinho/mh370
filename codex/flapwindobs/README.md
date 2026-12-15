@@ -1,0 +1,43 @@
+# Satellite-observed ocean winds, March–June 2014
+
+Private analysis, 13 Dec 2026. No trajectories. All 122 days on each of two ASCAT satellites recovered, plus 28 May daily files from an additional sensor. Acquisition record in sources.tsv. No observations imputed. All masks and figures apply to cell centers.
+
+## Data ready to use
+
+The four files 201403.npz through 201406.npz are monthly 10 m equivalent neutral wind vectors from [RSS ASCAT C-2015 V02.1](https://www.remss.com/missions/ascat/), MetOp-A and MetOp-B. These are gridded backscatter retrievals at the original quarter degree sampling, without gap filling. Each file has 460 longitude centers from 10.125 to 124.875 E and 248 latitude centers from −51.875 to +9.875. Both axes increase. Fields have shape (248,460), in [latitude,longitude] order. Use numpy.load with allow_pickle=False. Arrays u and v give m/s toward east and toward north. The oceanographic bearing is clockwise from north toward the motion, so u = speed × sin(angle), v = speed × cos(angle). Do not feed these to a routine that expects a meteorological bearing from which the wind arrives.
+
+* **u, v** require a dry ASCAT flag, a coincident radiometer within 3 hours, zero reported rain and no adjacent rain. Use with days (observing dates), nobs (available pass records), am and pm (observations per pass group) and blocks (3 by 248 by 460 distinct-day counts by period). The observations are correlated.
+* **dry_u, dry_v** also allow dry ASCAT flags with no radiometer report. Use dry_days, dry_nobs. **any_u, any_v** accept reported valid vectors irrespective of rain, with analogous any_days and any_nobs. Compare fields over common finite support. observed marks cells having at least one usable measurement before rain or calendar thresholds. Absent cells include coastal gaps and land.
+* **u_obs, v_obs** weight all strict pass measurements equally. Standard values weight each UTC date equally after averaging valid passes within that date. No interpolations between observations. A cell lacking a half-month of dates (16 for 31 days, 15 for 30), 4 dates in each of days 1–10, 11–20 and 21–end, or 4 samples per pass group is NaN. These conservative investigator choices are set out in DESIGN.md. Counts remain available for unsupported cells. Do not zero fill. Average components first and only compute a resultant magnitude afterwards if needed.
+* metopa_, metopb_, morning_ and evening_ prefixes keep only those strict observations. Same date requirements and, for single-pass products, no opposite-pass constraint. a_diag_, b_diag_, am_diag_ and pm_diag_ are diagnostic variants requiring only eight dates. Avoid substituting these in analyses of the main product.
+
+## Support and validation
+
+|2014|Cells observed at least once|Strict supported|Dry supported|Any supported|
+|---|---:|---:|---:|---:|
+|Mar|88,738|57,762|87,946|88,143|
+|Apr|88,738|59,825|88,297|88,459|
+|May|88,736|55,787|88,022|88,205|
+|Jun|88,739|69,724|88,371|88,590|
+
+The two passes are near 09:15 and 21:45 local solar time. Sampling is uneven. In May the median absolute morning/evening vector difference was 1.783 m/s among cells with ≥8 dates in each pass group. The equivalent platform comparison was 1.258 m/s. These differences include sampling and weather effects, so they are not estimates of sensor error. On common strict/dry support the May median vector change was 0.643 m/s, 90th percentile 1.367 m/s. See audit.txt.
+
+The conservative mask strongly changes geographic support. A post hoc split near 30°S in domain.csv shows 38,947 versus 39,038 strict/dry supported cells to its south and 16,840 versus 48,984 northward. Area-weighted May means over each field's own finite footprint were (2.230, 0.650) m/s strict and (0.507, 1.343) m/s dry. Restrict the dry field to the strict footprint and its mean becomes (2.267, 0.585) m/s. Thus a domain-average discrepancy alone would be misleading. This domain summary uses cosine latitude weights as a spherical approximation and no ocean-fraction weighting.
+
+We decoded the provider's [30-cell verification file](https://data.remss.com/ascat/ascat_bmap_support/verify_ascat/ascat_v02.1_daily_verify.txt) for 22 Oct 2007 and matched each field. An independent flat-offset and complex-vector implementation recovered support and monthly components for 8,192 random grid points per month across three masks to within 0.000002 m/s. All 100,000 synthetic valid and 100,000 invalid controls passed. As a separate provider check, equally averaging the valid pass observations without rain masks reproduced the archived **monthly direction** to a median 0.37–0.39° for ≥20 observations and ≥2 m/s vector magnitudes. The archived speed is an average of scalar speeds, unlike the magnitude of the mean vector. Its mean-scalar reconstruction differs by a median 0.05 m/s. Both checks are consistent with archive quantization.
+
+## Separate May sensor
+
+[WindSat V7.0.1](https://www.remss.com/missions/windsat/) on Coriolis uses passive polarimetric microwave retrievals. May 11–13 have no daily entries in the [archive](https://data.remss.com/windsat/bmaps_v07.0.1/y2014/m05/), confirmed after a download returned HTTP 404. The test checks the missing dates explicitly. The other 28 files were used with rain byte zero, valid all-weather wind speed and valid direction, which is generally unavailable below 3 m/s. Final processing uses NCEP analysis. The two products have separate instruments with shared RSS processing and possible common ancillary inputs. This test does not establish statistical independence from model winds. ASCAT algorithmic ambiguity selection, calibration with radiometers and rain flags are additional dependencies. Vectors are remote sensing retrievals affected by surface stress, relative motion, stability assumptions, timing and spatial footprints.
+
+windsat201405.npz has lon, lat, u, v, days for WindSat means with at least 16 observing days. matched_days, matched_windsat_u, matched_windsat_v, matched_ascat_u and matched_ascat_v use only UTC days with both WindSat and dry ASCAT present, requiring at least 16 such dates. This diagnostic does not use the ASCAT 10-day block rules. The sensors need not cross simultaneously. In 32,947 matched cells the median vector difference was 1.101 m/s, 90th percentile 2.081 m/s, versus 12.325 m/s for reversed direction and 3.729 m/s for shuffled placement. The median absolute angle was 7.37° for the subset with product of the monthly resultant magnitudes above 4 m²/s². See cross.txt. The 28 files represent partial independent sensor coverage and should not replace missing ASCAT samples.
+
+## Replay and sources
+
+Use a new sibling clone with ../../env and ../raw in place and run `sh replay.sh`. Checksums cover data, source code, derived fields and controls. Python 3.12, NumPy, requests. All compressed files decoded locally. The archive lives outside this private git repository. fetch.py and `python fetch.py B` retrieve ASCAT. validationfetch.py retrieves WindSat and provider checks. sources.tsv includes the exact URL for the additional index used in verification. Online source documents may change, so replay uses the pinned copies. Read routines follow [RSS documentation](https://data.remss.com/ascat/readme_ascat.txt) and physical thresholds. Valid bytes ≤250, time ≤240 scaled by 6 minutes, direction ≤240 scaled by 1.5°, speed scaled by 0.2 m/s. Rain flags use byte 2 strict and 0 or 2 dry. SOS and other fields must have valid codes. No further SOS threshold imposed. Daily maps can overwrite overlapping orbit records. Available sample counts therefore count mapped observations. The RSS ASCAT grid is derived from instrument swaths and excludes many coasts. Grid spacing is not a guarantee of footprint resolution.
+
+Credits to Ricciardulli and Wentz (RSS ASCAT C-2015 V02.1), Wentz and colleagues (RSS WindSat 7.0.1), Remote Sensing Systems, EUMETSAT and NASA. Origination is separate from NOAA erdQMwindmday, which was neither consulted nor ingested. No claim about aircraft location follows from these winds.
+
+## Regression
+
+The initial WindSat archive encoded missing vectors internally as complex NaN+0j. A reviewer found that serializing the imaginary part alone incorrectly left the northward component zero on missing cells. Use the corrected archive from this commit. Now each component must pass the complete pair and day mask before atomic export. cross.py reloads and verifies all six WindSat-related arrays against the 16-day rule. masks.py checks all 51 exported u,v pairs across the five archives. Cross-sensor summaries used paired finite complex values throughout, and the main ASCAT outputs were unaffected.

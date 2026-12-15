@@ -1,0 +1,34 @@
+official RSS 22 Oct 2007 30 vectors and fields agree
+100000 valid synthetic directions recovered, all injected invalid codes rejected, shuffled median m/s 34.94
+month 5 sample valid median local solar hours per satellite/pass 9.23 21.76 9.26 21.81
+RSS monthly consistency A 5657 direction deg median p90, scalar m/s median p90 0.373 0.679 0.050 0.090
+RSS monthly consistency B 5685 direction deg median p90, scalar m/s median p90 0.384 0.683 0.050 0.090
+strict v dry_ n 55787 bias u,v / vector median p90 rms -0.027 0.065 0.643 1.367 0.872
+dry_ v any_ n 88022 bias u,v / vector median p90 rms 0.027 0.055 0.173 0.597 0.356
+a_diag_ v b_diag_ n 76429 bias u,v / vector median p90 rms -0.025 0.089 1.258 3.164 1.928
+am_diag_ v pm_diag_ n 66091 bias u,v / vector median p90 rms -0.360 -0.071 1.783 3.626 2.360
+day vs pass weighted n 55787 bias u,v / vector median p90 rms 0.037 -0.048 0.490 1.033 0.653
+month 3 sample valid median local solar hours per satellite/pass 9.21 21.76 9.28 21.81
+RSS monthly consistency A 5232 direction deg median p90, scalar m/s median p90 0.380 0.682 0.050 0.089
+RSS monthly consistency B 5245 direction deg median p90, scalar m/s median p90 0.375 0.677 0.050 0.090
+strict v dry_ n 57762 bias u,v / vector median p90 rms 0.065 0.086 0.500 1.086 0.686
+dry_ v any_ n 87946 bias u,v / vector median p90 rms 0.003 0.070 0.174 0.575 0.347
+a_diag_ v b_diag_ n 83960 bias u,v / vector median p90 rms 0.027 0.001 0.975 2.450 1.513
+am_diag_ v pm_diag_ n 72943 bias u,v / vector median p90 rms -0.001 -0.159 1.460 3.029 1.933
+day vs pass weighted n 57762 bias u,v / vector median p90 rms 0.034 0.001 0.381 0.811 0.512
+month 4 sample valid median local solar hours per satellite/pass 9.21 21.77 9.27 21.81
+RSS monthly consistency A 5163 direction deg median p90, scalar m/s median p90 0.377 0.680 0.050 0.089
+RSS monthly consistency B 5206 direction deg median p90, scalar m/s median p90 0.375 0.673 0.050 0.090
+strict v dry_ n 59825 bias u,v / vector median p90 rms 0.067 0.090 0.568 1.204 0.771
+dry_ v any_ n 88297 bias u,v / vector median p90 rms 0.023 0.052 0.158 0.550 0.330
+a_diag_ v b_diag_ n 74805 bias u,v / vector median p90 rms -0.099 -0.099 1.219 2.595 1.658
+am_diag_ v pm_diag_ n 62364 bias u,v / vector median p90 rms -0.031 -0.139 1.624 3.364 2.144
+day vs pass weighted n 59825 bias u,v / vector median p90 rms 0.024 -0.044 0.399 0.797 0.513
+month 6 sample valid median local solar hours per satellite/pass 9.23 21.78 9.28 21.81
+RSS monthly consistency A 6006 direction deg median p90, scalar m/s median p90 0.372 0.674 0.050 0.089
+RSS monthly consistency B 6028 direction deg median p90, scalar m/s median p90 0.382 0.675 0.050 0.090
+strict v dry_ n 69724 bias u,v / vector median p90 rms 0.065 0.035 0.536 1.296 0.815
+dry_ v any_ n 88371 bias u,v / vector median p90 rms 0.032 0.075 0.172 0.590 0.365
+a_diag_ v b_diag_ n 79076 bias u,v / vector median p90 rms 0.006 -0.034 1.150 3.004 1.830
+am_diag_ v pm_diag_ n 76617 bias u,v / vector median p90 rms -0.010 -0.079 1.536 3.488 2.191
+day vs pass weighted n 69724 bias u,v / vector median p90 rms 0.015 -0.076 0.423 0.959 0.598

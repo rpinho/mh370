@@ -1,0 +1,3 @@
+4096 mask trials max gradient and injection errors, scrambled bias 1.0658141036401503e-12 6.505213034913027e-17 -4.201680604781637e-06
+ASCII matched, valid_mask and mean, max absolute weight changes ellipsoid, none 220 7.460552009577737e-07 4.4550214753621975e-05
+Exact legacy match 20/20

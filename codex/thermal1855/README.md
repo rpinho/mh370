@@ -1,0 +1,7 @@
+# No distinct thermal contrast at the reported light
+
+On the NASA nighttime Suomi NPP I5 display for 7 March 2014 the light's reported pixel and fitted surface position both fall in the same temperature interval as the local background, **above 296.0 through 296.7 K**. The midpoint difference from the median 2–4 km away was 0 K for both positions and both 1 km medians. All 80 nearby shifts and 14 dates had at least as much absolute contrast. Of the 80 shifts, 76 were at least as cool and 71 at least as warm, including ties. The nighttime cloud height layer gave no valid height within 4 km. Missing estimates cannot determine cloud absence.
+
+This is a test of gridded display values at the apparent point, with nominal WGS84 geographic coordinates and intervals from the published palettes. A small or moving object could remain unresolved, product acquisition times can differ and gridding can shift apparent positions. This cannot identify, exclude or measure any aircraft or surface vessel.
+
+Run `python3 -B test.py` with Pillow, NumPy and PyProj. [Inputs and digests](index.json) cover 32 original files cached under tiles. [Measurements](scores.csv) use km, kelvin and metres. [Plan](PLAN.md) was recorded before the downloads. Each grid recovered 4,096 planted positions with two coordinate calculations, including global and tile indexing. Fewer than 150 scrambled pairings hit a planted pixel on either grid.

@@ -1,0 +1,4 @@
+model,n,frames,min_to_19_km,target_754m,target_5km,grade5_754m,all_754m,grade5_5km,grade5_10km
+HYCOM,4096,976,0.4499,4,210,37,105,607,1414
+BRAN2020,4096,0,37.8129,0,0,0,0,0,0
+BRAN2023,4096,0,66.0237,0,0,0,0,0,0

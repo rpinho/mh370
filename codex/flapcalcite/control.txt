@@ -1,0 +1,8 @@
+independent ASCII 120960 ideal estimate 0.00019943000091837717 sample Z and rank 0.5554392122052771 9
+extrema exhaustive tests 8192 worst abs 6.661338147750939e-16
+mask loss bound 0.001 best to worst rank 9 9 2014 interval 0.00019912794865610493 0.00019959518676848526
+mask loss bound 0.01 best to worst rank 8 9 2014 interval 0.0001966991113745169 0.00020134502389111708
+mask loss bound 0.05 best to worst rank 5 9 2014 interval 0.0001879170514147812 0.00020922427217888933
+mask loss bound 0.1 best to worst rank 3 11 2014 interval 0.00017833312928747957 0.00021931096234486695
+random 5% exclusions 4096 q025 q50 q975 [0.544982 0.555344 0.565415] (array([9]), array([4096]))
+shuffled rank 10.9326171875 injections rank 1 4096

@@ -1,0 +1,5 @@
+max effect error 3.797309688913231e-15 highest recovery 4096 mean scrambled rank 11.482421875 scrambled wins 205
+fractional support extremes 0.0 0.997734535
+outside range 0 nonpositive 0
+Kd_490 all raw ranks verified by independent sorting
+adg_443 all raw ranks verified by independent sorting

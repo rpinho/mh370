@@ -1,0 +1,3 @@
+Metadata gate correctly stopped before ranks. The 2003–2020 acquisitions are R2022.0, 2021 is R2022.0.1 and 2022–2024 R2022.0.3. Retain strict 18-year comparison as frozen version-specific audit. Include patch versions explicitly for the requested full 22-year period. Check ranks with and without later versions, plus non-leap years only, before interpreting.
+
+Second metadata gate stopped on two nominal periods in 2022. DOY 089 is globally labeled two days and 097 three hours. Record all nominal measurements with temporal range. Exclude those blocks from full-interval rankings. Annual means and omissions require completeness among dates considered. Sensitivity include shorter nominal blocks where nonempty. Do not interpolate.
