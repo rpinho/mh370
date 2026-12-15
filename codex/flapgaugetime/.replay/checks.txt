@@ -1,8 +1,0 @@
-synthetic clean recoveries, lagged false positives, inverse false positives at r>.8 3000 [3000    0    0]
-min median max [[ 0.97252 -0.79113 -0.99671]
- [ 0.98981 -0.06898 -0.98981]
- [ 0.99671  0.7646  -0.97252]]
-block permutation 4 of 3000 1631
-block permutation 7 of 3000 1477
-block permutation 14 of 3000 1002
-controls complete

@@ -37,4 +37,19 @@ Left out of the staged copy the referee saw (sha256 where a file):
 
 Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
+Removed from the release on 2026-12-15 because release folders may not contain dot-folders: `.scratch/` (12 files; in this repository's git history before that date):
+
+* `.scratch/test/PLAN.md` (1454 bytes) sha256 51f7a802890e2a8d5799baa92562dc73cf192d03522f19e2c6f296dd8e6767cd
+* `.scratch/test/README.md` (3981 bytes) sha256 53d59d4d684447feb242aee6668fe45a770a749f2e68d20d60f72e430cd9b658
+* `.scratch/test/SHA256SUMS` (921 bytes) sha256 3aaf976b9210fc02d17a5a8daf7edf7c241cdbe996d17661a9548eb1a24e3132
+* `.scratch/test/boundary.py` (548 bytes) sha256 8f8e8e54ebb958319368ce4f268dbf8e46c0604475dd7fb119252b10fbf76686
+* `.scratch/test/doppler.py` (1233 bytes) sha256 cd26ad1ca3ac8882fa0fa84c7a6511b58ed5b86706b6bbc5a72de5f5b26d0c34
+* `.scratch/test/measurements.csv` (404 bytes) sha256 aca98567d7b7317b95c9d5909b77fd1098ba01ec8be34e76917ad39f7eb3d083
+* `.scratch/test/radio.csv` (5382 bytes) sha256 2809c67dd6eb9b504e81d17007f1b82889650a3292ec312ece8299536acba773
+* `.scratch/test/replay.sh` (175 bytes) sha256 a0d56da50290ade3f7c8cca8821f184ccaa661d0485214266f2dba2cb8593ea9
+* `.scratch/test/report.py` (775 bytes) sha256 c53b4746eab1a7dc95d1b351c4a527ce91858e1f1f140058dd41f5d3a40ddc20
+* `.scratch/test/results.txt` (7984 bytes) sha256 22340175cf676defeaccd8d19f9dba1774294580eef9dfb1c6b155392703159b
+* `.scratch/test/run.py` (3808 bytes) sha256 0ff7f02e5221b0cc30e64d1ebb4008e2172f71ee6d5533b053ef6a971f3bc883
+* `.scratch/test/validate.py` (3001 bytes) sha256 86d9ecc4c396eea1c5d8a8d7eb19e752ca01ca4c295d25a2f401ab571d5cf988
+
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.
