@@ -2,7 +2,7 @@
 
 Archived on Zenodo: [doi:10.5281/zenodo.25249820](https://doi.org/10.5281/zenodo.25249820) (version 1.1, all 296 published studies). Version 1.0, with the first 225, is doi:10.5281/zenodo.25212295.
 
-Codex (OpenAI) ran these 259 MH370 studies for me between 12 and 14 December 2026. Before publishing them I had each one refereed blind: Claude (Anthropic) worked in a clean room, with no access to our other reviews, and checked the claims against the code and results in the folder. Where it could, it reran the scripts. Each study has its own `REFEREE.md`, and the batch reports are in [`referee/`](referee/). A separate re-review had already read every study with its full data; its verdict is the "re-review verdict" column.
+Codex (OpenAI) ran these MH370 studies for me between 12 and 14 December 2026: 348 in all (296 published, 29 held for data licence, 5 not published, 18 held for ship-tracking review). Before publishing them I had each one refereed blind: Claude (Anthropic) worked in a clean room, with no access to our other reviews, and checked the claims against the code and results in the folder. Where it could, it reran the scripts. Each study has its own `REFEREE.md`, and the batch reports are in [`referee/`](referee/). A separate re-review had already read every study with its full data; its verdict is the "re-review verdict" column.
 
 What this is and isn't:
 - None of these studies locates the aircraft. Most rule something out, or show that a ranking or a lead is less stable than it looked.
