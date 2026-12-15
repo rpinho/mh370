@@ -1,6 +1,6 @@
 # MH370 Open-Science Forensic Checks, Verified Nulls & Audits
 
-This repository is the central hub for **289 reproducible open-science checks** on Malaysia Airlines Flight 370 (28 new studies inside [`studies/`](studies/), 36 standalone public repositories indexed below, and 225 refereed Codex studies in [`codex/`](codex/INDEX.md)).
+This repository is the central hub for **290 reproducible open-science checks** on Malaysia Airlines Flight 370 (28 new studies inside [`studies/`](studies/), 37 standalone public repositories indexed below, and 225 refereed Codex studies in [`codex/`](codex/INDEX.md)).
 
 Most of this work rules out dead ends, logs our own self-falsifications and bug fixes, and narrows the remaining sonar blind spots and open technical checks along the 7th Arc. **We make no wreckage discovery claim.** All seabed coordinates listed here are sonar coverage blanks, steep-slope acoustic shadow zones, or historical records-check targets.
 
@@ -93,7 +93,7 @@ Large raw downloads (`.nc`, `.tif`, `.mseed`, `.pdf`, raw satellite PNGs) are ex
 
 ---
 
-## Section 5 — Standalone `rpinho/mh370-*` Public Repositories (36)
+## Section 5 — Standalone `rpinho/mh370-*` Public Repositories (37)
 
 These standalone public repositories remain live at their original URLs so existing links and DOIs stay intact. Going forward, all new MH370 studies will be added as subfolders inside this hub repository.
 
@@ -135,6 +135,7 @@ These standalone public repositories remain live at their original URLs so exist
 | 34 | [mh370-wspr-physics-bound-2026](https://github.com/rpinho/mh370-wspr-physics-bound-2026) | First-principles electromagnetic, coherent WSPR-2 baseband, and empirical quiet-ionosphere bounds on commercial aircraft detectability in long-range HF WSPR links |
 | 35 | [mh370-sonar-repass-2026](https://github.com/rpinho/mh370-sonar-repass-2026) | Which searched cells deserve a second sonar pass: detection probability from the 4 shipwrecks the 2014-17 search found, and a re-pass ranking under 5 end-point priors (doi:10.5281/zenodo.25210436; clean-room referee PASS). The ranking depends on the prior. |
 | 36 | [mh370-hydroacoustic-shadow-7th-arc-2026](https://github.com/rpinho/mh370-hydroacoustic-shadow-7th-arc-2026) | Independent check of hydrophone (HA01/HA08S) shadowing along the 7th arc (doi:10.5281/zenodo.25212037; referee ACCEPT, round 3). No cell is blocked from both stations in this model, but a shadow from both near 32°S is neither shown nor excluded. |
+| 37 | [mh370-s34-35-sonar-gap-2026](https://github.com/rpinho/mh370-s34-35-sonar-gap-2026) | A ~430 km² strip inside the 2014-17 search (S34_35) that no published sonar imaged, GA's AUV-only layer, and post-2017 coverage (doi:10.5281/zenodo.25239153; referee PASS, round 4). Lilani published the strip first; we add the check against the data. Open question: ATSB's map draws Fugro Equator tracks over its south-west end, and public data can't tell whether that coverage exists but was never published. |
 
 ---
 
@@ -171,7 +172,7 @@ None of this locates the aircraft.
   - **Sites near 34.17°S 93.83°E** pass the radio and timing screen in one model, and have a single close 2018 pass.
   - **Ruled down:** simulator-like dives can't reach 37.94°S 87.83°E.
   - **The 19:41 BFO** misses by 6-8 Hz in several models, and this is unexplained.
-- **Claude, S34-35 coverage audit** (referee passed, round 2 under way):
+- **Claude, S34-35 coverage audit** (referee passed round 4; released 12-15 as repo 37, doi:10.5281/zenodo.25239153):
   - **Every survey campaign is UNKNOWN** by the frozen rule.
   - **The 2018 search** covered about 241 of 359 km² of the larger gap.
   - **The 2016-17 AUV data** probably covers most of the south-west end.
