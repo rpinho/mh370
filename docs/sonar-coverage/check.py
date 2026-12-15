@@ -3,7 +3,6 @@ import csv
 from pathlib import Path
 import unittest
 
-from shapely import transform
 from pyproj import Transformer
 
 from replay import Point, project, targets
@@ -26,7 +25,9 @@ class CoverageChecks(unittest.TestCase):
         # Independent local projection and unsmoothed geometry.
         az = Transformer.from_crs(4326, f"+proj=aeqd +lat_0={y} +lon_0={x} +ellps=WGS84",
                                   always_xy=True)
-        distance = transform(lane, az.transform, interleaved=False).distance(Point(0, 0))
+        local_lane = project(lane, az.transform)
+        self.assertTrue(local_lane.is_valid)
+        distance = local_lane.distance(Point(0, 0))
         self.assertAlmostEqual(distance, 133.9, delta=0.2)
         overlays = {r["member"]: r for r in read("overlays.csv")}
         self.assertEqual(set(members), set(overlays))
@@ -37,6 +38,21 @@ class CoverageChecks(unittest.TestCase):
             self.assertTrue(lane.covers(Point(lon, lat)))
             # L1 consists of 523 fragments with floating-point seams.
             self.assertLess(project(area).difference(project(lane)).area, 1e-5)
+
+    def test_projected_polygons(self):
+        members = {name: project(g) for _, name, _, _, g in targets()}
+        for name, geometry in members.items():
+            self.assertTrue(geometry.is_valid, name)
+        lane = members["CLAUDE-L1"]
+        self.assertAlmostEqual(lane.area, 358795365, delta=1)
+        row = next(r for r in read("overlays.csv") if r["member"] == "CLAUDE-L1")
+        self.assertEqual(row["area_km2"], f"{lane.area / 1e6:.4f}")
+        self.assertTrue(members["CLAUDE-B8"].covers(members["CODEX-B438"]))
+        self.assertAlmostEqual(members["CLAUDE-B8"].distance(members["CODEX-B439"]), 169.2, delta=.1)
+        self.assertTrue(members["CLAUDE-B5"].covers(members["CODEX-B673"]))
+        disk = members["CODEX-B692"]
+        self.assertAlmostEqual(members["CLAUDE-B6"].intersection(disk).area / disk.area,
+                               .9611, delta=.00005)
 
     def test_raster_controls(self):
         data = {(r["member"], r["layer"]): r for r in read("imagery.csv")}

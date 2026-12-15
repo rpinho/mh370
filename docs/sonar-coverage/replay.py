@@ -10,9 +10,8 @@ import rasterio
 from pyproj import Geod, Transformer
 from rasterio.features import geometry_mask, geometry_window
 from rasterio.errors import WindowError
-from shapely import make_valid, union_all
+from shapely import get_parts, is_valid, transform, union_all
 from shapely.geometry import Point, shape
-from shapely import transform
 
 ROOT = Path(__file__).resolve().parents[2]
 TARGETS = ROOT / "studies/28_unified_fork_a_targets/unified_3harness_targets.geojson"
@@ -26,8 +25,20 @@ def features(path):
     return json.loads(path.read_bytes())["features"]
 
 
-def project(geom):
-    return transform(geom, UTM, interleaved=False)
+def project(geom, projection=UTM):
+    """Preserve the polygon union if reprojection creates overlapping parts."""
+    if not geom.is_valid:
+        raise ValueError("Invalid source geometry")
+    result = transform(geom, projection, interleaved=False)
+    if not result.is_valid and result.geom_type == "MultiPolygon":
+        # L1 has 523 parts. Straight projected edges with different vertex
+        # spacing can cross at seams. Count each overlapping sliver once.
+        parts = get_parts(result)
+        if is_valid(parts).all():
+            result = union_all(parts)
+    if result.is_empty or not result.is_valid:
+        raise ValueError("Invalid geometry after projection")
+    return result
 
 
 def targets():
@@ -72,8 +83,10 @@ def read_tracks(folder):
 
 
 def overlays(folder, rows):
-    area = union_all([make_valid(project(shape(f["geometry"])))
+    area = union_all([project(shape(f["geometry"]))
                       for f in features(TRACE) if f["properties"]["kind"] == "covered"])
+    if area.is_empty or not area.is_valid:
+        raise ValueError("Invalid 2018 trace union")
     pts = features(folder / "contacts.geojson")
     extras = [f for f in features(folder / "examples.geojson") if f["properties"]["CONTACT_CL"] == "3"]
     if (len(pts), len(extras)) != (43, 4):

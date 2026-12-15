@@ -57,3 +57,25 @@ python -B replay.py inputs regenerated --rasters gp.tif dhj.tif auv.tif deeptow.
 cmp imagery.csv regenerated/imagery.csv
 python -B plot.py auv.tif regenerated/fe0196.png
 ```
+
+## Blind check and the FE0196 boundary
+
+A second AI referee was given the geometry, target IDs, public data and the question about FE0196. The referee recorded the findings before seeing the PR's numbers, code, figure or interpretation. This checks the analysis independently using the same underlying observations. It is not external peer review.
+
+The referee transformed [GA's original shapefile](https://www.arcgis.com/home/item.html?id=7b6fb4c4b44849cfaffcb4805513532e) from its declared WGS84 / UTM zone **45S**. Point 1280 agrees with the service position to within 1 mm. The **46S** projection in this analysis is for local area calculations. Using the contact-centred projection, the referee measured 133.914 m to the L1 edge and 33.932% overlap of the supplied FE0196 polygon with L1. The referee reproduced the native AUV counts on both sides and found no basis for a final survey quality decision.
+
+The referee also found that projecting L1's 523 parts introduced overlapping slivers. The WGS84 geometry is valid, but transformed straight segments can cross at seams where vertex spacing differs. The replay now validates projected geometry and unions the individually valid parts when a multipolygon becomes invalid. This removed about 129 m² of double counting. The L1 area now rounds to 358.7954 km². The FE0196 distance and overlap, all reported progress percentages and the native WGS84 pixel counts are unchanged.
+
+### Optional local reconstruction
+
+[boundary.py](boundary.py) checks the boundary before polygon simplification. It uses the service point, the original [S34–35 grid and cell rule](https://github.com/rpinho/mh370-s34-35-sonar-gap-2026/blob/093ae904c3a189250a29b42d75fc1102f4f400f0/s34_35_coverage/src/export_patches.py#L8-L20) and one AusSeabed zoom-13 merged image tile. It reconstructs the eligible cells in a three-by-three neighbourhood. The source rule retains cells in the original mask with less than half their tile pixel centres visible. The contact cell (row 419, column 298, zero based) has 128/169 visible pixels. Its western neighbour has 8/156. The two measurements of the nearest edge agree at 133.91 m. The merged tile and the native AUV image share survey data.
+
+Run after the small inputs above, with Pillow installed. The script checks hashes before use.
+
+```sh
+grid=https://raw.githubusercontent.com/rpinho/mh370-s34-35-sonar-gap-2026/093ae904c3a189250a29b42d75fc1102f4f400f0/s34_35_check
+tiles=https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84
+curl -fsSL "$grid/masks_S34_35.npz" -o inputs/masks_S34_35.npz
+curl -fsSL "$tiles/L13R4940C6207.png" -o inputs/L13R4940C6207.png
+python -B boundary.py inputs
+```
