@@ -48377,7 +48377,7 @@
         "armada_official_234_min_dist_km": 22.61,
         "armada_phase1_overlap_r5p5_pct": 0.0,
         "oi2018_status": "Unresolved; indistinguishable from 12062 on BTO/BFO (<2 us)",
-        "notes": "Codex Site A (3.20 km NE of 12062; sits inside AGY MH370-H04 bbox & adjacent to Claude L1 SW)."
+        "notes": "Site A lies inside southwestern L1, 10.60 km from FE0196. Accepted coverage remains unknown."
       }
     },
     {
@@ -49544,8 +49544,8 @@
         "armada_official_234_overlap_r5p5_pct": 0.0,
         "armada_official_234_min_dist_km": 18.06,
         "armada_phase1_overlap_r5p5_pct": 92.88,
-        "oi2018_status": "7.91 km from nearest visible AUV overview pixel; proves public 5m display omits surveyed data",
-        "notes": "Fugro Equator FE0194 (2017-01-09, Block 13C, ping 115900, 8282_tM165_001_SSL_20170109_111438_Eq_HuginES7_GA4426_P_compressed.xtf). Sits directly inside Claude L1!"
+        "oi2018_status": "Blank 5 m AUV display at the catalog point. Accepted coverage remains unknown.",
+        "notes": "Fugro Equator FE0194 (2017-01-09, Block 13C, ping 115900, 8282_tM165_001_SSL_20170109_111438_Eq_HuginES7_GA4426_P_compressed.xtf). The tM165 contact point lies about 3.61 km outside L1."
       }
     },
     {
@@ -49836,8 +49836,8 @@
         "armada_official_234_overlap_r5p5_pct": 0.0,
         "armada_official_234_min_dist_km": 24.13,
         "armada_phase1_overlap_r5p5_pct": 25.12,
-        "oi2018_status": "UTC+8 clock discovery narrows M167 to 2017-01-12 09:40-11:23Z (~11:11Z, 85-97 m); 4.65 km display blank",
-        "notes": "Fugro Equator FE0196 (2017-01-12, Block 13A, ping 87831, 8377_M167_004_SSL_20170112_042826_Eq_HuginES7_GA4426_P_compressed.xtf). Sits directly inside Claude L1 SW!"
+        "oi2018_status": "Visible AUV imagery at the contact point. Accepted coverage remains unknown.",
+        "notes": "Fugro Equator FE0196 (2017-01-12, Block 13A, ping 87831, 8377_M167_004_SSL_20170112_042826_Eq_HuginES7_GA4426_P_compressed.xtf). The contact point lies about 134 m outside mapped L1. The 500 m comparison disk overlaps L1 by 33.93% of its area."
       }
     },
     {

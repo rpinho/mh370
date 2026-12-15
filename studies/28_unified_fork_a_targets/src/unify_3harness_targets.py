@@ -606,7 +606,7 @@ def ingest_all_targets(arc7: SeventhArc) -> List[Dict[str, Any]]:
                 ),
             })
 
-    # 4. Codex Special Fork A Sites, M167 Contacts, 1005, and U2b Control
+    # 4. Codex Special Fork A Sites, Equator contacts, 1005, and U2b Control
     u2b_lon, u2b_lat = FROM_UTM46S(399289.58, 6093679.66)
     special_codex = [
         {
@@ -618,7 +618,7 @@ def ingest_all_targets(arc7: SeventhArc) -> List[Dict[str, Any]]:
             "lon": 92.69278,
             "radius_m": 250.0,
             "oi2018_status": "Unresolved; indistinguishable from 12062 on BTO/BFO (<2 us)",
-            "notes": "Codex Site A (3.20 km NE of 12062; sits inside AGY MH370-H04 bbox & adjacent to Claude L1 SW).",
+            "notes": "Site A lies inside southwestern L1, 10.60 km from FE0196. Accepted coverage remains unknown.",
         },
         {
             "id": "CODEX-SITE-12062",
@@ -661,10 +661,10 @@ def ingest_all_targets(arc7: SeventhArc) -> List[Dict[str, Any]]:
             "lat": -34.6815672,
             "lon": 92.7710170,
             "radius_m": 500.0,
-            "oi2018_status": "7.91 km from nearest visible AUV overview pixel; proves public 5m display omits surveyed data",
+            "oi2018_status": "Blank 5 m AUV display at the catalog point. Accepted coverage remains unknown.",
             "notes": (
                 "Fugro Equator FE0194 (2017-01-09, Block 13C, ping 115900, "
-                "8282_tM165_001_SSL_20170109_111438_Eq_HuginES7_GA4426_P_compressed.xtf). Sits directly inside Claude L1!"
+                "8282_tM165_001_SSL_20170109_111438_Eq_HuginES7_GA4426_P_compressed.xtf). The tM165 contact point lies about 3.61 km outside L1."
             ),
         },
         {
@@ -675,10 +675,10 @@ def ingest_all_targets(arc7: SeventhArc) -> List[Dict[str, Any]]:
             "lat": -34.7605047,
             "lon": 92.7915425,
             "radius_m": 500.0,
-            "oi2018_status": "UTC+8 clock discovery narrows M167 to 2017-01-12 09:40-11:23Z (~11:11Z, 85-97 m); 4.65 km display blank",
+            "oi2018_status": "Visible AUV imagery at the contact point. Accepted coverage remains unknown.",
             "notes": (
                 "Fugro Equator FE0196 (2017-01-12, Block 13A, ping 87831, "
-                "8377_M167_004_SSL_20170112_042826_Eq_HuginES7_GA4426_P_compressed.xtf). Sits directly inside Claude L1 SW!"
+                "8377_M167_004_SSL_20170112_042826_Eq_HuginES7_GA4426_P_compressed.xtf). The contact point lies about 134 m outside mapped L1. The 500 m comparison disk overlaps L1 by 33.93% of its area."
             ),
         },
         {

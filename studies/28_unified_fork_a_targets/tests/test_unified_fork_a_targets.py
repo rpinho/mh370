@@ -193,3 +193,24 @@ def test_nci_iy57_60s_verifier_cli(tmp_path: Path):
     assert rows["MH370-H01"]["nci_holiday_overlap_km2"] > 0.1
     assert vmap["MH370-H01"] == "CONFIRMED_NCI_HOLIDAY"
     assert vmap["CODEX-M167-FE0194"] == "COVERED_IN_NCI_IY57_DISPLAY_OMISSION"
+
+
+def test_equator_contact_points_are_distinct_from_comparison_disks():
+    """U-02 membership follows disk overlap, not containment of the FE0196 point."""
+    from shapely.geometry import Point, shape
+
+    features = {f["properties"]["id"]: f for f in json.loads(GEOJSON_PATH.read_text())["features"]}
+    targets = {t["id"]: t for t in _load_results()["all_targets"]}
+    lane = shape(features["CLAUDE-L1"]["geometry"])
+    for contact, mission in (("FE0196", "M167"), ("FE0194", "tM165")):
+        key = "CODEX-M167-" + contact
+        props = features[key]["properties"]
+        assert not lane.covers(Point(props["lon"], props["lat"]))
+        assert lane.intersects(shape(features[key]["geometry"])) == (contact == "FE0196")
+        assert f"_{mission}_" in props["notes"]
+        assert "outside" in props["notes"]
+        assert "unknown" in props["oi2018_status"]
+        for field in ("notes", "oi2018_status"):
+            assert targets[key][field] == props[field]
+    report = REPORT_MD.read_text()
+    assert "134 m outside" in report and "33.93%" in report

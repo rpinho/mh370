@@ -12,7 +12,7 @@ Usage (the instant NCI responds to pending NCI `iy57` data request with `data_ho
 
 Supports pure-JSON GeoJSON out of the box (and optional fiona/geopandas for
 Shapefile/GPKG when available). Evaluates EVERY Antigravity, Claude, and Codex
-target (all 45 features including M167 FE0194/FE0196 and U2b control) in <60 s.
+target (all 45 features including FE0194 (tM165), FE0196 (M167) and U2b control) in <60 s.
 
 Corrected 2026-12-15 after two audits (see REPORT.md section 4):
 - Input: GeoJSON FeatureCollection, Feature or bare geometry, or Shapefile/GPKG

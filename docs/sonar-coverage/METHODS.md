@@ -1,6 +1,6 @@
 # Sources and reproduction
 
-The [review](README.md) uses the [Study 28](../../studies/28_unified_fork_a_targets/) geometry at hub commit `5e840b9`. It is a retrospective check of selected regions. Cluster membership indicates proximity or overlap. The members share source data and must not be counted as independent confirmations. The tables include U-09 only as a control.
+The [review](README.md) uses the [Study 28](../../studies/28_unified_fork_a_targets/) geometry from hub commit `5e840b9`. The pinned GeoJSON includes corrected contact descriptions with unchanged coordinates and polygons. It is a retrospective check of selected regions. Cluster membership indicates proximity or overlap. The members share source data and must not be counted as independent confirmations. The tables include U-09 only as a control.
 
 ## Reading the tables
 

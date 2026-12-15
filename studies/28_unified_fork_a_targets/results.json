@@ -4437,7 +4437,7 @@
       "oi2018_status": "Unresolved; indistinguishable from 12062 on BTO/BFO (<2 us)",
       "gmrt_50m_raytrace": null,
       "is_point": true,
-      "notes": "Codex Site A (3.20 km NE of 12062; sits inside AGY MH370-H04 bbox & adjacent to Claude L1 SW).",
+      "notes": "Site A lies inside southwestern L1, 10.60 km from FE0196. Accepted coverage remains unknown.",
       "armada": {
         "phase_1_precontract": {
           "min_dist_km": 15.96,
@@ -4642,10 +4642,10 @@
       "max_slope_deg": null,
       "agy_rank": null,
       "agy_score": null,
-      "oi2018_status": "7.91 km from nearest visible AUV overview pixel; proves public 5m display omits surveyed data",
+      "oi2018_status": "Blank 5 m AUV display at the catalog point. Accepted coverage remains unknown.",
       "gmrt_50m_raytrace": null,
       "is_point": true,
-      "notes": "Fugro Equator FE0194 (2017-01-09, Block 13C, ping 115900, 8282_tM165_001_SSL_20170109_111438_Eq_HuginES7_GA4426_P_compressed.xtf). Sits directly inside Claude L1!",
+      "notes": "Fugro Equator FE0194 (2017-01-09, Block 13C, ping 115900, 8282_tM165_001_SSL_20170109_111438_Eq_HuginES7_GA4426_P_compressed.xtf). The tM165 contact point lies about 3.61 km outside L1.",
       "armada": {
         "phase_1_precontract": {
           "min_dist_km": 5.1,
@@ -4694,10 +4694,10 @@
       "max_slope_deg": null,
       "agy_rank": null,
       "agy_score": null,
-      "oi2018_status": "UTC+8 clock discovery narrows M167 to 2017-01-12 09:40-11:23Z (~11:11Z, 85-97 m); 4.65 km display blank",
+      "oi2018_status": "Visible AUV imagery at the contact point. Accepted coverage remains unknown.",
       "gmrt_50m_raytrace": null,
       "is_point": true,
-      "notes": "Fugro Equator FE0196 (2017-01-12, Block 13A, ping 87831, 8377_M167_004_SSL_20170112_042826_Eq_HuginES7_GA4426_P_compressed.xtf). Sits directly inside Claude L1 SW!",
+      "notes": "Fugro Equator FE0196 (2017-01-12, Block 13A, ping 87831, 8377_M167_004_SSL_20170112_042826_Eq_HuginES7_GA4426_P_compressed.xtf). The contact point lies about 134 m outside mapped L1. The 500 m comparison disk overlaps L1 by 33.93% of its area.",
       "armada": {
         "phase_1_precontract": {
           "min_dist_km": 5.68,
