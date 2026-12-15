@@ -7,7 +7,7 @@ NetCDF passes intersecting +-150 km of the Inmarsat-3F1 7th Arc (28S-40S, 85E-10
 Compares event window (Mar 8 00:19 UTC - Mar 12 23:59 UTC) against placebo days
 (Mar 1 00:00 UTC - Mar 8 00:19 UTC) with exact empirical permutation p-values.
 
-All outputs remain strictly local and private.
+No social-media posts about MH370 until the owner's go-ahead.
 """
 
 from __future__ import annotations
@@ -567,7 +567,7 @@ def main() -> None:
     out = {
         "lead_id": "Lead #56",
         "title": "Cloud-Penetrating Ka/Ku-Band Radar Altimeter Oil-Slick Scan (SARAL/AltiKa & Jason-2)",
-        "embargo": "HARD MH370 SOCIAL EMBARGO - STRICTLY LOCAL AND PRIVATE",
+        "embargo": "no social-media posts about MH370 until the owner's go-ahead",
         "corridor": {
             "lat_min": LAT_MIN, "lat_max": LAT_MAX,
             "lon_min": LON_MIN, "lon_max": LON_MAX,

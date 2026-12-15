@@ -19,7 +19,7 @@ def test_results_json_exists_and_embargoed() -> None:
     p = ROOT / "results.json"
     assert p.exists(), "results.json must be generated"
     data = json.loads(p.read_text(encoding="utf-8"))
-    assert "SOCIAL EMBARGO" in data["embargo"]
+    assert "social-media posts" in data["embargo"]
     assert "part_a_sita_antgain" in data
     assert "part_b_fsx_audit" in data
 

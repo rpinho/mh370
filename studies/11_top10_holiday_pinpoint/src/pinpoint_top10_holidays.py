@@ -589,7 +589,7 @@ def run_pinpoint() -> Dict[str, Any]:
     full_paired = sorted(zip(all_cands, all_geoms), key=lambda x: -x[0]["joint_score_integrated"])
     top10_cands, top10_geoms = select_top10_dual_hypothesis(all_cands, all_geoms, min_diamantina=2, top_n=10)
 
-    # Build NCI iy57 check GeoJSON (strictly local/private)
+    # Build NCI iy57 check GeoJSON
     features = []
     for c, g in zip(top10_cands, top10_geoms):
         props = {k: v for k, v in c.items() if k != "coverage_fractions"}
@@ -610,7 +610,7 @@ def run_pinpoint() -> Dict[str, Any]:
         "name": "mh370_nci_iy57_check_targets_top10",
         "crs": {"type": "name", "properties": {"name": "urn:ogc:def:crs:OGC:1.3:CRS84"}},
         "metadata": {
-            "social_embargo": "HARD EMBARGO: STRICTLY LOCAL & PRIVATE",
+            "social_media_policy": "no social-media posts about MH370 until the owner's go-ahead",
             "purpose": "Immediate GIS polygon intersection against NCI iy57 Phase 2 sonar holiday polygons (pending NCI `iy57` data request)",
             "constraints": {
                 "max_arc_offset_nm": MAX_ARC_OFFSET_NM,
@@ -634,7 +634,7 @@ def run_pinpoint() -> Dict[str, Any]:
     results = {
         "metadata": {
             "title": "MH370 Top 10 Steep-Slope Sonar Holiday Pinpoint & Multi-Constraint Dossier",
-            "social_embargo": "HARD EMBARGO: STRICTLY LOCAL & PRIVATE",
+            "social_media_policy": "no social-media posts about MH370 until the owner's go-ahead",
             "nci_ticket": "pending NCI `iy57` data request (NCI iy57 Phase 2 sonar holiday polygons)",
             "scoring_formula": "sum_pixels(area_km2 * (1 - POD_post_armada) * exp(-d_arc_nm^2 / (2 * 10^2)) * P_barnacle_drift_ens(lat))",
             "thresholds": {

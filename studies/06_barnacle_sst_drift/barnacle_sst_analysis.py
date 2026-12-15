@@ -403,7 +403,7 @@ def run_full_analysis() -> dict:
 
     results = {
         "metadata": {
-            "privacy": "HARD MH370 SOCIAL EMBARGO - strictly local and private",
+            "privacy": "no social-media posts about MH370 until the owner's go-ahead",
             "sst_source": "NOAA/NCEI OISST v2.1 0.25-deg Daily & Monthly (real data, 2014-03 to 2015-07)",
             "barnacle_reference": "Al-Qattan, Herbert, Spero, McCarthy, McGeady, Tao, & Power (2023), AGU Advances 4(4), doi:10.1029/2023AV000915",
             "drift_source": str(DRIFT_RESULTS_JSON),

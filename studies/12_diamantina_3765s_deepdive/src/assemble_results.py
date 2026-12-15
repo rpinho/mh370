@@ -16,7 +16,7 @@ def main() -> None:
     p3 = json.loads((root / "results/pillar3_acoustic_check.json").read_text())
 
     combined = {
-        "embargo": "HARD MH370 SOCIAL EMBARGO: STRICTLY LOCAL & PRIVATE",
+        "embargo": "no social-media posts about MH370 until the owner's go-ahead",
         "worker": "MH370 Wave 2 Worker 4 (12_diamantina_3765s_deepdive)",
         "hypothesis": "Hypothesis B: 37.18S-37.75S Zero-Loiter Envelope & #1 Diamantina Cluster (-37.650, 88.529)",
         "executive_verdict": {

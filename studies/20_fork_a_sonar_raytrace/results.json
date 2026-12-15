@@ -1,8 +1,8 @@
 {
   "metadata": {
     "study": "MH370 Wave 3 Worker 6 \u2014 3D Geometric SSS Line-of-Sight Ray-Tracing (Top-4 Fork A Targets)",
-    "social_embargo": true,
-    "embargo_notice": "HARD MH370 SOCIAL EMBARGO \u2014 STRICTLY LOCAL & PRIVATE RESEARCH ONLY.",
+    "social_media_policy": true,
+    "embargo_notice": "no social-media posts about MH370 until the owner's go-ahead",
     "crs": "EPSG:32746",
     "sonar_config": {
       "altitude_m": 100.0,

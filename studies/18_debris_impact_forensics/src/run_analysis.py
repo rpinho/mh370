@@ -22,7 +22,7 @@ def run_all(output_path: Path | None = None) -> dict:
     joint = compute_joint_evidence_synthesis(structural, bfo_001929)
 
     results = {
-        "policy": "HARD MH370 SOCIAL EMBARGO - STRICTLY LOCAL AND PRIVATE RESEARCH ONLY",
+        "policy": "no social-media posts about MH370 until the owner's go-ahead",
         "worker": "MH370 Wave 3 Worker 4: Structural Impact-Energy Forensics",
         "official_mh370_debris_inventory": [asdict(item) for item in OFFICIAL_MH370_DEBRIS],
         "historical_water_impact_comparators": [asdict(case) for case in HISTORICAL_WATER_IMPACTS],

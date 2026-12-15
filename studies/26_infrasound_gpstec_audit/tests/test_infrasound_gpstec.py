@@ -63,7 +63,7 @@ def test_results_json_integrity_and_null_verdicts():
     assert res_path.exists(), "results.json must be generated"
     res = json.loads(res_path.read_text())
 
-    assert res["embargo"] == "HARD_MH370_SOCIAL_EMBARGO_LOCAL_ONLY"
+    assert res["embargo"] == "no social-media posts about MH370 until the owner's go-ahead"
     assert res["verdict"]["channel_a_infrasound"] == "CLEAN_NULL_AND_EASTWARD_STRATOSPHERIC_SHADOW"
     assert res["verdict"]["channel_b_gpstec"] == "CLEAN_NULL_VS_3_PLACEBO_DAYS"
 

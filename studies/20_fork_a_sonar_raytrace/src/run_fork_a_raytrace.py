@@ -1,6 +1,6 @@
 """Run 3D Geometric SSS Ray-Tracing across Top-4 Fork A targets (MH370-H01..H04).
 
-Strictly local/private MH370 Wave 3 Worker 6 computation.
+MH370 Wave 3 Worker 6 computation. No social-media posts about MH370 until the owner's go-ahead.
 Outputs:
   - results.json
   - blind_pockets.geojson
@@ -252,8 +252,8 @@ def main() -> None:
     results = {
         "metadata": {
             "study": "MH370 Wave 3 Worker 6 — 3D Geometric SSS Line-of-Sight Ray-Tracing (Top-4 Fork A Targets)",
-            "social_embargo": True,
-            "embargo_notice": "HARD MH370 SOCIAL EMBARGO — STRICTLY LOCAL & PRIVATE RESEARCH ONLY.",
+            "social_media_policy": True,
+            "embargo_notice": "no social-media posts about MH370 until the owner's go-ahead",
             "crs": UTM_46S_EPSG,
             "sonar_config": cfg.__dict__,
             "primary_dem": "GMRT v4.5.1 max-resolution multibeam (~50 m native, plus 100 m resampled check)",

@@ -301,8 +301,8 @@ def main() -> None:
 
     results = {
         "metadata": {
-            "social_embargo": True,
-            "embargo_notice": "HARD MH370 SOCIAL EMBARGO: strictly local and private research only.",
+            "social_media_policy": True,
+            "embargo_notice": "no social-media posts about MH370 until the owner's go-ahead",
             "source_report": "Geoscience Australia Record 2017/13 (Minchin et al., 2017; eCat 111041)",
             "catalog_audit_note": (
                 "Official GA Record 2017/13 Tables 1-4 contain exactly 70 objects: "

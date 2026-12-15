@@ -2,7 +2,7 @@
 MH370 Wave 3 Worker 7: Exact CTBTO HA01 (Cape Leeuwin) & HA08s (Diego Garcia)
 Detection-Threshold & Real 2014-03-08 Sea-State Noise Audit.
 
-Strictly local and private.
+No social-media posts about MH370 until the owner's go-ahead.
 
 Computes:
 1. Exact frequency-dependent PE Transmission Loss (TL at 5 Hz, 10 Hz, 20 Hz)
@@ -513,7 +513,7 @@ def run_full_audit() -> dict[str, Any]:
     return {
         "metadata": {
             "study": "MH370 Wave 3 Worker 7: Exact CTBTO HA01 & HA08s Detection-Threshold & Real 2014-03-08 Sea-State Noise Audit",
-            "embargo": "HARD MH370 SOCIAL EMBARGO - strictly local and private",
+            "embargo": "no social-media posts about MH370 until the owner's go-ahead",
             "elapsed_sec": elapsed,
             "pe_engine": "GMRT v4.5.1 + WOA18 March split-step Fourier PE (calibrated un-renormalized Greene monopole starter + Thorp absorption)",
             "triad_array_gain_dB": round(TRIAD_ARRAY_GAIN_DB, 2),

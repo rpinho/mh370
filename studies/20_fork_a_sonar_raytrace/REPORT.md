@@ -94,4 +94,4 @@ These are the exact seabed hiding spots inside `MH370-H01..H04` where a B777 deb
 4. **Full 2D `trace_parallel_survey` synthetic step-cliff:** Recovers exact `100 m` shadow length (`±10 m` pixel quantization).
 5. **Negative control (flat abyssal plain):** `0.00%` terrain shadow, exact `~8.57%` nadir blind in 1-pass, `0.00%` blind in dual-look.
 6. **Downward transducer horizon check:** Upslope `30°` ramp rising above $z_{\text{fish}}$ is illuminated in pure-LOS and blocked under `enforce_horizon=True`.
-7. **Output integrity & embargo:** Verifies `social_embargo: true`, `quad <= dual <= single_pass`, `horizon >= pure_LOS`, `r > 0.98` GMRT-vs-AusSeabed correlation, and valid GeoJSON features.
+7. **Output integrity & embargo:** Verifies `social_media_policy: true`, `quad <= dual <= single_pass`, `horizon >= pure_LOS`, `r > 0.98` GMRT-vs-AusSeabed correlation, and valid GeoJSON features.

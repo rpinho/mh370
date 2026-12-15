@@ -149,7 +149,7 @@ def test_results_json_integrity_and_embargo():
 
     with open(res_path) as f:
         data = json.load(f)
-    assert data["metadata"]["social_embargo"] is True
+    assert data["metadata"]["social_media_policy"] is True
 
     for tid in ["MH370-H01", "MH370-H02", "MH370-H03", "MH370-H04"]:
         assert tid in data["targets"]

@@ -132,7 +132,7 @@ def test_arc7_signed_distance_and_results_schema():
     res_path = WORK_DIR / "results.json"
     if res_path.exists():
         d = json.loads(res_path.read_text(encoding="utf-8"))
-        assert d["metadata"]["social_embargo"] is True
+        assert d["metadata"]["social_media_policy"] is True
         assert d["catalog_summary"]["n_cat5"] == 12
         assert d["catalog_summary"]["n_cat45"] == 39
         assert d["catalog_summary"]["n_total"] == 70

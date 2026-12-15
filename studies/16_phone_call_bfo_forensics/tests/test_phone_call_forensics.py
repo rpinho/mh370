@@ -82,6 +82,6 @@ def test_results_json_exists_and_embargoed() -> None:
     rpath = ROOT / "results.json"
     assert rpath.exists()
     data = json.loads(rpath.read_text())
-    assert "SOCIAL EMBARGO" in data["policy"]
+    assert "social-media posts" in data["policy"]
     assert "call1_1839_1841" in data
     assert "call2_2313_2315" in data

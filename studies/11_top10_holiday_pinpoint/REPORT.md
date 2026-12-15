@@ -88,4 +88,4 @@ Any target among **`MH370-H01`, `H02`, `H05`, `H06`, `H07`, `H08`, `H09`** that 
   - Negative control: flat abyssal plain with border `NaN` rows produces `0.000°` slope and exact flat-seabed `POD` (`0.90` ATSB / `0.92` AUV).
   - Positive control: synthetic `35.0°` planar ramp recovers `35.00° ± 0.05°` and collapses ATSB `POD < 0.01`, AUV `POD < 0.15`.
   - Exact 7th Arc signed distance sign (`+` East/SE, `-` West/NW, `< 0.1 NM` on-arc) and `σ = 10 NM` Gaussian prior values.
-  - Full schema, sorting, dual-hypothesis coverage, social-embargo metadata, and valid Polygon/MultiPolygon geometry consistency between `results.json` and `nci_iy57_check_targets.geojson`.
+  - Full schema, sorting, dual-hypothesis coverage, social-media policy metadata, and valid Polygon/MultiPolygon geometry consistency between `results.json` and `nci_iy57_check_targets.geojson`.

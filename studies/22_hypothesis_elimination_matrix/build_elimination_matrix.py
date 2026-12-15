@@ -925,7 +925,7 @@ def build_matrix(d: Dict[str, Any]) -> Dict[str, Any]:
         h["tally"] = counts
 
     return {
-        "embargo": "HARD MH370 SOCIAL EMBARGO — STRICTLY LOCAL AND PRIVATE RESEARCH ONLY.",
+        "embargo": "no social-media posts about MH370 until the owner's go-ahead",
         "generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "upstream_sources_loaded": sorted(list(d.keys())),
         "auxiliary_context": {
@@ -952,7 +952,7 @@ def render_report(res: Dict[str, Any]) -> str:
     """Render publication-grade (strictly private!) REPORT.md with the 9x9 Elimination Matrix."""
     lines: List[str] = []
     lines.append("> [!CAUTION]")
-    lines.append("> **HARD MH370 SOCIAL EMBARGO — STRICTLY LOCAL AND PRIVATE RESEARCH ONLY.**")
+    lines.append("> **No social-media posts about MH370 until the owner's go-ahead.**")
     lines.append("> ZERO X/social posts, ZERO external emails/outreach, ZERO GitHub pushes, ZERO Zenodo uploads.")
     lines.append("")
     lines.append("# MH370 Comprehensive Alternative-Hypothesis Falsification Matrix (9 Hypotheses × 9 Independent Physical Constraints)")

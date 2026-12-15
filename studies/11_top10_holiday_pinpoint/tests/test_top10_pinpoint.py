@@ -85,8 +85,8 @@ def test_results_and_geojson_consistency():
     res = json.loads(res_path.read_text(encoding="utf-8"))
     geo = json.loads(geo_path.read_text(encoding="utf-8"))
 
-    assert "EMBARGO" in res["metadata"]["social_embargo"]
-    assert "EMBARGO" in geo["metadata"]["social_embargo"]
+    assert "social-media posts" in res["metadata"]["social_media_policy"]
+    assert "social-media posts" in geo["metadata"]["social_media_policy"]
 
     top10 = res["top10_targets"]
     feats = geo["features"]

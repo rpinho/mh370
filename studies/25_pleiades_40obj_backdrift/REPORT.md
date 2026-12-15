@@ -90,4 +90,4 @@ Across the entire `(windage ∈ [0.0%, 2.0%], leeway ∈ {0°, -15°})` grid (Pr
   3. Southern Hemisphere `-15°` leeway left-of-downwind cross-product sign check.
   4. Deterministic 15.153-day forward-then-backward RK2 time-reversal recovery (`< 0.5 km`).
   5. Pure-diffusion zero-velocity Fickian variance match ($\sigma = \sqrt{2 K_h T}$).
-  6. Exact 7th-Arc signed distance sign/magnitude + `results.json` schema and `social_embargo: true` verification.
+  6. Exact 7th-Arc signed distance sign/magnitude + `results.json` schema and `social_media_policy: true` verification.

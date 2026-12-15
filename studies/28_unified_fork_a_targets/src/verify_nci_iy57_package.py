@@ -569,7 +569,7 @@ def verify_against_nci(
     return {
         "metadata": {
             "nci_ticket": "pending NCI `iy57` data request",
-            "social_embargo": "HARD MH370 SOCIAL EMBARGO — STRICTLY LOCAL & PRIVATE RESEARCH ONLY",
+            "social_media_policy": "no social-media posts about MH370 until the owner's go-ahead",
             "verified_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "targets_checked": len(rows),
             "confirmed_nci_holidays": confirmed_holidays,

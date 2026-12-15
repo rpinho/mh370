@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "MH370 Top 10 Steep-Slope Sonar Holiday Pinpoint & Multi-Constraint Dossier",
-    "social_embargo": "HARD EMBARGO: STRICTLY LOCAL & PRIVATE",
+    "social_media_policy": "no social-media posts about MH370 until the owner's go-ahead",
     "nci_ticket": "pending NCI `iy57` data request (NCI iy57 Phase 2 sonar holiday polygons)",
     "scoring_formula": "sum_pixels(area_km2 * (1 - POD_post_armada) * exp(-d_arc_nm^2 / (2 * 10^2)) * P_barnacle_drift_ens(lat))",
     "thresholds": {

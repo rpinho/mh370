@@ -8,7 +8,7 @@
     }
   },
   "metadata": {
-    "social_embargo": "HARD EMBARGO: STRICTLY LOCAL & PRIVATE",
+    "social_media_policy": "no social-media posts about MH370 until the owner's go-ahead",
     "purpose": "Immediate GIS polygon intersection against NCI iy57 Phase 2 sonar holiday polygons (pending NCI `iy57` data request)",
     "constraints": {
       "max_arc_offset_nm": 20.0,

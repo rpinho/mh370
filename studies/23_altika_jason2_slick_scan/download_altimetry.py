@@ -4,7 +4,7 @@ NetCDF passes intersecting the MH370 7th Arc corridor (28S-40S, 85E-102E) for
 2014-03-01 through 2014-03-12 (placebo: Mar 1-7; event: Mar 8-12).
 
 Zero synthetic data is generated or used anywhere in this pipeline.
-All outputs remain strictly local and private.
+No social-media posts about MH370 until the owner's go-ahead.
 """
 
 from __future__ import annotations

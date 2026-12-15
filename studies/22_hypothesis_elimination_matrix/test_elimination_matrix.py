@@ -126,7 +126,7 @@ def test_outputs_and_embargo_banner():
     assert json_path.exists()
     assert report_path.exists()
     data = json.loads(json_path.read_text(encoding="utf-8"))
-    assert "EMBARGO" in data["embargo"]
+    assert "social-media posts" in data["embargo"]
     report_txt = report_path.read_text(encoding="utf-8")
-    assert "HARD MH370 SOCIAL EMBARGO" in report_txt
+    assert "No social-media posts about MH370" in report_txt
     assert "H-A" in report_txt and "H-I" in report_txt

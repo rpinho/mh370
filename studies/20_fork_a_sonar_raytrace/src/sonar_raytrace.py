@@ -1,6 +1,6 @@
 """3D Geometric Side-Scan Sonar (SSS) Line-of-Sight Ray-Tracing Engine.
 
-Strictly local/private MH370 Wave 3 Worker 6 analysis over real GMRT v4.5.1
+MH370 Wave 3 Worker 6 analysis over real GMRT v4.5.1
 (~50 m / 100 m) multibeam bathymetry and local AusSeabed (~150-200 m) GeoTIFFs
 for Top-4 Fork A targets (MH370-H01..H04).
 

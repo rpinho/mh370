@@ -128,7 +128,7 @@ def test_results_json_and_outputs_exist() -> None:
     res_path = BASE_DIR / "results.json"
     assert res_path.exists(), "results.json must exist"
     data = json.loads(res_path.read_text())
-    assert data["metadata"]["social_embargo"] == "HARD_LOCAL_PRIVATE_ONLY"
+    assert data["metadata"]["social_media_policy"] == "no social-media posts about MH370 until the owner's go-ahead"
     assert len(data["pass_results"]) == 12
     ev_passes = [p for p in data["pass_results"] if p["group"] == "event"]
     pl_passes = [p for p in data["pass_results"] if p["group"] == "placebo"]

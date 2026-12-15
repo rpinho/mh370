@@ -33,7 +33,7 @@ def build_results_json(base_dir: Path = BASE_DIR) -> dict:
 
     results = {
         "audit_id": "26_infrasound_gpstec_audit",
-        "embargo": "HARD_MH370_SOCIAL_EMBARGO_LOCAL_ONLY",
+        "embargo": "no social-media posts about MH370 until the owner's go-ahead",
         "event_utc": "2014-03-08T00:19:29Z",
         "reference_7th_arc_point": {"lat": -34.4, "lon": 93.8},
         "verdict": {

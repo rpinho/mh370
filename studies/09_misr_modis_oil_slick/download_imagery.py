@@ -3,7 +3,7 @@
 and audit March 8-10, 2014 MODIS / VIIRS / MISR granules along the MH370 7th Arc.
 
 Zero synthetic imagery is generated or used anywhere in this pipeline.
-All outputs remain strictly local and private.
+No social-media posts about MH370 until the owner's go-ahead.
 """
 
 from __future__ import annotations

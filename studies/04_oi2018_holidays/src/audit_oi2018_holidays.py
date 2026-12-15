@@ -656,7 +656,7 @@ def run_audit() -> Dict[str, Any]:
     results = {
         "metadata": {
             "title": "MH370 2018 Ocean Infinity AUV Coverage Gaps & Terrain-Holiday Audit (25S-39.5S, +/-40 NM)",
-            "social_embargo": "HARD EMBARGO: STRICTLY LOCAL & PRIVATE",
+            "social_media_policy": "no social-media posts about MH370 until the owner's go-ahead",
             "corridor_lat_range": [-39.5, -25.0],
             "corridor_half_width_nm": CORRIDOR_HALF_WIDTH_NM,
             "bathy_source": "GMRT GridServer resolution=med (~200 m native grid, incorporating GA Phase 1/2 multibeam + GEBCO/SRTM15+)",

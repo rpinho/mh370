@@ -22,7 +22,7 @@ def run_all(output_json: Path | None = None) -> dict:
     )
 
     out = {
-        "policy": "HARD MH370 SOCIAL EMBARGO - LOCAL PRIVATE OUTPUT ONLY",
+        "policy": "no social-media posts about MH370 until the owner's go-ahead",
         "delta_f0_calibration": df0_cal,
         "ocxo_1825_calibration": ocxo_cal,
         "bayesian_0019_baseline": baseline,

@@ -26,7 +26,7 @@ def results() -> dict:
 
 
 def test_embargo_and_schema(results: dict) -> None:
-    assert "SOCIAL EMBARGO" in results["embargo"]
+    assert "social-media posts" in results["embargo"]
     for k in (
         "executive_verdict",
         "pillar1_terrain_and_provenance",

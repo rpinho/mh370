@@ -130,7 +130,7 @@ def test_geojson_and_embargo_compliance():
         gj = json.load(f)
     assert gj["type"] == "FeatureCollection"
     assert len(gj["features"]) == 45
-    assert "SOCIAL EMBARGO" in gj["metadata"]["social_embargo"]
+    assert "social-media posts" in gj["metadata"]["social_media_policy"]
     assert gj["metadata"]["nci_ticket"] == "pending NCI `iy57` data request"
 
     # The public REPORT.md carries no embargo banner (removed at release), so

@@ -657,7 +657,7 @@ def analyze_all() -> dict[str, Any]:
     results = {
         "metadata": {
             "study": "MH370 Wave 2 Worker 1: March 8-10, 2014 MODIS 250 m + MISR 275 m Sun-Glint Oil-Slick Scan",
-            "social_embargo": "HARD_LOCAL_PRIVATE_ONLY",
+            "social_media_policy": "no social-media posts about MH370 until the owner's go-ahead",
             "bbox_lat_lon": [BBOX_LAT_MIN, BBOX_LON_MIN, BBOX_LAT_MAX, BBOX_LON_MAX],
             "resolution_deg_per_px": (BBOX_LON_MAX - BBOX_LON_MIN) / IMG_WIDTH,
             "mean_pixel_area_km2": round(float(np.mean(px_area_km2)), 5),
