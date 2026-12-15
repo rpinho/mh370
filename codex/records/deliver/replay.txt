@@ -1,0 +1,31 @@
+{'site': 'A', 'lon': 92.69278, 'lat': -34.81045, 'cell_offset_m': 55.42, 'dx_m': 123.29, 'dy_m': 122.73, 'depth_m': 4105.69, 'horn_deg': 0.84, 'coarse_deg': 1.53, 'phase2_km': 1.981, 'plusWFS_km': 1.981, 'DT_km': 2.036, 'DH_km': '', 'PH_km': 2.024}
+{'site': 'A', 'layer': 'image', 'connection': 'open', 'open5': 20, 'open10': 4, 'open20': 2}
+{'site': 'A', 'layer': 'plusWFS', 'connection': 'closed', 'open5': 9, 'open10': 0, 'open20': 0}
+{'site': 'B', 'lon': 92.70389, 'lat': -34.81773, 'cell_offset_m': 36.07, 'dx_m': 123.28, 'dy_m': 122.72, 'depth_m': 4082.11, 'horn_deg': 1.38, 'coarse_deg': 0.5, 'phase2_km': 1.011, 'plusWFS_km': 1.007, 'DT_km': 1.016, 'DH_km': '', 'PH_km': 1.007}
+{'site': 'B', 'layer': 'image', 'connection': 'open', 'open5': 20, 'open10': 5, 'open20': 2}
+{'site': 'B', 'layer': 'plusWFS', 'connection': 'closed', 'open5': 10, 'open10': 0, 'open20': 0}
+{'site': 'C', 'lon': 92.62271, 'lat': -34.78569, 'cell_offset_m': 56.55, 'dx_m': 123.33, 'dy_m': 122.77, 'depth_m': 4272.52, 'horn_deg': 5.15, 'coarse_deg': 2.47, 'phase2_km': 2.197, 'plusWFS_km': 2.197, 'DT_km': 2.229, 'DH_km': '', 'PH_km': 8.437}
+{'site': 'C', 'layer': 'image', 'connection': 'open', 'open5': 46, 'open10': 40, 'open20': 38}
+{'site': 'C', 'layer': 'plusWFS', 'connection': 'open', 'open5': 46, 'open10': 40, 'open20': 32}
+{'site': 'A_N', 'lon': 92.69278, 'lat': -34.720308, 'cell_offset_m': 59.8, 'dx_m': 123.43, 'dy_m': 122.87, 'depth_m': 4283.38, 'horn_deg': 6.23, 'coarse_deg': 3.95, 'phase2_km': 3.114, 'plusWFS_km': 2.026, 'DT_km': 3.23, 'DH_km': '', 'PH_km': 2.026}
+{'site': 'A_E', 'lon': 92.802072, 'lat': -34.810401, 'cell_offset_m': 40.97, 'dx_m': 123.29, 'dy_m': 122.73, 'depth_m': 4266.34, 'horn_deg': 1.95, 'coarse_deg': 3.63, 'phase2_km': 0.041, 'plusWFS_km': 0.041, 'DT_km': 0.041, 'DH_km': '', 'PH_km': 0.041}
+{'site': 'A_S', 'lon': 92.69278, 'lat': -34.90059, 'cell_offset_m': 62.76, 'dx_m': 123.16, 'dy_m': 122.6, 'depth_m': 4327.72, 'horn_deg': 13.32, 'coarse_deg': 8.48, 'phase2_km': 0.063, 'plusWFS_km': 0.063, 'DT_km': 0.063, 'DH_km': '', 'PH_km': 2.022}
+{'site': 'A_W', 'lon': 92.583488, 'lat': -34.810401, 'cell_offset_m': 61.25, 'dx_m': 123.29, 'dy_m': 122.73, 'depth_m': 4311.25, 'horn_deg': 13.06, 'coarse_deg': 5.38, 'phase2_km': 2.556, 'plusWFS_km': 2.556, 'DT_km': 2.644, 'DH_km': '', 'PH_km': 12.024}
+{'site': 'W', 'lon': 91.24056, 'lat': -35.69682, 'cell_offset_m': 37.78, 'dx_m': 121.96, 'dy_m': 121.42, 'depth_m': 4007.79, 'horn_deg': 1.58, 'coarse_deg': 2.54, 'phase2_km': 6.702, 'plusWFS_km': 6.702, 'DT_km': 6.746, 'DH_km': '', 'PH_km': ''}
+{'site': 'W', 'layer': 'image', 'connection': 'open', 'open5': 72, 'open10': 49, 'open20': 28}
+{'site': 'W', 'layer': 'plusWFS', 'connection': 'open', 'open5': 72, 'open10': 49, 'open20': 28}
+{'site': 'W_N', 'lon': 91.24056, 'lat': -35.606691, 'cell_offset_m': 53.27, 'dx_m': 122.09, 'dy_m': 121.55, 'depth_m': 4027.12, 'horn_deg': 2.15, 'coarse_deg': 1.39, 'phase2_km': 14.37, 'plusWFS_km': 14.34, 'DT_km': 14.34, 'DH_km': '', 'PH_km': ''}
+{'site': 'W_E', 'lon': 91.351048, 'lat': -35.696769, 'cell_offset_m': 42.99, 'dx_m': 121.96, 'dy_m': 121.42, 'depth_m': 3879.52, 'horn_deg': 13.28, 'coarse_deg': 3.11, 'phase2_km': 0.308, 'plusWFS_km': 0.308, 'DT_km': 0.308, 'DH_km': '', 'PH_km': ''}
+{'site': 'W_S', 'lon': 91.24056, 'lat': -35.786947, 'cell_offset_m': 24.35, 'dx_m': 121.82, 'dy_m': 121.28, 'depth_m': 3909.72, 'horn_deg': 2.56, 'coarse_deg': 0.19, 'phase2_km': 0.024, 'plusWFS_km': 0.024, 'DT_km': 0.024, 'DH_km': '', 'PH_km': ''}
+{'site': 'W_W', 'lon': 91.130072, 'lat': -35.696769, 'cell_offset_m': 42.62, 'dx_m': 121.96, 'dy_m': 121.42, 'depth_m': 3455.46, 'horn_deg': 1.18, 'coarse_deg': 2.78, 'phase2_km': 3.642, 'plusWFS_km': 3.642, 'DT_km': 3.662, 'DH_km': '', 'PH_km': ''}
+{'site': 'SE', 'lon': 92.435, 'lat': -35.87045, 'cell_offset_m': 62.58, 'dx_m': 121.69, 'dy_m': 121.15, 'depth_m': 4182.26, 'horn_deg': 11.98, 'coarse_deg': 6.19, 'phase2_km': 5.679, 'plusWFS_km': 5.679, 'DT_km': 5.708, 'DH_km': 10.978, 'PH_km': ''}
+{'site': 'SE', 'layer': 'image', 'connection': 'open', 'open5': 72, 'open10': 27, 'open20': 12}
+{'site': 'SE', 'layer': 'plusWFS', 'connection': 'open', 'open5': 72, 'open10': 27, 'open20': 8}
+{'site': 'SE_N', 'lon': 92.435, 'lat': -35.780324, 'cell_offset_m': 35.41, 'dx_m': 121.83, 'dy_m': 121.29, 'depth_m': 3055.13, 'horn_deg': 10.05, 'coarse_deg': 7.21, 'phase2_km': 0.035, 'plusWFS_km': 0.035, 'DT_km': 0.035, 'DH_km': 0.98, 'PH_km': ''}
+{'site': 'SE_E', 'lon': 92.545729, 'lat': -35.870399, 'cell_offset_m': 80.31, 'dx_m': 121.69, 'dy_m': 121.15, 'depth_m': 4042.58, 'horn_deg': 1.34, 'coarse_deg': 1.22, 'phase2_km': 0.08, 'plusWFS_km': 0.08, 'DT_km': 0.08, 'DH_km': 11.505, 'PH_km': ''}
+{'site': 'SE_S', 'lon': 92.435, 'lat': -35.960575, 'cell_offset_m': 38.8, 'dx_m': 121.55, 'dy_m': 121.02, 'depth_m': 3957.16, 'horn_deg': 3.82, 'coarse_deg': 0.58, 'phase2_km': 0.039, 'plusWFS_km': 0.039, 'DT_km': 0.039, 'DH_km': 20.921, 'PH_km': ''}
+{'site': 'SE_W', 'lon': 92.324271, 'lat': -35.870399, 'cell_offset_m': 59.49, 'dx_m': 121.69, 'dy_m': 121.15, 'depth_m': 4031.61, 'horn_deg': 2.08, 'coarse_deg': 0.57, 'phase2_km': 0.059, 'plusWFS_km': 0.059, 'DT_km': 0.059, 'DH_km': 10.386, 'PH_km': ''}
+Correct gradients on a 13% test plane and all finite Sobel cross-checks
+GoPhoenix image nearest m 17310.1 count within 10 km 0
+GoPhoenix WFS nearest m 2000.0 count within 10 km 73568
+Complete one-kilometre samples and connectivity checks passed

@@ -1,0 +1,5 @@
+# Wreck 4 location diagnostic
+
+After inspecting the predeclared controls, GA's annotated JPEG and an exploratory view around +80 m east, +65 m north, a possible registration issue emerged. The JPEG label reports no discernible height, with a thin bright return northeast of its contact marker in the displayed frame. A similar mark appears around the same offset on both public products. This check is exploratory, motivated by the visible agreement, excluded from the primary pass criterion.
+
+Take marker (673,364), object (804,255), scale 0.603 m/px and axis bearing 141.1° as read from the published JPEG and earlier scale check. Assume north up and that the label marker is the catalog position. Apply no fitted shifts. Compare mean standardized display residual inside a 40 × 10 m rectangle with parallel flanks 10–20 m on each side, same length. Repeat over interval 0.574–0.651 m/pixel. Rotate the entire template through all whole degrees around the marker, omitting placements with missing support, to give context for each contrast. Report the zero-angle values before rotations. This cannot establish registration, a calibrated intensity response or a shadow.

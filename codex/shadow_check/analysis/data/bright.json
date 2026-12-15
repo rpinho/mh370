@@ -1,0 +1,303 @@
+{
+  "Web_FD0003": {
+    "meta": {
+      "CONTACT_RE": "FD0003_3R_AUV",
+      "CONTACT_DE": "Two bright contacts approx. 70m apart  look very similar to test target responses.  Some rock nearby but not in immediate vicinity.",
+      "HEADING_D": 51.2
+    },
+    "lon": 90.3359228277047,
+    "lat": -36.8255504062237,
+    "col": 24606,
+    "row": 19993,
+    "file": "Web_FD0003.png",
+    "sha": "1cc89e04579931253cbb929e91da1e45325a4d05be8e83ebdf2ae6cfe1b31f23",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R19993C24606.png"
+  },
+  "Web_FD0006": {
+    "meta": {
+      "CONTACT_RE": "FD0006",
+      "CONTACT_DE": "Small bright spot in otherwise featureless seabed  imaged on several pings  could be artificial feature.",
+      "HEADING_D": 51.3
+    },
+    "lon": 90.637597695228,
+    "lat": -36.6265048752288,
+    "col": 24634,
+    "row": 19971,
+    "file": "Web_FD0006.png",
+    "sha": "2d8c81c032e6853eddfa7a9e87001c760a8f7ca1f9fac41bb08bccde572d1b0f",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R19971C24634.png"
+  },
+  "Web_FD0146": {
+    "meta": {
+      "CONTACT_RE": "FD0146",
+      "CONTACT_DE": "Several bright contacts, close to SHIPWRECK#4",
+      "HEADING_D": 224.9
+    },
+    "lon": 92.3307146673045,
+    "lat": -35.5571405056836,
+    "col": 24788,
+    "row": 19850,
+    "file": "Web_FD0146.png",
+    "sha": "650c721ac8c2ce6ce60baa7e4aec07e4d6e50a675c393555be787d1d840434dd",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R19850C24788.png"
+  },
+  "Web_FD0151": {
+    "meta": {
+      "CONTACT_RE": "FD0151_2R_AUV",
+      "CONTACT_DE": "Cluster of bright and duller contacts, 40 to 80 m apart",
+      "HEADING_D": 233.3
+    },
+    "lon": 89.1891288305363,
+    "lat": -37.6327093080078,
+    "col": 24502,
+    "row": 20086,
+    "file": "Web_FD0151.png",
+    "sha": "521e7578dedc015c86b1aaa216e3917a5150b92615cc513c78a801c946809e54",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R20086C24502.png"
+  },
+  "Web_FE0002": {
+    "meta": {
+      "CONTACT_RE": "FE0002_3R_AUV2",
+      "CONTACT_DE": "Very bright contact, more than one sample wide",
+      "HEADING_D": 50.6
+    },
+    "lon": 88.4992924173354,
+    "lat": -37.8713583824793,
+    "col": 24439,
+    "row": 20113,
+    "file": "Web_FE0002.png",
+    "sha": "8e063e972209a6121add6f9baed0e7705dbc600937fdbe5ee4ead078f9c88a65",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R20113C24439.png"
+  },
+  "Web_FE0005": {
+    "meta": {
+      "CONTACT_RE": "FE0005_Rev2_ROV",
+      "CONTACT_DE": "OIL DRUM - Isolated, very bright contact",
+      "CONTACT_WI": 0,
+      "CONTACT_LE": 16.83,
+      "CONTACT_HE": 0,
+      "CONTACT_SH": 0,
+      "RANGE_CONT": 691.49,
+      "FISH_HEIGH": 112.23,
+      "HEADING_D": 231.4,
+      "PING_NO": 28397
+    },
+    "lon": 89.6588158966088,
+    "lat": -37.1631616415888,
+    "col": 24544,
+    "row": 20032,
+    "file": "Web_FE0005.png",
+    "sha": "01cb3ffb4edfbec261754769d59b8776898eddd68fcec9c0bbd189bd74f2e61c",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R20032C24544.png"
+  },
+  "Web_FE0013": {
+    "meta": {
+      "CONTACT_RE": "FE0013_3R_AUV2",
+      "CONTACT_DE": "Very faint but bright cluster of contacts on seemingly featureless terrain",
+      "HEADING_D": 236.5
+    },
+    "lon": 88.1291599978976,
+    "lat": -38.37648152308,
+    "col": 24405,
+    "row": 20172,
+    "file": "Web_FE0013.png",
+    "sha": "0588078b93b7784d97c78d7d94c4be0c98bf67c46a40e1361b15b0b865f42e6f",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R20172C24405.png"
+  },
+  "Web_FE0019": {
+    "meta": {
+      "CONTACT_RE": "FE0019_FS0055_FS0057_1R_AUV_DJ-008",
+      "CONTACT_DE": "Large cluster of small bright contacts on seemingly flat terrain. Appears to follow strike of a very low ridge so probably outcropping rocks",
+      "CONTACT_WI": 0,
+      "CONTACT_LE": 14.91,
+      "CONTACT_HE": 0,
+      "CONTACT_SH": 0,
+      "RANGE_CONT": 428.51,
+      "FISH_HEIGH": 136.99,
+      "HEADING_D": 54.1,
+      "PING_NO": 630676
+    },
+    "lon": 89.3849749487381,
+    "lat": -37.6720071450658,
+    "col": 24520,
+    "row": 20090,
+    "file": "Web_FE0019.png",
+    "sha": "24c61d9d80ec0d94510909d545ec13db2e6e93d82e623d5ae6b827b0bfd176f1",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R20090C24520.png"
+  },
+  "Web_FD0215": {
+    "meta": {
+      "CONTACT_RE": "FD0215_2R_AUV",
+      "CONTACT_DE": "Cluster of small bright contacts at the base of a ridge",
+      "HEADING_D": 235.2919926
+    },
+    "lon": 88.6264716421173,
+    "lat": -37.6256722746074,
+    "col": 24450,
+    "row": 20085,
+    "file": "Web_FD0215.png",
+    "sha": "4e9da964ec9e9cb25306accd38944fe9ae0ce04d8cb3aadf8da0aa0ceef0548c",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R20085C24450.png"
+  },
+  "Web_FE0072": {
+    "meta": {
+      "CONTACT_RE": "FE0072_2R_AUV2",
+      "CONTACT_DE": "Large cluster of small bright contacts on slope of a volcano. Most likely rocks  but don't look the same as the adjacent rock outcrops.",
+      "HEADING_D": 235.0167972
+    },
+    "lon": 88.9665223335111,
+    "lat": -38.1323480061751,
+    "col": 24481,
+    "row": 20143,
+    "file": "Web_FE0072.png",
+    "sha": "29b2c7525c91004e2b16fa04c938f8ca6bbcae9d9b6205248b7d167e4c22d41e",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R20143C24481.png"
+  },
+  "Web_FE0090": {
+    "meta": {
+      "CONTACT_RE": "FE0090_ROV",
+      "CONTACT_DE": "STEEL CABLE - Very large  uniform   bright  isolated contact on seemingly flat seabed. Too large to be a sea container.",
+      "CONTACT_WI": 13.19984854,
+      "CONTACT_LE": 27.48562101,
+      "CONTACT_HE": 0,
+      "CONTACT_SH": 0,
+      "RANGE_CONT": 927.1513589,
+      "FISH_HEIGH": 159.5,
+      "HEADING_D": 234.3851523,
+      "PING_NO": 19384
+    },
+    "lon": 90.1558545873618,
+    "lat": -37.4944628143194,
+    "col": 24590,
+    "row": 20070,
+    "file": "Web_FE0090.png",
+    "sha": "bd86bb0fb817b407a7364d32f47f377954caee141d9e63b4d5ccc1f1c3ca12b9",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R20070C24590.png"
+  },
+  "Web_FE0104": {
+    "meta": {
+      "CONTACT_RE": "FE0104_2R_AUV2",
+      "CONTACT_DE": "Cluster of bright contacts at base of escarpment and near several bright singular contacts. Possibly rocky debris from debris flow.",
+      "HEADING_D": 214.3089803
+    },
+    "lon": 88.5713119528451,
+    "lat": -37.573497584411,
+    "col": 24445,
+    "row": 20079,
+    "file": "Web_FE0104.png",
+    "sha": "db008db528c01a1ac9a3805527ae917642d33794d0f3d03fe63d9b99d7374d3b",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R20079C24445.png"
+  },
+  "Web_FE0115": {
+    "meta": {
+      "CONTACT_RE": "FE0115",
+      "CONTACT_DE": "Large bright cluster of small contacts  distributed in unusual circular shaped feature. Seabed appears flat  however in close proximity to certain outcrop. Could be a rocky subcrop.",
+      "HEADING_D": 51.51614676
+    },
+    "lon": 91.414721009809,
+    "lat": -36.6739450550431,
+    "col": 24704,
+    "row": 19976,
+    "file": "Web_FE0115.png",
+    "sha": "6ae99283cc0a4e6d47a6f43ed1dbfb59e431e684da966e53fa50311dd0112e26",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R19976C24704.png"
+  },
+  "Web_FD0289": {
+    "meta": {
+      "CONTACT_RE": "FD0289_3R_AUV",
+      "CONTACT_DE": "A number of very bright contacts but close to rock outcrops",
+      "HEADING_D": 50.4411163
+    },
+    "lon": 92.4675310185092,
+    "lat": -35.0833597427226,
+    "col": 24800,
+    "row": 19797,
+    "file": "Web_FD0289.png",
+    "sha": "e007a01f07bc62defc58144ef6cc9dd5715e433a315b137b5a354abf526ae9b8",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R19797C24800.png"
+  },
+  "Web_FD0292": {
+    "meta": {
+      "CONTACT_RE": "FD0292_ROV",
+      "CONTACT_DE": "GEOLOGY - Large area of bright contacts scattered over approx 150m x 100m. Partially obscured by a shadow  at the base of a small depression.",
+      "CONTACT_WI": 0,
+      "CONTACT_LE": 98.48062907,
+      "CONTACT_HE": 0,
+      "CONTACT_SH": 0,
+      "RANGE_CONT": 491.256499,
+      "FISH_HEIGH": 141.2168291,
+      "HEADING_D": 51.79341638,
+      "PING_NO": 681632
+    },
+    "lon": 91.237072573483,
+    "lat": -36.0162799319624,
+    "col": 24688,
+    "row": 19902,
+    "file": "Web_FD0292.png",
+    "sha": "3135719a57d9f4e36b377bcc32a13762cc72e5381a8e0b27be9ed3943211d4e0",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R19902C24688.png"
+  },
+  "Web_HH0024": {
+    "meta": {
+      "CONTACT_RE": "HH0024",
+      "CONTACT_DE": "Some very bright and unusually angular contacts on very rocky seabed. Probably rock outcrops, however the V shaped contacts are unusual. Contacts vary in size from about 2 metres to 5 metres.",
+      "HEADING_D": 177.509
+    },
+    "lon": 87.2327780285535,
+    "lat": -39.3940433398096,
+    "col": 24324,
+    "row": 20291,
+    "file": "Web_HH0024.png",
+    "sha": "9e14f72938f14340a475703dd33e3a74463918414f85956faebcb9852e98cff7",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R20291C24324.png"
+  },
+  "Web_FD0309": {
+    "meta": {
+      "CONTACT_RE": "FD0309",
+      "CONTACT_DE": "Large bright contact with shadow surrounded by smaller bright contacts to the NE. Larger contact lies on relatively flat terrain  however the smaller contacts are in close proximity to a ridge  therefore could be rocky debris.",
+      "CONTACT_WI": 31.0733442,
+      "CONTACT_LE": 28.90028976,
+      "CONTACT_HE": 0,
+      "CONTACT_SH": 0,
+      "RANGE_CONT": 426.7031127,
+      "FISH_HEIGH": 156.7700043,
+      "HEADING_D": 239.4692393,
+      "PING_NO": 989981
+    },
+    "lon": 85.4389163507292,
+    "lat": -39.29132869788,
+    "col": 24160,
+    "row": 20278,
+    "file": "Web_FD0309.png",
+    "sha": "6ae96af0e3d857840f7c377d650a962dfb20cc6d369ed02ff1bd96f14db4fa63",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R20278C24160.png"
+  },
+  "Web_FE0194": {
+    "meta": {
+      "CONTACT_RE": "FE0194",
+      "CONTACT_DE": "Scattering of bright contacts near very large bright contacts with associated shadows. Larger contacts are varied in shape and size and appear on apparently flat seabed.",
+      "HEADING_D": 49.88584965
+    },
+    "lon": 92.7710169901882,
+    "lat": -34.6815671546847,
+    "col": 24828,
+    "row": 19753,
+    "file": "Web_FE0194.png",
+    "sha": "d552c30f8749456358134eaf67f0b14a189c476a18787082c3299b945d2562a6",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R19753C24828.png"
+  },
+  "Web_FE0196": {
+    "meta": {
+      "CONTACT_RE": "FE0196",
+      "CONTACT_DE": "Large bright ovoid shaped contact in nadir region.Appears distorted in SSS imagery however in backscatter&multibeam data it appears as a long narrow object with no discernible expression on the multibeam bathymetry Not consistent with surrounding geology",
+      "HEADING_D": 50.71040065
+    },
+    "lon": 92.7915424851384,
+    "lat": -34.7605046623559,
+    "col": 24830,
+    "row": 19762,
+    "file": "Web_FE0196.png",
+    "sha": "e921fb8a712c5bf19cadadec383f2bfe09db1b8af3371dc21c1fc5f918f193ef",
+    "url": "https://mh370-tiles.ausseabed.gov.au/MH370_Phase2_5m_WGS84/L15R19762C24830.png"
+  }
+}

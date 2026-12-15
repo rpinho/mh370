@@ -1,0 +1,44 @@
+0 (b'PK\x03\x04', 20, 2056, 8, 47375, 21646, 0, 0, 0, 74, 0) b'Autonomous_Underwater_Vehicle_Side_Scan_Sonar_2015-2017_5m_Unknown_cog.tif'
+b'II+\x00\x08\x00\x00\x00\xc8\x00\x00\x00\x00\x00\x00\x00GDAL_STRUCTURAL_METADATA_SIZE=000140 bytes\nL' 17185369
+1 (b'PK\x03\x04', 20, 2056, 8, 47121, 21646, 0, 0, 0, 53, 0) b'Deep_Tow_Side_Scan_Sonar_2014-2016_5m_Unknown_cog.tif'
+b'II+\x00\x08\x00\x00\x00\xc8\x00\x00\x00\x00\x00\x00\x00GDAL_STRUCTURAL_METADATA_SIZE=000140 bytes\nL' 61147409
+2 (b'PK\x03\x04', 20, 2056, 8, 47396, 21646, 0, 0, 0, 52, 0) b'DHJ_Synthetic_Aperture_Sonar_2016_5m_Unknown_cog.tif'
+b'II+\x00\x08\x00\x00\x00\xc8\x00\x00\x00\x00\x00\x00\x00GDAL_STRUCTURAL_METADATA_SIZE=000140 bytes\nL' 9108539
+3 (b'PK\x03\x04', 20, 2056, 8, 47393, 21646, 0, 0, 0, 63, 0) b'GoPhoenix_Synthetic_Aperture_Sonar_2014-2015_5m_Unknown_cog.tif'
+b'II+\x00\x08\x00\x00\x00\xc8\x00\x00\x00\x00\x00\x00\x00GDAL_STRUCTURAL_METADATA_SIZE=000140 bytes\nL' 13937261
+Vector hash bb045865ceda1357e43b84cccd8838bd1f3976baf67e6fc93a693007b26d6456
+samples 508464
+0 3215 227073
+1 23449 131075
+2 0 35446
+3 127713 66445
+{'region': 'W', 'threshold': 12, 'lon': np.float64(91.23984), 'lat': np.float64(-35.69694), 'votes': np.int64(15), 'km_GA': np.float64(6.732), 'km_OI_capped10': np.float64(6.721), 'km_min': np.float64(6.721), 'area0km': np.float64(184.056), 'area2km': np.float64(138.384), 'area3km': np.float64(93.986), 'area4km': np.float64(51.288), 'area5km': np.float64(18.058)}
+{'region': 'W', 'threshold': 14, 'lon': np.float64(91.23984), 'lat': np.float64(-35.69694), 'votes': np.int64(15), 'km_GA': np.float64(6.732), 'km_OI_capped10': np.float64(6.721), 'km_min': np.float64(6.721), 'area0km': np.float64(159.725), 'area2km': np.float64(121.931), 'area3km': np.float64(83.491), 'area4km': np.float64(46.624), 'area5km': np.float64(18.05)}
+{'region': 'C', 'threshold': 12, 'lon': np.float64(92.23039), 'lat': np.float64(-36.01962), 'votes': np.int64(14), 'km_GA': np.float64(5.687), 'km_OI_capped10': np.float64(9.239), 'km_min': np.float64(5.687), 'area0km': np.float64(111.565), 'area2km': np.float64(93.938), 'area3km': np.float64(74.546), 'area4km': np.float64(49.606), 'area5km': np.float64(20.206)}
+{'region': 'C', 'threshold': 14, 'lon': np.float64(92.23039), 'lat': np.float64(-36.01962), 'votes': np.int64(14), 'km_GA': np.float64(5.687), 'km_OI_capped10': np.float64(9.239), 'km_min': np.float64(5.687), 'area0km': np.float64(95.403), 'area2km': np.float64(77.776), 'area3km': np.float64(58.509), 'area4km': np.float64(36.554), 'area5km': np.float64(14.136)}
+{'region': 'E', 'threshold': 12, 'lon': np.float64(92.67128), 'lat': np.float64(-35.6972), 'votes': np.int64(14), 'km_GA': np.float64(5.661), 'km_OI_capped10': 10, 'km_min': np.float64(5.661), 'area0km': np.float64(83.736), 'area2km': np.float64(65.57), 'area3km': np.float64(50.509), 'area4km': np.float64(30.434), 'area5km': np.float64(11.629)}
+{'region': 'E', 'threshold': 14, 'lon': np.float64(92.67128), 'lat': np.float64(-35.6972), 'votes': np.int64(14), 'km_GA': np.float64(5.661), 'km_OI_capped10': 10, 'km_min': np.float64(5.661), 'area0km': np.float64(67.574), 'area2km': np.float64(49.408), 'area3km': np.float64(34.57), 'area4km': np.float64(17.555), 'area5km': np.float64(6.941)}
+dict_keys(['oi2018', 'oi2025zone', 'oi2025p1', 'oi2025p2', 'track2025p1', 'track2025p2', 'oi2025p0', 'track2025p0'])
+b0r1 91.24056 -35.69682
+{'target': 'b0r1', 'lon': 91.2406, 'lat': -35.6968, 'votes': 15.0, 'prior_ATSB': 4.3992, 'WFS_DeepTow': 6.7265, 'OI18': 6.6862, 'OI25': 95.3705, 'AUV': 17.2901, 'AUV_1km_pct': 0.0, 'AUV_2km_pct': 0.0, 'AUV_3km_pct': 0.0, 'AUV_5km_pct': 0.0, 'DeepTow': 6.6833, 'DeepTow_1km_pct': 0.0, 'DeepTow_2km_pct': 0.0, 'DeepTow_3km_pct': 0.0, 'DeepTow_5km_pct': 0.0, 'min_sonar': 6.6833, 'min_all': 6.6833}
+b0r2 91.99722 -36.185
+{'target': 'b0r2', 'lon': 91.9972, 'lat': -36.185, 'votes': 14.0, 'prior_ATSB': 3.1773, 'WFS_DeepTow': 5.6719, 'OI18': 80.5465, 'OI25': 8.3135, 'AUV': 11.0701, 'AUV_1km_pct': 0.0, 'AUV_2km_pct': 0.0, 'AUV_3km_pct': 0.0, 'AUV_5km_pct': 0.0, 'DeepTow': 5.6986, 'DeepTow_1km_pct': 0.0, 'DeepTow_2km_pct': 0.0, 'DeepTow_3km_pct': 0.0, 'DeepTow_5km_pct': 0.0, 'DHJ': 14.2744, 'DHJ_1km_pct': 0.0, 'DHJ_2km_pct': 0.0, 'DHJ_3km_pct': 0.0, 'DHJ_5km_pct': 0.0, 'min_sonar': 5.6986, 'min_all': 5.6986}
+b0r3 92.64389 -35.71682
+{'target': 'b0r3', 'lon': 92.6439, 'lat': -35.7168, 'votes': 14.0, 'prior_ATSB': 4.1004, 'WFS_DeepTow': 5.6404, 'OI18': 19.5266, 'OI25': 14.3734, 'AUV': 7.6226, 'AUV_1km_pct': 0.0, 'AUV_2km_pct': 0.0, 'AUV_3km_pct': 0.0, 'AUV_5km_pct': 0.0, 'DeepTow': 5.6876, 'DeepTow_1km_pct': 0.0, 'DeepTow_2km_pct': 0.0, 'DeepTow_3km_pct': 0.0, 'DeepTow_5km_pct': 0.0, 'min_sonar': 5.6876, 'min_all': 5.6876}
+b0r4 92.21278 -36.03227
+{'target': 'b0r4', 'lon': 92.2128, 'lat': -36.0323, 'votes': 14.0, 'prior_ATSB': 3.7614, 'WFS_DeepTow': 5.6718, 'OI18': 71.2649, 'OI25': 10.1398, 'AUV': 9.1408, 'AUV_1km_pct': 0.0, 'AUV_2km_pct': 0.0, 'AUV_3km_pct': 0.0, 'AUV_5km_pct': 0.0, 'DeepTow': 5.6855, 'DeepTow_1km_pct': 0.0, 'DeepTow_2km_pct': 0.0, 'DeepTow_3km_pct': 0.0, 'DeepTow_5km_pct': 0.0, 'min_sonar': 5.6855, 'min_all': 5.6855}
+b0r5 92.435 -35.87045
+{'target': 'b0r5', 'lon': 92.435, 'lat': -35.8704, 'votes': 14.0, 'prior_ATSB': 3.6402, 'WFS_DeepTow': 5.6846, 'OI18': 44.491, 'OI25': 19.0761, 'AUV': 5.6818, 'AUV_1km_pct': 0.0, 'AUV_2km_pct': 0.0, 'AUV_3km_pct': 0.0, 'AUV_5km_pct': 0.0, 'DeepTow': 5.6761, 'DeepTow_1km_pct': 0.0, 'DeepTow_2km_pct': 0.0, 'DeepTow_3km_pct': 0.0, 'DeepTow_5km_pct': 0.0, 'min_sonar': 5.6761, 'min_all': 5.6761}
+dict_keys(['oi2018', 'oi2025zone', 'oi2025p1', 'oi2025p2', 'track2025p1', 'track2025p2', 'oi2025p0', 'track2025p0'])
+W 91.25 -35.68
+{'target': 'W', 'lon': 91.25, 'lat': -35.68, 'votes': 15.0, 'prior_ATSB': 5.2028, 'WFS_DeepTow': 7.5759, 'OI18': 4.8701, 'OI25': 95.9164, 'AUV': 16.7352, 'AUV_1km_pct': 0.0, 'AUV_2km_pct': 0.0, 'AUV_3km_pct': 0.0, 'AUV_5km_pct': 0.0, 'DeepTow': 7.5471, 'DeepTow_1km_pct': 0.0, 'DeepTow_2km_pct': 0.0, 'DeepTow_3km_pct': 0.0, 'DeepTow_5km_pct': 0.0, 'min_sonar': 7.5471, 'min_all': 4.8701}
+W1 91.22 -35.68
+{'target': 'W1', 'lon': 91.22, 'lat': -35.68, 'votes': 15.0, 'prior_ATSB': 4.2465, 'WFS_DeepTow': 6.6763, 'OI18': 4.7203, 'OI25': 97.9937, 'AUV': 19.4018, 'AUV_1km_pct': 0.0, 'AUV_2km_pct': 0.0, 'AUV_3km_pct': 0.0, 'AUV_5km_pct': 0.0, 'DeepTow': 6.6289, 'DeepTow_1km_pct': 0.0, 'DeepTow_2km_pct': 0.0, 'DeepTow_3km_pct': 0.0, 'DeepTow_5km_pct': 0.0, 'min_sonar': 6.6289, 'min_all': 4.7203}
+W2 91.27 -35.68
+{'target': 'W2', 'lon': 91.27, 'lat': -35.68, 'votes': 15.0, 'prior_ATSB': 4.5295, 'WFS_DeepTow': 6.389, 'OI18': 4.9704, 'OI25': 94.5493, 'AUV': 14.9673, 'AUV_1km_pct': 0.0, 'AUV_2km_pct': 0.0, 'AUV_3km_pct': 0.0, 'AUV_5km_pct': 0.0, 'DeepTow': 6.3657, 'DeepTow_1km_pct': 0.0, 'DeepTow_2km_pct': 0.0, 'DeepTow_3km_pct': 0.0, 'DeepTow_5km_pct': 0.0, 'min_sonar': 6.3657, 'min_all': 4.9704}
+C 92.34 -35.94
+{'target': 'C', 'lon': 92.34, 'lat': -35.94, 'votes': 12.0, 'prior_ATSB': 4.2365, 'WFS_DeepTow': 5.5725, 'OI18': 55.9536, 'OI25': 11.0959, 'AUV': 11.2214, 'AUV_1km_pct': 0.0, 'AUV_2km_pct': 0.0, 'AUV_3km_pct': 0.0, 'AUV_5km_pct': 0.0, 'DeepTow': 5.5498, 'DeepTow_1km_pct': 0.0, 'DeepTow_2km_pct': 0.0, 'DeepTow_3km_pct': 0.0, 'DeepTow_5km_pct': 0.0, 'min_sonar': 5.5498, 'min_all': 5.5498}
+E 92.78 -35.61
+{'target': 'E', 'lon': 92.78, 'lat': -35.61, 'votes': 12.0, 'prior_ATSB': 3.7897, 'WFS_DeepTow': 5.1046, 'OI18': 4.9984, 'OI25': 12.3368, 'AUV': 15.3754, 'AUV_1km_pct': 0.0, 'AUV_2km_pct': 0.0, 'AUV_3km_pct': 0.0, 'AUV_5km_pct': 0.0, 'DeepTow': 5.0717, 'DeepTow_1km_pct': 0.0, 'DeepTow_2km_pct': 0.0, 'DeepTow_3km_pct': 0.0, 'DeepTow_5km_pct': 0.0, 'min_sonar': 5.0717, 'min_all': 4.9984}
+repair
+inside 426641

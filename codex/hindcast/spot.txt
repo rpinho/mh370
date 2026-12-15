@@ -1,0 +1,59 @@
+Dataset {
+    Grid {
+     ARRAY:
+        Int16 water_u[time = 2][depth = 1][lat = 2][lon = 2];
+     MAPS:
+        Float64 time[time = 2];
+        Float64 depth[depth = 1];
+        Float64 lat[lat = 2];
+        Float64 lon[lon = 2];
+    } water_u;
+    Grid {
+     ARRAY:
+        Int16 water_v[time = 2][depth = 1][lat = 2][lon = 2];
+     MAPS:
+        Float64 time[time = 2];
+        Float64 depth[depth = 1];
+        Float64 lat[lat = 2];
+        Float64 lon[lon = 2];
+    } water_v;
+} GLBv0.08/expt_53.X/data/2014;
+---------------------------------------------
+water_u.water_u[2][1][2][2]
+[0][0][0], -33, 146
+[0][0][1], 35, -182
+[1][0][0], -117, -19
+[1][0][1], 53, -110
+
+water_u.time[2]
+124320.0, 124503.0
+
+water_u.depth[1]
+0.0
+
+water_u.lat[2]
+-35.52000045776367, -33.599998474121094
+
+water_u.lon[2]
+92.239990234375, 98.8800048828125
+
+
+water_v.water_v[2][1][2][2]
+[0][0][0], 46, 132
+[0][0][1], 129, -98
+[1][0][0], 18, 198
+[1][0][1], 3, -29
+
+water_v.time[2]
+124320.0, 124503.0
+
+water_v.depth[1]
+0.0
+
+water_v.lat[2]
+-35.52000045776367, -33.599998474121094
+
+water_v.lon[2]
+92.239990234375, 98.8800048828125
+
+

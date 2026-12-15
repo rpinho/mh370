@@ -1,0 +1,12 @@
+92.8 -35.6 min nm 23.16 scenario reach nm 19.84 max mean descent fpm 12397
+92.6 -34.7 min nm 23.18 scenario reach nm 19.84 max mean descent fpm 12390
+91.8 -35.3 min nm 22.96 scenario reach nm 19.84 max mean descent fpm 12515
+91.25 -35.68 min nm 23.43 scenario reach nm 19.84 max mean descent fpm 12250
+91.27 -35.68 min nm 22.8 scenario reach nm 19.84 max mean descent fpm 12609
+92.34 -35.94 min nm 23.26 scenario reach nm 19.84 max mean descent fpm 12345
+92.78 -35.61 min nm 22.95 scenario reach nm 19.84 max mean descent fpm 12521
+92.23 -36.02 min nm 23.29 scenario reach nm 19.84 max mean descent fpm 12325
+92.671 -35.697 min nm 23.22 scenario reach nm 19.84 max mean descent fpm 12368
+91.24 -35.697 min nm 22.97 scenario reach nm 19.84 max mean descent fpm 12506
+92.435 -35.87045 min nm 23.23 scenario reach nm 19.84 max mean descent fpm 12361
+92.644 -35.717 min nm 23.22 scenario reach nm 19.84 max mean descent fpm 12367

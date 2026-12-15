@@ -1,0 +1,4 @@
+10118 si46_45m.cm public AGSO http://dapds00.nci.org.au/thredds/catalog/iy57/catalog.html 2018 AGSO
+10125 sj46_46m.cm public AGSO http://dapds00.nci.org.au/thredds/catalog/iy57/catalog.html 2018 AGSO
+49193 01010048.cm public NOAA_geodas http://www.ngdc.noaa.gov/mgg/geodas/trackline.html 1967 Lamont-Doherty_Geological_Observatory
+49452 01020051.cm public NOAA_geodas http://www.ngdc.noaa.gov/mgg/geodas/trackline.html 1971 Lamont-Doherty_Geological_Observatory

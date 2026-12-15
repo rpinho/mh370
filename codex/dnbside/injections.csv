@@ -1,0 +1,6 @@
+name,n,passN,low,high,joint
+impulse,5788,5688,128,30,0
+two_adjacent,5788,5687,128,2768,55
+gaussian_approx,5788,5687,40,2768,13
+candidate,5788,5687,3207,2768,1498
+positive_wings,5788,5687,0,2773,0

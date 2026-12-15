@@ -1,0 +1,45 @@
+All input hashes verified
+4096 random pairs at each radius 0/3/18 verified DP and lower bound
+S4 black trace vs CSV, visible days, days >0.3 C off 133 4
+S4 ID, usable days, printed score, lower bound allowing an extra 0.30 C each side
+2632 135 2.768589277 7.263734
+2410 145 2.789887177 9.154255
+3003 142 2.970599763 9.154323
+7228 153 3.041282292 7.242849
+3306 152 3.071189409 5.808863
+distinct launch coordinates 6233
+missing SST tracks 1098 infinite scores 75
+Jan17 circular ACF lag 1 / 6233 / maximum lag in 500..24999 0.76355 -0.05286 5650 0.79537
+Feb25 circular ACF lag 1 / 6233 / maximum lag in 500..24999 0.87456 -0.01836 502 0.38143
+Apr5 circular ACF lag 1 / 6233 / maximum lag in 500..24999 0.8117 0.2773 6534 0.76504
+SST allowance +/- days 0.0 min LB, particle, count published below 6.58753536 384 224
+SST allowance +/- days 1.0 min LB, particle, count published below 4.92545508 7014 41
+SST allowance +/- days 3.0 min LB, particle, count published below 3.35154156 43676 8
+S4 ID, min conflicting dates (>0.50 C), same ID conflicts, best max gap (C)
+2632 12 66 0.93196
+2410 9 84 1.07075
+3003 13 123 0.85924
+7228 16 121 1.311
+3306 10 111 0.89495
+4096 true pairs, wrong pairs, scrambled times accepted [4096, 0, 0]
+00 complete 49248 min 6.85995 ID 384
+top five by published ID [17.39326 24.37434 26.61645 28.60745 21.52083]
+ID r, mappings tested, most agreements at 1e-6, best correlation tuple (0.008619, 312, 0, (0.20052344274257883, 0, 'startlat', False, 0))
+published finite with any match within 1e-6 95
+12+last complete 49298 min 8.300275 ID 384
+top five by published ID [18.87431 25.27167 28.08833 29.68799 23.11893]
+ID r, mappings tested, most agreements at 1e-6, best correlation tuple (0.010062, 312, 0, (0.21414711402885475, 0, 'startlat', False, 1))
+published finite with any match within 1e-6 86
+mean complete 48902 min 7.436803 ID 384
+top five by published ID [18.08452 24.76977 27.31423 29.09151 22.29743]
+ID r, mappings tested, most agreements at 1e-6, best correlation tuple (0.008463, 312, 1, (0.20834178883351256, 0, 'startlat', False, 1))
+published finite with any match within 1e-6 99
+00dropLast complete 49257 min 6.849543 ID 384
+top five by published ID [17.38988 24.2372  26.50857 28.25264 21.451  ]
+ID r, mappings tested, most agreements at 1e-6, best correlation tuple (0.009029, 312, 1, (0.2039819622263543, 0, 'startlat', False, 0))
+published finite with any match within 1e-6 118
+00dropFirst complete 49248 min 6.85985 ID 384
+top five by published ID [17.3932  24.3742  26.62178 28.60876 21.52358]
+ID r, mappings tested, most agreements at 1e-6, best correlation tuple (0.008632, 312, 0, (0.2005785281426153, 0, 'startlat', False, 0))
+published finite with any match within 1e-6 124
+distinct order hypotheses on sample 300 injections recovered 2048 scrambles accepted 0

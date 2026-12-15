@@ -1,0 +1,21 @@
+{'i': 2, 'start': 4944292468, 'size': 20000000, 'sha256': 'd764921ffc1552cbf82f3aa1de7c8f3544eaadf5b4db531858c169e0ed8ced23', 'offset': 42939808, 'expanded': 40218881, 'markers': 119, 'decoded': 985}
+layer 2 needed 985 decoded 985 positive 35 missing []
+{'i': 0, 'start': 169000000, 'size': 23000000, 'sha256': 'ee594fb19d7553dd6cd7701ca9463cb1c313937791a66e95b4abdc1f2fc8f492', 'offset': 179336106, 'expanded': 29594960, 'markers': 131, 'decoded': 2228}
+layer 0 needed 2228 decoded 2228 positive 149 missing []
+{'i': 1, 'start': 1690000000, 'size': 24000000, 'sha256': 'eec81a344a81b091ab7c93add75854c246cd248e23e4625b5f97850534d8d742', 'offset': 985612685, 'expanded': 30066137, 'markers': 191, 'decoded': 2019}
+layer 1 needed 2019 decoded 2019 positive 156 missing []
+{'i': 3, 'start': 5246000000, 'size': 37000000, 'sha256': '5056477034aded9a31a6b64bf74a476c5a31f27199c6365aaa55e9f8c2b0f578', 'offset': 174374429, 'expanded': 37832249, 'markers': 161, 'decoded': 598}
+{'i': 3, 'start': 5282000000, 'size': 37000000, 'sha256': '2e3e1c5b45ffafd651321be7725287d70bc1943fa9a53472046b391c47f78230', 'offset': 211242494, 'expanded': 37391246, 'markers': 182, 'decoded': 391}
+{'i': 3, 'start': 5318000000, 'size': 37000000, 'sha256': '5b99820ea02683e1e7ce9a039206f4cf7fc46e4d49a9540f7119c7fc2069d462', 'offset': 247842082, 'expanded': 37203084, 'markers': 180, 'decoded': 383}
+{'i': 3, 'start': 5354000000, 'size': 37000000, 'sha256': 'ff3ae677c528ca344e39f82cc5b55ef1b85aef338ae323d52e746627fd14ff4c', 'offset': 284388471, 'expanded': 37069894, 'markers': 171, 'decoded': 363}
+{'i': 3, 'start': 5390000000, 'size': 27000000, 'sha256': '84a3f6e97a187c5e549c079b55ba225034ea8692a0bd2d0dbacdea4a494e23ae', 'offset': 320817962, 'expanded': 26898300, 'markers': 119, 'decoded': 219}
+{'i': 3, 'start': 5416000000, 'size': 17000000, 'sha256': '72ea97d4b62e812a145c6ca113ae86de503738bcfe98565a0e4f3998c6e9bb3b', 'offset': 346751229, 'expanded': 17119829, 'markers': 79, 'decoded': 117}
+{'i': 3, 'start': 5432000000, 'size': 14000000, 'sha256': '66739777fc5fed95f6aa62ded78081d814c9f13149a4914a03f175707a01e48f', 'offset': 362873975, 'expanded': 14149601, 'markers': 65, 'decoded': 93}
+{'i': 3, 'start': 5449000000, 'size': 15000000, 'sha256': '3aad041754856ac51150237c69b0a281510cbf201d628a57ffac5a0c8f3830cb', 'offset': 380030340, 'expanded': 15151301, 'markers': 72, 'decoded': 51}
+layer 3 needed 2215 decoded 2215 positive 839 missing []
+All 36 estimated map points matched the April 2022 JPEG color centroids, plus a previous-contact reference symbol.
+lattice {'step': 20, 'phase': 0.0, 'overview': 0, 'nm': 40, 'total': np.float64(17240.3617), 'auv': np.float64(415.4085), 'dt': np.float64(388.315), 'dhj': np.float64(89.0875), 'gp': np.float64(4816.5672), 'gpdt': np.float64(4855.4818), 'otherOnly': np.float64(29.3788), 'union': np.float64(4884.8607), 'percent': np.float64(28.3339)}
+lattice {'step': 20, 'phase': 0.0, 'overview': 1, 'nm': 40, 'total': np.float64(17240.3617), 'auv': np.float64(427.5603), 'dt': np.float64(401.7295), 'dhj': np.float64(90.8715), 'gp': np.float64(4854.6012), 'gpdt': np.float64(4883.144), 'otherOnly': np.float64(20.1657), 'union': np.float64(4903.3097), 'percent': np.float64(28.4409)}
+lattice {'step': 5, 'phase': 0.0, 'overview': 0, 'nm': 40, 'total': np.float64(17240.3827), 'auv': np.float64(415.4524), 'dt': np.float64(388.3151), 'dhj': np.float64(89.069), 'gp': np.float64(4816.5715), 'gpdt': np.float64(4855.5286), 'otherOnly': np.float64(29.3667), 'union': np.float64(4884.8953), 'percent': np.float64(28.334)}
+lattice {'step': 5, 'phase': 0.5, 'overview': 0, 'nm': 40, 'total': np.float64(17240.3853), 'auv': np.float64(415.413), 'dt': np.float64(388.3172), 'dhj': np.float64(89.0682), 'gp': np.float64(4816.5071), 'gpdt': np.float64(4855.4381), 'otherOnly': np.float64(29.4006), 'union': np.float64(4884.8387), 'percent': np.float64(28.3337)}
+Verified 7,447 native blocks, 36 fitted symbol positions, clipped masks, radial estimates, holes, prior sites and all CSV digests.

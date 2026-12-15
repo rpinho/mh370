@@ -1,0 +1,2 @@
+raw/aqua.nc https://oceanwatch.pifsc.noaa.gov/erddap/griddap/aqua_chla_1d_2018_0.nc?chlor_a[(2014-03-08T12:00:00Z):1:(2014-03-14T12:00:00Z)][(-31):1:(-39)][(87):1:(97)]
+raw/viirs.nc https://oceanwatch.pifsc.noaa.gov/erddap/griddap/noaa_snpp_chla_daily.nc?chlor_a[(2014-03-08T12:00:00Z):1:(2014-03-14T12:00:00Z)][0][(-31):1:(-39)][(87):1:(97)]

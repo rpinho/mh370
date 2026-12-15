@@ -1,0 +1,20 @@
+Beyond 1 km from sampled Phase 1 support 430 overlap Investigator 417 within Site 1 0
+Latitude and longitude extrema -36.24791666666667 -35.96041666666667 93.03958333333333 93.24791666666664
+Changes in overlap 547 of 586 cells
+Investigator support 1910 cells. Adjacent fit sensitivity to offsets in projected east-west and north-south grid cells.
+step -1 axis 0 agreement 554
+step 1 axis 0 agreement 496
+step -1 axis 1 agreement 517
+step 1 axis 1 agreement 556
+step -3 axis 0 agreement 554
+step 3 axis 0 agreement 397
+step -3 axis 1 agreement 461
+step 3 axis 1 agreement 536
+step -6 axis 0 agreement 501
+step 6 axis 0 agreement 257
+step -6 axis 1 agreement 390
+step 6 axis 1 agreement 463
+step -12 axis 0 agreement 416
+step 12 axis 0 agreement 121
+step -12 axis 1 agreement 285
+step 12 axis 1 agreement 368

@@ -1,0 +1,11 @@
+4096 shift and correction injections, all reversals failed, 2540 scrambles passed
+8192 projected velocities reproduced, cyclic reassignments rejected
+6272 cubic pairs ×3 modes, minimum upper slack 0.001445915 Hz, two differentiation scales maximum differences 4.5815e-09 Hz 1.1966e-07 m/s
+exact chart minimum direct residual slack 0.0002525554
+exact surface minimum direct residual slack 0.0002633996
+exact altitude minimum direct residual slack 0.0002634413
+rounded chart minimum direct residual slack 0.0002525635
+rounded surface minimum direct residual slack 0.0002634248
+rounded altitude minimum direct residual slack 0.0002634661
+negative control, moving rotation before componentwise PCHIP gives maximum discrepancy Hz 0.002536469
+three corrupt certificates rejected

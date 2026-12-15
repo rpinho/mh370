@@ -1,0 +1,14 @@
+file,sha256,url
+2017c.pdf,bb6ccea27d83d42caeaea2dfaad9c8b0b8e9e12c7e75c103fbf0e09628509bf3,https://libraryonline.erau.edu/online-full-text/ntsb/miscellaneous-reports/Operational-Search-for-MH370-3-October-2017.pdf
+2018.pdf,b39fa554b38c8e156fbb0f09567de0baf32bafaf012b0f2b80133745f3ed1f32,https://www.mot.gov.my/en/MH370%20Investigation%20Report/01-Report/MH370SafetyInvestigationReport.pdf
+ais-snapshot.json,c568e49adc301287a2b5746184f6056ecb1cd7c8b7528e375e4b4b9c48812522,https://mh370map.com/api/live
+p2.geojson,bbbc06127de5b0901fc6957a455df7498d1b490ef51169a18343a0374d6fc644,https://services1.arcgis.com/wfNKYeHsOyaFyPw3/arcgis/rest/services/MH370_Phase_2_contacts/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson
+loc.geojson,d24d0c37a3ce0851bde30e26b34f6317115ce5baa2820c8a8d35f7373bc9b909,https://services1.arcgis.com/wfNKYeHsOyaFyPw3/arcgis/rest/services/Contact_Locations/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson
+areas3.js,cc0f09f3c4b62f4d2916c18de39351fab27d2399a45f4792ae278ec6a96c0bf2,https://raw.githubusercontent.com/trise5631/trise5631.github.io/3e88c149b2a5e3a6bc64f89bc598e380b1e4585f/areas3.js
+sc1.js,9f31099ff4aa7a3f24b0f856f0cd7caf12098b15803161db592a8e668625fde4,https://raw.githubusercontent.com/trise5631/trise5631.github.io/3e88c149b2a5e3a6bc64f89bc598e380b1e4585f/sc1.js
+sc2.js,a292b95a9aa9cb7c6dbb94c4f1987ccc05eba228a9215ebed24de4bbfb15b1c9,https://raw.githubusercontent.com/trise5631/trise5631.github.io/3e88c149b2a5e3a6bc64f89bc598e380b1e4585f/sc2.js
+sc3.js,9f953f670222b5bca755f5fc2a6c6a9d1d9c5e0c762145d4e9c7b64a93ccec04,https://raw.githubusercontent.com/trise5631/trise5631.github.io/3e88c149b2a5e3a6bc64f89bc598e380b1e4585f/sc3.js
+sc4.js,e3611f100979cd094095e75c9a519a101abefe61314c8e3221a5608e2eb4e233,https://raw.githubusercontent.com/trise5631/trise5631.github.io/3e88c149b2a5e3a6bc64f89bc598e380b1e4585f/sc4.js
+phase1.js,54efcdc5e6196da3f618d0dc9ac1cef87d7347241d618d9da2f3d8751918d40a,https://raw.githubusercontent.com/trise5631/trise5631.github.io/3e88c149b2a5e3a6bc64f89bc598e380b1e4585f/phase1.js
+phase2.js,e2dc0a50476bb3a7fcb68132ec3152c4e09a2801ee2cd0dba65a6629200430a5,https://raw.githubusercontent.com/trise5631/trise5631.github.io/3e88c149b2a5e3a6bc64f89bc598e380b1e4585f/phase2.js
+phase3.js,474a90f05801bc7d06c54168ede7bb2eb1817915daa37e9b384e4fa1910fd4a9,https://raw.githubusercontent.com/trise5631/trise5631.github.io/3e88c149b2a5e3a6bc64f89bc598e380b1e4585f/phase3.js

@@ -1,0 +1,10 @@
+key,start,name,vessel,tid,licence,url,cells,n_changed,outside_1km,cl1,cl2,cl3,A,B,C,W,SE
+20140006S,2014-06-05Z,"MH370 Wreckage Search (Shipborne, Australia) Bathymetry 2014",RV Fugro Equator,Multibeam-11,Creative Commons - Attribution 4.0 International,https://pid.geoscience.gov.au/dataset/ga/100315,188910,55,0,20,6,12,1,1,1,1,1
+20150001S,2015-01-05Z,"MH370 Wreckage Search (Shipborne, Australia) Bathymetry 2015",RV Fugro Supporter,Multibeam-11,Creative Commons - Attribution 4.0 International,https://pid.geoscience.gov.au/dataset/ga/100315,38517,0,0,0,0,0,0,0,1,1,0
+19960003S,1996-02-22Z,Fremantle Southeast Indian Ridge to Port Hedland Bathymetry 128-210m 1996,RV Melville,Multibeam-11,Creative Commons - Attribution 4.0 International,https://pid.geoscience.gov.au/dataset/ga/150709,0,0,0,0,0,0,0,0,0,0,0
+20160005S,2016-02-08Z,Fremantle to Northern Broken Ridge to Kerguelen Plateau to Davis Station Antarctica to Fremantle Bathymetry 2016,RV Roger Revelle,Multibeam-11,Creative Commons - Attribution 4.0 International,tbd,0,0,0,0,0,0,0,0,0,0,0
+20070003S,2007-02-06Z,Dunedin_Antarctica- Freo Bathymetry 2007,RV Roger Revelle,Multibeam-11,Creative Commons - Attribution 4.0 International,tbd,0,0,0,0,0,0,0,0,0,0,0
+20200002S,2020-01-10Z,"William's and Broken Ridges Transit, Kerguelen Plateau Bathymetry 10-210m (CSIRO) IN2020_V01",RV Investigator,Multibeam-11,Creative Commons - Attribution 4.0 International,https://www.cmar.csiro.au/data/trawler/survey_list.cfm?q=IN2020_V01&source_id=,1910,547,417,427,108,12,0,0,0,0,0
+20040028S,2004-07-29Z,Cape Town to Diamantina to Auckland NZ   Bathymetry 2004,RV Nathaniel B. Palmer,Multibeam-11,Creative Commons - Attribution 4.0 International,tbd,0,0,0,0,0,0,0,0,0,0,0
+20150032S,2015-07-07Z,Napier NZ Coral Sea to Colombo Sri Lanka Bathymetry 2015,RV Roger Revelle,Multibeam-11,Creative Commons - Attribution 4.0 International,tbd,0,0,0,0,0,0,0,0,0,0,0
+20190024S,2019-02-01Z,Fremantle to Durban South Africa Transit Bathymetry 2019,RV Thompson,Multibeam-11,Creative Commons - Attribution 4.0 International,https://doi.org/10.7284/908706,10810,6,0,0,0,0,0,0,0,0,0

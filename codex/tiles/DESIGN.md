@@ -1,0 +1,7 @@
+# Contact comparison plan
+
+The archive identifies FE0196 as an isolated distorted return close to the vehicle nadir. I have inspected its five-metre crop. A dark streak is oblique in map coordinates and looks roughly perpendicular to the survey heading. I have not computed its local rank. FE0194 is blank on the AUV layer. These are exploratory diagnostics. They are not a field detector.
+
+Use a local east-north frame, sampling the grid at its original values. Test 35 m and 75 m radii around the listed FE0196 center without optimizing the center. Compare standard deviation, 90th minus 10th percentile intensity, and contrast relative to the surrounding annulus extending to 1.5 times the radius. Estimate orientation of dark pixels by principal axes of their positions below the local 15th percentile. Compare to the heading and perpendicular. Match control centers along the heading on both sides at 50 m steps to 700 m. Keep centers with complete disks and annuli. Include four offsets perpendicular to the heading, ±100 and ±200 m, as sensitivity checks. Report controls as correlated descriptive comparisons, never as independent samples. Test for changing orientation and central contrast if translated by 10 m along and across the course. Report no-data at each recorded center by layer.
+
+If the variation looks mundane or is unstable, seek original higher-resolution data. Do not infer wreckage or a survey failure from a processed pixel.

@@ -1,0 +1,29 @@
+All 70 GA table rows match native PDF text in order and signs as printed.
+1 11 [1, 3, 4, 2, 1]
+2 12 [1, 4, 1, 6, 0]
+3 11 [0, 3, 5, 1, 2]
+4 36 [0, 2, 7, 18, 9]
+None 70 [2, 12, 17, 27, 12]
+{'scene': 1, 'figure': 5, 'printed_page': 13, 'n_control': 11, 'points_inside': 11, 'area_km2': 457.0, 'rms_m': 17.6, 'max_loo_m': np.float64(34.5), 'max_loo_corner_shift_m': np.float64(28.5), 'max_affine_corner_shift_m': np.float64(43.3), 'NW_lon': np.float64(90.389073), 'NW_lat': np.float64(-35.16444), 'NE_lon': np.float64(90.580668), 'NE_lat': np.float64(-35.15443), 'SE_lon': np.float64(90.580668), 'SE_lat': np.float64(-35.390952), 'SW_lon': np.float64(90.388502), 'SW_lat': np.float64(-35.399818)}
+fit >100m []
+{'scene': 2, 'figure': 6, 'printed_page': 14, 'n_control': 12, 'points_inside': 12, 'area_km2': 436.6, 'rms_m': 16.2, 'max_loo_m': np.float64(37.7), 'max_loo_corner_shift_m': np.float64(7.4), 'max_affine_corner_shift_m': np.float64(16.2), 'NW_lon': np.float64(91.231409), 'NW_lat': np.float64(-35.163855), 'NE_lon': np.float64(91.425811), 'NE_lat': np.float64(-35.156641), 'SE_lon': np.float64(91.425811), 'SE_lat': np.float64(-35.380001), 'SW_lon': np.float64(91.231409), 'SW_lat': np.float64(-35.385484)}
+fit >100m []
+{'scene': 3, 'figure': 7, 'printed_page': 16, 'n_control': 11, 'points_inside': 11, 'area_km2': 413.3, 'rms_m': 8.8, 'max_loo_m': np.float64(21.2), 'max_loo_corner_shift_m': np.float64(6.0), 'max_affine_corner_shift_m': np.float64(2.2), 'NW_lon': np.float64(90.396223), 'NW_lat': np.float64(-34.417373), 'NE_lon': np.float64(90.579165), 'NE_lat': np.float64(-34.417892), 'SE_lon': np.float64(90.579425), 'SE_lat': np.float64(-34.639526), 'SW_lon': np.float64(90.395963), 'SW_lat': np.float64(-34.638748)}
+fit >100m []
+{'scene': 4, 'figure': 8, 'printed_page': 17, 'n_control': 24, 'points_inside': 36, 'area_km2': 420.9, 'rms_m': 17.0, 'max_loo_m': np.float64(35.9), 'max_loo_corner_shift_m': np.float64(4.3), 'max_affine_corner_shift_m': np.float64(18.6), 'NW_lon': np.float64(91.231645), 'NW_lat': np.float64(-34.410691), 'NE_lon': np.float64(91.420489), 'NE_lat': np.float64(-34.416493), 'SE_lon': np.float64(91.420752), 'SE_lat': np.float64(-34.635654), 'SW_lon': np.float64(91.231381), 'SW_lat': np.float64(-34.628533)}
+fit >100m []
+Diameter in meters [35 36 37 38] 251.28506640267364
+Diameter in meters [36 37 38] 67.05146613868816
+min grade 1 threshold m 250 components 64 [11, 12, 11, 30]
+min grade 1 threshold m 500 components 58 [8, 11, 11, 28]
+min grade 1 threshold m 1000 components 45 [8, 10, 9, 18]
+min grade 1 threshold m 2000 components 30 [4, 8, 9, 9]
+min grade 4 threshold m 250 components 34 [3, 6, 3, 22]
+min grade 4 threshold m 500 components 30 [2, 5, 3, 20]
+min grade 4 threshold m 1000 components 24 [2, 5, 3, 14]
+min grade 4 threshold m 2000 components 18 [1, 5, 3, 9]
+min grade 5 threshold m 250 components 9 [1, 0, 2, 6]
+min grade 5 threshold m 500 components 9 [1, 0, 2, 6]
+min grade 5 threshold m 1000 components 8 [1, 0, 2, 5]
+min grade 5 threshold m 2000 components 6 [1, 0, 2, 3]
+[{'scene': 1, 'lon': 90.484807, 'lat': -35.277464, 'N_km': np.float64(17.49), 'E_km': np.float64(26.24), 'S_km': np.float64(17.49), 'W_km': np.float64(26.11), 'exposure_area_km2': 456.96, 'buffer500_km2': 501.41, 'near_edge_500m': ''}, {'scene': 2, 'lon': 91.328736, 'lat': -35.271491, 'N_km': np.float64(17.73), 'E_km': np.float64(24.78), 'S_km': np.float64(17.67), 'W_km': np.float64(24.59), 'exposure_area_km2': 436.62, 'buffer500_km2': 479.79, 'near_edge_500m': ''}, {'scene': 3, 'lon': 90.487712, 'lat': -34.528437, 'N_km': np.float64(16.82), 'E_km': np.float64(24.59), 'S_km': np.float64(16.82), 'W_km': np.float64(24.56), 'exposure_area_km2': 413.29, 'buffer500_km2': 455.47, 'near_edge_500m': 'PHR3_01'}, {'scene': 4, 'lon': 91.32616, 'lat': -34.522897, 'N_km': np.float64(17.37), 'E_km': np.float64(24.31), 'S_km': np.float64(17.38), 'W_km': np.float64(24.17), 'exposure_area_km2': 420.85, 'buffer500_km2': 463.25, 'near_edge_500m': 'PHR4_01'}]

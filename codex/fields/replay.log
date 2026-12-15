@@ -1,0 +1,54 @@
+{'block': 'FD0078', 'threshold': 4.0, 'cells': 2621440, 'nonzeroKm2': np.float64(68.213), 'mad': np.float64(9.233), 'windows300': 22295, 'clear': 21022, 'outside500': 20290, 'fourPlus': np.int64(424), 'sixPlus': np.int64(167)}
+{'block': 'FD0078', 'threshold': 5.0, 'cells': 2621440, 'nonzeroKm2': np.float64(68.213), 'mad': np.float64(9.233), 'windows300': 22295, 'clear': 21272, 'outside500': 20502, 'fourPlus': np.int64(132), 'sixPlus': np.int64(47)}
+{'block': 'FS0056', 'threshold': 4.0, 'cells': 1048576, 'nonzeroKm2': np.float64(27.38), 'mad': np.float64(11.446), 'windows300': 8281, 'clear': 5188, 'outside500': 4932, 'fourPlus': np.int64(460), 'sixPlus': np.int64(206)}
+{'block': 'FS0056', 'threshold': 5.0, 'cells': 1048576, 'nonzeroKm2': np.float64(27.38), 'mad': np.float64(11.446), 'windows300': 8281, 'clear': 5571, 'outside500': 5304, 'fourPlus': np.int64(331), 'sixPlus': np.int64(161)}
+{'block': 'FE0086', 'threshold': 4.0, 'cells': 1048576, 'nonzeroKm2': np.float64(27.428), 'mad': np.float64(11.191), 'windows300': 8281, 'clear': 6586, 'outside500': 6341, 'fourPlus': np.int64(607), 'sixPlus': np.int64(276)}
+{'block': 'FE0086', 'threshold': 5.0, 'cells': 1048576, 'nonzeroKm2': np.float64(27.428), 'mad': np.float64(11.191), 'windows300': 8281, 'clear': 7092, 'outside500': 6837, 'fourPlus': np.int64(446), 'sixPlus': np.int64(228)}
+{'block': 'FD0289', 'threshold': 4.0, 'cells': 1048576, 'nonzeroKm2': np.float64(27.443), 'mad': np.float64(10.53), 'windows300': 8281, 'clear': 5507, 'outside500': 5403, 'fourPlus': np.int64(437), 'sixPlus': np.int64(236)}
+{'block': 'FD0289', 'threshold': 5.0, 'cells': 1048576, 'nonzeroKm2': np.float64(27.443), 'mad': np.float64(10.53), 'windows300': 8281, 'clear': 5990, 'outside500': 5844, 'fourPlus': np.int64(487), 'sixPlus': np.int64(285)}
+{'block': 'FE0116', 'threshold': 4.0, 'cells': 1572864, 'nonzeroKm2': np.float64(40.849), 'mad': np.float64(10.781), 'windows300': 12674, 'clear': 11041, 'outside500': 10771, 'fourPlus': np.int64(376), 'sixPlus': np.int64(165)}
+{'block': 'FE0116', 'threshold': 5.0, 'cells': 1572864, 'nonzeroKm2': np.float64(40.849), 'mad': np.float64(10.781), 'windows300': 12674, 'clear': 11334, 'outside500': 11064, 'fourPlus': np.int64(275), 'sixPlus': np.int64(119)}
+{'block': 'FD0301', 'threshold': 4.0, 'cells': 1048576, 'nonzeroKm2': np.float64(12.258), 'mad': np.float64(8.836), 'windows300': 2819, 'clear': 2819, 'outside500': 2525, 'fourPlus': np.int64(30), 'sixPlus': np.int64(5)}
+{'block': 'FD0301', 'threshold': 5.0, 'cells': 1048576, 'nonzeroKm2': np.float64(12.258), 'mad': np.float64(8.836), 'windows300': 2819, 'clear': 2819, 'outside500': 2525, 'fourPlus': np.int64(10), 'sixPlus': np.int64(0)}
+{'block': 'FE0150', 'threshold': 4.0, 'cells': 1048576, 'nonzeroKm2': np.float64(27.157), 'mad': np.float64(10.698), 'windows300': 8281, 'clear': 8121, 'outside500': 7911, 'fourPlus': np.int64(21), 'sixPlus': np.int64(4)}
+{'block': 'FE0150', 'threshold': 5.0, 'cells': 1048576, 'nonzeroKm2': np.float64(27.157), 'mad': np.float64(10.698), 'windows300': 8281, 'clear': 8181, 'outside500': 7957, 'fourPlus': np.int64(18), 'sixPlus': np.int64(5)}
+{'block': 'FE0194', 'threshold': 4.0, 'cells': 1572864, 'nonzeroKm2': np.float64(10.381), 'mad': np.float64(11.286), 'windows300': 2226, 'clear': 1870, 'outside500': 1870, 'fourPlus': np.int64(276), 'sixPlus': np.int64(151)}
+{'block': 'FE0194', 'threshold': 5.0, 'cells': 1572864, 'nonzeroKm2': np.float64(10.381), 'mad': np.float64(11.286), 'windows300': 2226, 'clear': 2070, 'outside500': 2070, 'fourPlus': np.int64(232), 'sixPlus': np.int64(123)}
+{'block': 'FE0196', 'threshold': 4.0, 'cells': 1048576, 'nonzeroKm2': np.float64(17.389), 'mad': np.float64(13.515), 'windows300': 4560, 'clear': 3105, 'outside500': 3105, 'fourPlus': np.int64(394), 'sixPlus': np.int64(212)}
+{'block': 'FE0196', 'threshold': 5.0, 'cells': 1048576, 'nonzeroKm2': np.float64(17.389), 'mad': np.float64(13.515), 'windows300': 4560, 'clear': 3664, 'outside500': 3664, 'fourPlus': np.int64(405), 'sixPlus': np.int64(191)}
+26
+pairs [('FD0078_4_1', 'DHJ'), ('FD0078_5_1', 'AUV'), ('FD0078_5_1', 'DHJ'), ('FD0078_5_7', 'DHJ'), ('FS0056_5_1', 'AUV'), ('FS0056_5_7', 'AUV'), ('FS0056_5_10', 'AUV'), ('FD0289_4_1', 'AUV'), ('FD0289_5_1', 'AUV'), ('FE0116_4_1', 'AUV'), ('FE0116_5_1', 'AUV'), ('FE0116_5_6', 'AUV'), ('FE0196_4_1', 'AUV'), ('FE0196_5_1', 'AUV'), ('FE0196_5_13', 'AUV')]
+FD0078 3.0 cap 45 ref 0 0 controls 866 ge100/250 866 866
+FD0078 3.0 cap 100000.0 ref 0 0 controls 1297 ge100/250 1297 1297
+FD0078 4.0 cap 45 ref 0 0 controls 866 ge100/250 866 866
+FD0078 4.0 cap 100000.0 ref 0 0 controls 1297 ge100/250 1297 1297
+FD0078 5.0 cap 45 ref 0 0 controls 866 ge100/250 866 866
+FD0078 5.0 cap 100000.0 ref 0 0 controls 1297 ge100/250 1297 1297
+FE0086 3.0 cap 10 ref 5 13 controls 97 ge100/250 6 17
+FE0086 3.0 cap 100000.0 ref 5 13 controls 483 ge100/250 111 234
+FE0086 4.0 cap 10 ref 5 13 controls 97 ge100/250 0 3
+FE0086 4.0 cap 100000.0 ref 5 13 controls 483 ge100/250 68 159
+FE0086 5.0 cap 10 ref 5 10 controls 97 ge100/250 0 0
+FE0086 5.0 cap 100000.0 ref 5 10 controls 483 ge100/250 41 133
+[ 750. -420.] 6 4.82666
+[ 720. -390.] 5 6.036621
+[ 720. -450.] 5 5.0600586
+[ 900. -390.] 5 9.016602
+nearest AUV 258.07657498868434 -183.59631443537808 181.3723018645234
+250 0 7805 0.0 162.0
+300 311 11236 0.027678889284442863 155.0
+350 1133 15289 0.07410556609326967 139.0
+400 2324 19973 0.11635708206078206 132.0
+500 5736 31215 0.18375780874579528 89.0
+DT 2 100,250,300,350,400 [(np.int64(0), np.int64(0)), (np.int64(4), np.int64(13)), (np.int64(10), np.int64(29)), (np.int64(14), np.int64(50)), (np.int64(27), np.int64(79))]
+AUV 2 100,250,300,350,400 [(np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0))]
+DT 2.5 100,250,300,350,400 [(np.int64(0), np.int64(0)), (np.int64(1), np.int64(2)), (np.int64(1), np.int64(7)), (np.int64(4), np.int64(13)), (np.int64(6), np.int64(23))]
+AUV 2.5 100,250,300,350,400 [(np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0))]
+DT 3 100,250,300,350,400 [(np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(1)), (np.int64(0), np.int64(3)), (np.int64(1), np.int64(8))]
+AUV 3 100,250,300,350,400 [(np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0))]
+DT 4 100,250,300,350,400 [(np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0))]
+AUV 4 100,250,300,350,400 [(np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0))]
+DT 5 100,250,300,350,400 [(np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0))]
+AUV 5 100,250,300,350,400 [(np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0)), (np.int64(0), np.int64(0))]
+Passed numerical tests.
+Verified all CSV hashes.

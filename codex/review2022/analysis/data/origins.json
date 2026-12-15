@@ -1,0 +1,18 @@
+{
+  "north/areas.geojson": "0eedfc253516d7ba29d767fc98cb610015adf80795ced74b446091374b2e3370",
+  "seabed/dt.geojson": "3d850cc9a7843963d2e27cc7c71f2f0e0b1837c9f6d840480e4ef15a766bfe73",
+  "seabed/ph.geojson": "511e37b10561e885b030bbc463f897c7f69c30788c647c5432d62987f6b13098",
+  "seabed/dh.geojson": "32924cc8a1fc1e881052a12c01d68297a964358cacadca4a708206eeea698f5e",
+  "mh370/atsb_coverage.geojson": "80fc16f515ddd70369e3784c72936acc7ab0416bd30366e5ed23e074f6e96858",
+  "mh370/oi_coverage.geojson": "59a284793ed72f0d586956ad25dc896d0a4e2dfb531d5d4da933c4beb7f89d0b",
+  "mh370/posterior_runs.geojson": "90125773c042c4303627628eeb6b47312585897427097463a796a77a94f2116b",
+  "contacts/p2.geojson": "bbbc06127de5b0901fc6957a455df7498d1b490ef51169a18343a0374d6fc644",
+  "mh370/audit.csv": "751e5da25054bb72e0f0c6257122983939613b30149b15be187a0e2d92f194f2",
+  "records/sites.csv": "231b431507c6bffe1302559a78c4eee394c638e1ef4d0bb52ca38d3d286f8aaa",
+  "seabed/global.csv": "c0eda20d172a6e1f8836e7c6e0d95926612ea4c45de3d3b049b10d76ccfbf00d",
+  "seabed/global_wfs.csv": "23a488b5759cd6fdc15477c135511ac0922a92cb9773e76e851f6265128a6de7",
+  "fields/sweep.csv": "e09054e5525a2ce28321409fe88d3b365615cd813aea761c3d42b1cb0bcc799d",
+  "flat_search/challenge5.csv": "cf5db47b576bade9d8035c82f9b0cef81db108dd73a210ca5f7e170529200650",
+  "flat_search/challenge4.csv": "77f573784b88ce435c656bc3c201e73b349295172470ded00d29644983451e03",
+  "weatherflight/southern_starts.csv": "43499f49bfa8edc89405a28e21f251ea3c2b4ff5b8f16b64c4b483d4bafd5955"
+}

@@ -1,0 +1,2 @@
+Deep_Tow_Side_Scan_Sonar_2014-2016_5m_Unknown_cog.tif 8 4196832549 4234643341 0
+metadata.txt 8 48 46 4196832648

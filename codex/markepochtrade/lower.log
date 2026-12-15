@@ -1,0 +1,2 @@
+exact J 3.155 cells 48 meshes Counter({8: 77, 64: 13, 16: 5, 32: 1}) δ >= {'chart': 8.479733, 'surface': 8.479807, 'altitude': 8.475927}
+rounded J 3.155 cells 50 meshes Counter({8: 81, 16: 11, 64: 7, 32: 1}) δ >= {'chart': 6.805129, 'surface': 6.8052, 'altitude': 6.801326}

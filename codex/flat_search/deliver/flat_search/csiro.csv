@@ -1,0 +1,4 @@
+platform,decodedTo,nearestPositive,closestLon,closestLat,center,pixelsInside3km,complete3km
+AUV,7284,,,,0,0,True
+DT,7356,5553.8,92.75646076549005,-35.56477775214239,0,0,True
+DHJ,6542,,,,256,0,True

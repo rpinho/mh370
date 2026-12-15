@@ -1,0 +1,266 @@
+# Referee record: provenance
+
+**Verdict: PASS-WITH-NOTES** (blind clean-room referee, 2026-12-15; first omitted from the 12-14 release)
+
+* Question: Do GEBCO type, source and depth codes show a trace of Ocean Infinity's 2018 data at the five sites?
+* Headline: No identifiable 2018 footprint; all five sites were already Phase 1 multibeam (code 11). GEBCO cannot tell whether an AUV later scanned them.
+* Numbers rerun: `audit.py` and `verify.py` blocked (9 of 10 npz excluded). `transition.csv`, `log.txt` and `sites.csv` arithmetic re-added: all consistent (259,200 total; 40,252 cells already code 11; 586 cells 40→11)
+* Referee notes: The test cannot detect a change at these sites by construction, so the null is uninformative (the report says so). "Three independent checks" share the same grids and mask. "Original downloads are unnecessary" is false for this package
+
+## Referee detail
+
+- **Rerun:** none possible (only `B27.npz` is staged). Arithmetic re-added and consistent:
+  - Transitions sum to 259,200; the in-Site-1 column to 41,725.
+  - 40,252 cells already code 11, leaving 1,473 (3.53%) that could change.
+  - 586 cells changed 40→11, 0 of them in Site 1; 547 of the 586 overlap the Investigator register.
+  - Patches of 440 and 108 cells.
+- **Caveats:**
+  - By construction the test cannot detect anything at the five sites: they were code 11 before the first grid compared. "No footprint" is therefore uninformative rather than negative (worded acceptably).
+  - 1,466 Site 1 cells are still code 40 in 2026. This is weak evidence against OI multibeam ingestion, and it is not quantified in the report.
+  - "Three independent checks" share the same grids and mask.
+  - "Original downloads are unnecessary for the included check" is false for the staged package.
+
+## Staging
+
+Staged from Codex's working folder under the release rules (files over 500 KB, logs, caches and raw data left out). Absolute local paths were replaced with `<local>`.
+
+Left out of the staged copy the referee saw (sha256 where a file):
+
+- `__pycache__/`: excluded dir (vendored/cache/git/raw)  
+- `lib/`: excluded dir (vendored/cache/git/raw)  
+- `B27.head`: type excluded (.head) 286 d1ff7c1ccc0bb6981e27d3cfd45b6600773079e4dc5d962bb11d997c28bdfb1a
+- `B27.start`: type excluded (.start) 65536 ac241cb4d52f7f873e0bc2d7776e2cec67f0712970b50fd25da809d210813f16
+- `G19.head`: type excluded (.head) 347 38fe2ee842f83baf362ff15cb30a87d25d3bb2f307fe1f458c88a51cedc24bb9
+- `G19.start`: type excluded (.start) 65536 94b6ae3e368a60c4db954a2e28fa3ef4ace3f01493f35633ef0af5adc1f9d41f
+- `G19index.html`: type excluded (.html) 900 d7b393810218706e656b9a95eb03ebaa8eded797dbce664e6502549fa99baaaa
+- `G25.head`: type excluded (.head) 346 75b2ba60f759e2a831bc34de680cd67c86067c4ae44b3ee674d88d2848d7291c
+- `G25.npz`: array over limit 342238 8838708726e0291b73fd7ae76880485d8b648ed61a588944e6fc80d13bd0528f
+- `G25.start`: type excluded (.start) 65536 635d1e5db8df452a2de44c16cd578fbfcd88059542c2abdf2d1e0e9a8b8c67b3
+- `G26.head`: type excluded (.head) 346 70fc23b1e7464958e52cc6e78365451390e713e29c5cd2d7868e1ff29dbe1b59
+- `G26.npz`: array over limit 342206 95c223fc103a9eec0c216b35a3a4c95a4891de37e9cdbafa5218a24191baab6c
+- `G26.start`: type excluded (.start) 65536 8cef17f62e0d59dfbc278014e1e7ff36d2cdd05344862baed26b2a57cffd2ecc
+- `S24.head`: type excluded (.head) 283 d870dd7dd31b9e85cea4e6e571df8114770b1ba09521d1caef5cb35ddc881cad
+- `S24.npz`: array over limit 12810 1d3c4b528314d77590fb15f2df9f07c6813b57811154998daede77c5d18e3973
+- `S24.start`: type excluded (.start) 65536 fa231b09870e5dcb6e060c6bf2d731b1a78eaede74ba5845d774a28b6239d289
+- `S27.head`: type excluded (.head) 283 cbc03f768fbcd9f0828ba925c6ec5850436f947cf1e1b7db4b851ff0760e90ab
+- `S27.npz`: array over limit 12883 9116d2082e33f273c114f44bccba19243a17811dee18bf9ac60234096b4986ef
+- `S27.start`: type excluded (.start) 65536 fc01475c049ec0d4c649a909ca6487a03ab81e0a7dd7373286d6f0b32ee415ac
+- `SI46_45m.tfw`: type excluded (.tfw) 128 555b4e036d86eb91199ab48c39dfeaa10b77368816a8ff0d0c42e0bd94be23a1
+- `SI46_45m.tif`: type excluded (.tif) 131164991 1d2fc04c9a597df1f70d7ec469fd6135c87e3c68e4d1d7334f7653032fdeada2
+- `T19.head`: type excluded (.head) 346 2d3186face921df33344f5b8284fcbdd13d699abdd3bffced769a3e22925927f
+- `T19.npz`: array over limit 6977 be3b6352b2ab3b811c8225828f98b445145e42100ddfecbe754fdac6411cbaf2
+- `T19.start`: type excluded (.start) 65536 e520b21391d1177357ccdf2cfc58b5a87ae8bd805f14e58458a4a245e9936905
+- `T19index.html`: type excluded (.html) 618 402a200dd2c6380d298be084eae8c42eb8c09297a1ffe41fede8a19b4cbcb252
+- `T20.head`: type excluded (.head) 345 e6290b7806228250b13e8be8899f25e921d2be5f2128dc9f0feadc094aabc7d1
+- `T20.start`: type excluded (.start) 65536 a8bed4e8844a35fcf6c5ced7a79e0a3e2b15b3a2665e0fb502a2dbdc38e2e09c
+- `T20_southern.npz`: array over limit 2904 9f52ff6311b991a82f95a1db3404952f574c5b44a4d9013cd0b80c7cb29d745f
+- `T20index.html`: type excluded (.html) 618 2f0106f4e5f83c8b72a76643c25eb152141497b173c948d6f07422f45624bed1
+- `T21index.html`: type excluded (.html) 494 14d7f07c6c9ee23ca5fd258724ab89cb806c17071c24d14e8e6ed323bdc0e0c4
+- `T22.head`: type excluded (.head) 345 c1c9c00974305ad2e5b145a14094690e1ce11b0afd7d8163a99f8fedb2c7f44f
+- `T22.start`: type excluded (.start) 65536 962be551a01a6a70eb344a879b0845650f02014297d48949c505c55d09545bd1
+- `T22_southern.npz`: array over limit 2810 beae972308a30dc1b401200ba11c2bffbc01ccbf0a07519799875b871214ac25
+- `T22index.html`: type excluded (.html) 494 96c354054b6f94ff8804379fc9f2104c6d4fc5b6551268fe07114e18969fa35b
+- `T23index.html`: type excluded (.html) 494 67d1fba9697e90683f160a63554c4f74ab69d2b3503d640ca6d3da475b37ea2d
+- `T24index.html`: type excluded (.html) 494 5f35b141f830f80bcd94dc5f5717548c55f32b43d65415980d5e8e7b28169082
+- `T25.head`: type excluded (.head) 345 1cdbe8dfae1f15d577c7f23fc7ddcf5c8931b8185a6f135430920bec59058472
+- `T25.start`: type excluded (.start) 65536 e01126d7694f3263d3f8e16caee9ccc50b163014acd0828a236141a83b07e361
+- `T25_southern.npz`: array over limit 2787 f5a03b4ce046ee7c655f60e7a355667cb3c8c802229653ef7248134c62f925f0
+- `T26.head`: type excluded (.head) 345 8b4ee8c582602c07e416fd9437b3162831ab4c88ec2c11418c626ee079281864
+- `T26.npz`: array over limit 7307 11b8cd69e13f8211fadb679b111be3fa275fd1d9ebceb6dff6c3c1b7756e5ba3
+- `T26.start`: type excluded (.start) 65536 4f79c4e7021efb7982188818c3927c5b0ce60d1eb0e75a674d49cf137e0ed978
+- `archives.html`: type excluded (.html) 1539 01dbaaf084f81d7b0da95c57e12e8b3a27e5d9b2f6665fd2bafc6038389de4fe
+- `broken.bag`: type excluded (.bag) 10970906 e83ad30f57c07e39e65f6b9d5f279c0a65e6c89cfc8f79ebdeafd080cef0edba
+- `broken.xml`: type excluded (.xml) 44055 77f8999ba737be3421a34ad7f6368382a5292e10ecbe57a12bcca85a357ea9ef
+- `ceda.html`: type excluded (.html) 23251 438c2dfe14b465bbd5ac3dbf95975066c974fb6d4019423e88614bd728a956cc
+- `cedagrid.html`: type excluded (.html) 1358 4ac82757bbdd343d05110e3ad036935f15cffc50809e498fd672c871213ff0be
+- `changes.png`: type excluded (.png) 163768 bf95acc6f08f84930c70905a27e4cd428814823b3bc4be2e8796297f31b4491d
+- `elev.html`: type excluded (.html) 585 e27d67cdaf45d25e1beb7757de62f4e72b0be7bd37814bbf7d3ac1369409f7c2
+- `elevgeotiff.html`: type excluded (.html) 1590 a5673c902b86f71b35fe44a69f27a4824686a1ffa6f6fb1c1dc4476029b23648
+- `elevnetcdf.html`: type excluded (.html) 488 cab864d584b7fc32c7247a421367d7977dcaafb2290df96be7aac50591357f02
+- `gebdoc.html`: type excluded (.html) 69057 c682bd17d91b163e1937966c2d28ed5e1714ac695517bebdc6719cdf4f44ab03
+- `gebsrc.html`: type excluded (.html) 168188 345de0d4409a87b048cfdd847d7c7565948fe39cf532e38913e55bcc1e329708
+- `independent.npz`: array over limit 3258 78e516c101d13b1849c284541d705ffe9a279144410a23c5aa490e5b835206da
+- `meta.html`: type excluded (.html) 12139 225a600f3bf3809e1a0e6ce9be4d036915112c534db802e391b7ae915969612c
+- `old.html`: type excluded (.html) 1600 153204deee3f2779069e67d961665818df0df2139d0863dee6c657e2f4a0dbc8
+- `phase1.npz`: array over limit 1927547 86fd52ce6998d094bd73fa26978f7b4c0a080fe379319610583c5650c0e0af80
+- `preview.png`: type excluded (.png) 158266 9b04f5b907de2ba37420ab2af10c022d3f6f0dca78aa8b3ebe98c70e7d55bd3d
+- `readsid.html`: type excluded (.html) 21560 71078a177a834c81c0baf893cf650dbc157c9f1501f8fde9824e46db9d2606b9
+- `register.json`: over 500 KB 1768768 61af9d478552d410db71d78b64c2f7f1f19faa8b695628d6016ca698421013ba
+- `register.npz`: array over limit 7665 4a18aa7bdedce18a765d196211103b3f0394240c8391ec785f5794610e105024
+- `sidtable.html`: type excluded (.html) 1306819 5157fe1a10df0a8a2d71e0863c9a3ab1e5b85261296966dbffa6900295e8c42e
+- `tid.html`: type excluded (.html) 583 f76b7f84b61bba60f0011e72a7bead030e4589c01314efedef8f50371cd7f515
+- `tidgeotiff.html`: type excluded (.html) 1633 bfdfb2892cda64c102fbfcab3c0a01a587268bf688a346c7b306826f9870edfa
+- `tidnetcdf.html`: type excluded (.html) 494 2583d57928a5845772f20bdb87bf217b8b8ee8ba7ac62aa60014c92d50a976a1
+- `topex.html`: type excluded (.html) 5500 816682e01dcd4760ac94c659df396dca4e0364b3efd3b0a691e7247aff7e3b9c
+- `replay-cache/audit.cpython-312.pyc`: type excluded (.pyc) 10527 bb85bb30cbac6d1070f338ccf9eebda85a66c8649d4ae84c68641588e3f75ad2
+- `replay-cache/explore.cpython-312.pyc`: type excluded (.pyc) 2791 b4a676bb67f99965f97bdc3de229716d4d968e1caedcfba6c1e01724d312169f
+- `replay-cache/history.cpython-312.pyc`: type excluded (.pyc) 838 a830746a77a688afc1c266830e1204a7d0bec84b6854b177407fea051f78f617
+- `replay-cache/inspect_cells.cpython-312.pyc`: type excluded (.pyc) 2884 23bbdf610b567173467ccf7b283fb596c0d100d672f22323c7c20551a982d658
+- `deliver/B27.npz`: array over limit 566450 72ba71c2275a7250795eede5e10e9beba95a5a556f2d9908c3f1402cb1c683f0
+- `deliver/G25.npz`: array over limit 342238 8838708726e0291b73fd7ae76880485d8b648ed61a588944e6fc80d13bd0528f
+- `deliver/G26.npz`: array over limit 342206 95c223fc103a9eec0c216b35a3a4c95a4891de37e9cdbafa5218a24191baab6c
+- `deliver/S24.npz`: array over limit 12810 1d3c4b528314d77590fb15f2df9f07c6813b57811154998daede77c5d18e3973
+- `deliver/S27.npz`: array over limit 12883 9116d2082e33f273c114f44bccba19243a17811dee18bf9ac60234096b4986ef
+- `deliver/T19.npz`: array over limit 6977 be3b6352b2ab3b811c8225828f98b445145e42100ddfecbe754fdac6411cbaf2
+- `deliver/T20_southern.npz`: array over limit 2904 9f52ff6311b991a82f95a1db3404952f574c5b44a4d9013cd0b80c7cb29d745f
+- `deliver/T22_southern.npz`: array over limit 2810 beae972308a30dc1b401200ba11c2bffbc01ccbf0a07519799875b871214ac25
+- `deliver/T25_southern.npz`: array over limit 2787 f5a03b4ce046ee7c655f60e7a355667cb3c8c802229653ef7248134c62f925f0
+- `deliver/T26.npz`: array over limit 7307 11b8cd69e13f8211fadb679b111be3fa275fd1d9ebceb6dff6c3c1b7756e5ba3
+- `deliver/changes.png`: type excluded (.png) 163768 bf95acc6f08f84930c70905a27e4cd428814823b3bc4be2e8796297f31b4491d
+- `deliver/independent.npz`: array over limit 3258 78e516c101d13b1849c284541d705ffe9a279144410a23c5aa490e5b835206da
+- `deliver/phase1.npz`: array over limit 1927547 86fd52ce6998d094bd73fa26978f7b4c0a080fe379319610583c5650c0e0af80
+- `deliver/register.npz`: array over limit 7665 4a18aa7bdedce18a765d196211103b3f0394240c8391ec785f5794610e105024
+- `uv-cache/.gitignore`: type excluded (noext) 1 684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1
+- `uv-cache/.lock`: type excluded (noext) 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+- `uv-cache/CACHEDIR.TAG`: type excluded (.tag) 43 5953156d7e0c564a427251316eaf26f8870e6483ae2197f916b630e4f93e31ae
+- `uv-cache/wheels-v7/pypi/h5py/3.16.0-cp312-cp312-macosx_11_0_arm64.http`: type excluded (.http) 580 76cd795e6668b26c03c2b41e415606da527f3dc72002ab6d12e1fcc93630b777
+- `uv-cache/wheels-v7/pypi/h5py/3.16.0-cp312-cp312-macosx_11_0_arm64.lock`: type excluded (.lock) 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+- `uv-cache/interpreter-v4/51ee9bd52cc565ee/f820503c5ea4b22c.msgpack`: type excluded (.msgpack) 2145 b4777aeef7e876d00f760b8e79ac7f92de431d83e03685112237e0363ca8f488
+- `uv-cache/sdists-v10/.git`: type excluded (noext) 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+- `uv-cache/sdists-v10/.gitignore`: type excluded (noext) 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+- `uv-cache/simple-v27/pypi/h5py.rkyv`: type excluded (.rkyv) 204476 05b56a7bb7fb2c2455f27fc9638c86246f90af736a7fdcd7ecda48a67f628db9
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/_conv.cpython-312-darwin.so`: type excluded (.so) 242816 a4d5b8607b76cdf24dd379759f556ffb2102129679a65db9d4d6344ab0285de4
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/_errors.cpython-312-darwin.so`: type excluded (.so) 119360 dbdc2df54e9e06f578322302ffba40da994d80f14f5eb6ba2c29e7109acbf391
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/_npystrings.cpython-312-darwin.so`: type excluded (.so) 118208 bbb0ea33653ab855fbd33fda5accefe42e7628bbc38c74d59013f3580e1fe957
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/_objects.cpython-312-darwin.so`: type excluded (.so) 202096 4ba8ae2d388bf189669471ff208b765bc8549afdfff35a5525324b0927b8e7c5
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/_proxy.cpython-312-darwin.so`: type excluded (.so) 113360 34358781932c1ad590d13813d9fed42579ebebb523eb6bf99c498ecd211de8e3
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/_selector.cpython-312-darwin.so`: type excluded (.so) 216896 17e26dd0b88d677fc1d2d056dbd19e48f2913e460c927c725a6bdcb28c4c5353
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/defs.cpython-312-darwin.so`: type excluded (.so) 279504 3e27fee4819883580366007639ff4432501cb1bfcab093756ccd87ff89272e28
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/h5.cpython-312-darwin.so`: type excluded (.so) 159152 cd3e8d358645072b30be85493455eecf51bdc876d36f08f988ab7a2a3a3f0431
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/h5a.cpython-312-darwin.so`: type excluded (.so) 179344 47e37438eccc9c7c21e65183ab604a3ce65b7d716c3d87056732b6e0db1804c9
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/h5ac.cpython-312-darwin.so`: type excluded (.so) 124592 e48aaa75cbda0aa7b20409651b85741de69c6a7087b33e458d67052d0c7a82dd
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/h5d.cpython-312-darwin.so`: type excluded (.so) 295776 524c1296aa6621f83b10076d32d117d6c7713be817a428193ca1281854866c0d
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/h5ds.cpython-312-darwin.so`: type excluded (.so) 139824 4c38772df706c3a2b11c45c1a94ac0e64b4d39ceb9a9c8c9be1704ab0421a45d
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/h5f.cpython-312-darwin.so`: type excluded (.so) 197872 dc563cd212daa21ea89e0d0d3d94a610375c89343be4e40537ccea48444cbe44
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/h5fd.cpython-312-darwin.so`: type excluded (.so) 199040 6d9027334a821090f1aabe23265882606d888773d8c4377a0d2251a92e0b8ba6
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/h5g.cpython-312-darwin.so`: type excluded (.so) 216624 b12ba2f44bfa5a6ab72d5489f75e942534f4624031cf77b1451e61e3e7a96ec1
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/h5i.cpython-312-darwin.so`: type excluded (.so) 119472 cc6e3ea0188df8da1f98a0e60451b2091bd2717baf2aab176d72e64cb16ab61d
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/h5l.cpython-312-darwin.so`: type excluded (.so) 159632 634122e9a7d302c604c2d04a7dbb09f054e75aa411497f602383a6b7e288d22b
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/h5o.cpython-312-darwin.so`: type excluded (.so) 184224 23a4bc5dbe919c98e85f2aacd2c673a830d6533b7e8c79641a61259e75e1b409
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/h5p.cpython-312-darwin.so`: type excluded (.so) 415328 bf4dd83b89b19a093d0708253a9cd7508bd897a273e42603b8cfde6e9f818cdd
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/h5pl.cpython-312-darwin.so`: type excluded (.so) 117936 4c342d5e3d32e2b6bd65a25561a94b92ff9f5ca3972b694f9ea90bce5a5376bf
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/h5r.cpython-312-darwin.so`: type excluded (.so) 122176 63bbf9b90d2175bcf9020364a03955b114fc334bfa62d03e3b37481df3f056fe
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/h5s.cpython-312-darwin.so`: type excluded (.so) 177952 66ca86e0f89d7f922e116f33c179e32e8895297b8b9075ba3259759d7a7ac800
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/h5t.cpython-312-darwin.so`: type excluded (.so) 444992 dd99894432e4310335863afe6da489eda4382c25ffd5542b6743a73610dc06bd
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/h5z.cpython-312-darwin.so`: type excluded (.so) 119504 6b2b44e006215ba7c33bc931f57484bda7d4cf4182f1cd316bcf7d6c24ff5f94
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/utils.cpython-312-darwin.so`: type excluded (.so) 120432 1bba48e3e2639baf292843d9d4712de9bb2ae00bdc9f7b91dde913b994a2a6db
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/tests/data_files/compound-dtype-complex.h5`: type excluded (.h5) 13792 ebcd9658096064f16e46a2d74b9532c9e6a6ad5b67a827f2fb4f6379f6b05380
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/tests/data_files/vlen_string_dset.h5`: type excluded (.h5) 6304 900f8baf19d3d8c4d1193ac1ac6019ee7774005e85c030af44e6757b38d29793
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/tests/data_files/vlen_string_dset_utc.h5`: type excluded (.h5) 169904 85b728382b833c1da61627b9a334e22822d5c1cb359fe3ba6f25262af4532f63
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/tests/data_files/vlen_string_s390x.h5`: type excluded (.h5) 9008 ea990c68e0371bafab4966f752fa1355b3b9f64360066f6d9daff8f1b7e74ca5
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/.dylibs/libhdf5.320.0.0.dylib`: type excluded (.dylib) 4565136 4195ec2a6e1a86bbb6c7c77b566c7fc7ae2c38ed5b6d5e67ccf55f657ad2934b
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/.dylibs/libhdf5_hl.320.0.0.dylib`: type excluded (.dylib) 173232 27a11fd1f8fdae2aaaca90fd331db52914f2bb9d3cafed6a7412de1277d46322
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py/.dylibs/libz.1.3.2.dylib`: type excluded (.dylib) 141264 27780608222fb41d66d9c866fa3706f5d12d7e6002175a3bd4901ae6433c009c
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py-3.16.0.dist-info/METADATA`: type excluded (noext) 3007 e461fcf7eb9fee6242205f9225cc178455a0212d1c0cb8f997f7eebf8cd9695e
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py-3.16.0.dist-info/RECORD`: type excluded (noext) 9013 6f6de6893025c02abe638b7d853e465ea1338e0d1c47286df515da5965a4b4ba
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py-3.16.0.dist-info/WHEEL`: type excluded (noext) 136 42add528a4cf98107b74707ece35534ead705bfa4c4dc4f374e97696858702e5
+- `uv-cache/archive-v0/QT9EHwKAFNOcK66b/h5py-3.16.0.dist-info/licenses/LICENSE`: type excluded (noext) 1520 e574b296655cfb0ca5180ec6eee3c95d122b0906736d3ca7e3ce19e0f297f0c9
+- `parts/113729764-113744931`: type excluded (noext) 15167 304f8560a45570ae27942dbf61b5d3b66edbcb57e35782d6408f3f5ef8ae3f46
+- `parts/113744911-113744931`: type excluded (noext) 20 3089469d708d2a600a36a2c848541eb07398be72b1b7c7579758ec31882f935a
+- `parts/113744931-113744953`: type excluded (noext) 22 4c1f2222783008ec0894901e7131ec8f5e7354721e141700eec077784e042c25
+- `parts/31569-31599`: type excluded (noext) 30 ce62c29cd146fa10679509046ac5ab7ac9b1eb9056073d6b720f44cb860b9dbb
+- `parts/31599-31612`: type excluded (noext) 13 71ea8eebcffbfe7281b61e73d464221960ae687e4532c3a25aa7af2890cf016a
+- `parts/31612-31780`: type excluded (noext) 168 d3bce5a665568ea3455caee222a41a2b6cb08a07b3bddccbab7e672cc021b44b
+- `parts/41925166-41925196`: type excluded (noext) 30 5152f25fee5ed4dff77d2bdf9d031405fcdfdb7b2487d8dd4329a1bf6cd370f4
+- `parts/41925196-41925213`: type excluded (noext) 17 537c0b4d399d3463049b23439aba191fa6146a5af233735562c846a975d115c9
+- `parts/41925213-41925283`: type excluded (noext) 70 1d7ba1dca5b7bfabeded77a9d29145cfc1aa31f0c40a4b7e68a9cf19bd7441e0
+- `parts/41925283-41925313`: type excluded (noext) 30 b46026e677d2a35e9e5d196ed19e32e7b5f5e9a04651bdeb5638fc30693ce8db
+- `parts/41925313-41925330`: type excluded (noext) 17 0664566d870f6d6bee39d0dc79ff94d32c73aca9538bd1c5e92c99029b850214
+- `parts/41925330-46864994`: type excluded (noext) 4939664 1de6b24270e8ca02f3126e298a7ff527768400c69ec7ff80e5e656337f644414
+- `parts/B27/0-131072`: type excluded (noext) 131072 5ad31128481d375811afc44890e630d7cc7c35d90d4c438cf85d57364bf8609b
+- `parts/B27/1684668416-1684799488`: type excluded (noext) 131072 77c69ef5b0d1a3a9f57245f00fe13ced8707633323a658d711aa1f529ae3de44
+- `parts/B27/1775763456-1775894528`: type excluded (noext) 131072 4b4470e540bdb6899735cb0924c0f25cee410e10c63a143474f3ce2d57b2876c
+- `parts/B27/1775894528-1776025600`: type excluded (noext) 131072 b4b1bfaf4af255774e38b7c5bceb26087ac68d503e8417dc6f0b5fe95353e31f
+- `parts/B27/1797390336-1797521408`: type excluded (noext) 131072 e81cf5f8e49ac66d234a0e0edd921daa33812b276470f59aea89ca22871f0dde
+- `parts/B27/1799094272-1799225344`: type excluded (noext) 131072 67de5e18010c0dd80a7dede370dcc7323966973247b885e067078e1dab2dc31d
+- `parts/B27/1799225344-1799356416`: type excluded (noext) 131072 d97d7b7edc3feb55c65f9ccacb599094adb5627465aec2c702556ff72bfd4f07
+- `parts/B27/1799356416-1799487488`: type excluded (noext) 131072 5ee69e8a1e7ed3030ec0aa823763ffd9751eececf10819adadd90baf7f811644
+- `parts/B27/1821114368-1821245440`: type excluded (noext) 131072 3055e80cd4df1e939185a1853b8c306e2cc69a2af15405bd29318c9e43281b21
+- `parts/B27/1822425088-1822556160`: type excluded (noext) 131072 5848abe4ae367a3dec3a4c638251f0a6f0dca7eabe66444d5428b5dbb9e4a6a1
+- `parts/B27/1822556160-1822687232`: type excluded (noext) 131072 0010bd94eab7b8ac88f27eadf31fccce0468236448779319f432038cf500ab7e
+- `parts/B27/1822687232-1822818304`: type excluded (noext) 131072 f0e339201d9626e5372550b7a39a93236a616127c21d7419bf8baec22b49a7ab
+- `parts/B27/1844445184-1844576256`: type excluded (noext) 131072 23ade0a585c55a99d0e4208e9a70261a6a3cffb92e156c0161454e78634319a9
+- `parts/B27/1845493760-1845624832`: type excluded (noext) 131072 34bd031c533d25fa0b2baa69041647ccc1d56222c45da98d2783df57de760499
+- `parts/B27/1845624832-1845755904`: type excluded (noext) 131072 881b1f96fe41e571d9f9a14ceebb09272f4801e5a95116565f50e13604600857
+- `parts/B27/1845755904-1845886976`: type excluded (noext) 131072 51aa2064f0c16c01c2527d716c7a0ecb95af96b9cf33292fd89d6c85f364f6a5
+- `parts/B27/5989990400-5990121472`: type excluded (noext) 131072 4aab5deab6710bfb3d355d2b207984630cc7c7c33dfeb89e057c6fc3091e049e
+- `parts/B27/6546128896-6546259968`: type excluded (noext) 131072 a1801015710c650415144b4d17efa8b06b9544869d9e2fd02695091366d2a24f
+- `parts/T20/0-1040724`: type excluded (noext) 1040724 2cfe2602eb22fa1b1f5fd7b6dfa7a82aa7e695ef7a3dbc901388df13f41f2f6a
+- `parts/T20/1115600724-1121821524`: type excluded (noext) 6220800 e736c82f5cacdb2a014e601ff7bbf0adc43c840e79c695188bef9d81b2155a2a
+- `parts/T26/0-1043740`: type excluded (noext) 1043740 3c288bc6a8cc49b363a6485315d04f77d888702b0fade90110397750fedd7409
+- `parts/T26/1115603740-1119750940`: type excluded (noext) 4147200 caeb53a014706d78442befe9de52ae7f5b4d12f44795c0230c3869c142b2cb0b
+- `parts/T26/1119750940-1123898140`: type excluded (noext) 4147200 7d547509be56e3e358cfe80454e122d2ee6259a34ef100a8eb547e3347bbc317
+- `parts/T26/1123898140-1128045340`: type excluded (noext) 4147200 b713bbe6489d86ded0e9a3cce855de7cc45a90c1514cadec1e08b8ce294ea1c9
+- `parts/T26/1128045340-1132192540`: type excluded (noext) 4147200 e9f95978ab2ecf1b12c9b90a188887277e40a23da7941952e626aa472c621288
+- `parts/T26/1132192540-1136339740`: type excluded (noext) 4147200 24f0edca07c4b2b0caea7986be7b2f1d15c58a722c125e311b6a65e40fe7195e
+- `parts/T26/1136339740-1140486940`: type excluded (noext) 4147200 5484bb4f4537739d3584b864c16917583187880e3ab04ac574c598c770914b10
+- `parts/T26/1140486940-1144634140`: type excluded (noext) 4147200 cfc5643acf394b9e6715ad797035ce477dcb48ba84d644bd3b27a95bb91fbf1b
+- `parts/T26/1144634140-1148781340`: type excluded (noext) 4147200 8c0f7b19948ff129405f6df5d3a7e8a94d13440d4a66b82de2598b5b87225c55
+- `parts/T26/1148781340-1152928540`: type excluded (noext) 4147200 bddf07932152e0bf4dee6c17db5eb0dee8f34f9c46c5f8afae54e952bbc14e2d
+- `parts/T19/0-131072`: type excluded (noext) 131072 0681a4ad1e1d3dcd6ae161990854915fdeb930c92ebb586de0a39829deb44672
+- `parts/T19/2230168769-2238463169`: type excluded (noext) 8294400 080a815936361a462af946b0b131bb692b673380cde04b4342b9811591170f12
+- `parts/T19/2238463169-2246757569`: type excluded (noext) 8294400 3f9aeb3448f858c093ca61a927968d1c0834a41f08360d6f901a89b68b2d3664
+- `parts/T19/2246757569-2255051969`: type excluded (noext) 8294400 cff0a05dd8793000a2f2cf098fb40f0bfb3013f9a680c0632434986f74b85a85
+- `parts/T19/2255051969-2263346369`: type excluded (noext) 8294400 a6169d0f1365a1fffa6b568a3cc5580ab42ceb1435f67988b83d6e76c1acf385
+- `parts/T19/2263346369-2271640769`: type excluded (noext) 8294400 4c3522f21c57a2ff570979f6fb1b2c4ebb469d39c2eec50c6b22c656132d58c8
+- `parts/T19/2271640769-2279935169`: type excluded (noext) 8294400 2b88be4428778d419aea2549b573a63052bd4a6598c9bdd50a19252ac65fb9bd
+- `parts/T19/2279935169-2288229569`: type excluded (noext) 8294400 362ae111719f51d4d79b16717233991aeafafc8ed8ac6d6a2b332958fb4ade5a
+- `parts/T19/2288229569-2296523969`: type excluded (noext) 8294400 3b8d23f341531422b1625ab40f6ee08f83edb7a76c34db5acb9c468252d73abf
+- `parts/T19/2296523969-2304818369`: type excluded (noext) 8294400 8fb8d277139475e0505f8dc9dd5ad8014c6536a666ab00e1d9eaf190fb765bc1
+- `parts/T19/524288-655360`: type excluded (noext) 131072 e5c4c4e838b7fdbdf53446077bac373159cecf50940c960408dbf5733984d82a
+- `parts/T19/786432-917504`: type excluded (noext) 131072 c3fb996c7a124af822d59dd18b0e62dc040706d9cef9166776b1b8736cfee469
+- `parts/G25/0-131072`: type excluded (noext) 131072 3f55cd8fbf8823bab0e94392410dd03fa059446a296d3fdffc532e3952f3e7ec
+- `parts/G25/2230178396-2238472796`: type excluded (noext) 8294400 44cb42b2fe58b0c70b53bf8eb5a89a44f8594b6ff7a31a58c38ef9747211fcb9
+- `parts/G25/2238472796-2246767196`: type excluded (noext) 8294400 6f13f47ca7a014faa9403deb8921fa077681ae03647703acc0243f78cf3ee359
+- `parts/G25/2246767196-2255061596`: type excluded (noext) 8294400 b092f329d3dd966913df93200aa4ac717c0d3ceadbe7cad2d04f2b7952c90e6f
+- `parts/G25/2255061596-2263355996`: type excluded (noext) 8294400 9f473f45696b0c17e2bde0a1e4fe196dc81878f793151ae8dc8572809f0b6057
+- `parts/G25/2263355996-2271650396`: type excluded (noext) 8294400 406a66da8af8004e61eed2fa8405c8da2111766c6cc7e0cc1b9874e32047f817
+- `parts/G25/2271650396-2279944796`: type excluded (noext) 8294400 a8227c9b88ab3af99bd604746f80d6504382a7da8f842e8eab7dc7edb877504e
+- `parts/G25/2279944796-2288239196`: type excluded (noext) 8294400 0b3cbcc24b701045ab753def98a33019713ac1be78e35abb473fb0e43f46be89
+- `parts/G25/2288239196-2296533596`: type excluded (noext) 8294400 8785563539a76f1fbbb6679a0ed56f19073af52eefec557ad224b1256477a699
+- `parts/G25/2296533596-2304827996`: type excluded (noext) 8294400 7ff738b1ad28644d9e77ba8b3658e19565516d152c9fac846fbfae889455a5b0
+- `parts/G25/524288-655360`: type excluded (noext) 131072 c257c89482ae398fbcc82a1bd2b2cedc6407dbe194a9adfbd91c9fb892ec6636
+- `parts/G25/786432-917504`: type excluded (noext) 131072 9e4d35899a71e1390348b248495d94dce84e7082c5b9801e7e1429dc06847f75
+- `parts/S27/0-131072`: type excluded (noext) 131072 efbfa5bbb9f00954a1bc608c5cc31f300b9e082bd120f05792373e4e3948f876
+- `parts/S27/254803968-254935040`: type excluded (noext) 131072 4f4a966e68b28b1f005bf686bf4b743c73954b44290aa2ece091f3ba15c4a97d
+- `parts/S27/265814016-265945088`: type excluded (noext) 131072 bf0f3633633054c4b054e98cc10b65aa7b534e18f9e739840c3dd9e53b80bc8a
+- `parts/S27/265945088-266076160`: type excluded (noext) 131072 e8f80fae79af3ead74f45940ce10144fa9eba8384f078989c8f0a6dab49f6cb7
+- `parts/S27/54394880-54525952`: type excluded (noext) 131072 6c816a7ed71b12984568cb1f796ae2fd8f88f8e29e0ce9503540dced5dad308a
+- `parts/S27/57802752-57933824`: type excluded (noext) 131072 17934eb35ede8ebc37190c135355a679addf731b2585579e779b3f171b8af546
+- `parts/S27/58720256-58851328`: type excluded (noext) 131072 b87a4224350126f3da9742afa98376a3db96c13c0923927821f326f4d8cd4d7d
+- `parts/S27/59637760-59768832`: type excluded (noext) 131072 c448bf715ae6aad812817384fb2b2e13d9961043a804b22723edca45e33e9b05
+- `parts/S27/60555264-60686336`: type excluded (noext) 131072 fffca3397be9be797826a2eb5f972393faf3fbbbf775f9dfbaca39150b53655a
+- `parts/T22/0-1043312`: type excluded (noext) 1043312 fbe0ad28e69ef043bebba1481457fdb87147a9356a0b8d2b147bc32a6b785c76
+- `parts/T22/1115603312-1121824112`: type excluded (noext) 6220800 1b234d10fd322bcac9399cd2debaa7c0ae9247ea48c7839679bf88bf38186da5
+- `parts/T25/0-131072`: type excluded (noext) 131072 768a211cde51426645709447c82d8a990df813bc0f92198b47839ae4185742d6
+- `parts/T25/1115620432-1121841232`: type excluded (noext) 6220800 addd5536847e4eb9e428a52b19415b6c2de411a5d7fc7ee9824a5138bf324040
+- `parts/T25/524288-655360`: type excluded (noext) 131072 ae9e0e9c8781907ae2a30556722aa7a4f77d5073d4723ab76009c9d425942a5b
+- `parts/T25/786432-917504`: type excluded (noext) 131072 131a79adab783f61088bb1c51438564c513f8605199bf0440041041c0518543e
+- `parts/G26/0-131072`: type excluded (noext) 131072 e6e5e8d57778f91335ae5ed55f0bf619a99edf803b478a67fdb44de190cbfe42
+- `parts/G26/2230178396-2238472796`: type excluded (noext) 8294400 3b9c9fa5050ee375dc714754279e1bcca0373bdb868249ea5e996675ca5ab8c3
+- `parts/G26/2238472796-2246767196`: type excluded (noext) 8294400 43012030bfc143db8f821daeca03fbfb39b6a6d6ec6cbe2d3cb35fe3703a0f44
+- `parts/G26/2246767196-2255061596`: type excluded (noext) 8294400 2a9d4309159bcd63c9292f877f46ee1bf01f45dbda1769e7a07348396d846c22
+- `parts/G26/2255061596-2263355996`: type excluded (noext) 8294400 3d0dbed9047f3ebe685c4bb2cccccf35a5a2c856d2699e90c4d7d9ba064eb296
+- `parts/G26/2263355996-2271650396`: type excluded (noext) 8294400 b4c66ad604d147b43a8f7c10368cd3d9331ec80f8d1f04417df86d3370ba8872
+- `parts/G26/2271650396-2279944796`: type excluded (noext) 8294400 9e192ed6f1e7af0431b0f4032336508a0fb2c1e74c2458d5e4dab04ceded1e4a
+- `parts/G26/2279944796-2288239196`: type excluded (noext) 8294400 966970f8759be2c3fdab63052e0b4b30a0af97b23791b8b94b353f8ae702b1d0
+- `parts/G26/2288239196-2296533596`: type excluded (noext) 8294400 99ea8663b0260550f36d53c8c8b6bf887a034a2449e5884a084d917d116300a6
+- `parts/G26/2296533596-2304827996`: type excluded (noext) 8294400 03c9101eb645ef326cc8bd7995bbdf9c3a51ef3a078a563c8629839dc015a3ff
+- `parts/G26/524288-655360`: type excluded (noext) 131072 c257c89482ae398fbcc82a1bd2b2cedc6407dbe194a9adfbd91c9fb892ec6636
+- `parts/G26/786432-917504`: type excluded (noext) 131072 9e4d35899a71e1390348b248495d94dce84e7082c5b9801e7e1429dc06847f75
+- `parts/S24/0-131072`: type excluded (noext) 131072 ee8bade525f5a08b9c348063556be1f9d9a1aff74033b8273f523da0c3780263
+- `parts/S24/245497856-245628928`: type excluded (noext) 131072 0401c46d8f9837685adcdcd935f680bb3e17320b001c9ffd72ea0973d8464b71
+- `parts/S24/256507904-256638976`: type excluded (noext) 131072 99190bb2f02a923f76f54aed7b364c0ec57fbc9d01b0bb4bff1284ddc293346e
+- `parts/S24/51118080-51249152`: type excluded (noext) 131072 09aded10db913a1cd309c470fa2157e9d301301d1d662c20544e784313cf9cd8
+- `parts/S24/54263808-54394880`: type excluded (noext) 131072 cda7526a548780e986b04b0d80aa1dc8faae8c6a106d48c16d16b7dab2b7c508
+- `parts/S24/54394880-54525952`: type excluded (noext) 131072 caaaf9c853b958e7f4b7ca1e2bf2c20a73e651c83f761114796e6089973a61bc
+- `parts/S24/55181312-55312384`: type excluded (noext) 131072 cd71024b5c8eb24c4d109e2dba05275e2c79e8f5d6a4ed9e576f2153261dd153
+- `parts/S24/55967744-56098816`: type excluded (noext) 131072 e253825153146f45cf858c186bf13976a2a27c1ec7f8941072e6201380d2deed
+- `parts/S24/56098816-56229888`: type excluded (noext) 131072 d47fd1129ca2a6576df09805f58fb9ee759c14ca00635f04af42eace2ea167cd
+- `parts/S24/56885248-57016320`: type excluded (noext) 131072 00ec0c076a022a8152a3a44ae9d4b68340834ae31b2b40239179db61641a5d32
+
+`SHA256SUMS`: 14 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+
+Line endings: the copy the referee saw had CRLF converted to LF by a staging bug (the referee flagged that this breaks checksums). The files published here keep Codex's original bytes.
+
+Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

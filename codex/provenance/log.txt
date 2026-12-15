@@ -1,0 +1,11 @@
+Grid (432, 600) total 259200 inside Site 1 41725
+New multibeam 586 inside 0 lost multibeam 2073
+Regional only proxy 6808 inside 1 Phase 1 adjacent 6168
+Current multibeam within coarse Phase 1 187081 of 187815
+Changed depths 234397 multibeam stable with changes 171498 of 187229
+Changed depths median absolute 4.0
+No Phase 1 within one kilometre 430
+Idealised type-only sensitivity inside 2019 Site 1 subset 1473 of 41725
+Cluster {'n': np.int64(440), 'lon0': np.float64(93.03958), 'lon1': np.float64(93.24792), 'lat0': np.float64(-36.24792), 'lat1': np.float64(-36.19375), 'in_site1': np.int64(0), 'T20_mb': np.int64(0), 'T22_mb': np.int64(440), 'T25_mb': np.int64(440)}
+Cluster {'n': np.int64(108), 'lon0': np.float64(93.19792), 'lon1': np.float64(93.24792), 'lat0': np.float64(-36.03125), 'lat1': np.float64(-35.96042), 'in_site1': np.int64(0), 'T20_mb': np.int64(0), 'T22_mb': np.int64(98), 'T25_mb': np.int64(108)}
+Cluster {'n': np.int64(12), 'lon0': np.float64(93.13958), 'lon1': np.float64(93.17292), 'lat0': np.float64(-36.11042), 'lat1': np.float64(-36.10208), 'in_site1': np.int64(0), 'T20_mb': np.int64(0), 'T22_mb': np.int64(11), 'T25_mb': np.int64(12)}

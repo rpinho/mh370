@@ -1,0 +1,10 @@
+{
+  "../north/areas.geojson": "0eedfc253516d7ba29d767fc98cb610015adf80795ced74b446091374b2e3370",
+  "../contacts/p2.geojson": "bbbc06127de5b0901fc6957a455df7498d1b490ef51169a18343a0374d6fc644",
+  "../records/grid.tif": "247f4be9f1044eb1ca9305369fc117be9ab9f375632f2772c3af788c1794094e",
+  "../seabed/dt.geojson": "3d850cc9a7843963d2e27cc7c71f2f0e0b1837c9f6d840480e4ef15a766bfe73",
+  "../seabed/ph.geojson": "511e37b10561e885b030bbc463f897c7f69c30788c647c5432d62987f6b13098",
+  "../seabed/dh.geojson": "32924cc8a1fc1e881052a12c01d68297a964358cacadca4a708206eeea698f5e",
+  "../mh370/atsb_coverage.geojson": "80fc16f515ddd70369e3784c72936acc7ab0416bd30366e5ed23e074f6e96858",
+  "../mh370/oi_coverage.geojson": "59a284793ed72f0d586956ad25dc896d0a4e2dfb531d5d4da933c4beb7f89d0b"
+}

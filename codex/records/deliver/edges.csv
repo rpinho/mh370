@@ -1,0 +1,11 @@
+site,layer,connection,open5,open10,open20
+A,image,open,20,4,2
+A,plusWFS,closed,9,0,0
+B,image,open,20,5,2
+B,plusWFS,closed,10,0,0
+C,image,open,46,40,38
+C,plusWFS,open,46,40,32
+W,image,open,72,49,28
+W,plusWFS,open,72,49,28
+SE,image,open,72,27,12
+SE,plusWFS,open,72,27,8

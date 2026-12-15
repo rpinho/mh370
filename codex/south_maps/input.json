@@ -1,0 +1,14 @@
+{
+  "north/areas.geojson": "0eedfc253516d7ba29d767fc98cb610015adf80795ced74b446091374b2e3370",
+  "north/ais.json": "c568e49adc301287a2b5746184f6056ecb1cd7c8b7528e375e4b4b9c48812522",
+  "seabed/dt.geojson": "3d850cc9a7843963d2e27cc7c71f2f0e0b1837c9f6d840480e4ef15a766bfe73",
+  "north/sc1.js": "9f31099ff4aa7a3f24b0f856f0cd7caf12098b15803161db592a8e668625fde4",
+  "north/sc2.js": "a292b95a9aa9cb7c6dbb94c4f1987ccc05eba228a9215ebed24de4bbfb15b1c9",
+  "north/sc3.js": "9f953f670222b5bca755f5fc2a6c6a9d1d9c5e0c762145d4e9c7b64a93ccec04",
+  "north/sc4.js": "e3611f100979cd094095e75c9a519a101abefe61314c8e3221a5608e2eb4e233",
+  "north/phase1.js": "54efcdc5e6196da3f618d0dc9ac1cef87d7347241d618d9da2f3d8751918d40a",
+  "north/phase2.js": "e2dc0a50476bb3a7fcb68132ec3152c4e09a2801ee2cd0dba65a6629200430a5",
+  "north/phase3.js": "474a90f05801bc7d06c54168ede7bb2eb1817915daa37e9b384e4fa1910fd4a9",
+  "mh370/atsb_coverage.geojson": "80fc16f515ddd70369e3784c72936acc7ab0416bd30366e5ed23e074f6e96858",
+  "mh370/oi_coverage.geojson": "59a284793ed72f0d586956ad25dc896d0a4e2dfb531d5d4da933c4beb7f89d0b"
+}

@@ -1,0 +1,11 @@
+dict_keys(['oi2018', 'oi2025zone', 'oi2025p1', 'oi2025p2', 'track2025p1', 'track2025p2', 'oi2025p0', 'track2025p0'])
+W 91.25 -35.68
+{'target': 'W', 'lon': 91.25, 'lat': -35.68, 'votes': 15.0, 'prior_ATSB': 5.2028, 'WFS_DeepTow': 7.5759, 'OI18': 4.8701, 'OI25': 95.9164, 'AUV': 16.7352, 'AUV_1km_pct': 0.0, 'AUV_2km_pct': 0.0, 'AUV_3km_pct': 0.0, 'AUV_5km_pct': 0.0, 'DeepTow': 7.5471, 'DeepTow_1km_pct': 0.0, 'DeepTow_2km_pct': 0.0, 'DeepTow_3km_pct': 0.0, 'DeepTow_5km_pct': 0.0, 'min_sonar': 7.5471, 'min_all': 4.8701}
+W1 91.22 -35.68
+{'target': 'W1', 'lon': 91.22, 'lat': -35.68, 'votes': 15.0, 'prior_ATSB': 4.2465, 'WFS_DeepTow': 6.6763, 'OI18': 4.7203, 'OI25': 97.9937, 'AUV': 19.4018, 'AUV_1km_pct': 0.0, 'AUV_2km_pct': 0.0, 'AUV_3km_pct': 0.0, 'AUV_5km_pct': 0.0, 'DeepTow': 6.6289, 'DeepTow_1km_pct': 0.0, 'DeepTow_2km_pct': 0.0, 'DeepTow_3km_pct': 0.0, 'DeepTow_5km_pct': 0.0, 'min_sonar': 6.6289, 'min_all': 4.7203}
+W2 91.27 -35.68
+{'target': 'W2', 'lon': 91.27, 'lat': -35.68, 'votes': 15.0, 'prior_ATSB': 4.5295, 'WFS_DeepTow': 6.389, 'OI18': 4.9704, 'OI25': 94.5493, 'AUV': 14.9673, 'AUV_1km_pct': 0.0, 'AUV_2km_pct': 0.0, 'AUV_3km_pct': 0.0, 'AUV_5km_pct': 0.0, 'DeepTow': 6.3657, 'DeepTow_1km_pct': 0.0, 'DeepTow_2km_pct': 0.0, 'DeepTow_3km_pct': 0.0, 'DeepTow_5km_pct': 0.0, 'min_sonar': 6.3657, 'min_all': 4.9704}
+C 92.34 -35.94
+{'target': 'C', 'lon': 92.34, 'lat': -35.94, 'votes': 12.0, 'prior_ATSB': 4.2365, 'WFS_DeepTow': 5.5725, 'OI18': 55.9536, 'OI25': 11.0959, 'AUV': 11.2214, 'AUV_1km_pct': 0.0, 'AUV_2km_pct': 0.0, 'AUV_3km_pct': 0.0, 'AUV_5km_pct': 0.0, 'DeepTow': 5.5498, 'DeepTow_1km_pct': 0.0, 'DeepTow_2km_pct': 0.0, 'DeepTow_3km_pct': 0.0, 'DeepTow_5km_pct': 0.0, 'min_sonar': 5.5498, 'min_all': 5.5498}
+E 92.78 -35.61
+{'target': 'E', 'lon': 92.78, 'lat': -35.61, 'votes': 12.0, 'prior_ATSB': 3.7897, 'WFS_DeepTow': 5.1046, 'OI18': 4.9984, 'OI25': 12.3368, 'AUV': 15.3754, 'AUV_1km_pct': 0.0, 'AUV_2km_pct': 0.0, 'AUV_3km_pct': 0.0, 'AUV_5km_pct': 0.0, 'DeepTow': 5.0717, 'DeepTow_1km_pct': 0.0, 'DeepTow_2km_pct': 0.0, 'DeepTow_3km_pct': 0.0, 'DeepTow_5km_pct': 0.0, 'min_sonar': 5.0717, 'min_all': 4.9984}

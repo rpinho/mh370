@@ -1,0 +1,10 @@
+rule,passed
+train,1
+samples,1
+sensitivity,0
+percentile,0
+control,1
+phase,1
+same_tile,0
+any_tile,1
+replicas,1

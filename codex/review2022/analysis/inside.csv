@@ -1,0 +1,3 @@
+group,id,lon,lat,weight,nm,early,gap,review,model_early,oi18,model_oi18,any100,gpdt100,any250,gpdt250,anycell,gpdtcell,sensor
+core,382,94.66,-33.38,12,34.4118,0,0,0,0,1,1,0.0,0.0,0.0,0.0,0.132601,0.132601,0
+contacts,GP-038,94.8022169994686,-33.6928709999682,,39.7389,1,0,1,1,0,0,1.0,1.0,1.0,1.0,,,8

@@ -1,0 +1,30 @@
+{
+  "inputs": {
+    "data/headers.json": "1eca3677d2a42789dafbf72da20d84d1697833eb43d6636c20e0bbacec3d0611",
+    "data/labels.csv": "3585b335529b904184adb9af1f526377fb6bfc497f9d761d50850ad7abb97dbe",
+    "data/purple.npy": "cba63bef63909b22c20e4df328cac539da7805c1511ec94eb0dd1f8cd3f8026b",
+    "data/ranges.csv": "d3479da110c122da4680b8ae932694553175a3bbed93e4fc90543c9ddc082b6b",
+    "data/samples.npz": "1695278bb2319e7c9a7470dd25e10df23b012bb1a93cd187cd94c867673380ea",
+    "data/terrain.npz": "841a0e5b6bbe03a08fdcf30e0c5bdad9e33f0efd7bb56f2684f50c33e0322694",
+    "data/tiles.csv": "8caf7f198e7d3a383052b03d5ebd2a1bd2dee792589e4adfa495b4a1694bd701"
+  },
+  "results": {
+    "dev_matched.csv": "0d76b4daf05ed4accfd1e886e5d5f86cc837d5ad9fda10d4e54b0af307d35297",
+    "dev_matches.csv": "ba83ea4e03fc28142982bacf09160bd0ea9df75f97a740d3ce545b65552c3c88",
+    "dev_offsets.csv": "9827a96b00934cae38127dede6d2b9784aded4b1a2910f855515d9ca6f9ab7c3",
+    "dev_segments.csv": "6d7094adab1c78733326bafb4cd143cdc022e6ee0519e73927175c2e32db7e7e",
+    "dev_stations.csv": "c1b31a43ec7635b648e125da0fd0c9488a507240aeddbe7ca44a8308573118b0",
+    "dev_summary.csv": "4db70fae98097b8ce21e6d0c9e180322934fd09d855baa0d39a9fb5fadcef2be",
+    "gates.csv": "13f3549cb11bb3a0841825680e3fd0f164cc5b00c7206022cce6924caee3a284",
+    "lines.csv": "586fb061f116bddce0e6dfec9418cf68eead9cbde93406a0ee4cdea3f89c4b5d",
+    "matched.csv": "0361a7a3278866f27da07a14f8a3ca1c71ae7b5b0c1b9c6d022bfaacbbc343fa",
+    "matches.csv": "0c56ee79a45a898907eb37de5290d093819a069d67966638307771c9ab3d532f",
+    "offsets.csv": "270d836d5fcf1c6d5df156888a38f33e2c7e37381cc0ffd96e9cd3fc76f5e7b3",
+    "profiles.csv": "7ec3c51e2c386a04deb98c973e799c158c2c8e28b867d35bc7c5e4e70d594d08",
+    "secondary.csv": "6d4121695ee84f65728ae30a93d7a3e1fd14dd2215a6bbe5eabfcb2d57b562a0",
+    "segments.csv": "272a09f81f73981f45ba6753d7f501ec7a544f722358c9f025ff2f1144db7aa0",
+    "stations.csv": "673ef700a0020cdecd3ef30634dec632e8a25c40d87557a08b457a7192b54639",
+    "summary.csv": "0c07d3f3ea9a8bd67b8eee5b7f79a5042953a20d86605a4051b10782a9cd0e21",
+    "thinning.csv": "e32790939de33efec07c7c85acfbd48dd81d59efc1f700258901be98c7fad292"
+  }
+}

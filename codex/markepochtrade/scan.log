@@ -1,0 +1,6 @@
+exact m 8 best t 303.1875 delta 8.50569817 fixed 9.30774456
+exact m 16 best t 303.17578125 delta 8.48635582 fixed 9.3018436
+exact m 32 best t 303.177734375 delta 8.48308802 fixed 9.30172751
+rounded m 8 best t 303.28125 delta 6.82209185 fixed 7.15735732
+rounded m 16 best t 303.2890625 delta 6.81168293 fixed 7.15369389
+rounded m 32 best t 303.2900390625 delta 6.81015332 fixed 7.15324593
