@@ -185,13 +185,15 @@ def test_nci_iy57_60s_verifier_cli(tmp_path: Path):
     rep = json.loads(out_p.read_text())
     assert rep["metadata"]["targets_checked"] == 45
     vmap = {r["id"]: r["nci_verdict"] for r in rep["target_verdicts"]}
-    assert vmap["CODEX-B568"] == "CONFIRMED_NCI_HOLIDAY"
+    # Amendment 2: the synthetic coverage (near FE0194) does not reach B568 or H01,
+    # so raw coverage < 1% reads UNCOVERED whatever the holiday says.
+    assert vmap["CODEX-B568"] == "UNCOVERED_IN_NCI_IY57"
     # H01 is a 55.67 km2 region; the 2 x 3 km synthetic holiday covers 7.9% of it
-    # (about 4.4 km2), under the 10% fraction but over the frozen 0.1 km2 floor.
+    # (about 4.4 km2). It still has no coverage, so it is UNCOVERED; the holiday is reported.
     rows = {r["id"]: r for r in rep["target_verdicts"]}
     assert 7.0 < rows["MH370-H01"]["nci_holiday_overlap_pct"] < 9.0
     assert rows["MH370-H01"]["nci_holiday_overlap_km2"] > 0.1
-    assert vmap["MH370-H01"] == "CONFIRMED_NCI_HOLIDAY"
+    assert vmap["MH370-H01"] == "UNCOVERED_IN_NCI_IY57"
     assert vmap["CODEX-M167-FE0194"] == "COVERED_IN_NCI_IY57_DISPLAY_OMISSION"
 
 

@@ -101,7 +101,7 @@ def test_empty_holidays_raise(f):
 
 def test_empty_allowed_explicitly(f):
     r = row(V.verify_against_nci(f.target(), coverage_path=f.fc([]), allow_empty=True))
-    assert r["nci_verdict"] == "UNCOVERED_IN_NCI_IY57"
+    assert r["nci_verdict"] == "NO_DATA_NEARBY"
     r = row(V.verify_against_nci(f.target(), f.fc([]), f.fc([COV]), allow_empty=True))
     assert r["nci_verdict"] == "COVERED_IN_NCI_IY57_DISPLAY_OMISSION"
 
@@ -138,14 +138,17 @@ def test_abutting_tiles_not_inflated(f):
 
 # 3. absolute holiday floor ----------------------------------------------------------
 
-def test_one_km2_holiday_in_every_real_target_is_confirmed(f):
+def test_one_km2_holiday_in_every_real_target_is_flagged(f):
     fc = json.loads((STUDY / "unified_3harness_targets.geojson").read_text())
     hs = []
     for ft in fc["features"]:
         c = T(U, shape(ft["geometry"])).representative_point()
         hs.append(T(LL, box(c.x - 500, c.y - 500, c.x + 500, c.y + 500)))
     rep = V.verify_against_nci(STUDY / "unified_3harness_targets.geojson", f.fc(hs), f.fc([box(85, -40, 98, -31)]))
-    assert Counter(r["nci_verdict"] for r in rep["target_verdicts"]) == {"CONFIRMED_NCI_HOLIDAY": 45}
+    # Amendment 2: >= 10% of the target is CONFIRMED; under 10% but >= 0.1 km2 at full
+    # coverage is COVERED_WITH_HOLIDAY (the 15 targets over 10 km2). None reads plain COVERED.
+    assert Counter(r["nci_verdict"] for r in rep["target_verdicts"]) == {
+        "CONFIRMED_NCI_HOLIDAY": 30, "COVERED_WITH_HOLIDAY": 15}
 
 
 def test_holiday_below_floor_and_fraction_stays_covered(f):
@@ -155,11 +158,11 @@ def test_holiday_below_floor_and_fraction_stays_covered(f):
     assert r["nci_verdict"] == "COVERED_IN_NCI_IY57_DISPLAY_OMISSION"
 
 
-def test_holiday_exactly_at_floor_is_confirmed(f):
+def test_holiday_exactly_at_floor_is_covered_with_holiday(f):
     tU = f.target(TGT, crs="EPSG:32746")
     hol = f.fc([box(X, Y, X + 1000, Y + 100)], crs="EPSG:32746")  # 0.1 km2 exactly
     r = row(V.verify_against_nci(tU, hol, f.fc([TGT.buffer(10)], crs="EPSG:32746")))
-    assert r["nci_verdict"] == "CONFIRMED_NCI_HOLIDAY"
+    assert r["nci_verdict"] == "COVERED_WITH_HOLIDAY"
 
 
 # 4. CRS and location sanity ---------------------------------------------------------
@@ -181,7 +184,7 @@ def test_swapped_lat_lon_at_lon_88_raises(f, crs):
     x, y = U(88.0, LAT)
     t = box(x - 2000, y - 2000, x + 2000, y + 2000)
     swapped = T(lambda a, b, z=None: (b, a), T(LL, t.buffer(3000)))
-    with pytest.raises(ValueError, match="from every target"):
+    with pytest.raises(ValueError, match="from every target|work region"):
         V.verify_against_nci(f.target(T(LL, t)), coverage_path=f.fc([swapped], crs=crs))
 
 

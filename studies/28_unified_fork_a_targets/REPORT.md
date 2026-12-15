@@ -92,23 +92,28 @@ FE0194 is a separate control about 3.61 km outside L1. Its catalogued return coi
 ```bash
 python src/verify_nci_iy57_package.py \
   --targets unified_3harness_targets.geojson \
-  --nci-holidays /path/to/iy57_data_holidays.geojson \
-  --nci-coverage /path/to/iy57_coverage_or_tracklines.geojson \
+  --nci-holidays /path/to/iy57_data_holidays.geojson [--nci-holidays more.geojson] \
+  --nci-coverage /path/to/iy57_coverage_or_tracklines.geojson [--nci-coverage more.gpkg --coverage-layer NAME] \
   --swath-width-m <full swath width of the survey vehicle, if the file has tracklines> \
-  [--nci-crs EPSG:xxxx only if the files declare no CRS] [--allow-empty] \
+  [--nci-crs EPSG:xxxx / --holidays-crs EPSG:xxxx only if the files declare no CRS] [--allow-empty] \
   --out nci_iy57_verification_report.json
 ```
 
-**Verifier corrected 2026-12-15 (two audits).** The first release classed a trackline running straight through `B568` as `UNCOVERED_IN_NCI_IY57` (a line has no area), classed 100% coverage with a 0.09% holiday sliver as `CONFIRMED_NCI_HOLIDAY`, and read every input as lon/lat. An independent second review then found six more ways to get a wrong verdict: GeoJSON that is not a FeatureCollection read as empty, repaired polygons buffered as if they were lines, holidays judged only as a fraction of targets that span 0.05 to 6,421 km², no check that the data lie near the targets, long segments reprojected without densifying, and float noise at the boundaries. All are fixed.
+**Verifier corrected 2026-12-15 (three reviews).** The first release classed a trackline running straight through `B568` as `UNCOVERED_IN_NCI_IY57` (a line has no area), classed 100% coverage with a 0.09% holiday sliver as `CONFIRMED_NCI_HOLIDAY`, and read every input as lon/lat. An independent second review then found six more ways to get a wrong verdict: GeoJSON that is not a FeatureCollection read as empty, repaired polygons buffered as if they were lines, holidays judged only as a fraction of targets that span 0.05 to 6,421 km², no check that the data lie near the targets, long segments reprojected without densifying, and float noise at the boundaries. All are fixed.
 
-The rule is frozen before any NCI, GA or ATSB data arrive, and checked in this order:
+**Amendment 1 (2026-12-15, after the second review)** froze this rule, checked in order: a holiday of at least 0.1 km² or at least 10% of the target gave `CONFIRMED_NCI_HOLIDAY`; effective coverage of at least 90% gave `COVERED_IN_NCI_IY57_DISPLAY_OMISSION`; under 1% gave `UNCOVERED_IN_NCI_IY57`; anything else was `PENDING_OR_PARTIAL`.
 
-1. A holiday inside the target of at least **0.1 km²**, or at least **10%** of the target, gives `CONFIRMED_NCI_HOLIDAY`. The area floor is there because a 1 km² holiday is under 10% of each of the 15 targets larger than 10 km².
-2. Effective coverage (coverage minus holidays) of at least **90%** gives `COVERED_IN_NCI_IY57_DISPLAY_OMISSION`.
-3. Effective coverage under **1%** gives `UNCOVERED_IN_NCI_IY57`.
-4. Anything else is `PENDING_OR_PARTIAL`.
+**Amendment 2 (2026-12-15, after the third review, still before any NCI, GA or ATSB data arrived).** The third review found that the 500 km check missed data on the far side of the Earth (UTM 46S wraps there, so a box at 90°W, 0° read 42 targets as covered), that only the first GPKG layer and the last `--nci-coverage` file were read, that holiday outlines delivered as lines were buffered as if they were swaths, that a wrong UTM zone across the whole set went unnoticed, that zero-area coverage passed the empty-file check, and that a holiday outranked having no coverage at all. The rule now reads, in order:
 
-Inputs: FeatureCollection, Feature or bare geometry, or a Shapefile/GPKG with a `.prj`. A file with no features stops the run unless `--allow-empty`. CRS comes from the file; `--nci-crs` only fills in a missing one and must agree with a declared one. Coordinates that cannot be lon/lat, or data more than 500 km from every target, stop the run. Segments are split to about 1 km before reprojection. Only parts that are lines in the source are buffered, by half the swath width each side; there is no default swath. Points are refused. `tests/test_verify_nci_iy57.py` and `tests/test_verify_nci_iy57_adversarial.py` keep every finding as a test.
+1. Coverage given, no coverage within **25 km** of the target and no holiday in it: `NO_DATA_NEARBY`. A partial package no longer marks distant targets uncovered.
+2. Coverage given and **raw** coverage (before removing holidays) under **1%**: `UNCOVERED_IN_NCI_IY57`, whatever the holidays say. Raw rather than effective coverage, so that a target lying wholly inside a logged holiday within surveyed ground is not called uncovered.
+3. A holiday of at least **10%** of the target: `CONFIRMED_NCI_HOLIDAY`.
+4. Effective coverage (coverage minus holidays) of at least **90%**: `COVERED_WITH_HOLIDAY` if a holiday of at least **0.1 km²** lies inside the target, otherwise `COVERED_IN_NCI_IY57_DISPLAY_OMISSION`.
+5. Anything else: `PENDING_OR_PARTIAL`, with the holiday area in the notes.
+
+Every row reports holiday overlap in km² and as a fraction of the target. Boundaries count as reached within 0.001 percentage points.
+
+Inputs: FeatureCollection, Feature or bare geometry, or a Shapefile/GPKG with a `.prj`. `--nci-coverage` and `--nci-holidays` can be repeated; the files are unioned. A GPKG with more than one layer needs `--coverage-layer` or `--holidays-layer`. A file with no features or no area stops the run unless `--allow-empty`. Each feature goes from its own CRS to lon/lat, split to about 1 km, is clipped to the work region (60-130°E, 10-60°S; parts outside are dropped with a warning) and then projected to UTM 46S. `--nci-crs` only fills in a missing CRS and must agree with a declared one; `--holidays-crs` does the same for the holiday files. Data more than 500 km from every target, or coverage within 25 km of no target, stop the run; when more than half the targets read `NO_DATA_NEARBY` the report carries a loud warning (wrong UTM zone or a partial package). Only coverage lines are buffered, by half the swath width each side, with no default swath. Holidays are never buffered: closed outlines become polygons and open lines are refused. Points and zero-length lines are refused, and malformed geometry gives a plain error rather than a crash. `tests/test_verify_nci_iy57.py`, `tests/test_verify_nci_iy57_adversarial.py` and `tests/test_verify_nci_iy57_review3.py` keep every finding as a test.
 
 **Priority Triage Order Upon NCI/GA Delivery:**
 1. **`U-01` (`MH370-H01` + `CODEX-B568`):** Check whether `iy57/data_holidays` logs `B568` (`-34.5163°S, 93.8919°E`) and GMRT Pocket #1 (`-34.5132°S, 93.8852°E`) as un-infilled terrain-shadow holidays.
