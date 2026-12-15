@@ -12,6 +12,11 @@ What this is and isn't:
 
 **Published here: 225. Held for data licence: 28. Not published: 6.**
 
+## Correction (2026-12-15)
+
+- [markwide/REFEREE.md](markwide/REFEREE.md) says the alternate-only 1,220,191-cell enclosure (1005) was never screened. It was: [markaltarc](markaltarc/README.md) checks all 1,220,191 cells against the first nominal arc (+45.421 to +56.850 km) and the joint radio constraints. The referee file is left as archived (doi:10.5281/zenodo.25212295).
+- [marktimesweep](marktimesweep/README.md): moving the Case 04 epoch by about 0.4 s lowers the exact-height vertical jerk bound from 23.85 to about 8 m/s³ (about 4.45 with ±0.5 ft heights). The shuffle control still failed, so 1005 stays a conditional sensitivity case.
+
 ## Published (225)
 
 | study | question | headline | referee verdict | re-review verdict | location relevance |

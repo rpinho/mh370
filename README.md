@@ -45,7 +45,7 @@ When a follow-up check broke one of our own earlier findings or caught a bug in 
 These nine studies hold the open questions, kinematic constraints, and remaining steep-slope seabed blind spots worth checking next:
 
 - [`15_radar_igogu_hold_audit`](studies/15_radar_igogu_hold_audit/REPORT.md) — 2014 military primary radar visibility, smooth `≤25°`-bank holding-loop kinematics, and dead-center intercept check on the `18:55:37 UTC` VIIRS DNB pixel `(5.357°N, 94.208°E)`.
-- [`16_phone_call_bfo_forensics`](studies/16_phone_call_bfo_forensics/REPORT.md) — Millisecond-resolved audit of all `80` C-channel RX bursts across the `18:39:55Z` and `23:14:00Z` unanswered phone calls (showing wings-level straight flight during Call 1).
+- [`16_phone_call_bfo_forensics`](studies/16_phone_call_bfo_forensics/REPORT.md) — Millisecond-resolved audit of all `80` C-channel RX bursts across the `18:39:55Z` and `23:14:00Z` unanswered phone calls. Strong sustained turns during Call 1 are disfavored; level flight is not uniquely established (a 185 ft/min climb fits as well).
 - [`17_armada_2025_2026_post_posterior`](studies/17_armada_2025_2026_post_posterior/REPORT.md) — 960-cell residual Bayesian posterior updated with Ocean Infinity *Armada 78 06* / *86 05* 2025–2026 Phases 1–4 sustained AUV-dwell tracks.
 - [`18_debris_impact_forensics`](studies/18_debris_impact_forensics/REPORT.md) — Structural fracture-energy analysis of recovered ATSB-cataloged debris independent of the `00:19:37 UTC` BFO burst.
 - [`19_windage_leeway_sweep`](studies/19_windage_leeway_sweep/REPORT.md) — 100-point CSIRO windage × leeway sweep combining WIO arrival times, WA zero-find effort, and NOAA OISST v2.1 barnacle temperatures.
@@ -77,7 +77,7 @@ Large raw downloads (`.nc`, `.tif`, `.mseed`, `.pdf`, raw satellite PNGs) are ex
 | 13 | [`studies/13_wspr_placebo_audit`](studies/13_wspr_placebo_audit/REPORT.md) | Falsified (null) | Blind placebo audit of `873,362` real `wspr.live` spots across 8 nights (`0/4` tracks reach `p < 0.05`). |
 | 14 | [`studies/14_master_bayesian_posterior`](studies/14_master_bayesian_posterior/REPORT.md) | 2-regime map | 960-cell (`0.25° × 5 NM`) 2D Bayesian posterior for Delay-Allowed (`34°S–36°S = 60.3%`) and Zero-Loiter (`37°S–38°S = 69.3%`). |
 | 15 | [`studies/15_radar_igogu_hold_audit`](studies/15_radar_igogu_hold_audit/REPORT.md) | Feasible (fixed) | 2014 military radar visibility + fixed smooth `≤25°`-bank autopilot hold + `18:55:37Z` VIIRS DNB intercept check. |
-| 16 | [`studies/16_phone_call_bfo_forensics`](studies/16_phone_call_bfo_forensics/REPORT.md) | Straight & level | 80 millisecond-resolved C-channel bursts from the `18:39Z` and `23:14Z` phone calls (flat `87.82 ± 1.26 Hz` in Call 1). |
+| 16 | [`studies/16_phone_call_bfo_forensics`](studies/16_phone_call_bfo_forensics/REPORT.md) | No strong turn | 80 millisecond-resolved C-channel bursts from the `18:39Z` and `23:14Z` phone calls (flat `87.82 ± 1.26 Hz` in Call 1). |
 | 17 | [`studies/17_armada_2025_2026_post_posterior`](studies/17_armada_2025_2026_post_posterior/REPORT.md) | Updated posterior | Residual 960-cell posterior conditioned on 2025–2026 Ocean Infinity *Armada* Phases 1–4 AUV-dwell tracks. |
 | 18 | [`studies/18_debris_impact_forensics`](studies/18_debris_impact_forensics/REPORT.md) | High-energy impact | Structural fracture forensics on recovered ATSB debris independently ruling out gentle controlled ditching. |
 | 19 | [`studies/19_windage_leeway_sweep`](studies/19_windage_leeway_sweep/REPORT.md) | Fork A `100/100` | Fixes May 2014 ASCAT zero-wind bug; Fork A beats Zero-Loiter across all `100/100` CSIRO windage × leeway pairs. |
@@ -141,7 +141,7 @@ These standalone public repositories remain live at their original URLs so exist
 
 ## Section 6 — Corrections from the 12-14 re-review
 
-On 14 December I had every MH370 result from Gemini, Claude and Codex re-reviewed, together with the prior art behind them (see [`docs/PRIOR_ART.md`](docs/PRIOR_ART.md) for the full prior-art ledger and audit cross-reference). These are the corrections that change what this hub says. The rest is in the re-review ledgers and will be published with the work it belongs to.
+On 14 December I had every MH370 result from Claude and Codex re-reviewed, together with the prior art behind them (see [`docs/PRIOR_ART.md`](docs/PRIOR_ART.md) for the full prior-art ledger and audit cross-reference). Gemini's own results (Antigravity), including the 28 studies in this repo, were not re-reviewed; only their prior art was. These are the corrections that change what this hub says. The rest is in the re-review ledgers and will be published with the work it belongs to.
 
 **Credit**
 - **The S34-35 sonar gaps** (about 34.3-34.9°S, 92.6-93.4°E) were published first by [lilani-dk/mh370-open-search-map](https://github.com/lilani-dk/mh370-open-search-map) on 30 Nov 2026, two weeks before our work. Our part is the check of the gaps and the audit of 2018 and 2025 coverage.
@@ -150,7 +150,7 @@ On 14 December I had every MH370 result from Gemini, Claude and Codex re-reviewe
 
 **Data**
 - **ASCAT winds:** the gap in NOAA CoastWatch's ASCAT product is wider than May. It is empty over the drift area from 3 April to 14 June 2014, so the monthly "April" wind is a mean of only 1-2 April. The RSS ASCAT product and the Metop-A-only product (`erdQAwindmday`) have this period. Every drift run through mid-June that used CoastWatch winds needs a rerun, including Study 19 and the drift repos above.
-- **Blank tiles in GA's 5 m mosaic are not proof that the seabed was never imaged.** ATSB 2017 (Fig 65) draws Fugro Equator AUV coverage over parts of the mosaic that are blank, including most of the S34-35 south-west end. A separate AUV layer is in GA's phase-2 download.
+- **Blank tiles in GA's 5 m mosaic are not proof that the seabed was never imaged.** ATSB 2017 (Fig 65) draws Fugro Equator AUV coverage over parts of the mosaic that are blank, including most of the S34-35 south-west end. A separate AUV layer is in GA's phase-2 download, and it is blank there too (repo 37).
 - **doi:10.26186/150685** is backscatter from the hull multibeam of the bathymetry survey ships (2021), not the search sonar mosaic. Coverage numbers built on it in repos 4, 9, 17 and 26 need to be checked again.
 - **Shipwrecks:** the 2014-17 search found 4 shipwrecks, not 2 (ATSB 2017).
 
@@ -165,17 +165,18 @@ On 14 December I had every MH370 result from Gemini, Claude and Codex re-reviewe
 None of this locates the aircraft.
 
 - **Codex: 225 refereed studies are now in [`codex/`](codex/INDEX.md)** (doi:10.5281/zenodo.25212295). I had all 259 refereed blind before publishing. 28 are held because their data licence (mostly AMSA vessel positions) doesn't allow redistribution, and 6 are not published (failed the referee or not MH370). The [index](codex/INDEX.md) lists all of them. An independent re-review found none broken and about 16 weaker than worded. The findings that matter for other work:
-  - **Master grid errors:** block (45,9) is stored as 27.9% imaged but is 72.4% imaged (1,168 cells). The filled 2018 coverage mask claims about 48,500 km² more than the mapped strips.
+  - **Master grid errors:** block (45,9) is stored as 27.93% imaged, but GA's native image pixels cover 72.44% of it ([marknative](codex/marknative/README.md)). Separately, across the wider 47,300-cell survey, 1,168 cells with no local depth sample show earlier imagery in GA's overviews ([markalltiles](codex/markalltiles/README.md)). The filled 2018 coverage mask claims about 48,500 km² more than the mapped strips.
   - **Unstable leaders:** leading squares move 38-468 km under seeds, priors, masks or winds.
   - **Drift launch points** sit 39-85 km east of the 7th arc.
-  - **Point 34.832°S 92.670°E** is inside the S34-35 south-west end. Ships ran survey-like lines over it on 12 Jan 2017 (Fugro Equator mission M167), so it was probably imaged and the data is missing from the public mosaic.
+  - **Point 34.832°S 92.670°E** is inside the S34-35 south-west end. Ships ran survey-like lines over it on 12 Jan 2017 (Fugro Equator mission M167). Public data can't tell whether it was imaged and the data never published, or ATSB's map overstates Equator's coverage (repo 37).
   - **Sites near 34.17°S 93.83°E** pass the radio and timing screen in one model, and have a single close 2018 pass.
+  - **Alternative opening 1005** (35.82°S 92.41°E) stays a conditional sensitivity case. The markwide referee note says its 1,220,191-cell alternate enclosure was never screened. It was: [markaltarc](codex/markaltarc/README.md) checks every cell against the first arc and the radio constraints (timing alone allows a match; none of the ten chart histories reaches it). [marktimesweep](codex/marktimesweep/README.md) shows that moving the epoch by about 0.4 s lowers the 23.85 m/s³ vertical jerk cited in Study 28 to about 8, or about 4.45 with half-foot height uncertainty. The shuffle control still failed.
   - **Ruled down:** simulator-like dives can't reach 37.94°S 87.83°E.
   - **The 19:41 BFO** misses by 6-8 Hz in several models, and this is unexplained.
 - **Claude, S34-35 coverage audit** (referee passed round 4; released 12-15 as repo 37, doi:10.5281/zenodo.25239153):
   - **Every survey campaign is UNKNOWN** by the frozen rule.
   - **The 2018 search** covered about 241 of 359 km² of the larger gap.
-  - **The 2016-17 AUV data** probably covers most of the south-west end.
+  - **The south-west end:** ATSB's map draws Fugro Equator AUV tracks (Nov 2016-Jan 2017) over it, and GA's published AUV layer is blank there. Public evidence can't tell missing Equator imagery from overstated coverage.
 - **Claude, SOFAR shadow check:** its Yemenia 626 control failed, so it makes no "blocked" claim.
 - **Published end points nobody has checked against coverage:** 28 of them, listed in our bibliography. They include Ulich & Bodin Nov 2026 (about 37.3°S 89.3°E), Godfrey 2024 (29.13°S 99.93°E), points on the northern arc and points south of 40°S.
 
