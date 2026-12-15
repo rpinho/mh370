@@ -669,7 +669,7 @@ def run_full_audit() -> dict[str, Any]:
     call2_res = analyze_call2(raw["call2"]["rx_bursts"], atm, noncirc)
 
     return {
-        "policy": "
+        "policy": "HARD MH370 SOCIAL EMBARGO - LOCAL PRIVATE RESEARCH ONLY",
         "calibration": {
             "df0_joint_w5_hz": round(DF0_JOINT_HZ, 3),
             "df0_joint_w5_se_hz": round(DF0_JOINT_SE_HZ, 3),

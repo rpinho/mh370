@@ -53,7 +53,7 @@ def test_oisst_dimensions_and_physical_bounds():
 def test_results_json_schema_and_arc7_profile_integrity():
     assert RESULTS_JSON.exists()
     r = json.loads(RESULTS_JSON.read_text())
-    assert "
+    assert "SOCIAL EMBARGO" in r["metadata"]["privacy"]
     prof = r["arc7_sst_profile"]
     assert len(prof) == 31
     assert prof[0]["lat"] == -25.0 and prof[-1]["lat"] == -40.0

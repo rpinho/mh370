@@ -106,7 +106,7 @@ def test_results_json_integrity_and_falsification_verdict() -> None:
     assert res_path.exists(), "Run src/run_deepdive.py before pytest"
     data = json.loads(res_path.read_text())
 
-    assert "
+    assert "SOCIAL EMBARGO" in data["embargo"]
     assert data["verdict_dual_blackout_20db"] == "FALSIFIED"
     assert data["n_dual_blackout_20db_unclipped"] == 0
     assert data["n_dual_blackout_20db_surf10m"] == 0

@@ -466,7 +466,7 @@ def run_full_audit() -> dict[str, Any]:
     summary = {
         "meta": {
             "study": "MH370 Wave 4 Worker 2: OHASISBIO & AAD/IWC Kerguelen Autonomous Hydrophone Audit (Lead #53)",
-            "embargo": "
+            "embargo": "HARD MH370 SOCIAL EMBARGO - Strictly local and private",
             "impact_utc": IMPACT_UTC.strftime("%Y-%m-%dT%H:%M:%SZ"),
             "runtime_s": elapsed,
             "seanoe_52328_status": "404 Not Found on DataCite/SEANOE; real OHASISBIO SEANOE DOIs (10.17882/46124, 51007, 101039, 115632) host derived whale/seismicity catalogs only, NOT raw 240 Hz waveforms.",

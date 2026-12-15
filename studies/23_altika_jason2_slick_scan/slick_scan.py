@@ -567,7 +567,7 @@ def main() -> None:
     out = {
         "lead_id": "Lead #56",
         "title": "Cloud-Penetrating Ka/Ku-Band Radar Altimeter Oil-Slick Scan (SARAL/AltiKa & Jason-2)",
-        "embargo": "
+        "embargo": "HARD MH370 SOCIAL EMBARGO - STRICTLY LOCAL AND PRIVATE",
         "corridor": {
             "lat_min": LAT_MIN, "lat_max": LAT_MAX,
             "lon_min": LON_MIN, "lon_max": LON_MAX,

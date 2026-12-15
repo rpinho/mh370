@@ -3,7 +3,7 @@ Master reproducible runner for MH370 Swarm Worker 2:
 3D SOFAR Corridor Deep-Dive (31.8°S–32.2°S Dual-Blackout Zone).
 
 Combines terrain/search-coverage analysis and acoustic falsification stress tests
-into results/results.json. Strictly local/private (
+into results/results.json. Strictly local/private (SOCIAL EMBARGO).
 """
 
 from __future__ import annotations
@@ -58,7 +58,7 @@ def main() -> None:
     ]
 
     summary = {
-        "embargo": "
+        "embargo": "HARD MH370 SOCIAL EMBARGO: STRICTLY LOCAL & PRIVATE",
         "corridor_deg_s": [-31.8, -32.2],
         "verdict_dual_blackout_20db": "FALSIFIED",
         "verdict_detail": (

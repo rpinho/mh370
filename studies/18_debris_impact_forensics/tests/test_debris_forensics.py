@@ -94,7 +94,7 @@ def test_joint_synthesis_and_results_json_reproducible(tmp_path: Path) -> None:
     out_file = tmp_path / "results.json"
     res = run_all(out_file)
     loaded = json.loads(out_file.read_text(encoding="utf-8"))
-    assert loaded["policy"].startswith("
+    assert loaded["policy"].startswith("HARD MH370 SOCIAL EMBARGO")
 
     joint = loaded["joint_evidence_synthesis"]
     # Scenario B (00:19:37 completely discarded) must exceed log10 BF = +8.5 vs H2a and +7.0 vs H2b

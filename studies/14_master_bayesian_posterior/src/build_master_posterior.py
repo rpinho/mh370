@@ -742,7 +742,7 @@ def run_master_posterior(force_rebuild_grid: bool = False) -> Dict[str, Any]:
     out = {
         "metadata": {
             "title": "MH370 Master Multi-Physics 2D Bayesian Posterior (25.0S-40.0S x +/-40 NM)",
-            "social_embargo": "
+            "social_embargo": "HARD MH370 SOCIAL EMBARGO: STRICTLY LOCAL & PRIVATE ONLY",
             "grid_spec": {
                 "lat_min_deg": -40.0,
                 "lat_max_deg": -25.0,

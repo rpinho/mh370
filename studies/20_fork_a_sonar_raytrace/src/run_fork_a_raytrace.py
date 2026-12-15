@@ -253,7 +253,7 @@ def main() -> None:
         "metadata": {
             "study": "MH370 Wave 3 Worker 6 — 3D Geometric SSS Line-of-Sight Ray-Tracing (Top-4 Fork A Targets)",
             "social_embargo": True,
-            "embargo_notice": "
+            "embargo_notice": "HARD MH370 SOCIAL EMBARGO — STRICTLY LOCAL & PRIVATE RESEARCH ONLY.",
             "crs": UTM_46S_EPSG,
             "sonar_config": cfg.__dict__,
             "primary_dem": "GMRT v4.5.1 max-resolution multibeam (~50 m native, plus 100 m resampled check)",

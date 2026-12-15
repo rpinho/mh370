@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """NOAA NCEI GridSat-B1 Geostationary IR / WV / VIS Analysis along MH370 7th Arc.
 
-HARD 
+HARD SOCIAL EMBARGO: strictly local & private analysis.
 Uses only real NOAA NCEI GridSat-B1 v02r01 NetCDF4 files verified by manifest.json.
 """
 

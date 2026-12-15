@@ -129,12 +129,12 @@ def test_geojson_and_embargo_compliance():
         gj = json.load(f)
     assert gj["type"] == "FeatureCollection"
     assert len(gj["features"]) == 45
-    assert "
+    assert "SOCIAL EMBARGO" in gj["metadata"]["social_embargo"]
     assert gj["metadata"]["nci_ticket"] == "pending NCI `iy57` data request"
 
     if REPORT_MD.exists():
         txt = REPORT_MD.read_text()
-        assert "
+        assert "HARD MH370 SOCIAL EMBARGO" in txt
 
 
 def test_nci_iy57_60s_verifier_cli(tmp_path: Path):

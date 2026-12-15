@@ -46,7 +46,7 @@ def test_transit_vs_dwell_synthetic_controls():
 def test_inventory_fix_partition_conservation():
     """Every phase's 4 fix classes sum exactly to total_fixes and reject > 40% transit fixes."""
     res = json.loads((OUT_DIR / "results.json").read_text(encoding="utf-8"))
-    assert "
+    assert "SOCIAL EMBARGO" in res["metadata"]["social_embargo"]
     assert len(res["armada_phase_inventory"]) == 4
     for ph in res["armada_phase_inventory"]:
         fp = ph["fix_partition"]

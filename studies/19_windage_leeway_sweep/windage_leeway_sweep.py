@@ -812,7 +812,7 @@ def main() -> dict:
 
     results = {
         "metadata": {
-            "privacy": "
+            "privacy": "HARD MH370 SOCIAL EMBARGO - strictly local and private",
             "currents": "SODA 3.3.1 synoptic (2014-03 to 2015-12) + NOAA GDP climatology (2016+) + GDP variance Kh",
             "winds_primary": str(FILLED_ASCAT_NC),
             "winds_diagnostic_old": str(OLD_ASCAT_NC),

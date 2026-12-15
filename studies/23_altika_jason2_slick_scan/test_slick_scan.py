@@ -99,7 +99,7 @@ def test_results_provenance_and_null_consistency() -> None:
     assert RESULTS_PATH.exists()
     res = json.loads(RESULTS_PATH.read_text())
     assert res["provenance"]["synthetic_data_used"] is False
-    assert "
+    assert "SOCIAL EMBARGO" in res["embargo"]
 
     # Check all three datasets exist and have real event + placebo passes
     for key in ("saral_ka_1hz", "jason2_ku_1hz", "jason2_ku_20hz"):

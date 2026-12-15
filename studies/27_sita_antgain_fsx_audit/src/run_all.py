@@ -13,7 +13,7 @@ OUT_DIR = Path("../27_sita_antgain_fsx_audit")
 
 def main() -> None:
     results = {
-        "embargo": "
+        "embargo": "HARD MH370 SOCIAL EMBARGO — LOCAL & PRIVATE ONLY",
         "part_a_sita_antgain": run_part_a(),
         "part_b_fsx_audit": run_part_b(),
     }

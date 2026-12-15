@@ -1,7 +1,7 @@
 {
   "metadata": {
     "social_embargo": true,
-    "embargo_notice": "
+    "embargo_notice": "HARD MH370 SOCIAL EMBARGO: strictly local and private research only.",
     "source_report": "Geoscience Australia Record 2017/13 (Minchin et al., 2017; eCat 111041)",
     "catalog_audit_note": "Official GA Record 2017/13 Tables 1-4 contain exactly 70 objects: 12 Rating-5 ('probably man-made') + 27 Rating-4 ('possible man-made') = 39 man-made candidates (secondary press summaries often misquoted 12+28=40), plus 17 Rating-3, 12 Rating-2, 2 Rating-1. Table 2 PHR_2 Point 12^ had a printed lat/lon column swap (91.29775, -35.275048), corrected here.",
     "t_pleiades_utc": "2014-03-23T04:00:00+00:00",

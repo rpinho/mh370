@@ -513,7 +513,7 @@ def run_full_audit() -> dict[str, Any]:
     return {
         "metadata": {
             "study": "MH370 Wave 3 Worker 7: Exact CTBTO HA01 & HA08s Detection-Threshold & Real 2014-03-08 Sea-State Noise Audit",
-            "embargo": "
+            "embargo": "HARD MH370 SOCIAL EMBARGO - strictly local and private",
             "elapsed_sec": elapsed,
             "pe_engine": "GMRT v4.5.1 + WOA18 March split-step Fourier PE (calibrated un-renormalized Greene monopole starter + Thorp absorption)",
             "triad_array_gain_dB": round(TRIAD_ARRAY_GAIN_DB, 2),

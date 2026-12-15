@@ -883,7 +883,7 @@ def run_pipeline() -> Dict[str, Any]:
     out = {
         "metadata": {
             "title": "MH370 Wave 3 Worker 3: 2025-2026 Ocean Infinity Armada Exact Coverage & Post-2026 Bayesian Posterior",
-            "social_embargo": "
+            "social_embargo": "HARD MH370 SOCIAL EMBARGO: STRICTLY LOCAL & PRIVATE ONLY",
             "transit_filter_spec": {
                 "max_speed_kts": 4.0,
                 "max_arc_offset_nm": 65.0,

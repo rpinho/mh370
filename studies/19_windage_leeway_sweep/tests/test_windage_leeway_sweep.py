@@ -105,7 +105,7 @@ def test_results_json_complete_and_finite():
     if not res_path.exists():
         pytest.skip("results.json not generated yet")
     data = json.loads(res_path.read_text())
-    assert "
+    assert "SOCIAL EMBARGO" in data["metadata"]["privacy"]
     expected_n = len(FLAPERON_WINDAGE_PCT) * len(FLAPERON_LEEWAY_DEG) * len(FLAT_PANEL_WINDAGE_PCT)
     assert expected_n == 100
 

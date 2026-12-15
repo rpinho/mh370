@@ -1019,7 +1019,7 @@ def run_unification() -> Dict[str, Any]:
         "type": "FeatureCollection",
         "name": "MH370_Unified_3Harness_ForkA_Targets_NCI_iy57",
         "metadata": {
-            "social_embargo": "
+            "social_embargo": "HARD MH370 SOCIAL EMBARGO — STRICTLY LOCAL & PRIVATE RESEARCH ONLY",
             "generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "nci_ticket": "pending NCI `iy57` data request",
             "total_features": len(features),
@@ -1049,7 +1049,7 @@ def run_unification() -> Dict[str, Any]:
     results = {
         "metadata": {
             "title": "MH370 Wave 4 Worker 6: Master 3-Harness Fork A Target Unification & NCI iy57 Package",
-            "social_embargo": "
+            "social_embargo": "HARD MH370 SOCIAL EMBARGO — STRICTLY LOCAL & PRIVATE RESEARCH ONLY",
             "generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "nci_ticket": "pending NCI `iy57` data request",
             "total_raw_targets_ingested": len(targets_clean),
