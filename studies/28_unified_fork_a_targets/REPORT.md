@@ -80,13 +80,15 @@ Sampling all 4 native 5 m GA Phase 2 GeoTIFFs (`gp.tif`, `dhj_full.tif`, `phase0
 The instant NCI responds to **pending NCI `iy57` data request** (`gis/data_holidays`, `gis/coverage`, `tracklines`) or Geoscience Australia releases the **Fugro Equator `M167` XTFs** (`FE0194`: `8282_tM165_001_SSL_20170109_111438_Eq_HuginES7_GA4426_P_compressed.xtf`; `FE0196`: `8377_M167_004_SSL_20170112_042826_Eq_HuginES7_GA4426_P_compressed.xtf`), run one command to audit all 45 Antigravity, Claude, and Codex targets in `<60 s`:
 
 ```bash
-<LOCAL_DATA_DIR> \
-  src/verify_nci_iy57_package.py \
+python src/verify_nci_iy57_package.py \
   --targets unified_3harness_targets.geojson \
   --nci-holidays /path/to/iy57_data_holidays.geojson \
-  --nci-coverage /path/to/iy57_coverage.geojson \
+  --nci-coverage /path/to/iy57_coverage_or_tracklines.geojson \
+  --swath-width-m <full swath width of the survey vehicle, if the file has tracklines> \
   --out nci_iy57_verification_report.json
 ```
+
+**Verifier corrected 2026-12-15.** A read-only audit found that the first release classed a trackline running straight through `B568` as `UNCOVERED_IN_NCI_IY57` (a line has no area, so its overlap was zero), classed 100% coverage with a 0.09% holiday sliver as `CONFIRMED_NCI_HOLIDAY` (any positive holiday overlap outranked coverage), and read every input as lon/lat whatever CRS it declared. The verifier now reprojects from the declared CRS (or `--nci-crs`), buffers tracklines by the swath width (no default: the run stops without one), and ranks by fractions of target area with thresholds frozen before any data arrived: effective coverage (coverage minus holidays) of at least 90% is covered; otherwise a holiday covering at least 10% of the target is confirmed; effective coverage under 1% is uncovered; anything else is partial. `tests/test_verify_nci_iy57.py` keeps all three failures as tests.
 
 **Priority Triage Order Upon NCI/GA Delivery:**
 1. **`U-01` (`MH370-H01` + `CODEX-B568`):** Check whether `iy57/data_holidays` logs `B568` (`-34.5163°S, 93.8919°E`) and GMRT Pocket #1 (`-34.5132°S, 93.8852°E`) as un-infilled terrain-shadow holidays.

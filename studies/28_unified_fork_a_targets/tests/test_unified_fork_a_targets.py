@@ -6,14 +6,15 @@ from __future__ import annotations
 
 import json
 import subprocess
+import sys
 from pathlib import Path
 
-OUT_DIR = Path("../28_unified_fork_a_targets")
+OUT_DIR = Path(__file__).resolve().parents[1]
 RESULTS_JSON = OUT_DIR / "results.json"
 GEOJSON_PATH = OUT_DIR / "unified_3harness_targets.geojson"
 REPORT_MD = OUT_DIR / "REPORT.md"
 VERIFY_SCRIPT = OUT_DIR / "src" / "verify_nci_iy57_package.py"
-GEO_PYTHON = Path("<LOCAL_DATA_DIR>")
+GEO_PYTHON = Path(sys.executable)  # needs shapely + pyproj
 
 
 def _load_results():
@@ -132,9 +133,8 @@ def test_geojson_and_embargo_compliance():
     assert "SOCIAL EMBARGO" in gj["metadata"]["social_embargo"]
     assert gj["metadata"]["nci_ticket"] == "pending NCI `iy57` data request"
 
-    if REPORT_MD.exists():
-        txt = REPORT_MD.read_text()
-        assert "HARD MH370 SOCIAL EMBARGO" in txt
+    # The public REPORT.md carries no embargo banner (removed at release), so
+    # the embargo is checked in the GeoJSON metadata above only.
 
 
 def test_nci_iy57_60s_verifier_cli(tmp_path: Path):
@@ -186,5 +186,10 @@ def test_nci_iy57_60s_verifier_cli(tmp_path: Path):
     assert rep["metadata"]["targets_checked"] == 45
     vmap = {r["id"]: r["nci_verdict"] for r in rep["target_verdicts"]}
     assert vmap["CODEX-B568"] == "CONFIRMED_NCI_HOLIDAY"
-    assert vmap["MH370-H01"] == "CONFIRMED_NCI_HOLIDAY"
+    # H01 is a 55.67 km2 region; the 2 x 3 km synthetic holiday covers 7.9% of it,
+    # under the frozen 10% holiday threshold, and the synthetic coverage does not
+    # reach it. Before the 2026-12-15 fix any positive overlap read as confirmed.
+    rows = {r["id"]: r for r in rep["target_verdicts"]}
+    assert 7.0 < rows["MH370-H01"]["nci_holiday_overlap_pct"] < 9.0
+    assert vmap["MH370-H01"] == "UNCOVERED_IN_NCI_IY57"
     assert vmap["CODEX-M167-FE0194"] == "COVERED_IN_NCI_IY57_DISPLAY_OMISSION"
