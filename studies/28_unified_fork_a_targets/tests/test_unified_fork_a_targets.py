@@ -186,10 +186,10 @@ def test_nci_iy57_60s_verifier_cli(tmp_path: Path):
     assert rep["metadata"]["targets_checked"] == 45
     vmap = {r["id"]: r["nci_verdict"] for r in rep["target_verdicts"]}
     assert vmap["CODEX-B568"] == "CONFIRMED_NCI_HOLIDAY"
-    # H01 is a 55.67 km2 region; the 2 x 3 km synthetic holiday covers 7.9% of it,
-    # under the frozen 10% holiday threshold, and the synthetic coverage does not
-    # reach it. Before the 2026-12-15 fix any positive overlap read as confirmed.
+    # H01 is a 55.67 km2 region; the 2 x 3 km synthetic holiday covers 7.9% of it
+    # (about 4.4 km2), under the 10% fraction but over the frozen 0.1 km2 floor.
     rows = {r["id"]: r for r in rep["target_verdicts"]}
     assert 7.0 < rows["MH370-H01"]["nci_holiday_overlap_pct"] < 9.0
-    assert vmap["MH370-H01"] == "UNCOVERED_IN_NCI_IY57"
+    assert rows["MH370-H01"]["nci_holiday_overlap_km2"] > 0.1
+    assert vmap["MH370-H01"] == "CONFIRMED_NCI_HOLIDAY"
     assert vmap["CODEX-M167-FE0194"] == "COVERED_IN_NCI_IY57_DISPLAY_OMISSION"

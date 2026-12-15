@@ -87,10 +87,20 @@ python src/verify_nci_iy57_package.py \
   --nci-holidays /path/to/iy57_data_holidays.geojson \
   --nci-coverage /path/to/iy57_coverage_or_tracklines.geojson \
   --swath-width-m <full swath width of the survey vehicle, if the file has tracklines> \
+  [--nci-crs EPSG:xxxx only if the files declare no CRS] [--allow-empty] \
   --out nci_iy57_verification_report.json
 ```
 
-**Verifier corrected 2026-12-15.** A read-only audit found that the first release classed a trackline running straight through `B568` as `UNCOVERED_IN_NCI_IY57` (a line has no area, so its overlap was zero), classed 100% coverage with a 0.09% holiday sliver as `CONFIRMED_NCI_HOLIDAY` (any positive holiday overlap outranked coverage), and read every input as lon/lat whatever CRS it declared. The verifier now reprojects from the declared CRS (or `--nci-crs`), buffers tracklines by the swath width (no default: the run stops without one), and ranks by fractions of target area with thresholds frozen before any data arrived: effective coverage (coverage minus holidays) of at least 90% is covered; otherwise a holiday covering at least 10% of the target is confirmed; effective coverage under 1% is uncovered; anything else is partial. `tests/test_verify_nci_iy57.py` keeps all three failures as tests.
+**Verifier corrected 2026-12-15 (two audits).** The first release classed a trackline running straight through `B568` as `UNCOVERED_IN_NCI_IY57` (a line has no area), classed 100% coverage with a 0.09% holiday sliver as `CONFIRMED_NCI_HOLIDAY`, and read every input as lon/lat. An independent second review then found six more ways to get a wrong verdict: GeoJSON that is not a FeatureCollection read as empty, repaired polygons buffered as if they were lines, holidays judged only as a fraction of targets that span 0.05 to 6,421 km², no check that the data lie near the targets, long segments reprojected without densifying, and float noise at the boundaries. All are fixed.
+
+The rule is frozen before any NCI, GA or ATSB data arrive, and checked in this order:
+
+1. A holiday inside the target of at least **0.1 km²**, or at least **10%** of the target, gives `CONFIRMED_NCI_HOLIDAY`. The area floor is there because a 1 km² holiday is under 10% of each of the 15 targets larger than 10 km².
+2. Effective coverage (coverage minus holidays) of at least **90%** gives `COVERED_IN_NCI_IY57_DISPLAY_OMISSION`.
+3. Effective coverage under **1%** gives `UNCOVERED_IN_NCI_IY57`.
+4. Anything else is `PENDING_OR_PARTIAL`.
+
+Inputs: FeatureCollection, Feature or bare geometry, or a Shapefile/GPKG with a `.prj`. A file with no features stops the run unless `--allow-empty`. CRS comes from the file; `--nci-crs` only fills in a missing one and must agree with a declared one. Coordinates that cannot be lon/lat, or data more than 500 km from every target, stop the run. Segments are split to about 1 km before reprojection. Only parts that are lines in the source are buffered, by half the swath width each side; there is no default swath. Points are refused. `tests/test_verify_nci_iy57.py` and `tests/test_verify_nci_iy57_adversarial.py` keep every finding as a test.
 
 **Priority Triage Order Upon NCI/GA Delivery:**
 1. **`U-01` (`MH370-H01` + `CODEX-B568`):** Check whether `iy57/data_holidays` logs `B568` (`-34.5163°S, 93.8919°E`) and GMRT Pocket #1 (`-34.5132°S, 93.8852°E`) as un-infilled terrain-shadow holidays.

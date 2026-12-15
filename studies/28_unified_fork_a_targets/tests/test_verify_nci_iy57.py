@@ -150,3 +150,4 @@ def test_undeclared_projected_coordinates_are_refused(target, tmp_path):
 
 def test_thresholds_are_frozen():
     assert (V.COVERED_MIN_FRAC, V.HOLIDAY_MIN_FRAC, V.UNCOVERED_MAX_FRAC) == (0.90, 0.10, 0.01)
+    assert V.HOLIDAY_MIN_AREA_M2 == 100_000.0
