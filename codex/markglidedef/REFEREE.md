@@ -32,6 +32,6 @@ Raw and cached inputs (for example `boeing.zip` and sibling-study folders named 
 
 Some files had local paths replaced; `STAGING_CHANGES.tsv` lists each with its Codex and published SHA256. Checksum files keep Codex's original lines.
 
-Codex's internal embargo note was reworded on 2026-12-15 to "no social-media posts about MH370 until the owner's go-ahead" (JSON key `social_embargo` renamed `embargo`); `STAGING_CHANGES.tsv` lists the files with both hashes.
+Codex's internal embargo note was reworded on 2026-12-15 to "no social-media posts about MH370 until the owner's go-ahead" (the JSON key was renamed `embargo`); `STAGING_CHANGES.tsv` lists the files with both hashes.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-14. Not peer reviewed.

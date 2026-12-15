@@ -90,4 +90,6 @@ Left out of the staged copy the referee saw (sha256 where a file):
 
 Line endings: the copy the referee saw had CRLF converted to LF by a staging bug (the referee flagged that this breaks checksums). The files published here keep Codex's original bytes.
 
+On 2026-12-15 a third party's commit-author email in `caption.json` (a saved GitHub API response) was replaced with `<email>`; `STAGING_CHANGES.tsv` lists both hashes.
+
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.
