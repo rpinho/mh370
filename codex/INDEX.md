@@ -1,6 +1,6 @@
-# Codex MH370 studies, refereed (2026-12-14)
+# Codex MH370 studies, refereed (2026-12-14 and 2026-12-15)
 
-Archived on Zenodo: [doi:10.5281/zenodo.25212295](https://doi.org/10.5281/zenodo.25212295).
+Archived on Zenodo: [doi:10.5281/zenodo.25249820](https://doi.org/10.5281/zenodo.25249820) (version 1.1, all 296 published studies). Version 1.0, with the first 225, is doi:10.5281/zenodo.25212295.
 
 Codex (OpenAI) ran these 259 MH370 studies for me between 12 and 14 December 2026. Before publishing them I had each one refereed blind: Claude (Anthropic) worked in a clean room, with no access to our other reviews, and checked the claims against the code and results in the folder. Where it could, it reran the scripts. Each study has its own `REFEREE.md`, and the batch reports are in [`referee/`](referee/). A separate re-review had already read every study with its full data; its verdict is the "re-review verdict" column.
 
@@ -10,16 +10,16 @@ What this is and isn't:
 - Results files over 500 KB, logs, caches and third-party figures were left out. Each REFEREE.md lists what was left out, with its SHA256.
 - Not peer reviewed.
 
-**Published here: 294. Held for data licence: 29. Not published: 5.**
+**Published here: 296. Held for data licence: 29. Not published: 5. Held for ship-tracking review: 18.**
 
-**Added on 15 December 2026.** An audit by Codex found MH370 studies outside this release and one exclusion worth appealing. 69 more studies were refereed blind the same way and listed here (68 published, 1 held for the AMSA licence), and `shelljoinref` moved from Not published to Published: its referee could now rerun it on the hash-verified USF v4 data release and got byte-identical results. dnbside, markepochtrade and flapcolor first failed only because their inputs weren't staged; with the inputs they pass. Batch reports: [`referee/appeal_1215_first.md`](referee/appeal_1215_first.md), [`referee/appeal_1215_amendment1.md`](referee/appeal_1215_amendment1.md), [`referee/appeal_1215_flapcolor.md`](referee/appeal_1215_flapcolor.md), [`referee/appeal_1215_omitted.md`](referee/appeal_1215_omitted.md), [`referee/appeal_1215_omitted_w3a.md`](referee/appeal_1215_omitted_w3a.md), [`referee/appeal_1215_omitted_w3b.md`](referee/appeal_1215_omitted_w3b.md), [`referee/appeal_1215_omitted_w4.md`](referee/appeal_1215_omitted_w4.md). These were not part of the 14 December re-review. None of them locates the aircraft.
+**Added on 15 December 2026.** An audit by Codex found MH370 studies outside this release and one exclusion worth appealing. 71 more studies were refereed blind the same way and listed here (70 published, 1 held for the AMSA licence), and `shelljoinref` moved from Not published to Published: its referee could now rerun it on the hash-verified USF v4 data release and got byte-identical results. dnbside, markepochtrade, flapcolor and deadline first failed only because their inputs weren't staged; with the inputs they pass. Batch reports: [`referee/appeal_1215_first.md`](referee/appeal_1215_first.md), [`referee/appeal_1215_amendment1.md`](referee/appeal_1215_amendment1.md), [`referee/appeal_1215_flapcolor.md`](referee/appeal_1215_flapcolor.md), [`referee/appeal_1215_omitted.md`](referee/appeal_1215_omitted.md), [`referee/appeal_1215_omitted_w3a.md`](referee/appeal_1215_omitted_w3a.md), [`referee/appeal_1215_omitted_w3b.md`](referee/appeal_1215_omitted_w3b.md), [`referee/appeal_1215_omitted_w4.md`](referee/appeal_1215_omitted_w4.md), [`referee/appeal_1215_omitted_w5.md`](referee/appeal_1215_omitted_w5.md), [`referee/appeal_1215_deadline.md`](referee/appeal_1215_deadline.md). 18 ship-tracking studies are held until the tracker's terms are checked (see below). These were not part of the 14 December re-review. None of them locates the aircraft.
 
 ## Correction (2026-12-15)
 
 - [markwide/REFEREE.md](markwide/REFEREE.md) says the alternate-only 1,220,191-cell enclosure (1005) was never screened. It was: [markaltarc](markaltarc/README.md) checks all 1,220,191 cells against the first nominal arc (+45.421 to +56.850 km) and the joint radio constraints. The referee file is left as archived (doi:10.5281/zenodo.25212295).
 - [marktimesweep](marktimesweep/README.md): moving the Case 04 epoch by about 0.4 s lowers the exact-height vertical jerk bound from 23.85 to about 8 m/s³ (about 4.45 with ±0.5 ft heights). The shuffle control still failed, so 1005 stays a conditional sensitivity case.
 
-## Published (294)
+## Published (296)
 
 | study | question | headline | referee verdict | re-review verdict | location relevance |
 |---|---|---|---|---|---|
@@ -38,6 +38,7 @@ What this is and isn't:
 | [closed_clock](closed_clock/) | Do weather-adjusted flights that match the sound also reach SE? | Six flights match the sound within 1 s but end 7.81–8.03 km from SE | PASS-WITH-NOTES | not re-reviewed (added 12-15) | NONE |
 | [cruise_reference](cruise_reference/) | Are cruise BFO differences unusually large? | All four tracks miss a strict 7 Hz limit, but 68-71% of random samples do too | PASS-WITH-NOTES | HOLDS | NONE |
 | [darkcontext](darkcontext/) | How far does the dark patch extend beyond the cutout? | Patch size runs from tens of metres to >1 km with the cutoff; not an object | PASS-WITH-NOTES | HOLDS | NONE |
+| [deadline](deadline/) | If impact came before the expected 00:21:06 IFE log-on, could the aircraft reach each probe site from the second-burst locus in the 88.557 s left? | Minimum average speeds at 10 km, 180°: A 566, B 538, C 706, W 882, SE 996 kt; a −1σ timing shift brings A and B under 500 kt, so no area is ruled in or out | PASS-WITH-NOTES | not re-reviewed (added 12-15) | NONE |
 | [displaced](displaced/) | How specific is the light-constrained route to its start point? | 126 of 2,048 displaced starts pass all four models | PASS-WITH-NOTES | not re-reviewed (added 12-15) | WIDENS |
 | [disposition](disposition/) | What happened to the 41 Level 2 sonar contacts in the GA Phase 2 layer? | None is verified as wreckage; 13 of 41 have no recorded follow-up code, 8 of them over 5 px from any investigation symbol | PASS-WITH-NOTES | not re-reviewed (added 12-15) | POINTS-TO |
 | [dnb1855](dnb1855/) | Is the 18:55 bright sample plus neighbour unusual? | Bright sample plus weaker neighbour in one scan; neighbour 4.55 misses the preset 5 threshold | PASS-WITH-NOTES | WEAKER | NONE |
@@ -307,6 +308,7 @@ What this is and isn't:
 | [turnreach](turnreach/) | Could a long unobserved turn plus a plausible AUV round trip put any of the 50 blank contacts in reach, given... | "No, under the tested assumptions." The best of the 50 is short by ≥24.71 km (76 h, 0 h overhead, 50 km/h... | PASS-WITH-NOTES | HOLDS | NONE |
 | [turnsurvey](turnsurvey/) | What do survey records and the December ship track say about the 39 blank 1 km disks? | All 39 lie inside the Fugro Equator acquisition polygon. Only 31 have Phase 1 backscatter at the center. No... | PASS-WITH-NOTES | HOLDS | NONE |
 | [turntracks](turntracks/) | Do any georeferenced navigation or coverage records place a survey pass near the simulated southern positions? | "I found no georeferenced navigation record that establishes a specific ship or sonar pass." The figures... | PASS-WITH-NOTES | HOLDS (null result) | NONE |
+| [turnweb](turnweb/) | Does the AusSeabed 5 m web tile service agree with the native products on which of 420 simulated endpoints sit on blank seabed? | Yes, 420 of 420; 39 blank points share one 190-byte transparent tile, likely the service's no-data placeholder | PASS-WITH-NOTES | not re-reviewed (added 12-15) | NONE |
 | [twocalls](twocalls/) | Does a shared constant offset on the voice-call C-channel frequencies let all 153 routes meet ±7 Hz? | At nominal offsets every route misses; subtracting 2 Hz brings all 80 readings inside tolerance on all 153.... | PASS-WITH-NOTES | SUPERSEDED by cbias (and allchannels). The numbers agree; the framing... | WIDENS |
 | [ulich36](ulich36/) | Does the public map trace's 18:55:37 point match the reported light, and can a direct track from the proposed... | The 18:55:37 point lies 16 m from the rounded light and 9.37 km from the proposed aircraft position. A direct... | PASS-WITH-NOTES | HOLDS | NONE |
 | [uniformfit](uniformfit/) | Does one uniform fit pass in all modes? | 36 and 46 pass; 29 in held-out; 0 strict | PASS-WITH-NOTES | not re-reviewed (added 12-15) | NONE |
@@ -353,6 +355,12 @@ Most of these use AMSA vessel position data under private, non-commercial, no-re
 | marktwotrack | Is there a documented 24 h return within 1–2 NM of two fixed sites A and B (0.446 NM… | No direct 24 h return within 1 or 2 NM was established. Repeated presence within 5 NM is common in matched… | HELD: AMSA AIS data, CC BY-NC 3.0 AU, "keep analysis local" (referee had PASS-WITH-NOTES) | HOLDS | NONE |
 | mh370 | What is the residual probability map for the 7th arc given searched areas? (README);… | README headline: R1 holds 2.5% posterior, 25.3% that all searches missed, R1 is not the best next place. | HELD: contains a copy of another author's repo (arniXIII/mh370); Codex's audit staged as mh370_coverage_audit | UNVERIFIABLE (README); coverage audit HOLDS | POINTS-TO |
 | marktrackref | Do slow (≤3 kt) AMSA surface reports within 5 km pick out the disclosed contact locations (Q1 2018)? | A slow report within 5 km is a poor exclusion rule: it finds P11 but misses U2a and U2b (n = 3, ground truth not stated) | HELD: AMSA licence (refereed 12-15: FAIL, inputs not stageable) | not re-reviewed (added 12-15) | NONE |
+
+## Held: ship tracking, pending review (18)
+
+These studies follow the 2025-26 search ship using positions from a third-party live tracker, or (aisfull) AMSA vessel data. They are not published until the tracker's terms are checked, and because tracking a vessel on an active operation is sensitive. They were not refereed.
+
+`aisfull`, `armada15`, `armada16`, `dec13`, `dec_update`, `fixstopref`, `markevent`, `markexit`, `markflow`, `marklight`, `markmotion`, `mission16`, `mission_bounds`, `mission_ocean`, `multi`, `oi_update`, `ship_overpass`, `voyages`
 
 ## Not published (5)
 

@@ -1,0 +1,10 @@
+4096 projection and translated controls
+requests 288 Counter({'200': 288})
+disk 39 response/alpha [(('200', 0), 39)] nonflat 0 tile with pixels 0
+different []
+blank 12 response/alpha [(('200', 0), 12)] nonflat 0 tile with pixels 8
+different []
+visible 369 response/alpha [(('200', 255), 369)] nonflat 369 tile with pixels 369
+different []
+west 21 response/alpha [(('200', 255), 21)] nonflat 21 tile with pixels 21
+different []
