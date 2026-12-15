@@ -6,7 +6,7 @@ Most of this work rules out dead ends, logs our own self-falsifications and bug 
 
 If you are part of MH370-IG, or if you are Bobby Ulich, Fredrik Bodin, Victor Iannello, Oleg Nesterov, or an oceanographer or sonar specialist working on these datasets, feedback, corrections, and pull requests are very welcome.
 
-Full cross-study synthesis: [`docs/SYNTHESIS_2026_12_14.md`](docs/SYNTHESIS_2026_12_14.md).
+Full cross-study synthesis: [`docs/SYNTHESIS_2026_12_14.md`](docs/SYNTHESIS_2026_12_14.md) · Comprehensive prior-art ledger & audit cross-reference: [`docs/PRIOR_ART.md`](docs/PRIOR_ART.md).
 
 ---
 
@@ -141,7 +141,7 @@ These standalone public repositories remain live at their original URLs so exist
 
 ## Section 6 — Corrections from the 12-14 re-review
 
-On 14 December I had every MH370 result from Gemini, Claude and Codex re-reviewed, together with the prior art behind them. These are the corrections that change what this hub says. The rest is in the re-review ledgers and will be published with the work it belongs to.
+On 14 December I had every MH370 result from Gemini, Claude and Codex re-reviewed, together with the prior art behind them (see [`docs/PRIOR_ART.md`](docs/PRIOR_ART.md) for the full prior-art ledger and audit cross-reference). These are the corrections that change what this hub says. The rest is in the re-review ledgers and will be published with the work it belongs to.
 
 **Credit**
 - **The S34-35 sonar gaps** (about 34.3-34.9°S, 92.6-93.4°E) were published first by [lilani-dk/mh370-open-search-map](https://github.com/lilani-dk/mh370-open-search-map) on 30 Nov 2026, two weeks before our work. Our part is the check of the gaps and the audit of 2018 and 2025 coverage.
