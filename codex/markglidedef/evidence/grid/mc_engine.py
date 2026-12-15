@@ -555,7 +555,7 @@ def run_full_pipeline(
     res_dir.mkdir(parents=True, exist_ok=True)
 
     summary = {
-        "social_embargo": "SOCIAL EMBARGO: no X/social until Ricardo's green light.",
+        "embargo": "no social-media posts about MH370 until the owner's go-ahead",
         "mc_total_samples": n_tot,
         "mc_fork_a_samples": n_a,
         "mc_fork_b_samples": n_b,

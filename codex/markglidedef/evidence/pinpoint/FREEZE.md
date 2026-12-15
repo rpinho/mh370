@@ -1,6 +1,6 @@
 # FREEZE.md — Pre-Registration Protocol (MH370 Joint Target Pinpointing Map)
 
-> **SOCIAL EMBARGO: no X/social until Ricardo's green light.**
+> **No social-media posts about MH370 until the owner's go-ahead.**
 > **Status:** FROZEN BEFORE UNBLINDING. Committed to git prior to scoring real MH370 target coordinates.
 
 ## 1. Objective & Spatial Domain

@@ -1,6 +1,6 @@
 # ASSUMPTIONS.md — MH370 100M Vectorized Master Grid
 
-> **SOCIAL EMBARGO: no X/social until Ricardo's green light.**
+> **No social-media posts about MH370 until the owner's go-ahead.**
 
 1. **Curvilinear 7th-Arc Frame:** Origin `s = 0` at `35.0°S` on KML `Arc 7 at 20000ft` (`00:19:29Z`). Expanded domain `s ∈ [-360, +500] NM` (`~39.6°S` to `~29.0°S`), `d ∈ [-80, +140] NM`, `2 × 2 NM` fine cells (`430 × 110 = 47,300` cells), aggregated into `10 × 10 NM` (`342.99 km²`) priority squares (`86 × 22 = 1,892` blocks). Guarantees `< 0.5%` likelihood-weighted out-of-grid mass for both Fork A and Fork B.
 2. **Fork A / Fork B Pre-Search Mixture:** Baseline `75% Fork A` (unpiloted spiral dive / ghost / RAT, sampled from verified 3-mode BTO+BFO + 2-mode EOF cross-arc distributions) and `25% Fork B` (piloted controlled glide resampled from `5,729` verified `class2a_full_glide` + `class2b_rec_glide` 7-arc BTO+BFO + 4D NCEP R2 + B777 fuel endpoints with `3 NM` physical kernel), swept across `100/0`, `90/10`, `75/25`, `50/50`, and `0/100` in the 18-variant consensus matrix.
