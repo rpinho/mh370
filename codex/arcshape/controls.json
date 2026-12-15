@@ -1,0 +1,23 @@
+[
+  {
+    "seed": 293,
+    "injected": 1024,
+    "random": 0,
+    "scramble": 1,
+    "passed": true
+  },
+  {
+    "seed": 941,
+    "injected": 1024,
+    "random": 0,
+    "scramble": 1,
+    "passed": true
+  },
+  {
+    "seed": 1927,
+    "injected": 1024,
+    "random": 0,
+    "scramble": 0,
+    "passed": true
+  }
+]

@@ -1,0 +1,36 @@
+nominal radio 7 12 of 12 distinct states 4 durations [60]
+minimum deduction 222.41979011
+cap 150 0 []
+cap 250 6 ['B-R1_mach-60-10-1', 'B-R1_tas-60-10-1']
+cap 350 6 ['B-R1_mach-60-10-1', 'B-R1_tas-60-10-1']
+cap 500 6 ['B-R1_mach-60-10-1', 'B-R1_tas-60-10-1']
+nominal radio 14 12 of 12 distinct states 4 durations [60]
+minimum deduction 222.41979011
+cap 150 0 []
+cap 250 6 ['B-R1_mach-60-10-1', 'B-R1_tas-60-10-1']
+cap 350 6 ['B-R1_mach-60-10-1', 'B-R1_tas-60-10-1']
+cap 500 6 ['B-R1_mach-60-10-1', 'B-R1_tas-60-10-1']
+nominal radio 19 12 of 12 distinct states 4 durations [60]
+minimum deduction 222.41979011
+cap 150 0 []
+cap 250 6 ['B-R1_mach-60-10-1', 'B-R1_tas-60-10-1']
+cap 350 6 ['B-R1_mach-60-10-1', 'B-R1_tas-60-10-1']
+cap 500 6 ['B-R1_mach-60-10-1', 'B-R1_tas-60-10-1']
+other radio 7 48 of 48 distinct states 16 durations [60, 300]
+minimum deduction 203.075170255
+cap 150 0 []
+cap 250 18 ['B-R1_mach-60-10-0', 'B-R1_mach-60-10-1', 'B-R1_mach-60-8-1', 'B-R1_tas-60-10-0']
+cap 350 18 ['B-R1_mach-60-10-0', 'B-R1_mach-60-10-1', 'B-R1_mach-60-8-1', 'B-R1_tas-60-10-0']
+cap 500 24 ['B-R1_mach-300-8-1', 'B-R1_mach-60-10-0', 'B-R1_mach-60-10-1', 'B-R1_mach-60-8-1']
+other radio 14 48 of 48 distinct states 16 durations [60, 300]
+minimum deduction 203.075170255
+cap 150 0 []
+cap 250 18 ['B-R1_mach-60-10-0', 'B-R1_mach-60-10-1', 'B-R1_mach-60-8-1', 'B-R1_tas-60-10-0']
+cap 350 18 ['B-R1_mach-60-10-0', 'B-R1_mach-60-10-1', 'B-R1_mach-60-8-1', 'B-R1_tas-60-10-0']
+cap 500 24 ['B-R1_mach-300-8-1', 'B-R1_mach-60-10-0', 'B-R1_mach-60-10-1', 'B-R1_mach-60-8-1']
+other radio 19 48 of 48 distinct states 16 durations [60, 300]
+minimum deduction 203.075170255
+cap 150 0 []
+cap 250 18 ['B-R1_mach-60-10-0', 'B-R1_mach-60-10-1', 'B-R1_mach-60-8-1', 'B-R1_tas-60-10-0']
+cap 350 18 ['B-R1_mach-60-10-0', 'B-R1_mach-60-10-1', 'B-R1_mach-60-8-1', 'B-R1_tas-60-10-0']
+cap 500 24 ['B-R1_mach-300-8-1', 'B-R1_mach-60-10-0', 'B-R1_mach-60-10-1', 'B-R1_mach-60-8-1']

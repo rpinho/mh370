@@ -1,0 +1,5 @@
+A max power-off energy error J/kg, angular error rad, height error m, landing miss m [1.57030e-01 1.15000e-04 2.42140e-02 1.31737e-01] BTO us [ -5.128 -17.868   8.32 ] BFO Hz [-0.136 -2.325 -2.24 ]
+B max power-off energy error J/kg, angular error rad, height error m, landing miss m [1.57030e-01 1.15000e-04 2.42140e-02 1.31177e-01] BTO us [ -5.051 -17.867   8.32 ] BFO Hz [-0.143 -2.332 -2.247]
+C max power-off energy error J/kg, angular error rad, height error m, landing miss m [1.57030e-01 1.15000e-04 2.42140e-02 1.34101e-01] BTO us [ -5.721 -17.874   8.323] BFO Hz [-0.081 -2.272 -2.186]
+W max power-off energy error J/kg, angular error rad, height error m, landing miss m [1.57030e-01 1.15000e-04 2.42140e-02 1.39329e-01] BTO us [-20.794 -18.01    8.388] BFO Hz [ 1.278 -0.951 -0.849]
+SE max power-off energy error J/kg, angular error rad, height error m, landing miss m [1.5703e-01 1.1500e-04 2.4214e-02 4.8362e-02] BTO us [-13.951 -17.949   8.358] BFO Hz [ 0.666 -1.545 -1.451]

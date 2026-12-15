@@ -1,0 +1,3 @@
+## After the two controls failed
+
+The fitted 0.653 interpolation hit SE but exceeded speed, load and the second frequency screen. Try changing the descent angle at the second burst via a smooth pulse from −10 s to +50 s peaking at the second burst. Include the prior seven controls and allow the interpolation to vary. Preserve initial state, terminal descent, screening thresholds and timing. Minimize miss subject to matching sea level and direction at 501 seconds. Use multiple starts. Compare to fixed endpoints with identical options. Validate any claimed solution in both integrations, then transfer R1 controls to R2 without adjusting them.

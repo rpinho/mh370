@@ -1,0 +1,4 @@
+depth local positive pixels conservatively marked 245994
+back local positive pixels conservatively marked 5109366
+path to perimeter [1325 4549] [   0 4297] 1849 moves
+other routes to first [4, 7, 10, 14, 18, 1, 4, 8, 11, 15, 18]

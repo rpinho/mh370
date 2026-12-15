@@ -1,0 +1,3 @@
+# Sensitivity of the light-constrained fit to mid-flight course change
+
+After the 21:00 fixed model missed one or more hourly measurements by 48–61 μs, vary the assumed later course change centered at 15 minute intervals from 20:15 to 21:45 UTC. Keep the original limit on the first turn and unchanged speed change epoch. Refit the 51 states at each epoch. Count maximum absolute hourly miss within one and two times the 29 μs reference standard deviation, check frequency diagnostics and independent propagation, reproduce 21:00 and report any failed solves. No empirical evidence for any chosen course change. This is an exploration of model dependence, without probability assignments or selection of an actual site.

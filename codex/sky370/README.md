@@ -1,0 +1,9 @@
+# Could the satellite have gone below the horizon?
+
+In all 313 modeled controlled continuations, the satellite remained well above the horizon at 00:21:06 UTC. Its elevation was 38.72°–38.85° above the local horizontal. It was at least 33.70° above the modeled wing plane. Allowing any heading and shifting the assumed satellite location anywhere within 100 km still leaves a lower bound of 12.98°. The same qualitative conclusion holds at the two checks 20 seconds earlier and later.
+
+**Earth curvature does not explain the missed connection in these examples.** Above a geometric plane is no guarantee of a functioning communications link. Power loss, equipment state, local obstructions, a different attitude and impact on another trajectory remain possible. The missing message cannot identify an impact time or a location.
+
+The angle calculation repeats the initial [controlled-flight simulations](../terminalfootprint/README.md), weather interpolation and forces to the three instants. It assumes the bank specified by each trajectory, no sideslip, and pitch equal to the air-path angle plus 0°, 5° or 10°. The last available [satellite state](../earlierarc/earlier.py) at 00:20 UTC is held fixed in Earth coordinates. At each time we subtract the tilt of the plane and the angular radius of the 100 km sphere from the elevation for a heading-independent lower bound. The sphere is a sensitivity test. There is no measured attitude or independent probability model here.
+
+Run `sh run.sh` in this folder with the adjacent analysis directories, NumPy, SciPy and pyproj. [All values](clearance.csv) list seconds since 00:19:37.443, heights in metres and angles in degrees. The replay checks 4,096 random rotations against SciPy and mispaired attitudes, tests 4,096 spherical horizon intersections, checks the Earth ellipsoid calculation against spherical elevation and retains each conservative bound.

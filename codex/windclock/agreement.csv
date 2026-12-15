@@ -1,0 +1,13 @@
+name,product,mode,max_s
+steeptime2,R1,wind,1.1e-05
+steeptime2,R1,air,4e-06
+steeptime2,R1,ground,1.3e-05
+steeptime2,R1,early,0.000282
+steeptime2,R2,wind,1e-05
+steeptime2,R2,air,2.3e-05
+steeptime2,R2,ground,2.3e-05
+steeptime2,R2,early,4.5e-05
+steep2,R1,air,1.1e-05
+steep2,R1,early,7e-06
+steep2,R2,air,6e-06
+steep2,R2,early,4.9e-05

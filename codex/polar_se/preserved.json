@@ -1,0 +1,15 @@
+{
+  "end": 504.3699473707138,
+  "x": [
+    0.0,
+    0.0,
+    0.0,
+    -0.1473276699776741,
+    0.0,
+    0.0,
+    0.2790362856296039
+  ],
+  "case": "terminal unchanged",
+  "status": "The solution converged.",
+  "replace": "original_late"
+}

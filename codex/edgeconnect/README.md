@@ -1,0 +1,13 @@
+# One opening on the edge of the reconnaissance maps
+
+**The twelve modeled positions share a single blank region connected to the exterior of both Phase 1 grids.** Treating them as a dozen independent gaps would misrepresent the evidence. The test says nothing about sonar acceptance, an actual trajectory or aircraft debris.
+
+![Connection to the west edge of the grids](opening.png)
+
+The closest valid depth pixel centers are 1.06 to 2.32 km from these positions. The closest backscatter centers are 2.40 to 3.06 km away. In an approximately 80 km square, all 12 connect through blank cells to the northern and eastern sides even after expanding mapped areas by roughly 1 km. Four and eight neighbors give the same conclusion. Both center and overlap registration give the same exits for combined masks. Of 4,096 uniformly sampled depth cells, 1,712 were more than roughly a kilometre from measured cells. None of these 1,712 was enclosed. This is a local comparison to already selected [turn scenarios](../edgepair/README.md). It cannot supply a probability of impact.
+
+The [second test](EXTEND.md) used the full bounds of the two files. We marked every 750 m Web Mercator square intersecting a valid pixel in either product as occupied, including partial overlaps. A four-neighbor flood and a separate shortest-path implementation each connected all twelve cells to the outside. The [example walk](walk.csv) takes 1,849 steps to reach the west boundary. It runs north around a long strip of measurements. The distance transforms use a cosine approximation near the group center. The nearest pixel-center distances use WGS84. The route test depends only on adjacency. The figure shows the joint coarse mask on the left and depth at its own resolution on the right. The 12 dots nearly overlap in six pairs.
+
+Run `sh replay.sh` with Python, SciPy, NumPy and pyproj. [Local design](PLAN.md) · [Local tests](result.txt) · [Larger test](proof.txt) · [Flight selection](../edge5/README.md). The test includes 4,096 synthetic enclosed, diagonally open and fully open rings, with scalar and vector inputs. Four corners of all 5,355,360 locally measured cells were checked against the coarse mask. Rebuilds with the original rasters use collect.py then regional.py under work/edgeconnect/src. Their original locations and digests are in the scripts. Matplotlib is optional for draw.py.
+
+Derived from [Geoscience Australia Phase 1 depth](https://pid.geoscience.gov.au/dataset/ga/122551) and [shipborne backscatter](https://doi.org/10.26186/150685), Australia, Malaysia and China, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Other instruments and other survey products may have different coverage.

@@ -1,0 +1,29 @@
+4096 seeded closed, diagonal and opened rings
+depth EDT range [1027.2 2306.1]
+nearest WGS84 m [1063.  1756.8 2278.3 2259.2 1683.4 1247.7 1081.6 1743.6 2321.9 2305.2
+ 1742.  1289. ]
+0 (1, 12, ['NE']) (1, 12, ['NE'])
+250 (1, 12, ['NE']) (1, 12, ['NE'])
+500 (1, 12, ['NE']) (1, 12, ['NE'])
+1000 (1, 12, ['NE']) (1, 12, ['NE'])
+4096 random centers, empty, empty over km, closed empty over km 1903 1712 0
+back EDT range [2395.8 3055.4]
+nearest WGS84 m [2920.9 2888.5 2868.2 2588.3 2589.6 2400.7 3061.2 3030.2 2935.7 2673.2
+ 2639.8 2555.5]
+0 (1, 12, ['NEW']) (1, 12, ['NEW'])
+250 (1, 12, ['NEW']) (1, 12, ['NEW'])
+500 (1, 12, ['NEW']) (1, 12, ['NEW'])
+1000 (1, 12, ['NEW']) (1, 12, ['NEW'])
+4096 random centers, empty, empty over km, closed empty over km 2233 2150 0
+center EDT range [1027.2 2306.1]
+0 (1, 12, ['NE']) (1, 12, ['NE'])
+250 (1, 12, ['NE']) (1, 12, ['NE'])
+500 (1, 12, ['NE']) (1, 12, ['NE'])
+1000 (1, 12, ['NE']) (1, 12, ['NE'])
+4096 random centers, empty, empty over km, closed empty over km 1899 1712 0
+anyoverlap EDT range [1027.2 2306.1]
+0 (1, 12, ['NE']) (1, 12, ['NE'])
+250 (1, 12, ['NE']) (1, 12, ['NE'])
+500 (1, 12, ['NE']) (1, 12, ['NE'])
+1000 (1, 12, ['NE']) (1, 12, ['NE'])
+4096 random centers, empty, empty over km, closed empty over km 1892 1712 0

@@ -1,0 +1,16 @@
+60 0 n 20 delay range -19.466 -16.544 Hz range 3.16 3.233
+delay 20 Hz 20 20 20 both 20 20 20
+60 1 n 20 delay range -19.466 -16.544 Hz range 3.16 3.233
+delay 20 Hz 20 20 20 both 20 20 20
+300 0 n 20 delay range -19.466 -16.544 Hz range 3.16 3.233
+delay 20 Hz 20 20 20 both 20 20 20
+300 1 n 20 delay range -19.466 -16.544 Hz range 3.16 3.233
+delay 20 Hz 20 20 20 both 20 20 20
+600 0 n 20 delay range -17.668 -7.588 Hz range -32.571 -3.967
+delay 20 Hz 4 8 12 both 4 8 12
+600 1 n 20 delay range -32.252 -22.308 Hz range -31.105 -2.464
+delay 20 Hz 4 8 12 both 4 8 12
+900 0 n 20 delay range -15.023 -4.41 Hz range -11.127 3.256
+delay 20 Hz 16 20 20 both 16 20 20
+900 1 n 20 delay range -67.276 -55.206 Hz range -9.775 4.654
+delay 6 Hz 16 20 20 both 6 6 6

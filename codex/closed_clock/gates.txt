@@ -1,0 +1,8 @@
+recovered 4096 max errors 1.1903011909453198e-08 1.567173057992477e-10
+permuted 20 2
+far 0 0
+close 4096 4096
+seed, worst speed error, recovered, independent matches, scrambled matches, 1-second impostors
+172 6.82e-13 1024 5 9 1009
+4321 6.82e-13 1024 8 4 1008
+2026 9.09e-13 1024 6 3 1002

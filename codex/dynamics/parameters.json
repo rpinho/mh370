@@ -1,0 +1,20 @@
+{
+  "tas": 360,
+  "h": 10000,
+  "mass": 174369,
+  "area": 427.8,
+  "cd0": 0.034,
+  "k": 0.051,
+  "glide": 5.6,
+  "roll": 12,
+  "recovery": 25,
+  "transition": 1,
+  "turn": 30,
+  "drift1": 0.0,
+  "drift2": 0.0,
+  "north": 0.0,
+  "east": 0.0,
+  "level": 260.0,
+  "slope": 0.01753,
+  "heading": 180.0
+}
