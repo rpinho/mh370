@@ -44,6 +44,6 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `RAW`: type excluded (noext) 3960 37a78a3785f6dd1b0598f91867bd7a5079dc8b0b5f82c838dfa39c56308a9a1e
 - `sites.npz`: array over limit 18047215 d522a45f70e1762977a53a452a2cdaa395709409f36936c9cb0734e61555d118
 
-`SHA256SUMS`: 2 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

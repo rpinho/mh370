@@ -30,4 +30,6 @@ Ledger points added where the blind referee did not flag them:
 - File types not staged: .log (1) (raw or cached data, images, PDFs, logs, raw web responses).
 - Absolute local paths were replaced with `<local>/` placeholders. No other wording was changed.
 
+Some files had local paths replaced; `STAGING_CHANGES.tsv` lists each with its Codex and published SHA256. Checksum files keep Codex's original lines.
+
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-14. Not peer reviewed.

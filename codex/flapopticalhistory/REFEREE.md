@@ -28,6 +28,6 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `.git/`: excluded dir (vendored/cache/git/raw)  
 - `.gitignore`: type excluded (noext) 13 32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b
 
-`SHA256SUMS`: 1361 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept, except one listed in `STAGING_CHANGES.tsv`.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

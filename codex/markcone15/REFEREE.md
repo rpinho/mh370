@@ -25,4 +25,6 @@ Staged from the study's `src/` folder: 23 files, 300 KB. Absolute local paths we
 - `dir tmp/check/.git`: hidden/replay clone, VCS, env or vendored
 - `tmp/check/boeing.zip`: excluded type .zip (281237 B)
 
+Some files had local paths replaced; `STAGING_CHANGES.tsv` lists each with its Codex and published SHA256. Checksum files keep Codex's original lines.
+
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-14. Not peer reviewed.

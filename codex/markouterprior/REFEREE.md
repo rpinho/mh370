@@ -32,4 +32,6 @@
   - `outer.geojsonl` 983d6d12359b99448d37625efad36fbfed28a9ac6ea72f37c8d0e7ae0363f936 (9,506,750)
 - Absolute local paths were replaced with `<local>/` placeholders. No other wording was changed.
 
+Some files had local paths replaced; `STAGING_CHANGES.tsv` lists each with its Codex and published SHA256. Checksum files keep Codex's original lines.
+
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-14. Not peer reviewed.

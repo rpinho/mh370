@@ -29,4 +29,6 @@
   - `components.npy` 781bb61815932e3d7da28cd553665a5f81375a9319c1b639e36022e104683353 (14,209,952)
 - Absolute local paths were replaced with `<local>/` placeholders. No other wording was changed.
 
+Some files had local paths replaced; `STAGING_CHANGES.tsv` lists each with its Codex and published SHA256. Checksum files keep Codex's original lines.
+
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-14. Not peer reviewed.

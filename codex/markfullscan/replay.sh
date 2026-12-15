@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 cd "$(dirname "$0")"
-geo=${GEO:-<local>
+geo=${GEO:-$LOCAL}
 export PROJ_NETWORK=OFF PYTHONDONTWRITEBYTECODE=1
 unset PYTHONOPTIMIZE
 mkdir -p tmp

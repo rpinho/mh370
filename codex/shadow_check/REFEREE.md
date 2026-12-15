@@ -161,7 +161,7 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `check/analysis/data/Web_HH0024.png`: type excluded (.png) 38934 9e14f72938f14340a475703dd33e3a74463918414f85956faebcb9852e98cff7
 - `check/analysis/data/Web_RMSFD002.png`: type excluded (.png) 34468 78d961ef793fd82341abc742582039df0f2b539cc58b4b73baae5c0bd298f1f0
 
-`SHA256SUMS`: 84 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Line endings: the copy the referee saw had CRLF converted to LF by a staging bug (the referee flagged that this breaks checksums). The files published here keep Codex's original bytes.
 

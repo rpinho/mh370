@@ -28,6 +28,6 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `201405.npz`: array over limit 6003234 392982bc380004b5e84adf5c8f18dfe5d7f48943d4420c1c7cad86446c17362b
 - `201406.npz`: array over limit 6429451 4bafb6a455a6a4b0448be704875844b9b620061997233989b0e624b7f1e8108c
 
-`SHA256SUMS`: 290 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

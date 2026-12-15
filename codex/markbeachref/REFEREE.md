@@ -23,4 +23,6 @@ Staged from the study's `src/` folder: 16 files, 400 KB. Absolute local paths we
 - `attributes.das`: excluded type .das (14621 B)
 - `dir ./.git`: hidden/replay clone, VCS, env or vendored
 
+Some files had local paths replaced; `STAGING_CHANGES.tsv` lists each with its Codex and published SHA256. Checksum files keep Codex's original lines.
+
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-14. Not peer reviewed.

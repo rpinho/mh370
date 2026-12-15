@@ -29,4 +29,6 @@
   - `coverage.npz` 8ae7b0ba87c56dfa7a870904b37ae46c02f67df25a0214be5813e7acd19e8904 (1,484,987)
 - Absolute local paths were replaced with `<local>/` placeholders. No other wording was changed.
 
+Some files had local paths replaced; `STAGING_CHANGES.tsv` lists each with its Codex and published SHA256. Checksum files keep Codex's original lines.
+
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-14. Not peer reviewed.

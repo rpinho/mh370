@@ -53,6 +53,6 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `checked/tracks160.csv`: over 500 KB 16071157 9cd1e2bf661f9cd49e84e5fb5867796cb04f121cac02eccda384c09c49459570
 - `checked/tracks80.csv`: over 500 KB 21935877 74a0add4aaccae4abaece7d96958ce5ccd95c39c2e6054edb7b112edbca5d09b
 
-`SHA256SUMS`: 8 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

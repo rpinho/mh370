@@ -75,6 +75,6 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `check/v.das`: type excluded (.das) 4249 253ec1e30c3d9ae63fb57e6e7bbde4a249c311753bb3c16e806620be2848c79f
 - `check/velocity.npz`: array over limit 7567776 7ee2995446dd586958aed75349429ab4f7791b8b8126493295eb165f73d8872a
 
-`SHA256SUMS`: 20 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

@@ -24,4 +24,6 @@ Scrub: a local interpreter path in replay.sh was replaced with `<local>/...`.
 Most replay scripts check inputs from sibling study folders or raw archives that are not part of this package, so they stop at the first checksum here.
 
 ---
+Some files had local paths replaced; `STAGING_CHANGES.tsv` lists each with its Codex and published SHA256. Checksum files keep Codex's original lines.
+
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-14. Not peer reviewed.

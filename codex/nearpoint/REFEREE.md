@@ -42,6 +42,6 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `.git/`: excluded dir (vendored/cache/git/raw)  
 - `late.csv`: over 500 KB 1044454 4bab9ef1a289793eb652238249dc47ba694e2e673f75cb11a2449ce5eec811e9
 
-`SHA256SUMS`: 1 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

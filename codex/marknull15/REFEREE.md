@@ -28,4 +28,6 @@
   - `extract.pdf` bc6cecd6c822dd3b9b514e3b264d8d345dba9475d00f4ce019bcacca9cb8edf7 (168,294)
 - Absolute local paths were replaced with `<local>/` placeholders. No other wording was changed.
 
+Some files had local paths replaced; `STAGING_CHANGES.tsv` lists each with its Codex and published SHA256. Checksum files keep Codex's original lines.
+
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-14. Not peer reviewed.

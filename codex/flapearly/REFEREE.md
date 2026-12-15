@@ -36,6 +36,6 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `metadata.das`: type excluded (.das) 4840 c1b3dee23c081715b538cfa42db879d94c602988a2d238b8c3b9dbbf3c3867f7
 - `sample.dods`: type excluded (.dods) 23956 8959292126a74d6daa52f5ee7061396be0373eed5808555e01fbded625c29423
 
-`SHA256SUMS`: 356 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept, except one listed in `STAGING_CHANGES.tsv`.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

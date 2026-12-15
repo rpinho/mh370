@@ -32,4 +32,6 @@ Staged from the study's `src/` folder: 43 files, 254 KB. Absolute local paths we
 - `tmp/replay/check/verify.log`: excluded type .log (957 B)
 - `verify.log`: excluded type .log (957 B)
 
+Some files had local paths replaced; `STAGING_CHANGES.tsv` lists each with its Codex and published SHA256. Checksum files keep Codex's original lines.
+
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-14. Not peer reviewed.

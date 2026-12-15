@@ -33,6 +33,6 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `.git/`: excluded dir (vendored/cache/git/raw)  
 - `hycom_axes`: type excluded (noext) 171896 c6649e62629a74a65811a89352064e14bef4aed1e060ed21bc81ad287b0b6477
 
-`SHA256SUMS`: 1 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-15. Not peer reviewed.

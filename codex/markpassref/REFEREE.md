@@ -38,4 +38,6 @@ Ledger points added where the blind referee did not flag them:
   - `input/doc.kml` dafa767f03419ccf482c2d338702c9f8c9e05ac0e950fdb53f416fe0c39018ab (71,064)
 - Absolute local paths were replaced with `<local>/` placeholders. No other wording was changed.
 
+Some files had local paths replaced; `STAGING_CHANGES.tsv` lists each with its Codex and published SHA256. Checksum files keep Codex's original lines.
+
 Analysis by Codex (OpenAI) under Ricardo Pinho's direction; refereed blind by Claude (Anthropic) on 2026-12-14. Not peer reviewed.

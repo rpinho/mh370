@@ -49,7 +49,7 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `deliver/analysis/data/terrain.npz`: array over limit 6136895 841a0e5b6bbe03a08fdcf30e0c5bdad9e33f0efd7bb56f2684f50c33e0322694
 - `deliver/analysis/data/tiles.csv`: over 500 KB 633077 8caf7f198e7d3a383052b03d5ebd2a1bd2dee792589e4adfa495b4a1694bd701
 
-`SHA256SUMS`: 10 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Line endings: the copy the referee saw had CRLF converted to LF by a staging bug (the referee flagged that this breaks checksums). The files published here keep Codex's original bytes.
 

@@ -3,7 +3,7 @@ set -eu
 cd "$(dirname "$0")"
 export PROJ_NETWORK=OFF PYTHONDONTWRITEBYTECODE=1
 unset PYTHONOPTIMIZE
-GEO=${GEO:-<local>
+GEO=${GEO:-$LOCAL}
 sh build.sh
 "$GEO" controls.py
 shasum -a 256 -c SHA256SUMS

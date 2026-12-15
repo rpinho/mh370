@@ -259,7 +259,7 @@ Left out of the staged copy the referee saw (sha256 where a file):
 - `parts/S24/56098816-56229888`: type excluded (noext) 131072 d47fd1129ca2a6576df09805f58fb9ee759c14ca00635f04af42eace2ea167cd
 - `parts/S24/56885248-57016320`: type excluded (noext) 131072 00ec0c076a022a8152a3a44ae9d4b68340834ae31b2b40239179db61641a5d32
 
-`SHA256SUMS`: 14 lines removed for files not published here, 0 lines updated for files changed by the path scrub.
+Checksum files are Codex's originals (restored 2026-12-15): lines for files not published here are kept.
 
 Line endings: the copy the referee saw had CRLF converted to LF by a staging bug (the referee flagged that this breaks checksums). The files published here keep Codex's original bytes.
 
