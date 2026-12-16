@@ -376,7 +376,7 @@ These failed the referee or are not MH370 studies. The reason is in the verdict 
 
 ## Audit of 15 December 2026 · PR #2
 
-These 31 retrospective checks are separate from the 296-study archive above. The first 28 were reviewed as a batch. The last three use independent reconstructions of additional findings. Revisions await final review. The folder status describes the scope of the result. A dead end can reproduce successfully. Hub lines refer to revision `7b0bba2`. Each linked README specifies which evidence the default replay rebuilds.
+These 31 retrospective checks are separate from the 296-study archive above. The first 28 were reviewed as a batch. The last three use independent reconstructions of additional findings. All 31 were refereed blind, corrected, and passed a final review before merging on 16 December 2026; the zip archive is in version 1.3 of the Zenodo record (doi:10.5281/zenodo.25212294). The folder status describes the scope of the result. A dead end can reproduce successfully. Hub lines refer to revision `7b0bba2`. Each linked README specifies which evidence the default replay rebuilds.
 
 | Folder | Status | Hub lines | Finding |
 |---|---|---|---|
