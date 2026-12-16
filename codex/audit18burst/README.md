@@ -2,7 +2,7 @@
 
 **Fragile** · 15 December 2026 · Hub README lines 79, 80 at `7b0bba2`
 
-Six frozen commands share the approach through 18:28:06. A post hoc transient of 40 s instead of 54.2 s lets both climb schedules fit five early ordinary readings within 7 Hz. One direct command still needs a 7.46 Hz peak tolerance across 80 call bursts plus five handshakes. Neither family passes every strict screen.
+Six frozen commands share the approach through 18:28:06. A post hoc transient of 40 s instead of 54.2 s lets the direct climb schedules fit five early ordinary readings within 7 Hz; the hold family already fits at 54.2 s. One direct command still needs a 7.46 Hz peak tolerance across 80 call bursts plus five handshakes. Neither family passes every strict screen.
 
 ## Evidence and limits
 

@@ -2,7 +2,7 @@
 
 **Holds** · 15 December 2026 · Hub README lines 78, 79 at `7b0bba2`
 
-Under the revised stock the zero-loiter 37–38°S share rises from 69.26% to 96.5%. The delay-allowed share moves only from 60.3% to 61.4% because the delay rule weights 0–35 minutes equally and omits the fuel cost of holding. All three published Study 15 holds run dry about 35.7 minutes early using Study 08 burn. They were tuned to the old stock. The bound here covers FL320–338 only.
+Under the revised stock the zero-loiter 37–38°S share rises from 69.26% to 96.5%. The delay-allowed share moves only from 60.3% to 61.4% because the delay rule weights 0–35 minutes equally and omits the fuel cost of holding. All six published Study 15 holds run dry 35.6–37.5 minutes early using Study 08 burn (five at about 35.7). They were tuned to the old stock. The bound here covers FL320–338 only.
 
 ## Evidence and limits
 
