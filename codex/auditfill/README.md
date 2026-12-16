@@ -20,7 +20,7 @@ The area replay needs Python, NumPy, pyproj and rasterio. Full modelling also us
 
 ## Clean replay
 
-Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. This result covers the replay scope above. The blind review requested a correction to the scope or interpretation. This revision incorporates it and awaits final review.
+Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. This result covers the replay scope above. The blind review requested a correction to the scope or interpretation. This revision incorporates it and passed final review on 16 December 2026.
 
 ## Sources
 

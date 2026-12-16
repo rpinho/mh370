@@ -20,7 +20,7 @@ Python 3.14 with NumPy, SciPy, pyproj and netCDF4. The acoustic solver also uses
 
 ## Clean replay
 
-Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. This result covers the replay scope above. The blind review upheld the scoped result. Revised wording awaits final review.
+Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. This result covers the replay scope above. The blind review upheld the scoped result. The revised wording passed final review on 16 December 2026.
 
 ## Sources
 

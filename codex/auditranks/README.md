@@ -24,7 +24,7 @@ Run `sh replay.sh` from a fresh copy of this folder. Set `PYTHON` to select the 
 
 ## Clean replay
 
-Passed in a separate copy. The default checks use evidence and code from the independent review. This packaging awaits a final check.
+Passed in a separate copy. The default checks use evidence and code from the independent review. This packaging passed final review on 16 December 2026.
 
 ## Sources and full rebuild
 
