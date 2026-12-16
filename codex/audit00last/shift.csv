@@ -1,0 +1,7 @@
+drag,w,kin,time,steady,startup,missed
+reference,R1,2239,163,3,9,0
+reference,R2,2249,143,4,4,0
+alternative,R1,1642,0,0,0,0
+alternative,R2,1687,0,0,0,0
+study8,R1,937,0,0,0,0
+study8,R2,977,0,0,0,0

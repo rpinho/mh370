@@ -1,0 +1,9 @@
+mode,jitter,grid,n,hit,near,median
+all,0,published,93,92,20,3.1451854322462127
+all,0,reference,93,93,93,4.9426005275855
+islands,0,published,93,21,21,1.8882997324889992
+islands,0,reference,93,93,93,2.5846017991774484
+islands,8,published,93,9,9,1.8870380064277057
+islands,8,reference,93,27,27,2.086331972238932
+pair,0,published,93,0,0,1.4309660485181654
+pair,0,reference,93,0,0,1.5622784782109598

@@ -1,0 +1,46 @@
+{
+ "n_flat": 62117,
+ "n_steep": 13042,
+ "suite1_flat_frac_in_searched": 0.732,
+ "suite1_steep_frac_in_searched": 0.967,
+ "nc40_p05_50_95": [
+  3818.4,
+  5291.2,
+  6351.2
+ ],
+ "remB_p05_50_95": [
+  0.2513,
+  0.2554,
+  0.2587
+ ],
+ "fracSouth_p05_50_95": [
+  0.9815,
+  0.9851,
+  0.9855
+ ],
+ "published": {
+  "flat": 0.732,
+  "steep": 0.967,
+  "n_trials": 2000,
+  "newly_cleared_25nm_km2_p05_p50_p95": [
+   53.5,
+   101.7,
+   164.0
+  ],
+  "newly_cleared_40nm_km2_p05_p50_p95": [
+   3818.4,
+   5291.2,
+   6351.2
+  ],
+  "remaining_prior_mass_B_p05_p50_p95": [
+   0.2513,
+   0.2554,
+   0.2587
+  ],
+  "model_c_south_of_34p5S_frac_p05_p50_p95": [
+   0.9815,
+   0.9851,
+   0.9855
+  ]
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "HA01": {
+  "element": "H01W2",
+  "lat": -34.897079,
+  "lon": 114.134033,
+  "depth": 1046.0,
+  "source": "FDSN IM H01W2 (research/STATION_FACTS.md 1a)"
+ },
+ "HA08S": {
+  "element": "H08S2",
+  "lat": -7.64534,
+  "lon": 72.493248,
+  "depth": 1356.0,
+  "source": "FDSN IM H08S2 (research/STATION_FACTS.md 1a)"
+ },
+ "HA08N": {
+  "element": "H08N2",
+  "lat": -6.32506,
+  "lon": 71.000053,
+  "depth": 1243.0,
+  "source": "FDSN IM H08N2 (research/STATION_FACTS.md 1a); control C4 only"
+ },
+ "HA01_deep": {
+  "element": "H01W2",
+  "lat": -34.897079,
+  "lon": 114.134033,
+  "depth": 1385.0,
+  "source": "sensitivity: Kadri 2017 H01 depth"
+ },
+ "HA08S1": {
+  "element": "H08S1",
+  "lat": -7.6453,
+  "lon": 72.474403,
+  "depth": 1413.0,
+  "source": "FDSN IM H08S1; sensitivity"
+ },
+ "H10N": {
+  "element": "H10N2",
+  "lat": -7.82779,
+  "lon": -14.48748,
+  "depth": 845.0,
+  "source": "FDSN IM H10N2 (research/ARA_SAN_JUAN_FACTS.md); control C5 only"
+ }
+}

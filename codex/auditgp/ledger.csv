@@ -1,0 +1,51 @@
+id,sample,file,page,block,date_printed,time_printed,line,lon,lat,second_line,supplement_page,operator_repeat,report_note,partner,original_gp_tail,original_partner_tail,alignment,native_gp_tail,native_partner_tail,native_gp_peak_e_m,native_gp_peak_n_m
+GP-001,catalogue only,Contact Report GP001_ROV.pdf,,,,,,,,,,,"1.415 Mbytes, 2017-03-14T03:40:24Z",,,,no report recovered,,,,
+GP-002,benchmark,Contact Investigation Report GP-002.pdf,1,10A,2014-10-07,,1S,94.63938237,-33.66257713,,,,,none,0.765432,,no partner,0.012346,,6.696572,7.37317
+GP-003,benchmark,Contact Investigation Report GP-003.pdf,3,12A,2014-10-12,1954,3N,93.43448109,-34.64985149,,,,,DT,0.388889,0.691358,unstable,0.589041,0.111111,-4.352241,3.882107
+GP-004,benchmark,Contact Investigation Report GP-004.pdf,5,12A,2014-10-12,2004,3N,93.44134384,-34.64743202,,,,,DT,0.395062,0.962963,unstable,0.320988,0.950617,1.848413,-9.470991
+GP-005,benchmark,Contact Investigation Report GP-005.pdf,7,12A,2014-10-13,0223,3N,93.6042339,-34.51374784,,,,,DT,0.91358,0.21519,unstable,0.802469,0.177215,9.40953,3.225035
+GP-006,benchmark,Contact Investigation Report GP-006.pdf,9,12A,2014-10-09,1626,1S,93.59380101,-34.52704038,,,,,DT,0.25,0.909091,unstable,0.0125,0.781818,2.891606,2.539709
+GP-007,benchmark,Contact Investigation Report GP-007.pdf,11,10A,2014-10-15,1938,3N,95.248868,-33.108953,,,,,DT,0.333333,0.836066,unstable,0.179487,0.688525,2.560809,-1.710543
+GP-007,benchmark,Contact Investigation Report GP-007.pdf,11,10A,2014-10-15,1938,3N,95.248868,-33.108953,,,,,AUV,0.333333,0.320513,unstable,0.179487,0.367089,2.560809,-1.710543
+GP-008,benchmark,Contact Investigation Report GP-008.pdf,13,10A,2014-10-15,2240,3N,95.32620273,-33.0383154,,,,,none,0.893939,,no partner,0.514706,,0.918286,-6.334558
+GP-009,benchmark,Contact Investigation Report GP-009_Re-Issue.pdf,15,10A,2014-10-15,2249,Z2L3N,95.34065,-33.04439,Z2L1S,17,repeat,Operator estimate 2 by 1 m,DT,0.592593,0.259259,unstable,0.716049,0.987654,-3.290719,7.416267
+GP-010,benchmark,Contact Investigation Report GP-010.pdf,18,13A,2014-10-12,1145,3N,93.218891,-34.815554,,,,,DT,0.854167,0.764706,unstable,0.96,0.044118,4.65786,2.435547
+GP-011,benchmark,Contact Investigation Report GP-011.pdf,20,10A,2014-11-03,0318,5S,95.485426,-32.886877,,,,,none,0.444444,,no partner,0.728395,,-2.912369,7.185136
+GP-012,geology check,Contact Investigation Report GP-012.pdf,22,10A,2014-11-14,0245,7N,95.41066154,-32.9375417,,,,,AUV,0.05,0.675325,unstable,0.024691,0.141026,-8.714213,1.556846
+GP-013,benchmark,Contact Investigation Report GP-013.pdf,24,12A,2014-11-21,0630,11N,93.939516,-34.14633,,,,,AUV,0.962025,insufficient,insufficient common terrain,0.924051,insufficient,-2.809848,-3.171136
+GP-014,benchmark,Contact Investigation Report GP-014.pdf,26,11A,2014-11-22,1131,11N,94.680032,-33.527436,,,,,none,0.7375,,no partner,0.7,,2.815119,3.472037
+GP-015,benchmark,Contact Investigation Report GP-015_Re-Issue.pdf,28,10A,2014-11-23,1057,Z2L11N,95.26629,-33.0238,Z2L9S,30,repeat,Large mound likely geological. Original plan says outside planned overlap. Later page shows another line,none,0.469136,,no partner,0.604938,,3.708106,-1.280697
+GP-016,benchmark,Contact Investigation Report GP-016.pdf,31,12A,2014-12-13,1158,15N,93.30304,-34.6316,,,,,AUV,0.641975,0.866667,unstable,0.45679,0.709677,-1.192969,9.556629
+GP-017,benchmark,Contact Investigation Report GP-017.pdf,34,13A,2014-12-23,1500,17,93.23008,-34.67144,,,,,AUV,0.012346,insufficient,insufficient common terrain,0.012346,0.857143,6.382995,-1.673705
+GP-018,benchmark,Contact Investigation Report GP-018.pdf,36,13A,2014-12-23,1500,17,93.24139,-34.65524,,,,,AUV,0.567901,0.439394,unstable,0.012346,0.104478,6.936245,-3.463781
+GP-019,benchmark,Contact Investigation Report GP-019_Re-Issue.pdf,38,13A,2014-12-23,1500,Z2L17S,93.22216,-34.68492,Z2L15N,40,repeat,Approximately 4 by 4 m. Operator interpretation unverified,AUV,0.777778,0.315068,unstable,0.432099,0.44,2.797519,-6.568151
+GP-020,benchmark,Contact Investigation Report GP-020_Re-Issue.pdf,41,13A,2014-12-23,1500,Z2L17S,93.14575,-34.74782,Z2L15N,43,repeat,Geological continuation on further review,AUV,0.925926,0.469136,unstable,0.864198,0.975309,4.01484,-0.142542
+GP-021,benchmark,Contact Investigation Report GP-021_Re-Issue.pdf,44,13A,2014-12-23,1500,Z2L17S,93.14829,-34.74512,Z2L15N,46,repeat,Approximately 1.5 by 3 m. Operator interpretation unverified,AUV,0.703704,0.17284,unstable,0.728395,0.345679,-0.507903,-4.608422
+GP-022,benchmark,Contact Investigation Report GP-022.pdf,47,12A,2014-12-26,1600,19,93.8587,-34.1218,,,,,none,1.0,,no partner,1.0,,5.291511,6.135271
+GP-023,benchmark,Contact Investigation Report GP-023.pdf,49,13A,2015-01-17,0000,2,93.58621,-34.5532,,,,,none,0.82716,,no partner,0.691358,,8.860491,3.980506
+GP-024,benchmark,Contact Investigation Report GP-024.pdf,51,13A,2015-01-20,1900,4,92.93,-35.125,,,,,DT,0.012346,0.098765,unstable,0.222222,0.62963,-2.071084,4.003784
+GP-024,benchmark,Contact Investigation Report GP-024.pdf,51,13A,2015-01-20,1900,4,92.93,-35.125,,,,,AUV,0.012346,0.444444,unstable,0.222222,0.54321,-2.071084,4.003784
+GP-025,benchmark,Contact Investigation Report GP-025.pdf,53,12A,2015-01-24,1024,4N,93.85118,-34.35992,,,,,none,0.333333,,no partner,0.481481,,-0.253113,-8.275707
+GP-026,benchmark,Contact Investigation Report GP-026.pdf,55,12A,2015-01-25,1259,4N,93.99604,-34.24052,,,,,none,0.296296,,no partner,0.296296,,2.362209,8.720738
+GP-027,benchmark,Contact Investigation Report GP-027.pdf,57,11A,2015-01-25,1258,4N,94.10382,-34.1493,,,,,none,0.37037,,no partner,0.358025,,4.208888,-3.759751
+GP-028,benchmark,Contact Investigation Report GP-028.pdf,59,10A,2015-01-27,0400,4,95.23034,-33.19913,,,,,none,0.333333,,no partner,0.17284,,-1.476433,-4.913635
+GP-029,benchmark,Contact Investigation Report GP-029.pdf,61,10A,2015-01-28,0400,6,95.58832,-32.91054,,,,,none,0.691358,,no partner,0.82716,,0.181883,1.718717
+GP-030,benchmark,Contact Investigation Report GP-030.pdf,63,10A,2015-01-28,0400,6,95.5152,-32.95403,,,,,none,0.197531,,no partner,0.098765,,7.682804,-4.676687
+GP-031,benchmark,Contact Investigation Report GP-031.pdf,65,11A,2015-02-01,0200,6,94.25517,-34.03129,,,,,none,0.592593,,no partner,0.666667,,-2.495183,-7.596858
+GP-033,benchmark,Contact Investigation Report GP-033.pdf,67,13A,2015-02-12,1500,8N,92.9513,-35.14571,,,,,DT,0.140845,0.123457,unstable,0.208333,0.08642,5.833687,6.011469
+GP-033,benchmark,Contact Investigation Report GP-033.pdf,67,13A,2015-02-12,1500,8N,92.9513,-35.14571,,,,,AUV,0.140845,0.228571,unstable,0.208333,0.083333,5.833687,6.011469
+GP-034,benchmark,Contact Investigation Report GP-034.pdf,69,11A,2015-02-14,1522,8N,94.18605,-34.11591,,,,,none,0.240506,,no partner,0.012658,,0.525035,-2.14285
+GP-035,benchmark,Contact Investigation Report GP-035.pdf,71,10A,2015-02-17,1645,10S,95.45895,-33.06543,,,,,none,0.666667,,no partner,0.987654,,-2.929131,-8.974228
+GP-036,benchmark,Contact Investigation Report GP-036.pdf,73,11A,2015-02-18,1930,10S,94.7985,-33.63296,,,,,none,0.888889,,no partner,0.604938,,2.653463,7.449979
+GP-037,benchmark,Contact Investigation Report GP-037.pdf,75,13A,2015-02-21,0532,10S,93.30116,-34.86231,,,,,AUV,0.907895,0.5,unstable,0.858974,0.547619,2.387152,3.281492
+GP-038,geology check,Contact Investigation Report GP-038 2nd Pass.pdf,77,11A,2015-02-25,0313,Z2L18N,94.80222,-33.69287,Z2L16S,79,area,Contact field or depression. GA geology. Adjacent survey shown. Excluded from individual repeats,none,0.160494,,no partner,0.444444,,9.146848,-2.755678
+GP-039,benchmark,Contact Investigation Report GP-039.pdf,80,10A,2015-02-27,0208,12S,95.6076,-32.93686,,,,,none,0.864198,,no partner,0.493827,,4.790586,-4.052021
+GP-040,benchmark,Contact Investigation Report GP-040.pdf,82,10A,2015-03-02,0239,12S,94.39826,-33.98565,,,,,none,0.975309,,no partner,0.123457,,3.583099,0.33697
+GP-041,benchmark,Contact Investigation Report GP-041.pdf,84,12A,2015-03-05,0951,20N,93.38695,-34.89603,,,,,none,0.962963,,no partner,0.975309,,-0.032985,8.267227
+GP-042,catalogue only,Contact Report GP042-Rev1-high res_ROV.pdf,,,,,,,,,,,"1.371 Mbytes, 2017-03-14T03:40:30Z",,,,no report recovered,,,,
+GP-043,benchmark,Contact Investigation Report GP-043.pdf,86,11A,2015-03-29,1029,22N,94.39244,-34.08583,,,,,none,0.512821,,no partner,0.864198,,6.036619,-3.404402
+GP-044,benchmark,Contact Investigation Report GP-044_2 Lines.pdf,88,10A,2015-04-03,0848,Z2L14S,95.61842,-32.94524,Z2L12S,90,repeat,Pair of small returns. Geological interpretation,none,0.950617,,no partner,0.716049,,0.543366,0.398088
+GP-045,benchmark,Contact Investigation Report GP-045.pdf,91,13A,2015-04-06,0750,24N,93.16385,-35.12335,,,,,none,0.703704,,no partner,0.395062,,2.536101,0.99661
+GP-046,benchmark,Contact Investigation Report GP-046.pdf,93,11A,2015-04-30,0800,26S,94.36154,-34.16206,,,,,none,0.012346,,no partner,0.012346,,9.546447,1.490022
+GP-047,benchmark,Contact Investigation Report GP-047.pdf,95,13A,2015-05-03,0000,Z2L28,93.08201,-35.22731,Z2L26,97,repeat,Two parallel features about 8 m apart. Operator interpretation unverified,none,0.15,,no partner,0.012658,,5.168604,6.508139
+GP-048,benchmark,Contact Investigation Report GP-048.pdf,98,11A,2015-06-21,1027,23N,94.49889,-33.53665,,,,,none,0.55814,,no partner,0.674419,,-4.316647,0.423901

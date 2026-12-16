@@ -20,5 +20,11 @@ def run():
  ind=np.argsort(L)[::-1]
  print(len(a),[len(a[i]) for i in ind[:5]],sorted(L)[-5:])
  np.save('pts.npy',np.concatenate([a[i]for i in ind]));np.save('lengths.npy',np.array([len(a[i]) for i in ind]))
- Path('LICENSE.txt').write_bytes(z.read('LICENSE.TXT'));Path('source.txt').write_bytes(z.read('README.TXT'))
+ Path('LICENSE.txt').write_bytes(z.read('LICENSE.TXT'))
+ # Verify the original release notes and store a reference to the upstream file.
+ import hashlib
+ note=z.read('README.TXT')
+ if hashlib.sha256(note).hexdigest()!='8c83b0d9e861c3cf9390ccfcc28d57dd484b192e1767524e094c988ee9f84ac7':
+  raise ValueError('unexpected upstream release notes')
+ Path('source.txt').write_bytes(b'GSHHG 2.3.7 source notes are README.TXT in the pinned gsh2 archive.\nhttps://github.com/GenericMappingTools/gshhg-gmt/releases/tag/2.3.7\nSHA-256 8c83b0d9e861c3cf9390ccfcc28d57dd484b192e1767524e094c988ee9f84ac7\n')
 if __name__=='__main__':run()
