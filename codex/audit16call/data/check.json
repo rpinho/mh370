@@ -1,0 +1,38 @@
+[
+  {
+    "track0_deg": 206.15,
+    "omega_deg_s": 0.0,
+    "rms_total_hz": 1.24,
+    "rms_shape_only_hz": 1.24
+  },
+  {
+    "track0_deg": 238.08,
+    "omega_deg_s": -1.0466,
+    "rms_total_hz": 12.84,
+    "rms_shape_only_hz": 7.32
+  },
+  {
+    "track0_deg": 174.23,
+    "omega_deg_s": 1.0466,
+    "rms_total_hz": 6.84,
+    "rms_shape_only_hz": 6.74
+  },
+  {
+    "track0_deg": 211.92,
+    "omega_deg_s": -1.0466,
+    "rms_total_hz": 1.7,
+    "rms_shape_only_hz": 1.5
+  },
+  {
+    "track0_deg": 224.5,
+    "omega_deg_s": -0.6014,
+    "rms_total_hz": 6.67,
+    "rms_shape_only_hz": 4.43
+  },
+  {
+    "track0_deg": 300.0,
+    "omega_deg_s": 0.0,
+    "rms_total_hz": 60.19,
+    "rms_shape_only_hz": 1.23
+  }
+]

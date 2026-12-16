@@ -1,0 +1,10 @@
+label,mode,n,hits,near
+exact,coarse,180,35,34
+exact,fine,180,180,180
+exact,fine_omit_one,180,170,170
+jitter,coarse,180,6,6
+jitter,fine,180,97,74
+jitter,fine_omit_one,180,28,25
+shuffled,coarse,180,0,0
+shuffled,fine,180,0,0
+shuffled,fine_omit_one,180,0,0

@@ -1,0 +1,7 @@
+check,url,status
+001file,https://archive.org/wayback/available?url=https%3A%2F%2Fdapds00.nci.org.au%2Fthredds%2FfileServer%2Fiy57%2Fdocuments%2Fcontact_reports%2FContact%2520Report%2520GP001_ROV.pdf,{}
+001catalog,https://archive.org/wayback/available?url=https%3A%2F%2Fdapds00.nci.org.au%2Fthredds%2Fcatalog%2Fiy57%2Fdocuments%2Fcontact_reports%2Fcatalog.html%3Fdataset%3Diy57%2Fdocuments%2Fcontact_reports%2FContact%2520Report%2520GP001_ROV.pdf,{}
+042file,https://archive.org/wayback/available?url=https%3A%2F%2Fdapds00.nci.org.au%2Fthredds%2FfileServer%2Fiy57%2Fdocuments%2Fcontact_reports%2FContact%2520Report%2520GP042-Rev1-high%2520res_ROV.pdf,{}
+042catalog,https://archive.org/wayback/available?url=https%3A%2F%2Fdapds00.nci.org.au%2Fthredds%2Fcatalog%2Fiy57%2Fdocuments%2Fcontact_reports%2Fcatalog.html%3Fdataset%3Diy57%2Fdocuments%2Fcontact_reports%2FContact%2520Report%2520GP042-Rev1-high%2520res_ROV.pdf,{}
+threddscdx,https://web.archive.org/cdx/search/cdx?url=thredds.nci.org.au%2Fthredds%2FfileServer%2Fiy57%2Fdocuments%2Fcontact_reports%2F&matchType=prefix&output=json&limit=1000&filter=statuscode%3A200,"0 rows, selected []"
+dapds00cdx,https://web.archive.org/cdx/search/cdx?url=dapds00.nci.org.au%2Fthredds%2FfileServer%2Fiy57%2Fdocuments%2Fcontact_reports%2F&matchType=prefix&output=json&limit=1000&filter=statuscode%3A200,"0 rows, selected []"

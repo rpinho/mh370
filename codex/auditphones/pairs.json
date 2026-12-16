@@ -1,0 +1,614 @@
+{
+  "weather": {
+    "HA01": {
+      "era5_00z_wind_ms": 10.55,
+      "era5_01z_wind_ms": 10.03,
+      "era5_mean_wind_ms": 10.29,
+      "era5_mean_wind_kt": 20.0,
+      "era5_00z_pressure_hpa": 1014.5,
+      "noise_by_freq": {
+        "10Hz": {
+          "nl_turb_microseism_dB": 77.0,
+          "nl_shipping_dB": 70.88,
+          "nl_wind_dB": 49.55,
+          "nl_wenz_total_dB": 77.95,
+          "ctbto_march_median_dB": 76.0,
+          "sea_state_wind_adjustment_dB": 0.84,
+          "ctbto_20140308_dB": 76.84,
+          "nl_adopted_dB": 76.84
+        },
+        "20Hz": {
+          "nl_turb_microseism_dB": 67.97,
+          "nl_shipping_dB": 72.89,
+          "nl_wind_dB": 55.15,
+          "nl_wenz_total_dB": 74.16,
+          "ctbto_march_median_dB": 79.5,
+          "sea_state_wind_adjustment_dB": 0.84,
+          "ctbto_20140308_dB": 80.34,
+          "nl_adopted_dB": 80.34
+        }
+      }
+    },
+    "SWAMS_T": {
+      "era5_00z_wind_ms": 6.02,
+      "era5_01z_wind_ms": 5.77,
+      "era5_mean_wind_ms": 5.89,
+      "era5_mean_wind_kt": 11.5,
+      "era5_00z_pressure_hpa": 1028.0,
+      "noise_by_freq": {
+        "10Hz": {
+          "nl_turb_microseism_dB": 77.0,
+          "nl_shipping_dB": 65.88,
+          "nl_wind_dB": 43.7,
+          "nl_wenz_total_dB": 77.32,
+          "empirical_march_median_dB": 73.0,
+          "sea_state_wind_adjustment_dB": -0.79,
+          "empirical_20140308_dB": 72.21,
+          "nl_adopted_dB": 72.21
+        },
+        "20Hz": {
+          "nl_turb_microseism_dB": 67.97,
+          "nl_shipping_dB": 67.89,
+          "nl_wind_dB": 49.3,
+          "nl_wenz_total_dB": 70.97,
+          "empirical_march_median_dB": 75.5,
+          "sea_state_wind_adjustment_dB": -0.79,
+          "empirical_20140308_dB": 74.71,
+          "nl_adopted_dB": 74.71
+        }
+      }
+    }
+  },
+  "cells": {
+    "MH370-H01": {
+      "HA01": {
+        "range_km": 1853.5,
+        "gain": 4.77,
+        "frequencies": {
+          "10Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 140.04,
+                "tl_pe_no_thorp_dB": 134.46,
+                "thorp_loss_dB": 5.58,
+                "tl_unit_norm_dB": 133.8,
+                "lloyds_mirror_dipole_loss_dB": 5.75
+              },
+              "1000m": {
+                "tl_calibrated_dB": 104.45,
+                "tl_pe_no_thorp_dB": 98.87,
+                "thorp_loss_dB": 5.58,
+                "tl_unit_norm_dB": 103.95,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 3.7,
+              "1000m": 31.34
+            }
+          },
+          "20Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 136.37,
+                "tl_pe_no_thorp_dB": 130.72,
+                "thorp_loss_dB": 5.65,
+                "tl_unit_norm_dB": 134.75,
+                "lloyds_mirror_dipole_loss_dB": 1.06
+              },
+              "1000m": {
+                "tl_calibrated_dB": 104.71,
+                "tl_pe_no_thorp_dB": 99.06,
+                "thorp_loss_dB": 5.65,
+                "tl_unit_norm_dB": 104.15,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 3.87,
+              "1000m": 27.58
+            }
+          }
+        }
+      },
+      "SWAMS_T": {
+        "range_km": 1910.5,
+        "gain": 4.77,
+        "frequencies": {
+          "10Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 143.56,
+                "tl_pe_no_thorp_dB": 137.8,
+                "thorp_loss_dB": 5.75,
+                "tl_unit_norm_dB": 137.14,
+                "lloyds_mirror_dipole_loss_dB": 5.75
+              },
+              "1000m": {
+                "tl_calibrated_dB": 107.18,
+                "tl_pe_no_thorp_dB": 101.42,
+                "thorp_loss_dB": 5.75,
+                "tl_unit_norm_dB": 106.51,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 4.81,
+              "1000m": 33.24
+            },
+            "reported": {
+              "delta_snr_surface_10m_dB": 1.11,
+              "delta_snr_implosion_1000m_dB": 1.9
+            }
+          },
+          "20Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 142.17,
+                "tl_pe_no_thorp_dB": 136.34,
+                "thorp_loss_dB": 5.82,
+                "tl_unit_norm_dB": 140.37,
+                "lloyds_mirror_dipole_loss_dB": 1.06
+              },
+              "1000m": {
+                "tl_calibrated_dB": 105.87,
+                "tl_pe_no_thorp_dB": 100.05,
+                "thorp_loss_dB": 5.82,
+                "tl_unit_norm_dB": 105.13,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 3.7,
+              "1000m": 32.05
+            },
+            "reported": {
+              "delta_snr_surface_10m_dB": -0.17,
+              "delta_snr_implosion_1000m_dB": 4.47
+            }
+          }
+        }
+      }
+    },
+    "MH370-H02": {
+      "HA01": {
+        "range_km": 1977.1,
+        "gain": 4.77,
+        "frequencies": {
+          "10Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 137.93,
+                "tl_pe_no_thorp_dB": 131.98,
+                "thorp_loss_dB": 5.96,
+                "tl_unit_norm_dB": 131.32,
+                "lloyds_mirror_dipole_loss_dB": 5.75
+              },
+              "1000m": {
+                "tl_calibrated_dB": 106.1,
+                "tl_pe_no_thorp_dB": 100.14,
+                "thorp_loss_dB": 5.96,
+                "tl_unit_norm_dB": 105.23,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 5.81,
+              "1000m": 29.69
+            }
+          },
+          "20Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 134.12,
+                "tl_pe_no_thorp_dB": 128.1,
+                "thorp_loss_dB": 6.03,
+                "tl_unit_norm_dB": 132.13,
+                "lloyds_mirror_dipole_loss_dB": 1.06
+              },
+              "1000m": {
+                "tl_calibrated_dB": 106.42,
+                "tl_pe_no_thorp_dB": 100.4,
+                "thorp_loss_dB": 6.03,
+                "tl_unit_norm_dB": 105.48,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 6.12,
+              "1000m": 25.87
+            }
+          }
+        }
+      },
+      "SWAMS_T": {
+        "range_km": 1754.6,
+        "gain": 4.77,
+        "frequencies": {
+          "10Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 143.65,
+                "tl_pe_no_thorp_dB": 138.37,
+                "thorp_loss_dB": 5.28,
+                "tl_unit_norm_dB": 137.71,
+                "lloyds_mirror_dipole_loss_dB": 5.75
+              },
+              "1000m": {
+                "tl_calibrated_dB": 114.11,
+                "tl_pe_no_thorp_dB": 108.82,
+                "thorp_loss_dB": 5.28,
+                "tl_unit_norm_dB": 113.91,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 4.72,
+              "1000m": 26.31
+            },
+            "reported": {
+              "delta_snr_surface_10m_dB": -1.09,
+              "delta_snr_implosion_1000m_dB": -3.38
+            }
+          },
+          "20Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 141.63,
+                "tl_pe_no_thorp_dB": 136.28,
+                "thorp_loss_dB": 5.35,
+                "tl_unit_norm_dB": 140.31,
+                "lloyds_mirror_dipole_loss_dB": 1.06
+              },
+              "1000m": {
+                "tl_calibrated_dB": 104.52,
+                "tl_pe_no_thorp_dB": 99.17,
+                "thorp_loss_dB": 5.35,
+                "tl_unit_norm_dB": 104.26,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 4.24,
+              "1000m": 33.4
+            },
+            "reported": {
+              "delta_snr_surface_10m_dB": -1.88,
+              "delta_snr_implosion_1000m_dB": 7.53
+            }
+          }
+        }
+      }
+    },
+    "MH370-H04": {
+      "HA01": {
+        "range_km": 1971.5,
+        "gain": 4.77,
+        "frequencies": {
+          "10Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 138.52,
+                "tl_pe_no_thorp_dB": 132.58,
+                "thorp_loss_dB": 5.94,
+                "tl_unit_norm_dB": 131.91,
+                "lloyds_mirror_dipole_loss_dB": 5.75
+              },
+              "1000m": {
+                "tl_calibrated_dB": 105.32,
+                "tl_pe_no_thorp_dB": 99.38,
+                "thorp_loss_dB": 5.94,
+                "tl_unit_norm_dB": 104.47,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 5.22,
+              "1000m": 30.47
+            }
+          },
+          "20Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 136.39,
+                "tl_pe_no_thorp_dB": 130.38,
+                "thorp_loss_dB": 6.01,
+                "tl_unit_norm_dB": 134.42,
+                "lloyds_mirror_dipole_loss_dB": 1.06
+              },
+              "1000m": {
+                "tl_calibrated_dB": 106.21,
+                "tl_pe_no_thorp_dB": 100.2,
+                "thorp_loss_dB": 6.01,
+                "tl_unit_norm_dB": 105.29,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 3.85,
+              "1000m": 26.08
+            }
+          }
+        }
+      },
+      "SWAMS_T": {
+        "range_km": 1788.1,
+        "gain": 4.77,
+        "frequencies": {
+          "10Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 144.08,
+                "tl_pe_no_thorp_dB": 138.69,
+                "thorp_loss_dB": 5.39,
+                "tl_unit_norm_dB": 138.03,
+                "lloyds_mirror_dipole_loss_dB": 5.75
+              },
+              "1000m": {
+                "tl_calibrated_dB": 104.82,
+                "tl_pe_no_thorp_dB": 99.44,
+                "thorp_loss_dB": 5.39,
+                "tl_unit_norm_dB": 104.52,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 4.29,
+              "1000m": 35.6
+            },
+            "reported": {
+              "delta_snr_surface_10m_dB": -0.93,
+              "delta_snr_implosion_1000m_dB": 5.13
+            }
+          },
+          "20Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 142.61,
+                "tl_pe_no_thorp_dB": 137.16,
+                "thorp_loss_dB": 5.45,
+                "tl_unit_norm_dB": 141.19,
+                "lloyds_mirror_dipole_loss_dB": 1.06
+              },
+              "1000m": {
+                "tl_calibrated_dB": 105.67,
+                "tl_pe_no_thorp_dB": 100.22,
+                "thorp_loss_dB": 5.45,
+                "tl_unit_norm_dB": 105.31,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 3.26,
+              "1000m": 32.25
+            },
+            "reported": {
+              "delta_snr_surface_10m_dB": -0.59,
+              "delta_snr_implosion_1000m_dB": 6.17
+            }
+          }
+        }
+      }
+    },
+    "S3736_0NM": {
+      "HA01": {
+        "range_km": 2215.7,
+        "gain": 4.77,
+        "frequencies": {
+          "10Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 140.67,
+                "tl_pe_no_thorp_dB": 133.99,
+                "thorp_loss_dB": 6.67,
+                "tl_unit_norm_dB": 133.33,
+                "lloyds_mirror_dipole_loss_dB": 5.75
+              },
+              "1000m": {
+                "tl_calibrated_dB": 106.75,
+                "tl_pe_no_thorp_dB": 100.08,
+                "thorp_loss_dB": 6.67,
+                "tl_unit_norm_dB": 105.17,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 3.07,
+              "1000m": 29.04
+            }
+          },
+          "20Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 137.88,
+                "tl_pe_no_thorp_dB": 131.13,
+                "thorp_loss_dB": 6.75,
+                "tl_unit_norm_dB": 135.16,
+                "lloyds_mirror_dipole_loss_dB": 1.06
+              },
+              "1000m": {
+                "tl_calibrated_dB": 107.95,
+                "tl_pe_no_thorp_dB": 101.2,
+                "thorp_loss_dB": 6.75,
+                "tl_unit_norm_dB": 106.28,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 2.36,
+              "1000m": 24.34
+            }
+          }
+        }
+      },
+      "SWAMS_T": {
+        "range_km": 1417.6,
+        "gain": 4.77,
+        "frequencies": {
+          "10Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 144.59,
+                "tl_pe_no_thorp_dB": 140.32,
+                "thorp_loss_dB": 4.27,
+                "tl_unit_norm_dB": 139.66,
+                "lloyds_mirror_dipole_loss_dB": 5.75
+              },
+              "1000m": {
+                "tl_calibrated_dB": 102.16,
+                "tl_pe_no_thorp_dB": 97.89,
+                "thorp_loss_dB": 4.27,
+                "tl_unit_norm_dB": 102.97,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 3.78,
+              "1000m": 38.26
+            },
+            "reported": {
+              "delta_snr_surface_10m_dB": 0.71,
+              "delta_snr_implosion_1000m_dB": 9.22
+            }
+          },
+          "20Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 139.63,
+                "tl_pe_no_thorp_dB": 135.31,
+                "thorp_loss_dB": 4.32,
+                "tl_unit_norm_dB": 139.34,
+                "lloyds_mirror_dipole_loss_dB": 1.06
+              },
+              "1000m": {
+                "tl_calibrated_dB": 103.5,
+                "tl_pe_no_thorp_dB": 99.18,
+                "thorp_loss_dB": 4.32,
+                "tl_unit_norm_dB": 104.26,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 6.24,
+              "1000m": 34.42
+            },
+            "reported": {
+              "delta_snr_surface_10m_dB": 3.88,
+              "delta_snr_implosion_1000m_dB": 10.08
+            }
+          }
+        }
+      }
+    },
+    "S3765_SCARP": {
+      "HA01": {
+        "range_km": 2310.3,
+        "gain": 4.77,
+        "frequencies": {
+          "10Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 143.52,
+                "tl_pe_no_thorp_dB": 136.56,
+                "thorp_loss_dB": 6.96,
+                "tl_unit_norm_dB": 135.89,
+                "lloyds_mirror_dipole_loss_dB": 5.75
+              },
+              "1000m": {
+                "tl_calibrated_dB": 108.21,
+                "tl_pe_no_thorp_dB": 101.25,
+                "thorp_loss_dB": 6.96,
+                "tl_unit_norm_dB": 106.34,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 0.22,
+              "1000m": 27.58
+            }
+          },
+          "20Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 136.48,
+                "tl_pe_no_thorp_dB": 129.44,
+                "thorp_loss_dB": 7.04,
+                "tl_unit_norm_dB": 133.47,
+                "lloyds_mirror_dipole_loss_dB": 1.06
+              },
+              "1000m": {
+                "tl_calibrated_dB": 108.81,
+                "tl_pe_no_thorp_dB": 101.77,
+                "thorp_loss_dB": 7.04,
+                "tl_unit_norm_dB": 106.86,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 3.76,
+              "1000m": 23.48
+            }
+          }
+        }
+      },
+      "SWAMS_T": {
+        "range_km": 1319.8,
+        "gain": 4.77,
+        "frequencies": {
+          "10Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 139.08,
+                "tl_pe_no_thorp_dB": 135.11,
+                "thorp_loss_dB": 3.98,
+                "tl_unit_norm_dB": 134.44,
+                "lloyds_mirror_dipole_loss_dB": 5.75
+              },
+              "1000m": {
+                "tl_calibrated_dB": 103.03,
+                "tl_pe_no_thorp_dB": 99.06,
+                "thorp_loss_dB": 3.98,
+                "tl_unit_norm_dB": 104.15,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 9.29,
+              "1000m": 37.39
+            },
+            "reported": {
+              "delta_snr_surface_10m_dB": 9.07,
+              "delta_snr_implosion_1000m_dB": 9.81
+            }
+          },
+          "20Hz": {
+            "depths": {
+              "10m": {
+                "tl_calibrated_dB": 137.35,
+                "tl_pe_no_thorp_dB": 133.33,
+                "thorp_loss_dB": 4.02,
+                "tl_unit_norm_dB": 137.36,
+                "lloyds_mirror_dipole_loss_dB": 1.06
+              },
+              "1000m": {
+                "tl_calibrated_dB": 103.34,
+                "tl_pe_no_thorp_dB": 99.32,
+                "thorp_loss_dB": 4.02,
+                "tl_unit_norm_dB": 104.41,
+                "lloyds_mirror_dipole_loss_dB": -0.0
+              }
+            },
+            "snr": {
+              "10m": 8.52,
+              "1000m": 34.58
+            },
+            "reported": {
+              "delta_snr_surface_10m_dB": 4.76,
+              "delta_snr_implosion_1000m_dB": 11.1
+            }
+          }
+        }
+      }
+    }
+  }
+}

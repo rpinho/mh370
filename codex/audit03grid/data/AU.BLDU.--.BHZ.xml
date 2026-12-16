@@ -1,0 +1,191 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<FDSNStationXML xmlns="http://www.fdsn.org/xml/station/1" schemaVersion="1.2">
+  <Source>EarthScope</Source>
+  <Sender>EarthScope</Sender>
+  <Module>EarthScope WEB SERVICE: fdsnws-station | version: 1.1.61</Module>
+  <ModuleURI>https://service.earthscope.org/fdsnws/station/1/query?starttime=2014-03-07T23%3A30%3A00.000000&amp;endtime=2014-03-08T01%3A30%3A00.000000&amp;network=AU&amp;station=BLDU&amp;location=--&amp;channel=BHZ&amp;level=response</ModuleURI>
+  <Created>2026-12-14T15:47:36.281900Z</Created>
+  <Network code="AU" startDate="1994-01-01T00:00:00.000000Z">
+    <Description>Australian National Seismograph Network (ANSN)</Description>
+    <Identifier type="DOI">10.26186/144675</Identifier>
+    <TotalNumberStations>260</TotalNumberStations>
+    <SelectedNumberStations>1</SelectedNumberStations>
+    <Station code="BLDU" startDate="2003-05-27T00:00:00.000000Z">
+      <Latitude unit="DEGREES">-30.6147</Latitude>
+      <Longitude unit="DEGREES">116.709099</Longitude>
+      <Elevation>280.0</Elevation>
+      <Site>
+        <Name>Ballidu, Western Australia</Name>
+      </Site>
+      <CreationDate>2003-05-27T00:00:00.000000Z</CreationDate>
+      <TotalNumberChannels>33</TotalNumberChannels>
+      <SelectedNumberChannels>1</SelectedNumberChannels>
+      <Channel code="BHZ" startDate="2008-05-12T00:00:00.000000Z" endDate="2024-08-13T00:00:00.000000Z" locationCode="">
+        <Comment>
+          <Value>T3786 2419C</Value>
+        </Comment>
+        <Latitude unit="DEGREES">-30.6147</Latitude>
+        <Longitude unit="DEGREES">116.709099</Longitude>
+        <Elevation>280.0</Elevation>
+        <Depth>15.0</Depth>
+        <Azimuth unit="DEGREES">0.0</Azimuth>
+        <Dip unit="DEGREES">-90.0</Dip>
+        <SampleRate unit="SAMPLES/S">40.0</SampleRate>
+        <ClockDrift unit="SECONDS/SAMPLE">0.00025</ClockDrift>
+        <Sensor resourceId="Sensor/20191010045036.391639.689">
+          <Description>Guralp CMG3T_100sec/Quanterra 330HR Linear Phase B</Description>
+          <SerialNumber>T3786</SerialNumber>
+        </Sensor>
+        <DataLogger resourceId="Datalogger/20191010045036.391599.688">
+          <Type>Quanterra Q330HR</Type>
+          <Description>Quanterra Q330HR</Description>
+          <Manufacturer>Quanterra</Manufacturer>
+          <Model>Q330HR</Model>
+          <SerialNumber>2419C</SerialNumber>
+        </DataLogger>
+        <Response>
+          <InstrumentSensitivity>
+            <Value>3409757480.0</Value>
+            <Frequency>0.2</Frequency>
+            <InputUnits>
+              <Name>M/S</Name>
+              <Description>velocity in meters per second</Description>
+            </InputUnits>
+            <OutputUnits>
+              <Name>COUNTS</Name>
+            </OutputUnits>
+          </InstrumentSensitivity>
+          <Stage number="1">
+            <PolesZeros name="ResponsePAZ/20220127215305.347427.1453" resourceId="ResponsePAZ/20220127215305.347427.1453">
+              <InputUnits>
+                <Name>M/S</Name>
+                <Description>velocity in meters per second</Description>
+              </InputUnits>
+              <OutputUnits>
+                <Name>V</Name>
+              </OutputUnits>
+              <PzTransferFunctionType>LAPLACE (RADIANS/SECOND)</PzTransferFunctionType>
+              <NormalizationFactor>571401000.0</NormalizationFactor>
+              <NormalizationFrequency unit="HERTZ">0.2</NormalizationFrequency>
+              <Zero number="0">
+                <Real>0.0</Real>
+                <Imaginary>0.0</Imaginary>
+              </Zero>
+              <Zero number="1">
+                <Real>0.0</Real>
+                <Imaginary>0.0</Imaginary>
+              </Zero>
+              <Pole number="0">
+                <Real>-0.04442</Real>
+                <Imaginary>0.04442</Imaginary>
+              </Pole>
+              <Pole number="1">
+                <Real>-0.04442</Real>
+                <Imaginary>-0.04442</Imaginary>
+              </Pole>
+              <Pole number="2">
+                <Real>-502.7</Real>
+                <Imaginary>0.0</Imaginary>
+              </Pole>
+              <Pole number="3">
+                <Real>-1005.0</Real>
+                <Imaginary>0.0</Imaginary>
+              </Pole>
+              <Pole number="4">
+                <Real>-1131.0</Real>
+                <Imaginary>0.0</Imaginary>
+              </Pole>
+            </PolesZeros>
+            <StageGain>
+              <Value>2032.4</Value>
+              <Frequency>0.2</Frequency>
+            </StageGain>
+          </Stage>
+          <Stage number="2">
+            <Coefficients>
+              <InputUnits>
+                <Name>V</Name>
+              </InputUnits>
+              <OutputUnits>
+                <Name>COUNTS</Name>
+              </OutputUnits>
+              <CfTransferFunctionType>DIGITAL</CfTransferFunctionType>
+            </Coefficients>
+            <Decimation>
+              <InputSampleRate unit="HERTZ">40.0</InputSampleRate>
+              <Factor>1</Factor>
+              <Offset>0</Offset>
+              <Delay>0.0</Delay>
+              <Correction>0.0</Correction>
+            </Decimation>
+            <StageGain>
+              <Value>1677700.0</Value>
+              <Frequency>0.0</Frequency>
+            </StageGain>
+          </Stage>
+          <Stage number="3">
+            <FIR name="ResponseFIR/20220127215305.346693.1444" resourceId="ResponseFIR/20220127215305.346693.1444">
+              <InputUnits>
+                <Name>COUNTS</Name>
+              </InputUnits>
+              <OutputUnits>
+                <Name>COUNTS</Name>
+              </OutputUnits>
+              <Symmetry>NONE</Symmetry>
+              <NumeratorCoefficient>4.18952e-13</NumeratorCoefficient>
+              <NumeratorCoefficient>0.000330318</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00102921</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.00314123</NumeratorCoefficient>
+              <NumeratorCoefficient>0.000205709</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00152521</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.00623193</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0104801</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.0131202</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0107821</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.00144455</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.0158729</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0395074</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.0651036</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0853716</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.0891913</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0500619</NumeratorCoefficient>
+              <NumeratorCoefficient>0.837233</NumeratorCoefficient>
+              <NumeratorCoefficient>0.266723</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.166693</NumeratorCoefficient>
+              <NumeratorCoefficient>0.095284</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.0509218</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0161458</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00706362</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.0183877</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0199414</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.0154895</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00852735</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.00255789</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.00181103</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00242649</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.00375769</NumeratorCoefficient>
+              <NumeratorCoefficient>0.000467293</NumeratorCoefficient>
+              <NumeratorCoefficient>0.000633072</NumeratorCoefficient>
+              <NumeratorCoefficient>-1.56874e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>-1.2548e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>3.21041e-07</NumeratorCoefficient>
+              <NumeratorCoefficient>-2.63324e-08</NumeratorCoefficient>
+              <NumeratorCoefficient>-5.09997e-08</NumeratorCoefficient>
+            </FIR>
+            <Decimation>
+              <InputSampleRate unit="HERTZ">40.0</InputSampleRate>
+              <Factor>1</Factor>
+              <Offset>0</Offset>
+              <Delay>0.43045</Delay>
+              <Correction>0.43045</Correction>
+            </Decimation>
+            <StageGain>
+              <Value>1.0</Value>
+              <Frequency>0.2</Frequency>
+            </StageGain>
+          </Stage>
+        </Response>
+      </Channel>
+    </Station>
+  </Network>
+</FDSNStationXML>

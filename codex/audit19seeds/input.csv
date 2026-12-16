@@ -1,0 +1,11 @@
+id,region_idx,region,place,date,days,status,leeway,possible_official_ids,table_date,table_day,table_class,bin_before,bin_table
+D01,0,Reunion,"St-Andre, Reunion",2015-07-29,508,confirmed,high_flaperon,1,2015-07-29,508,confirmed,101,101
+D02,4,Mozambique,"Xai-Xai, Mozambique",2015-12-27,659,almost_certain,moderate,2,2015-12-27,659,almost certain,131,131
+D03,4,Mozambique,"Vilankulo, Mozambique",2016-02-28,722,almost_certain,low,3,2016-02-27,721,almost certain,144,144
+D04,6,South_Africa,"Mossel Bay, South Africa",2016-03-21,744,almost_certain,moderate,4,2016-03-22,745,almost certain,148,149
+D05,2,Rodrigues,"Rodrigues Island, Mauritius",2016-03-30,753,almost_certain,low,5,2016-03-30,753,almost certain,150,150
+D06,1,Mauritius,Mauritius (main island),2016-05-10,794,confirmed,moderate,10,2016-05-10,794,confirmed,158,158
+D07,3,Madagascar_E,"Riake Beach, Nosy Boraha",2016-06-06,821,almost_certain,low,11/12/15,2016-06-06,821,highly likely/likely/highly likely,164,164
+D08,5,Tanzania_Pemba,"Pemba Island, Tanzania",2016-06-23,838,confirmed,moderate,19,2016-06-20,835,confirmed,167,167
+D09,3,Madagascar_E,"Antsiraka, East Madagascar",2016-06-18,833,highly_likely,low,16/17/18,2016-06-12,827,almost certain/not identifiable/highly likely,166,165
+D10,6,South_Africa,"Nature's Valley, South Africa",2016-04-22,776,almost_certain,moderate,,,,,155,

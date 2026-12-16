@@ -1,0 +1,319 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<FDSNStationXML xmlns="http://www.fdsn.org/xml/station/1" schemaVersion="1.2">
+  <Source>EarthScope</Source>
+  <Sender>EarthScope</Sender>
+  <Module>EarthScope WEB SERVICE: fdsnws-station | version: 1.1.61</Module>
+  <ModuleURI>https://service.earthscope.org/fdsnws/station/1/query?starttime=2014-03-07T23%3A30%3A00.000000&amp;endtime=2014-03-08T01%3A30%3A00.000000&amp;network=G&amp;station=CRZF&amp;location=10&amp;channel=BHZ&amp;level=response</ModuleURI>
+  <Created>2026-12-14T15:47:46.332200Z</Created>
+  <Network code="G" startDate="1982-01-01T00:00:00.000000Z" alternateCode="GEOSCOPE">
+    <Description>GEOSCOPE - French Global Network of Seismological Broadband Stations (GEOSCOPE)</Description>
+    <Identifier type="DOI">10.18715/GEOSCOPE.G</Identifier>
+    <TotalNumberStations>58</TotalNumberStations>
+    <SelectedNumberStations>1</SelectedNumberStations>
+    <Station code="CRZF" startDate="1986-02-01T00:00:00.000000Z">
+      <Comment>
+        <Value>Sensors responses contain nominal values.</Value>
+        <BeginEffectiveTime>1986-02-01T00:00:00.000000Z</BeginEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>Error on sensors poles may reach 2 percent.</Value>
+        <BeginEffectiveTime>1986-02-01T00:00:00.000000Z</BeginEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>Station is down.</Value>
+        <BeginEffectiveTime>2010-03-27T06:00:00.000000Z</BeginEffectiveTime>
+        <EndEffectiveTime>2010-03-27T10:00:00.000000Z</EndEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>Maintenance in progress.</Value>
+        <BeginEffectiveTime>2014-03-17T10:43:14.000000Z</BeginEffectiveTime>
+        <EndEffectiveTime>2014-03-19T09:46:31.000000Z</EndEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>Maintenance in progress.</Value>
+        <BeginEffectiveTime>2016-04-13T05:00:00.000000Z</BeginEffectiveTime>
+        <EndEffectiveTime>2016-04-16T00:00:00.000000Z</EndEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>Maintenance in progress.</Value>
+        <BeginEffectiveTime>2017-03-27T06:00:00.000000Z</BeginEffectiveTime>
+        <EndEffectiveTime>2017-03-28T13:00:00.000000Z</EndEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>STS1-V locid 00 Channels Z : evolutive dumping issue - response could not the nominal one </Value>
+        <BeginEffectiveTime>2019-04-05T12:00:00.000000Z</BeginEffectiveTime>
+        <EndEffectiveTime>2025-04-07T12:00:00.000000Z</EndEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>Maintenance in progress.</Value>
+        <BeginEffectiveTime>2021-04-06T04:00:00.000000Z</BeginEffectiveTime>
+        <EndEffectiveTime>2021-04-06T10:00:00.000000Z</EndEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>Timing uncertain</Value>
+        <BeginEffectiveTime>2021-08-27T03:59:00.000000Z</BeginEffectiveTime>
+        <EndEffectiveTime>2021-11-11T11:20:00.000000Z</EndEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>Maintenance in progress</Value>
+        <BeginEffectiveTime>2023-03-26T11:00:00.000000Z</BeginEffectiveTime>
+        <EndEffectiveTime>2023-03-30T09:30:00.000000Z</EndEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>Human intervention in the vault</Value>
+        <BeginEffectiveTime>2023-05-15T06:20:00.000000Z</BeginEffectiveTime>
+        <EndEffectiveTime>2023-05-16T09:15:00.000000Z</EndEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>human intervention in the vault</Value>
+        <BeginEffectiveTime>2023-07-21T12:00:00.000000Z</BeginEffectiveTime>
+        <EndEffectiveTime>2023-07-21T12:30:00.000000Z</EndEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>Maintenance in progress - Disruptions due to human intervention in the vault</Value>
+        <BeginEffectiveTime>2024-03-24T00:00:00.000000Z</BeginEffectiveTime>
+        <EndEffectiveTime>2024-03-26T00:00:00.000000Z</EndEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>Locid00 : Sensor pulse response calibrations: 2025-01-22 2025-01-23 2025-03-14</Value>
+        <BeginEffectiveTime>2025-01-22T12:07:00.000000Z</BeginEffectiveTime>
+        <EndEffectiveTime>2025-03-14T13:12:00.000000Z</EndEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>Locid00 : Switch to 10 secondes mode and undamped mode</Value>
+        <BeginEffectiveTime>2025-01-24T07:17:00.000000Z</BeginEffectiveTime>
+        <EndEffectiveTime>2025-01-24T09:17:00.000000Z</EndEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>Depressurization of the STS1V (locid 00, channels Z)</Value>
+        <BeginEffectiveTime>2025-04-06T13:45:00.000000Z</BeginEffectiveTime>
+        <EndEffectiveTime>2025-04-07T13:10:00.000000Z</EndEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>Installation of a new T360 sensor - q330S (locid 10) on the pillar of the seismometers on the 2025-04-07 and 04-08 - Disruptions</Value>
+        <BeginEffectiveTime>2025-04-07T10:00:00.000000Z</BeginEffectiveTime>
+        <EndEffectiveTime>2025-04-08T19:08:00.000000Z</EndEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>Installation of a new sensor STS1-V on the pillar of the seismometers on the 2025-04-07</Value>
+        <BeginEffectiveTime>2025-04-07T13:10:00.000000Z</BeginEffectiveTime>
+        <EndEffectiveTime>2025-04-08T08:00:00.000000Z</EndEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>Technical intervention in the vault on the pillar of the seismometers - disruptions</Value>
+        <BeginEffectiveTime>2025-07-10T10:35:00.000000Z</BeginEffectiveTime>
+        <EndEffectiveTime>2025-07-10T10:50:00.000000Z</EndEffectiveTime>
+      </Comment>
+      <Comment>
+        <Value>Depressurization of the STS1V (locid 00, channels Z), replacement of the ring and of the pressure faucet - STS1-E and N sensors (locid00) and T360 Sensor (10) can be disrupted</Value>
+        <BeginEffectiveTime>2025-11-03T14:48:00.000000Z</BeginEffectiveTime>
+        <EndEffectiveTime>2025-11-06T20:30:00.000000Z</EndEffectiveTime>
+      </Comment>
+      <Latitude unit="DEGREES">-46.43096</Latitude>
+      <Longitude unit="DEGREES">51.855308</Longitude>
+      <Elevation>140.0</Elevation>
+      <Site>
+        <Name>Port Alfred - Ile de la Possession - Crozet Islands, France</Name>
+      </Site>
+      <CreationDate>1986-02-01T00:00:00.000000Z</CreationDate>
+      <TotalNumberChannels>90</TotalNumberChannels>
+      <SelectedNumberChannels>1</SelectedNumberChannels>
+      <Channel code="BHZ" startDate="2009-01-01T00:00:00.000000Z" endDate="2014-03-17T10:43:14.000000Z" locationCode="10">
+        <Comment>
+          <Value>Timing uncertain</Value>
+          <BeginEffectiveTime>2011-12-22T11:10:00.000000Z</BeginEffectiveTime>
+          <EndEffectiveTime>2013-09-04T15:07:00.000000Z</EndEffectiveTime>
+        </Comment>
+        <Latitude unit="DEGREES">-46.43</Latitude>
+        <Longitude unit="DEGREES">51.861</Longitude>
+        <Elevation>140.0</Elevation>
+        <Depth>2.0</Depth>
+        <Azimuth unit="DEGREES">0.0</Azimuth>
+        <Dip unit="DEGREES">-90.0</Dip>
+        <Type>CONTINUOUS</Type>
+        <Type>GEOPHYSICAL</Type>
+        <SampleRate unit="SAMPLES/S">20.0</SampleRate>
+        <ClockDrift unit="SECONDS/SAMPLE">0.0001</ClockDrift>
+        <CalibrationUnits>
+          <Name>M/S</Name>
+          <Description>VELOCITY in Meters Per Second</Description>
+        </CalibrationUnits>
+        <Sensor>
+          <Description>STRECKEISEN STS1</Description>
+        </Sensor>
+        <Response>
+          <InstrumentSensitivity>
+            <Value>4140630000.0</Value>
+            <Frequency>0.01</Frequency>
+            <InputUnits>
+              <Name>m/s</Name>
+              <Description>VELOCITY in Meters Per Second</Description>
+            </InputUnits>
+            <OutputUnits>
+              <Name>counts</Name>
+              <Description>DIGITAL UNIT in Counts</Description>
+            </OutputUnits>
+          </InstrumentSensitivity>
+          <Stage number="1">
+            <PolesZeros>
+              <InputUnits>
+                <Name>m/s</Name>
+                <Description>VELOCITY in Meters Per Second</Description>
+              </InputUnits>
+              <OutputUnits>
+                <Name>V</Name>
+                <Description>Volts</Description>
+              </OutputUnits>
+              <PzTransferFunctionType>LAPLACE (RADIANS/SECOND)</PzTransferFunctionType>
+              <NormalizationFactor>989.816</NormalizationFactor>
+              <NormalizationFrequency unit="HERTZ">0.01</NormalizationFrequency>
+              <Zero number="0">
+                <Real minusError="0.0" plusError="0.0">0.0</Real>
+                <Imaginary minusError="0.0" plusError="0.0">0.0</Imaginary>
+              </Zero>
+              <Zero number="1">
+                <Real minusError="0.0" plusError="0.0">0.0</Real>
+                <Imaginary minusError="0.0" plusError="0.0">0.0</Imaginary>
+              </Zero>
+              <Pole number="0">
+                <Real minusError="0.0" plusError="0.0">-0.01234</Real>
+                <Imaginary minusError="0.0" plusError="0.0">0.01234</Imaginary>
+              </Pole>
+              <Pole number="1">
+                <Real minusError="0.0" plusError="0.0">-0.01234</Real>
+                <Imaginary minusError="0.0" plusError="0.0">-0.01234</Imaginary>
+              </Pole>
+              <Pole number="2">
+                <Real minusError="0.0" plusError="0.0">-19.5873</Real>
+                <Imaginary minusError="0.0" plusError="0.0">24.5613</Imaginary>
+              </Pole>
+              <Pole number="3">
+                <Real minusError="0.0" plusError="0.0">-19.5873</Real>
+                <Imaginary minusError="0.0" plusError="0.0">-24.5613</Imaginary>
+              </Pole>
+            </PolesZeros>
+            <StageGain>
+              <Value>2468.0</Value>
+              <Frequency>0.01</Frequency>
+            </StageGain>
+          </Stage>
+          <Stage number="2">
+            <Coefficients>
+              <InputUnits>
+                <Name>V</Name>
+                <Description>Volts</Description>
+              </InputUnits>
+              <OutputUnits>
+                <Name>counts</Name>
+                <Description>DIGITAL UNIT in Counts</Description>
+              </OutputUnits>
+              <CfTransferFunctionType>DIGITAL</CfTransferFunctionType>
+            </Coefficients>
+            <Decimation>
+              <InputSampleRate unit="HERTZ">20.0</InputSampleRate>
+              <Factor>1</Factor>
+              <Offset>0</Offset>
+              <Delay>0.0</Delay>
+              <Correction>0.0</Correction>
+            </Decimation>
+            <StageGain>
+              <Value>1677720.0</Value>
+              <Frequency>0.0</Frequency>
+            </StageGain>
+          </Stage>
+          <Stage number="3">
+            <FIR>
+              <InputUnits>
+                <Name>counts</Name>
+                <Description>DIGITAL UNIT in Counts</Description>
+              </InputUnits>
+              <OutputUnits>
+                <Name>counts</Name>
+                <Description>DIGITAL UNIT in Counts</Description>
+              </OutputUnits>
+              <Symmetry>NONE</Symmetry>
+              <NumeratorCoefficient>3.771622e-17</NumeratorCoefficient>
+              <NumeratorCoefficient>-1.6971263e-10</NumeratorCoefficient>
+              <NumeratorCoefficient>1.7183769e-08</NumeratorCoefficient>
+              <NumeratorCoefficient>-2.4396441e-07</NumeratorCoefficient>
+              <NumeratorCoefficient>2.5825193e-07</NumeratorCoefficient>
+              <NumeratorCoefficient>1.5608987e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>-1.8170374e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>2.4137647e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>-3.7049074e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>8.7327567e-07</NumeratorCoefficient>
+              <NumeratorCoefficient>3.6423511e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.00024683311</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.00039359882</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00065596116</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.001020252</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0012305107</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.0010604299</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00028861329</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0012268313</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.0034585489</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0061462784</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.0087582095</NumeratorCoefficient>
+              <NumeratorCoefficient>0.010517854</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.010495466</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0077688228</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.0016282018</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.0076409597</NumeratorCoefficient>
+              <NumeratorCoefficient>0.019894414</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.038761941</NumeratorCoefficient>
+              <NumeratorCoefficient>0.055104411</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.071369635</NumeratorCoefficient>
+              <NumeratorCoefficient>0.08330357</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.086719458</NumeratorCoefficient>
+              <NumeratorCoefficient>0.062876883</NumeratorCoefficient>
+              <NumeratorCoefficient>0.88995076</NumeratorCoefficient>
+              <NumeratorCoefficient>0.1670017</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.12868654</NumeratorCoefficient>
+              <NumeratorCoefficient>0.10072625</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.075500737</NumeratorCoefficient>
+              <NumeratorCoefficient>0.051595197</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.031114641</NumeratorCoefficient>
+              <NumeratorCoefficient>0.011006032</NumeratorCoefficient>
+              <NumeratorCoefficient>0.00047617321</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.0082388155</NumeratorCoefficient>
+              <NumeratorCoefficient>0.012421118</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.013133279</NumeratorCoefficient>
+              <NumeratorCoefficient>0.01144166</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.0084523488</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0051364373</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.0022056665</NumeratorCoefficient>
+              <NumeratorCoefficient>6.4757742e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0011723495</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.0016096229</NumeratorCoefficient>
+              <NumeratorCoefficient>0.0014835919</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.0010652902</NumeratorCoefficient>
+              <NumeratorCoefficient>0.000590532</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.00027357644</NumeratorCoefficient>
+              <NumeratorCoefficient>-0.00032148402</NumeratorCoefficient>
+              <NumeratorCoefficient>3.9851542e-05</NumeratorCoefficient>
+              <NumeratorCoefficient>1.0833027e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>-4.642973e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>2.8844792e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>-1.6208104e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>1.3161658e-06</NumeratorCoefficient>
+              <NumeratorCoefficient>4.7251905e-07</NumeratorCoefficient>
+              <NumeratorCoefficient>-3.2963658e-07</NumeratorCoefficient>
+              <NumeratorCoefficient>2.7142341e-08</NumeratorCoefficient>
+            </FIR>
+            <Decimation>
+              <InputSampleRate unit="HERTZ">20.0</InputSampleRate>
+              <Factor>1</Factor>
+              <Offset>0</Offset>
+              <Delay>1.7</Delay>
+              <Correction>1.7</Correction>
+            </Decimation>
+            <StageGain>
+              <Value>1.0</Value>
+              <Frequency>0.0</Frequency>
+            </StageGain>
+          </Stage>
+        </Response>
+      </Channel>
+    </Station>
+  </Network>
+</FDSNStationXML>

@@ -1,0 +1,12 @@
+record,url,http_bytes_type,curl_exit
+dapds000,https://dapds00.nci.org.au/thredds/fileServer/iy57/documents/contact_reports/Contact%20Report%20GP001_ROV.pdf,404 811 text/html;charset=utf-8,0
+wayback0,https://web.archive.org/web/20220221134754id_/https://dapds00.nci.org.au/thredds/fileServer/iy57/documents/contact_reports/Contact%20Report%20GP001_ROV.pdf,404 4778 text/html,0
+thredds0,https://thredds.nci.org.au/thredds/fileServer/iy57/documents/contact_reports/Contact%20Report%20GP001_ROV.pdf,404 811 text/html;charset=utf-8,0
+dapds001,https://dapds00.nci.org.au/thredds/fileServer/iy57/documents/contact_reports/Contact%20Report%20GP042-Rev1-high%20res_ROV.pdf,404 825 text/html;charset=utf-8,0
+wayback1,https://web.archive.org/web/20220221134754id_/https://dapds00.nci.org.au/thredds/fileServer/iy57/documents/contact_reports/Contact%20Report%20GP042-Rev1-high%20res_ROV.pdf,404 4794 text/html,0
+thredds1,https://thredds.nci.org.au/thredds/fileServer/iy57/documents/contact_reports/Contact%20Report%20GP042-Rev1-high%20res_ROV.pdf,404 825 text/html;charset=utf-8,0
+dapds002,https://dapds00.nci.org.au/thredds/fileServer/iy57/documents/contact_reports/Contact%20Investigation%20Report%20GP-038%202nd%20Pass.pdf,404 831 text/html;charset=utf-8,0
+wayback2,https://web.archive.org/web/20220221134754id_/https://dapds00.nci.org.au/thredds/fileServer/iy57/documents/contact_reports/Contact%20Investigation%20Report%20GP-038%202nd%20Pass.pdf,404 4804 text/html,0
+thredds2,https://thredds.nci.org.au/thredds/fileServer/iy57/documents/contact_reports/Contact%20Investigation%20Report%20GP-038%202nd%20Pass.pdf,404 831 text/html;charset=utf-8,0
+wayback_gp,https://web.archive.org/web/20250101id_/https://mh370.radiantphysics.com/wp-content/uploads/2023/10/Contact-Investigation-Report-GP-merged.pdf,200 13219143 application/pdf,28
+catalog,https://web.archive.org/web/20220221134754id_/https://dapds00.nci.org.au/thredds/catalog/iy57/documents/contact_reports/catalog.html,200 220228 text/html;charset=UTF-8,0

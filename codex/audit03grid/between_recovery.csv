@@ -1,0 +1,9 @@
+truth,jitter,grid,n,hit,median
+between,0,published,90,5,1.836773672725855
+between,0,reference,90,17,1.8478312140558222
+between,8,published,90,4,1.8161428299529239
+between,8,reference,90,8,1.8334729169695387
+published,0,published,90,90,2.590738936757957
+published,0,reference,90,26,1.9222307815291209
+reference,0,published,90,22,1.9016398265109518
+reference,0,reference,90,90,2.5938223659914144
