@@ -1,6 +1,6 @@
 # Codex MH370 studies, refereed (2026-12-14 and 2026-12-15)
 
-Archived on Zenodo: [doi:10.5281/zenodo.25256064](https://doi.org/10.5281/zenodo.25256064) (version 1.2: one archive with all 296 published studies and MANIFEST.sha256; checksum files are Codex's originals). Earlier versions: 1.1 doi:10.5281/zenodo.25249820, 1.0 doi:10.5281/zenodo.25212295.
+Archived on Zenodo: [doi:10.5281/zenodo.25294464](https://doi.org/10.5281/zenodo.25294464) (version 1.3: mh370-codex-studies.zip, unchanged from 1.2, with all 296 published studies and MANIFEST.sha256, checksum files Codex's originals; and mh370-codex-audits-2026-12-16.zip with the 31 audits below). Earlier versions: 1.2 doi:10.5281/zenodo.25256064, 1.1 doi:10.5281/zenodo.25249820, 1.0 doi:10.5281/zenodo.25212295.
 
 Codex (OpenAI) ran these MH370 studies for me between 12 and 14 December 2026: 348 in all (296 published, 29 held for data licence, 5 not published, 18 held for ship-tracking review). Before publishing them I had each one refereed blind: Claude (Anthropic) worked in a clean room, with no access to our other reviews, and checked the claims against the code and results in the folder. Where it could, it reran the scripts. Each study has its own `REFEREE.md`, and the batch reports are in [`referee/`](referee/). A separate re-review had already read every study with its full data; its verdict is the "re-review verdict" column.
 
@@ -376,7 +376,7 @@ These failed the referee or are not MH370 studies. The reason is in the verdict 
 
 ## Audit of 15 December 2026 · PR #2
 
-These 31 retrospective checks are separate from the 296-study archive above. The first 28 were reviewed as a batch. The last three use independent reconstructions of additional findings. All 31 were refereed blind, corrected, and passed a final review before merging on 16 December 2026; the zip archive is in version 1.3 of the Zenodo record (doi:10.5281/zenodo.25212294). The folder status describes the scope of the result. A dead end can reproduce successfully. Hub lines refer to revision `7b0bba2`. Each linked README specifies which evidence the default replay rebuilds.
+These 31 retrospective checks are separate from the 296-study archive above. The first 28 were reviewed as a batch. The last three use independent reconstructions of additional findings. All 31 were refereed blind, corrected, and passed a final review before merging on 16 December 2026; they are archived in version 1.3 (doi:10.5281/zenodo.25294464). The folder status describes the scope of the result. A dead end can reproduce successfully. Hub lines refer to revision `7b0bba2`. Each linked README specifies which evidence the default replay rebuilds.
 
 | Folder | Status | Hub lines | Finding |
 |---|---|---|---|
