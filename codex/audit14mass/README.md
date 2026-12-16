@@ -6,7 +6,7 @@ The 22.73% and 23.43% values integrate the full ±40 nautical mile prior. Joint 
 
 ## Evidence and limits
 
-audit.py and independent.py reconstruct the mass and conditional updates from the archived 960-cell priors and survival grids for Studies 14 and 17. See mass.csv, update.csv and rank.csv. These are model probabilities, with the search masks held fixed.
+audit.py and independent.py reconstruct the mass and conditional updates from the archived 960-cell priors and survival grids for Studies 14 and 17. See mass.csv, update.csv and rank.csv. These are model probabilities, with the search masks held fixed. Renormalizing the prior within ±20 NM before computing the miss probability gives 22.54% and 23.41%.
 
 ## What would change this conclusion
 
@@ -14,13 +14,13 @@ A different normalized prior or an explicit alternate calculation producing the 
 
 ## Replay
 
-Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before regenerating results. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
+Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before running and rechecks that inventory afterwards. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
 
 Python 3.12 with NumPy and SciPy. Geometry and plotting scripts can also use pyproj and Matplotlib.
 
 ## Clean replay
 
-Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. The run also reported 3 successful file checksum checks. This result covers the replay scope above. Independent review is pending.
+Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. The run also reported 3 successful file checksum checks. This result covers the replay scope above. The blind review upheld the scoped result. Revised wording awaits final review.
 
 ## Sources
 

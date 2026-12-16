@@ -7,3 +7,5 @@ for job in evaluate alternative sweep counts edge cross individual sensitivity a
  "${PYTHON:-python3}" "$job.py"
 done
 shasum -a 256 -c tables.sha256
+
+shasum -a 256 -c inputs.sha256 >/dev/null

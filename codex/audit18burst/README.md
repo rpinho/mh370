@@ -2,7 +2,7 @@
 
 **Fragile** · 15 December 2026 · Hub README lines 79, 80 at `7b0bba2`
 
-The six frozen commands share the approach through 18:28:06. Shortening the assumed transient from 54.2 to 40 seconds permits both climb schedules within 7 Hz on five early ordinary readings. One direct command still needs 7.46 Hz peak tolerance across all 80 phone measurements. Neither family passes every strict screen.
+Six frozen commands share the approach through 18:28:06. A post hoc transient of 40 s instead of 54.2 s lets both climb schedules fit five early ordinary readings within 7 Hz. One direct command still needs a 7.46 Hz peak tolerance across 80 call bursts plus five handshakes. Neither family passes every strict screen.
 
 ## Evidence and limits
 
@@ -14,13 +14,13 @@ An independently calibrated transient and common per-reading radio error model.
 
 ## Replay
 
-Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before regenerating results. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
+Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before running and rechecks that inventory afterwards. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
 
 Python 3.12 with NumPy and SciPy. Geometry and plotting scripts can also use pyproj and Matplotlib.
 
 ## Clean replay
 
-Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. The run also reported 7 successful file checksum checks. This result covers the replay scope above. Independent review is pending.
+Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. The run also reported 7 successful file checksum checks. This result covers the replay scope above. The blind review upheld the scoped result. Revised wording awaits final review.
 
 ## Sources
 

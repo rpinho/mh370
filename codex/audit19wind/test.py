@@ -1,5 +1,6 @@
+import forcing
 import numpy as np,csv
-z=np.load('inputs.npz')
+z=forcing.load()
 O=z['ocean'];W=z['wind'].astype(float)
 X,Y=z['x'],z['y']
 P=np.loadtxt('launch.csv',delimiter=',',skiprows=1)[:,::-1]*[1,-1]

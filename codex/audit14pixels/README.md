@@ -2,11 +2,11 @@
 
 **Holds** · 15 December 2026 · Hub README lines 78, 81 at `7b0bba2`
 
-Near 34.125°S, 94.303°E the early mask stops close to a 94.345094°E crop edge. Native imagery changes the earlier image fraction from 63.410% to 99.242% and the modeled detection probability from 0.511 to 0.794. The narrow delayed-turn cell falls from rank 2 to 36 through 2018, or 2 to 34 after the four later modeled phases at 5.5 km. Its earlier posterior share falls from 2.041% to 0.891%. Image presence does not certify acceptance.
+At 34.125°S, 94.303°E a crop stops near 94.345094°E. Native Go Phoenix imagery alone covers 99.0% of that cell versus 63.4% in the early mask. The combined native estimate is 99.242%. The narrow delayed-turn cell drops from rank 2 to 36–37 through 2018 depending on sampling, and to 34 in the later 5.5 km model. The 34–36°S share changes by less than one percentage point. Image presence does not certify acceptance.
 
 ## Evidence and limits
 
-detail.py recounts the cell on two lattices using the included binary image crops. review.py and tests.py replay the corridor sensitivity with fixed sampled masks, terrain and model weights. See detail.csv and differences.csv. The full imagery and track archives are excluded. The optional rebuild.sh requires the upstream local datasets.
+detail.py recounts the cell on two lattices using the included binary image crops. review.py and tests.py replay the corridor sensitivity with fixed sampled masks, terrain and model weights. See detail.csv and differences.csv. The full imagery and track archives are excluded. The optional rebuild.sh requires the upstream local datasets. The 99.0% estimate comes from the independent full-raster count. The shipped crops replay the combined estimate.
 
 ## What would change this conclusion
 
@@ -14,13 +14,13 @@ Operator-quality coverage polygons or a revised native aggregation that changes 
 
 ## Replay
 
-Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before regenerating results. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
+Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before running and rechecks that inventory afterwards. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
 
 Python 3.12 with NumPy and SciPy. Geometry and plotting scripts can also use pyproj and Matplotlib. Native raster processing also uses rasterio and Shapely.
 
 ## Clean replay
 
-Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. The run also reported 5 successful file checksum checks. This result covers the replay scope above. Independent review is pending.
+Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. The run also reported 5 successful file checksum checks. This result covers the replay scope above. The blind review upheld the scoped result. Revised wording awaits final review.
 
 ## Sources
 

@@ -1,0 +1,2602 @@
+{
+ "support": {
+  "valid cells \u00b140NM": 135948,
+  "prior mass on valid \u00b140NM": 0.8231,
+  "A80 (>=80% lattice pairs & >=80% native 3x3)": {
+   "cells_\u00b140NM": 115861,
+   "frac_of_valid_\u00b140NM": 0.8522,
+   "prior_mass": 0.8024,
+   "postB_mass": 0.6143,
+   "postC_mass": 0.7029,
+   "B_top1pct_cells_inside": 1476,
+   "C_top1pct_cells_inside": 1517,
+   "of": [
+    1534,
+    1534
+   ]
+  },
+  "A100 (100% both)": {
+   "cells_\u00b140NM": 114200,
+   "frac_of_valid_\u00b140NM": 0.84,
+   "prior_mass": 0.7913,
+   "postB_mass": 0.6018,
+   "postC_mass": 0.6919,
+   "B_top1pct_cells_inside": 1406,
+   "C_top1pct_cells_inside": 1512,
+   "of": [
+    1534,
+    1534
+   ]
+  },
+  "S strict (all depth+slope samples paired & 7x7 at every native centre)": {
+   "cells_\u00b140NM": 113142,
+   "frac_of_valid_\u00b140NM": 0.8322,
+   "prior_mass": 0.7846,
+   "postB_mass": 0.5942,
+   "postC_mass": 0.6847,
+   "B_top1pct_cells_inside": 1372,
+   "C_top1pct_cells_inside": 1499,
+   "of": [
+    1534,
+    1534
+   ]
+  },
+  "missingness": {
+   "lattice slope samples total": 3915206,
+   "paired": 3049688,
+   "valid cells with zero GA pairs (\u00b140NM)": 17540,
+   "valid cells with partial (0<f<0.8)": 2544,
+   "cell mean |depth dev| median/p90/max over A80 (m)": [
+    3.88,
+    12.22,
+    126.46
+   ]
+  }
+ },
+ "vs_published": {
+  "A80 (>=80% lattice pairs & >=80% native 3x3)": {
+   "control: published values on paired samples only": {
+    "label": "",
+    "B": {
+     "rem_mass_ref": 0.25508,
+     "rem_mass_new": 0.25507,
+     "TV": 0.00021,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1530,
+     "top1pct_retained_count": 0.9974,
+     "top1pct_area_ref_km2": 1530.3,
+     "top1pct_retained_area": 0.9968,
+     "top1pct_ref_cells_in_replaced_set": 1476,
+     "lead_ref": {
+      "centroid_lat": -37.74,
+      "centroid_lon": 88.53,
+      "area_km2": 1554.0,
+      "posterior_mass": 0.05356,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "lead_new": {
+      "centroid_lat": -37.74,
+      "centroid_lon": 88.53,
+      "area_km2": 1556.0,
+      "posterior_mass": 0.05358,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 10
+    },
+    "C": {
+     "rem_mass_ref": 0.27571,
+     "rem_mass_new": 0.2757,
+     "TV": 0.00022,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1533,
+     "top1pct_retained_count": 0.9993,
+     "top1pct_area_ref_km2": 1530.8,
+     "top1pct_retained_area": 0.9993,
+     "top1pct_ref_cells_in_replaced_set": 1517,
+     "lead_ref": {
+      "centroid_lat": -35.707,
+      "centroid_lon": 92.632,
+      "area_km2": 2396.2,
+      "posterior_mass": 0.17212,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "lead_new": {
+      "centroid_lat": -35.71,
+      "centroid_lon": 92.619,
+      "area_km2": 2268.5,
+      "posterior_mass": 0.16773,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 9
+    },
+    "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+     [
+      48595.0,
+      25.0,
+      0.0
+     ],
+     [
+      21.0,
+      55337.0,
+      19.0
+     ],
+     [
+      0.0,
+      24.0,
+      11962.0
+     ]
+    ],
+    "cells_changing_class": 89,
+    "cells_in_set_\u00b140NM": 115861,
+    "frac_cells_changing_class": 0.0008,
+    "area_frac_by_class_ref": [
+     0.4192,
+     0.4775,
+     0.1033
+    ],
+    "area_frac_by_class_new": [
+     0.4192,
+     0.4775,
+     0.1033
+    ],
+    "mean_p90_ref_new": [
+     7.527,
+     7.527
+    ],
+    "mean_tri_ref_new": [
+     15.967,
+     15.964
+    ]
+   },
+   "GA resampled on published ~200 m lattice": {
+    "label": "",
+    "B": {
+     "rem_mass_ref": 0.25508,
+     "rem_mass_new": 0.25826,
+     "TV": 0.01726,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1395,
+     "top1pct_retained_count": 0.9094,
+     "top1pct_area_ref_km2": 1530.3,
+     "top1pct_retained_area": 0.9086,
+     "top1pct_ref_cells_in_replaced_set": 1476,
+     "lead_ref": {
+      "centroid_lat": -37.74,
+      "centroid_lon": 88.53,
+      "area_km2": 1554.0,
+      "posterior_mass": 0.05356,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "lead_new": {
+      "centroid_lat": -37.762,
+      "centroid_lon": 88.533,
+      "area_km2": 1830.3,
+      "posterior_mass": 0.06278,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 10
+    },
+    "C": {
+     "rem_mass_ref": 0.27571,
+     "rem_mass_new": 0.27942,
+     "TV": 0.02,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1473,
+     "top1pct_retained_count": 0.9602,
+     "top1pct_area_ref_km2": 1530.8,
+     "top1pct_retained_area": 0.9599,
+     "top1pct_ref_cells_in_replaced_set": 1517,
+     "lead_ref": {
+      "centroid_lat": -35.707,
+      "centroid_lon": 92.632,
+      "area_km2": 2396.2,
+      "posterior_mass": 0.17212,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "lead_new": {
+      "centroid_lat": -35.695,
+      "centroid_lon": 92.624,
+      "area_km2": 2569.4,
+      "posterior_mass": 0.17798,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 7
+    },
+    "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+     [
+      45773.0,
+      2846.0,
+      1.0
+     ],
+     [
+      1850.0,
+      52131.0,
+      1396.0
+     ],
+     [
+      1.0,
+      662.0,
+      11323.0
+     ]
+    ],
+    "cells_changing_class": 6747,
+    "cells_in_set_\u00b140NM": 115861,
+    "frac_cells_changing_class": 0.0582,
+    "area_frac_by_class_ref": [
+     0.4192,
+     0.4775,
+     0.1033
+    ],
+    "area_frac_by_class_new": [
+     0.4106,
+     0.4797,
+     0.1097
+    ],
+    "mean_p90_ref_new": [
+     7.527,
+     7.673
+    ],
+    "mean_tri_ref_new": [
+     15.967,
+     16.409
+    ]
+   },
+   "GA native, physical spacing (~122 m), 3x3": {
+    "label": "",
+    "B": {
+     "rem_mass_ref": 0.25508,
+     "rem_mass_new": 0.26677,
+     "TV": 0.0528,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1259,
+     "top1pct_retained_count": 0.8207,
+     "top1pct_area_ref_km2": 1530.3,
+     "top1pct_retained_area": 0.8178,
+     "top1pct_ref_cells_in_replaced_set": 1476,
+     "lead_ref": {
+      "centroid_lat": -37.74,
+      "centroid_lon": 88.53,
+      "area_km2": 1554.0,
+      "posterior_mass": 0.05356,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "lead_new": {
+      "centroid_lat": -37.769,
+      "centroid_lon": 88.524,
+      "area_km2": 2111.8,
+      "posterior_mass": 0.07451,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 9
+    },
+    "C": {
+     "rem_mass_ref": 0.27571,
+     "rem_mass_new": 0.28965,
+     "TV": 0.0574,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1413,
+     "top1pct_retained_count": 0.9211,
+     "top1pct_area_ref_km2": 1530.8,
+     "top1pct_retained_area": 0.9206,
+     "top1pct_ref_cells_in_replaced_set": 1517,
+     "lead_ref": {
+      "centroid_lat": -35.707,
+      "centroid_lon": 92.632,
+      "area_km2": 2396.2,
+      "posterior_mass": 0.17212,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "lead_new": {
+      "centroid_lat": -35.687,
+      "centroid_lon": 92.618,
+      "area_km2": 2500.5,
+      "posterior_mass": 0.17702,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 7
+    },
+    "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+     [
+      38495.0,
+      10118.0,
+      7.0
+     ],
+     [
+      1037.0,
+      46624.0,
+      7716.0
+     ],
+     [
+      5.0,
+      321.0,
+      11660.0
+     ]
+    ],
+    "cells_changing_class": 19208,
+    "cells_in_set_\u00b140NM": 115861,
+    "frac_cells_changing_class": 0.1658,
+    "area_frac_by_class_ref": [
+     0.4192,
+     0.4775,
+     0.1033
+    ],
+    "area_frac_by_class_new": [
+     0.3409,
+     0.492,
+     0.1671
+    ],
+    "mean_p90_ref_new": [
+     7.527,
+     9.029
+    ],
+    "mean_tri_ref_new": [
+     15.967,
+     10.735
+    ]
+   },
+   "GA native, NOMINAL 150 m spacing (uncorrected)": {
+    "label": "",
+    "B": {
+     "rem_mass_ref": 0.25508,
+     "rem_mass_new": 0.24348,
+     "TV": 0.03904,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1298,
+     "top1pct_retained_count": 0.8462,
+     "top1pct_area_ref_km2": 1530.3,
+     "top1pct_retained_area": 0.8525,
+     "top1pct_ref_cells_in_replaced_set": 1476,
+     "lead_ref": {
+      "centroid_lat": -37.74,
+      "centroid_lon": 88.53,
+      "area_km2": 1554.0,
+      "posterior_mass": 0.05356,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "lead_new": {
+      "centroid_lat": -37.74,
+      "centroid_lon": 88.544,
+      "area_km2": 1450.3,
+      "posterior_mass": 0.0514,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 8
+    },
+    "C": {
+     "rem_mass_ref": 0.27571,
+     "rem_mass_new": 0.26282,
+     "TV": 0.0448,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1455,
+     "top1pct_retained_count": 0.9485,
+     "top1pct_area_ref_km2": 1530.8,
+     "top1pct_retained_area": 0.9481,
+     "top1pct_ref_cells_in_replaced_set": 1517,
+     "lead_ref": {
+      "centroid_lat": -35.707,
+      "centroid_lon": 92.632,
+      "area_km2": 2396.2,
+      "posterior_mass": 0.17212,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "lead_new": {
+      "centroid_lat": -35.709,
+      "centroid_lon": 92.635,
+      "area_km2": 2344.8,
+      "posterior_mass": 0.17672,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 8
+    },
+    "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+     [
+      45973.0,
+      2644.0,
+      3.0
+     ],
+     [
+      5269.0,
+      48395.0,
+      1713.0
+     ],
+     [
+      14.0,
+      1572.0,
+      10400.0
+     ]
+    ],
+    "cells_changing_class": 11212,
+    "cells_in_set_\u00b140NM": 115861,
+    "frac_cells_changing_class": 0.0968,
+    "area_frac_by_class_ref": [
+     0.4192,
+     0.4775,
+     0.1033
+    ],
+    "area_frac_by_class_new": [
+     0.4419,
+     0.4536,
+     0.1045
+    ],
+    "mean_p90_ref_new": [
+     7.527,
+     7.378
+    ],
+    "mean_tri_ref_new": [
+     15.967,
+     10.735
+    ]
+   }
+  },
+  "A100 (100% both)": {
+   "control: published values on paired samples only": {
+    "label": "",
+    "B": {
+     "rem_mass_ref": 0.25508,
+     "rem_mass_new": 0.25508,
+     "TV": 0.0,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1534,
+     "top1pct_retained_count": 1.0,
+     "top1pct_area_ref_km2": 1530.3,
+     "top1pct_retained_area": 1.0,
+     "top1pct_ref_cells_in_replaced_set": 1406,
+     "lead_ref": {
+      "centroid_lat": -37.74,
+      "centroid_lon": 88.53,
+      "area_km2": 1554.0,
+      "posterior_mass": 0.05356,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "lead_new": {
+      "centroid_lat": -37.74,
+      "centroid_lon": 88.53,
+      "area_km2": 1554.0,
+      "posterior_mass": 0.05356,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 10
+    },
+    "C": {
+     "rem_mass_ref": 0.27571,
+     "rem_mass_new": 0.27571,
+     "TV": 0.0,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1534,
+     "top1pct_retained_count": 1.0,
+     "top1pct_area_ref_km2": 1530.8,
+     "top1pct_retained_area": 1.0,
+     "top1pct_ref_cells_in_replaced_set": 1512,
+     "lead_ref": {
+      "centroid_lat": -35.707,
+      "centroid_lon": 92.632,
+      "area_km2": 2396.2,
+      "posterior_mass": 0.17212,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "lead_new": {
+      "centroid_lat": -35.707,
+      "centroid_lon": 92.632,
+      "area_km2": 2396.2,
+      "posterior_mass": 0.17212,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 10
+    },
+    "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+     [
+      48098.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      54558.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      11657.0
+     ]
+    ],
+    "cells_changing_class": 0,
+    "cells_in_set_\u00b140NM": 114200,
+    "frac_cells_changing_class": 0.0,
+    "area_frac_by_class_ref": [
+     0.4208,
+     0.4773,
+     0.102
+    ],
+    "area_frac_by_class_new": [
+     0.4208,
+     0.4773,
+     0.102
+    ],
+    "mean_p90_ref_new": [
+     7.495,
+     7.495
+    ],
+    "mean_tri_ref_new": [
+     15.891,
+     15.891
+    ]
+   },
+   "GA resampled on published ~200 m lattice": {
+    "label": "",
+    "B": {
+     "rem_mass_ref": 0.25508,
+     "rem_mass_new": 0.25816,
+     "TV": 0.01678,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1403,
+     "top1pct_retained_count": 0.9146,
+     "top1pct_area_ref_km2": 1530.3,
+     "top1pct_retained_area": 0.9144,
+     "top1pct_ref_cells_in_replaced_set": 1406,
+     "lead_ref": {
+      "centroid_lat": -37.74,
+      "centroid_lon": 88.53,
+      "area_km2": 1554.0,
+      "posterior_mass": 0.05356,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "lead_new": {
+      "centroid_lat": -37.763,
+      "centroid_lon": 88.532,
+      "area_km2": 1828.3,
+      "posterior_mass": 0.06267,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 10
+    },
+    "C": {
+     "rem_mass_ref": 0.27571,
+     "rem_mass_new": 0.27933,
+     "TV": 0.01957,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1473,
+     "top1pct_retained_count": 0.9602,
+     "top1pct_area_ref_km2": 1530.8,
+     "top1pct_retained_area": 0.9599,
+     "top1pct_ref_cells_in_replaced_set": 1512,
+     "lead_ref": {
+      "centroid_lat": -35.707,
+      "centroid_lon": 92.632,
+      "area_km2": 2396.2,
+      "posterior_mass": 0.17212,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "lead_new": {
+      "centroid_lat": -35.695,
+      "centroid_lon": 92.624,
+      "area_km2": 2577.5,
+      "posterior_mass": 0.17844,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 7
+    },
+    "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+     [
+      45306.0,
+      2791.0,
+      1.0
+     ],
+     [
+      1806.0,
+      51406.0,
+      1346.0
+     ],
+     [
+      0.0,
+      637.0,
+      11020.0
+     ]
+    ],
+    "cells_changing_class": 6572,
+    "cells_in_set_\u00b140NM": 114200,
+    "frac_cells_changing_class": 0.0575,
+    "area_frac_by_class_ref": [
+     0.4208,
+     0.4773,
+     0.102
+    ],
+    "area_frac_by_class_new": [
+     0.4121,
+     0.4797,
+     0.1082
+    ],
+    "mean_p90_ref_new": [
+     7.495,
+     7.638
+    ],
+    "mean_tri_ref_new": [
+     15.891,
+     16.332
+    ]
+   },
+   "GA native, physical spacing (~122 m), 3x3": {
+    "label": "",
+    "B": {
+     "rem_mass_ref": 0.25508,
+     "rem_mass_new": 0.2665,
+     "TV": 0.05204,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1261,
+     "top1pct_retained_count": 0.822,
+     "top1pct_area_ref_km2": 1530.3,
+     "top1pct_retained_area": 0.8203,
+     "top1pct_ref_cells_in_replaced_set": 1406,
+     "lead_ref": {
+      "centroid_lat": -37.74,
+      "centroid_lon": 88.53,
+      "area_km2": 1554.0,
+      "posterior_mass": 0.05356,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "lead_new": {
+      "centroid_lat": -37.771,
+      "centroid_lon": 88.523,
+      "area_km2": 2101.9,
+      "posterior_mass": 0.07413,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 8
+    },
+    "C": {
+     "rem_mass_ref": 0.27571,
+     "rem_mass_new": 0.28937,
+     "TV": 0.05671,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1413,
+     "top1pct_retained_count": 0.9211,
+     "top1pct_area_ref_km2": 1530.8,
+     "top1pct_retained_area": 0.9206,
+     "top1pct_ref_cells_in_replaced_set": 1512,
+     "lead_ref": {
+      "centroid_lat": -35.707,
+      "centroid_lon": 92.632,
+      "area_km2": 2396.2,
+      "posterior_mass": 0.17212,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "lead_new": {
+      "centroid_lat": -35.687,
+      "centroid_lon": 92.618,
+      "area_km2": 2517.5,
+      "posterior_mass": 0.17772,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 7
+    },
+    "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+     [
+      38118.0,
+      9973.0,
+      7.0
+     ],
+     [
+      1022.0,
+      45964.0,
+      7572.0
+     ],
+     [
+      4.0,
+      307.0,
+      11346.0
+     ]
+    ],
+    "cells_changing_class": 18891,
+    "cells_in_set_\u00b140NM": 114200,
+    "frac_cells_changing_class": 0.1654,
+    "area_frac_by_class_ref": [
+     0.4208,
+     0.4773,
+     0.102
+    ],
+    "area_frac_by_class_new": [
+     0.3424,
+     0.492,
+     0.1656
+    ],
+    "mean_p90_ref_new": [
+     7.495,
+     8.99
+    ],
+    "mean_tri_ref_new": [
+     15.891,
+     10.681
+    ]
+   },
+   "GA native, NOMINAL 150 m spacing (uncorrected)": {
+    "label": "",
+    "B": {
+     "rem_mass_ref": 0.25508,
+     "rem_mass_new": 0.2436,
+     "TV": 0.03861,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1306,
+     "top1pct_retained_count": 0.8514,
+     "top1pct_area_ref_km2": 1530.3,
+     "top1pct_retained_area": 0.8595,
+     "top1pct_ref_cells_in_replaced_set": 1406,
+     "lead_ref": {
+      "centroid_lat": -37.74,
+      "centroid_lon": 88.53,
+      "area_km2": 1554.0,
+      "posterior_mass": 0.05356,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "lead_new": {
+      "centroid_lat": -37.74,
+      "centroid_lon": 88.545,
+      "area_km2": 1456.1,
+      "posterior_mass": 0.05162,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 8
+    },
+    "C": {
+     "rem_mass_ref": 0.27571,
+     "rem_mass_new": 0.26294,
+     "TV": 0.04438,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1455,
+     "top1pct_retained_count": 0.9485,
+     "top1pct_area_ref_km2": 1530.8,
+     "top1pct_retained_area": 0.9481,
+     "top1pct_ref_cells_in_replaced_set": 1512,
+     "lead_ref": {
+      "centroid_lat": -35.707,
+      "centroid_lon": 92.632,
+      "area_km2": 2396.2,
+      "posterior_mass": 0.17212,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "lead_new": {
+      "centroid_lat": -35.709,
+      "centroid_lon": 92.635,
+      "area_km2": 2344.8,
+      "posterior_mass": 0.17664,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 8
+    },
+    "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+     [
+      45502.0,
+      2593.0,
+      3.0
+     ],
+     [
+      5213.0,
+      47683.0,
+      1662.0
+     ],
+     [
+      12.0,
+      1536.0,
+      10109.0
+     ]
+    ],
+    "cells_changing_class": 11016,
+    "cells_in_set_\u00b140NM": 114200,
+    "frac_cells_changing_class": 0.0965,
+    "area_frac_by_class_ref": [
+     0.4208,
+     0.4773,
+     0.102
+    ],
+    "area_frac_by_class_new": [
+     0.4438,
+     0.4532,
+     0.103
+    ],
+    "mean_p90_ref_new": [
+     7.495,
+     7.345
+    ],
+    "mean_tri_ref_new": [
+     15.891,
+     10.681
+    ]
+   }
+  },
+  "S strict (all depth+slope samples paired & 7x7 at every native centre)": {
+   "control: published values on paired samples only": {
+    "label": "",
+    "B": {
+     "rem_mass_ref": 0.25508,
+     "rem_mass_new": 0.25508,
+     "TV": 0.0,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1534,
+     "top1pct_retained_count": 1.0,
+     "top1pct_area_ref_km2": 1530.3,
+     "top1pct_retained_area": 1.0,
+     "top1pct_ref_cells_in_replaced_set": 1372,
+     "lead_ref": {
+      "centroid_lat": -37.74,
+      "centroid_lon": 88.53,
+      "area_km2": 1554.0,
+      "posterior_mass": 0.05356,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "lead_new": {
+      "centroid_lat": -37.74,
+      "centroid_lon": 88.53,
+      "area_km2": 1554.0,
+      "posterior_mass": 0.05356,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 10
+    },
+    "C": {
+     "rem_mass_ref": 0.27571,
+     "rem_mass_new": 0.27571,
+     "TV": 0.0,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1534,
+     "top1pct_retained_count": 1.0,
+     "top1pct_area_ref_km2": 1530.8,
+     "top1pct_retained_area": 1.0,
+     "top1pct_ref_cells_in_replaced_set": 1499,
+     "lead_ref": {
+      "centroid_lat": -35.707,
+      "centroid_lon": 92.632,
+      "area_km2": 2396.2,
+      "posterior_mass": 0.17212,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "lead_new": {
+      "centroid_lat": -35.707,
+      "centroid_lon": 92.632,
+      "area_km2": 2396.2,
+      "posterior_mass": 0.17212,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 10
+    },
+    "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+     [
+      47735.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      54054.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      11459.0
+     ]
+    ],
+    "cells_changing_class": 0,
+    "cells_in_set_\u00b140NM": 113142,
+    "frac_cells_changing_class": 0.0,
+    "area_frac_by_class_ref": [
+     0.4215,
+     0.4773,
+     0.1012
+    ],
+    "area_frac_by_class_new": [
+     0.4215,
+     0.4773,
+     0.1012
+    ],
+    "mean_p90_ref_new": [
+     7.477,
+     7.477
+    ],
+    "mean_tri_ref_new": [
+     15.85,
+     15.85
+    ]
+   },
+   "GA resampled on published ~200 m lattice": {
+    "label": "",
+    "B": {
+     "rem_mass_ref": 0.25508,
+     "rem_mass_new": 0.25811,
+     "TV": 0.01658,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1402,
+     "top1pct_retained_count": 0.914,
+     "top1pct_area_ref_km2": 1530.3,
+     "top1pct_retained_area": 0.9143,
+     "top1pct_ref_cells_in_replaced_set": 1372,
+     "lead_ref": {
+      "centroid_lat": -37.74,
+      "centroid_lon": 88.53,
+      "area_km2": 1554.0,
+      "posterior_mass": 0.05356,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "lead_new": {
+      "centroid_lat": -37.763,
+      "centroid_lon": 88.532,
+      "area_km2": 1827.3,
+      "posterior_mass": 0.06264,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 10
+    },
+    "C": {
+     "rem_mass_ref": 0.27571,
+     "rem_mass_new": 0.27927,
+     "TV": 0.01938,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1473,
+     "top1pct_retained_count": 0.9602,
+     "top1pct_area_ref_km2": 1530.8,
+     "top1pct_retained_area": 0.9599,
+     "top1pct_ref_cells_in_replaced_set": 1499,
+     "lead_ref": {
+      "centroid_lat": -35.707,
+      "centroid_lon": 92.632,
+      "area_km2": 2396.2,
+      "posterior_mass": 0.17212,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "lead_new": {
+      "centroid_lat": -35.695,
+      "centroid_lon": 92.624,
+      "area_km2": 2578.5,
+      "posterior_mass": 0.17848,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 7
+    },
+    "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+     [
+      44972.0,
+      2762.0,
+      1.0
+     ],
+     [
+      1786.0,
+      50941.0,
+      1327.0
+     ],
+     [
+      0.0,
+      625.0,
+      10833.0
+     ]
+    ],
+    "cells_changing_class": 6493,
+    "cells_in_set_\u00b140NM": 113142,
+    "frac_cells_changing_class": 0.0574,
+    "area_frac_by_class_ref": [
+     0.4215,
+     0.4773,
+     0.1012
+    ],
+    "area_frac_by_class_new": [
+     0.4129,
+     0.4797,
+     0.1074
+    ],
+    "mean_p90_ref_new": [
+     7.477,
+     7.62
+    ],
+    "mean_tri_ref_new": [
+     15.85,
+     16.289
+    ]
+   },
+   "GA native, physical spacing (~122 m), 3x3": {
+    "label": "",
+    "B": {
+     "rem_mass_ref": 0.25508,
+     "rem_mass_new": 0.26634,
+     "TV": 0.0516,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1263,
+     "top1pct_retained_count": 0.8233,
+     "top1pct_area_ref_km2": 1530.3,
+     "top1pct_retained_area": 0.8209,
+     "top1pct_ref_cells_in_replaced_set": 1372,
+     "lead_ref": {
+      "centroid_lat": -37.74,
+      "centroid_lon": 88.53,
+      "area_km2": 1554.0,
+      "posterior_mass": 0.05356,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "lead_new": {
+      "centroid_lat": -37.771,
+      "centroid_lon": 88.522,
+      "area_km2": 2099.0,
+      "posterior_mass": 0.07397,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 8
+    },
+    "C": {
+     "rem_mass_ref": 0.27571,
+     "rem_mass_new": 0.28919,
+     "TV": 0.0563,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1414,
+     "top1pct_retained_count": 0.9218,
+     "top1pct_area_ref_km2": 1530.8,
+     "top1pct_retained_area": 0.9206,
+     "top1pct_ref_cells_in_replaced_set": 1499,
+     "lead_ref": {
+      "centroid_lat": -35.707,
+      "centroid_lon": 92.632,
+      "area_km2": 2396.2,
+      "posterior_mass": 0.17212,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "lead_new": {
+      "centroid_lat": -35.687,
+      "centroid_lon": 92.618,
+      "area_km2": 2519.6,
+      "posterior_mass": 0.17775,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 7
+    },
+    "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+     [
+      37842.0,
+      9887.0,
+      7.0
+     ],
+     [
+      1010.0,
+      45555.0,
+      7489.0
+     ],
+     [
+      3.0,
+      303.0,
+      11153.0
+     ]
+    ],
+    "cells_changing_class": 18705,
+    "cells_in_set_\u00b140NM": 113142,
+    "frac_cells_changing_class": 0.1653,
+    "area_frac_by_class_ref": [
+     0.4215,
+     0.4773,
+     0.1012
+    ],
+    "area_frac_by_class_new": [
+     0.3431,
+     0.4922,
+     0.1647
+    ],
+    "mean_p90_ref_new": [
+     7.477,
+     8.97
+    ],
+    "mean_tri_ref_new": [
+     15.85,
+     10.651
+    ]
+   },
+   "GA native, NOMINAL 150 m spacing (uncorrected)": {
+    "label": "",
+    "B": {
+     "rem_mass_ref": 0.25508,
+     "rem_mass_new": 0.24368,
+     "TV": 0.03837,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1309,
+     "top1pct_retained_count": 0.8533,
+     "top1pct_area_ref_km2": 1530.3,
+     "top1pct_retained_area": 0.8608,
+     "top1pct_ref_cells_in_replaced_set": 1372,
+     "lead_ref": {
+      "centroid_lat": -37.74,
+      "centroid_lon": 88.53,
+      "area_km2": 1554.0,
+      "posterior_mass": 0.05356,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "lead_new": {
+      "centroid_lat": -37.74,
+      "centroid_lon": 88.545,
+      "area_km2": 1458.1,
+      "posterior_mass": 0.0517,
+      "pocket_type": "terrain_shadowed_searched"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 8
+    },
+    "C": {
+     "rem_mass_ref": 0.27571,
+     "rem_mass_new": 0.26301,
+     "TV": 0.04414,
+     "top1pct_cells_ref": 1534,
+     "top1pct_cells_kept": 1456,
+     "top1pct_retained_count": 0.9492,
+     "top1pct_area_ref_km2": 1530.8,
+     "top1pct_retained_area": 0.9487,
+     "top1pct_ref_cells_in_replaced_set": 1499,
+     "lead_ref": {
+      "centroid_lat": -35.707,
+      "centroid_lon": 92.632,
+      "area_km2": 2396.2,
+      "posterior_mass": 0.17212,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "lead_new": {
+      "centroid_lat": -35.709,
+      "centroid_lon": 92.635,
+      "area_km2": 2345.8,
+      "posterior_mass": 0.17661,
+      "pocket_type": "mixed_edge_or_shadow"
+     },
+     "top10_pockets_matched_by_centroid(<0.1deg)": 8
+    },
+    "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+     [
+      45165.0,
+      2567.0,
+      3.0
+     ],
+     [
+      5184.0,
+      47223.0,
+      1646.0
+     ],
+     [
+      11.0,
+      1510.0,
+      9938.0
+     ]
+    ],
+    "cells_changing_class": 10920,
+    "cells_in_set_\u00b140NM": 113142,
+    "frac_cells_changing_class": 0.0965,
+    "area_frac_by_class_ref": [
+     0.4215,
+     0.4773,
+     0.1012
+    ],
+    "area_frac_by_class_new": [
+     0.4447,
+     0.453,
+     0.1023
+    ],
+    "mean_p90_ref_new": [
+     7.477,
+     7.327
+    ],
+    "mean_tri_ref_new": [
+     15.85,
+     10.651
+    ]
+   }
+  }
+ },
+ "scale_contrast_on_S": {
+  "200 m bilinear offset: slope+TRI": {
+   "label": "",
+   "B": {
+    "rem_mass_ref": 0.26634,
+    "rem_mass_new": 0.25975,
+    "TV": 0.03973,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1345,
+    "top1pct_retained_count": 0.8768,
+    "top1pct_area_ref_km2": 1530.0,
+    "top1pct_retained_area": 0.878,
+    "top1pct_ref_cells_in_replaced_set": 1412,
+    "lead_ref": {
+     "centroid_lat": -37.771,
+     "centroid_lon": 88.522,
+     "area_km2": 2099.0,
+     "posterior_mass": 0.07397,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "lead_new": {
+     "centroid_lat": -37.757,
+     "centroid_lon": 88.539,
+     "area_km2": 1850.0,
+     "posterior_mass": 0.06317,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 8
+   },
+   "C": {
+    "rem_mass_ref": 0.28919,
+    "rem_mass_new": 0.28122,
+    "TV": 0.04239,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1447,
+    "top1pct_retained_count": 0.9433,
+    "top1pct_area_ref_km2": 1530.1,
+    "top1pct_retained_area": 0.9428,
+    "top1pct_ref_cells_in_replaced_set": 1511,
+    "lead_ref": {
+     "centroid_lat": -35.687,
+     "centroid_lon": 92.618,
+     "area_km2": 2519.6,
+     "posterior_mass": 0.17775,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "lead_new": {
+     "centroid_lat": -35.705,
+     "centroid_lon": 92.631,
+     "area_km2": 2428.4,
+     "posterior_mass": 0.17108,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 8
+   },
+   "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+    [
+     38502.0,
+     353.0,
+     0.0
+    ],
+    [
+     7780.0,
+     47893.0,
+     71.0
+    ],
+    [
+     0.0,
+     6441.0,
+     12208.0
+    ]
+   ],
+   "cells_changing_class": 14664,
+   "cells_in_set_\u00b140NM": 113142,
+   "frac_cells_changing_class": 0.1296,
+   "area_frac_by_class_ref": [
+    0.3431,
+    0.4922,
+    0.1647
+   ],
+   "area_frac_by_class_new": [
+    0.4087,
+    0.4829,
+    0.1084
+   ],
+   "mean_p90_ref_new": [
+    8.97,
+    7.672
+   ],
+   "mean_tri_ref_new": [
+    10.651,
+    16.729
+   ]
+  },
+  "2-interval offset: slope+TRI": {
+   "label": "",
+   "B": {
+    "rem_mass_ref": 0.26634,
+    "rem_mass_new": 0.26247,
+    "TV": 0.04571,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1311,
+    "top1pct_retained_count": 0.8546,
+    "top1pct_area_ref_km2": 1530.0,
+    "top1pct_retained_area": 0.8556,
+    "top1pct_ref_cells_in_replaced_set": 1412,
+    "lead_ref": {
+     "centroid_lat": -37.771,
+     "centroid_lon": 88.522,
+     "area_km2": 2099.0,
+     "posterior_mass": 0.07397,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "lead_new": {
+     "centroid_lat": -37.76,
+     "centroid_lon": 88.537,
+     "area_km2": 1849.9,
+     "posterior_mass": 0.06201,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 8
+   },
+   "C": {
+    "rem_mass_ref": 0.28919,
+    "rem_mass_new": 0.2847,
+    "TV": 0.04906,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1431,
+    "top1pct_retained_count": 0.9329,
+    "top1pct_area_ref_km2": 1530.1,
+    "top1pct_retained_area": 0.9316,
+    "top1pct_ref_cells_in_replaced_set": 1511,
+    "lead_ref": {
+     "centroid_lat": -35.687,
+     "centroid_lon": 92.618,
+     "area_km2": 2519.6,
+     "posterior_mass": 0.17775,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "lead_new": {
+     "centroid_lat": -35.704,
+     "centroid_lon": 92.63,
+     "area_km2": 2488.7,
+     "posterior_mass": 0.1706,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 8
+   },
+   "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+    [
+     38411.0,
+     444.0,
+     0.0
+    ],
+    [
+     10034.0,
+     45620.0,
+     90.0
+    ],
+    [
+     0.0,
+     7894.0,
+     10755.0
+    ]
+   ],
+   "cells_changing_class": 18475,
+   "cells_in_set_\u00b140NM": 113142,
+   "frac_cells_changing_class": 0.1633,
+   "area_frac_by_class_ref": [
+    0.3431,
+    0.4922,
+    0.1647
+   ],
+   "area_frac_by_class_new": [
+    0.4278,
+    0.4765,
+    0.0958
+   ],
+   "mean_p90_ref_new": [
+    8.97,
+    7.357
+   ],
+   "mean_tri_ref_new": [
+    10.651,
+    20.351
+   ]
+  },
+  "diag slope only (200 m slope, 1-int TRI)": {
+   "label": "",
+   "B": {
+    "rem_mass_ref": 0.26634,
+    "rem_mass_new": 0.24697,
+    "TV": 0.04978,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1309,
+    "top1pct_retained_count": 0.8533,
+    "top1pct_area_ref_km2": 1530.0,
+    "top1pct_retained_area": 0.8531,
+    "top1pct_ref_cells_in_replaced_set": 1412,
+    "lead_ref": {
+     "centroid_lat": -37.771,
+     "centroid_lon": 88.522,
+     "area_km2": 2099.0,
+     "posterior_mass": 0.07397,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "lead_new": {
+     "centroid_lat": -37.76,
+     "centroid_lon": 88.53,
+     "area_km2": 1689.5,
+     "posterior_mass": 0.06019,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 8
+   },
+   "C": {
+    "rem_mass_ref": 0.28919,
+    "rem_mass_new": 0.26609,
+    "TV": 0.05394,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1429,
+    "top1pct_retained_count": 0.9316,
+    "top1pct_area_ref_km2": 1530.1,
+    "top1pct_retained_area": 0.9309,
+    "top1pct_ref_cells_in_replaced_set": 1511,
+    "lead_ref": {
+     "centroid_lat": -35.687,
+     "centroid_lon": 92.618,
+     "area_km2": 2519.6,
+     "posterior_mass": 0.17775,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "lead_new": {
+     "centroid_lat": -35.708,
+     "centroid_lon": 92.635,
+     "area_km2": 2347.9,
+     "posterior_mass": 0.17587,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 8
+   },
+   "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+    [
+     38502.0,
+     353.0,
+     0.0
+    ],
+    [
+     7780.0,
+     47893.0,
+     71.0
+    ],
+    [
+     0.0,
+     6441.0,
+     12208.0
+    ]
+   ],
+   "cells_changing_class": 14664,
+   "cells_in_set_\u00b140NM": 113142,
+   "frac_cells_changing_class": 0.1296,
+   "area_frac_by_class_ref": [
+    0.3431,
+    0.4922,
+    0.1647
+   ],
+   "area_frac_by_class_new": [
+    0.4087,
+    0.4829,
+    0.1084
+   ],
+   "mean_p90_ref_new": [
+    8.97,
+    7.672
+   ],
+   "mean_tri_ref_new": [
+    10.651,
+    10.651
+   ]
+  },
+  "diag slope only (2-int slope, 1-int TRI)": {
+   "label": "",
+   "B": {
+    "rem_mass_ref": 0.26634,
+    "rem_mass_new": 0.24287,
+    "TV": 0.06121,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1259,
+    "top1pct_retained_count": 0.8207,
+    "top1pct_area_ref_km2": 1530.0,
+    "top1pct_retained_area": 0.8224,
+    "top1pct_ref_cells_in_replaced_set": 1412,
+    "lead_ref": {
+     "centroid_lat": -37.771,
+     "centroid_lon": 88.522,
+     "area_km2": 2099.0,
+     "posterior_mass": 0.07397,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "lead_new": {
+     "centroid_lat": -37.816,
+     "centroid_lon": 88.392,
+     "area_km2": 998.3,
+     "posterior_mass": 0.03622,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 5
+   },
+   "C": {
+    "rem_mass_ref": 0.28919,
+    "rem_mass_new": 0.26086,
+    "TV": 0.06713,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1393,
+    "top1pct_retained_count": 0.9081,
+    "top1pct_area_ref_km2": 1530.1,
+    "top1pct_retained_area": 0.9099,
+    "top1pct_ref_cells_in_replaced_set": 1511,
+    "lead_ref": {
+     "centroid_lat": -35.687,
+     "centroid_lon": 92.618,
+     "area_km2": 2519.6,
+     "posterior_mass": 0.17775,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "lead_new": {
+     "centroid_lat": -35.71,
+     "centroid_lon": 92.636,
+     "area_km2": 2328.7,
+     "posterior_mass": 0.17664,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 5
+   },
+   "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+    [
+     38411.0,
+     444.0,
+     0.0
+    ],
+    [
+     10034.0,
+     45620.0,
+     90.0
+    ],
+    [
+     0.0,
+     7894.0,
+     10755.0
+    ]
+   ],
+   "cells_changing_class": 18475,
+   "cells_in_set_\u00b140NM": 113142,
+   "frac_cells_changing_class": 0.1633,
+   "area_frac_by_class_ref": [
+    0.3431,
+    0.4922,
+    0.1647
+   ],
+   "area_frac_by_class_new": [
+    0.4278,
+    0.4765,
+    0.0958
+   ],
+   "mean_p90_ref_new": [
+    8.97,
+    7.357
+   ],
+   "mean_tri_ref_new": [
+    10.651,
+    10.651
+   ]
+  },
+  "diag raw TRI only (1-int slope, 200 m TRI)": {
+   "label": "",
+   "B": {
+    "rem_mass_ref": 0.26634,
+    "rem_mass_new": 0.27772,
+    "TV": 0.02319,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1506,
+    "top1pct_retained_count": 0.9817,
+    "top1pct_area_ref_km2": 1530.0,
+    "top1pct_retained_area": 0.9777,
+    "top1pct_ref_cells_in_replaced_set": 1412,
+    "lead_ref": {
+     "centroid_lat": -37.771,
+     "centroid_lon": 88.522,
+     "area_km2": 2099.0,
+     "posterior_mass": 0.07397,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "lead_new": {
+     "centroid_lat": -37.775,
+     "centroid_lon": 88.519,
+     "area_km2": 2149.7,
+     "posterior_mass": 0.07364,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 10
+   },
+   "C": {
+    "rem_mass_ref": 0.28919,
+    "rem_mass_new": 0.30254,
+    "TV": 0.0263,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1515,
+    "top1pct_retained_count": 0.9876,
+    "top1pct_area_ref_km2": 1530.1,
+    "top1pct_retained_area": 0.9862,
+    "top1pct_ref_cells_in_replaced_set": 1511,
+    "lead_ref": {
+     "centroid_lat": -35.687,
+     "centroid_lon": 92.618,
+     "area_km2": 2519.6,
+     "posterior_mass": 0.17775,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "lead_new": {
+     "centroid_lat": -35.684,
+     "centroid_lon": 92.614,
+     "area_km2": 2610.1,
+     "posterior_mass": 0.17462,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 10
+   },
+   "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+    [
+     38855.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     55744.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     18649.0
+    ]
+   ],
+   "cells_changing_class": 0,
+   "cells_in_set_\u00b140NM": 113142,
+   "frac_cells_changing_class": 0.0,
+   "area_frac_by_class_ref": [
+    0.3431,
+    0.4922,
+    0.1647
+   ],
+   "area_frac_by_class_new": [
+    0.3431,
+    0.4922,
+    0.1647
+   ],
+   "mean_p90_ref_new": [
+    8.97,
+    8.97
+   ],
+   "mean_tri_ref_new": [
+    10.651,
+    16.729
+   ]
+  },
+  "diag raw TRI only (1-int slope, 2-int TRI)": {
+   "label": "",
+   "B": {
+    "rem_mass_ref": 0.26634,
+    "rem_mass_new": 0.28341,
+    "TV": 0.03414,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1485,
+    "top1pct_retained_count": 0.9681,
+    "top1pct_area_ref_km2": 1530.0,
+    "top1pct_retained_area": 0.9674,
+    "top1pct_ref_cells_in_replaced_set": 1412,
+    "lead_ref": {
+     "centroid_lat": -37.771,
+     "centroid_lon": 88.522,
+     "area_km2": 2099.0,
+     "posterior_mass": 0.07397,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "lead_new": {
+     "centroid_lat": -37.774,
+     "centroid_lon": 88.525,
+     "area_km2": 2219.2,
+     "posterior_mass": 0.07477,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 10
+   },
+   "C": {
+    "rem_mass_ref": 0.28919,
+    "rem_mass_new": 0.30967,
+    "TV": 0.03948,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1500,
+    "top1pct_retained_count": 0.9778,
+    "top1pct_area_ref_km2": 1530.1,
+    "top1pct_retained_area": 0.9777,
+    "top1pct_ref_cells_in_replaced_set": 1511,
+    "lead_ref": {
+     "centroid_lat": -35.687,
+     "centroid_lon": 92.618,
+     "area_km2": 2519.6,
+     "posterior_mass": 0.17775,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "lead_new": {
+     "centroid_lat": -35.682,
+     "centroid_lon": 92.613,
+     "area_km2": 2650.4,
+     "posterior_mass": 0.17311,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 10
+   },
+   "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+    [
+     38855.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     55744.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     18649.0
+    ]
+   ],
+   "cells_changing_class": 0,
+   "cells_in_set_\u00b140NM": 113142,
+   "frac_cells_changing_class": 0.0,
+   "area_frac_by_class_ref": [
+    0.3431,
+    0.4922,
+    0.1647
+   ],
+   "area_frac_by_class_new": [
+    0.3431,
+    0.4922,
+    0.1647
+   ],
+   "mean_p90_ref_new": [
+    8.97,
+    8.97
+   ],
+   "mean_tri_ref_new": [
+    10.651,
+    20.351
+   ]
+  },
+  "smoothed 1-interval": {
+   "label": "",
+   "B": {
+    "rem_mass_ref": 0.26634,
+    "rem_mass_new": 0.25114,
+    "TV": 0.03501,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1383,
+    "top1pct_retained_count": 0.9016,
+    "top1pct_area_ref_km2": 1530.0,
+    "top1pct_retained_area": 0.9023,
+    "top1pct_ref_cells_in_replaced_set": 1412,
+    "lead_ref": {
+     "centroid_lat": -37.771,
+     "centroid_lon": 88.522,
+     "area_km2": 2099.0,
+     "posterior_mass": 0.07397,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "lead_new": {
+     "centroid_lat": -37.758,
+     "centroid_lon": 88.537,
+     "area_km2": 1814.8,
+     "posterior_mass": 0.06491,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 9
+   },
+   "C": {
+    "rem_mass_ref": 0.28919,
+    "rem_mass_new": 0.27061,
+    "TV": 0.03945,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1461,
+    "top1pct_retained_count": 0.9524,
+    "top1pct_area_ref_km2": 1530.1,
+    "top1pct_retained_area": 0.952,
+    "top1pct_ref_cells_in_replaced_set": 1511,
+    "lead_ref": {
+     "centroid_lat": -35.687,
+     "centroid_lon": 92.618,
+     "area_km2": 2519.6,
+     "posterior_mass": 0.17775,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "lead_new": {
+     "centroid_lat": -35.706,
+     "centroid_lon": 92.636,
+     "area_km2": 2253.6,
+     "posterior_mass": 0.17199,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 9
+   },
+   "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+    [
+     38630.0,
+     225.0,
+     0.0
+    ],
+    [
+     4907.0,
+     50786.0,
+     51.0
+    ],
+    [
+     0.0,
+     4370.0,
+     14279.0
+    ]
+   ],
+   "cells_changing_class": 9556,
+   "cells_in_set_\u00b140NM": 113142,
+   "frac_cells_changing_class": 0.0845,
+   "area_frac_by_class_ref": [
+    0.3431,
+    0.4922,
+    0.1647
+   ],
+   "area_frac_by_class_new": [
+    0.3844,
+    0.489,
+    0.1265
+   ],
+   "mean_p90_ref_new": [
+    8.97,
+    8.109
+   ],
+   "mean_tri_ref_new": [
+    10.651,
+    9.429
+   ]
+  },
+  "SMOOTHED ref: 200 m slope+TRI": {
+   "label": "",
+   "B": {
+    "rem_mass_ref": 0.25114,
+    "rem_mass_new": 0.2513,
+    "TV": 0.02686,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1393,
+    "top1pct_retained_count": 0.9081,
+    "top1pct_area_ref_km2": 1530.2,
+    "top1pct_retained_area": 0.908,
+    "top1pct_ref_cells_in_replaced_set": 1391,
+    "lead_ref": {
+     "centroid_lat": -37.758,
+     "centroid_lon": 88.537,
+     "area_km2": 1814.8,
+     "posterior_mass": 0.06491,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "lead_new": {
+     "centroid_lat": -37.745,
+     "centroid_lon": 88.526,
+     "area_km2": 1538.2,
+     "posterior_mass": 0.05321,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 9
+   },
+   "C": {
+    "rem_mass_ref": 0.27061,
+    "rem_mass_new": 0.27078,
+    "TV": 0.02919,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1471,
+    "top1pct_retained_count": 0.9589,
+    "top1pct_area_ref_km2": 1530.9,
+    "top1pct_retained_area": 0.9579,
+    "top1pct_ref_cells_in_replaced_set": 1499,
+    "lead_ref": {
+     "centroid_lat": -35.706,
+     "centroid_lon": 92.636,
+     "area_km2": 2253.6,
+     "posterior_mass": 0.17199,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "lead_new": {
+     "centroid_lat": -35.709,
+     "centroid_lon": 92.633,
+     "area_km2": 2416.1,
+     "posterior_mass": 0.17378,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 7
+   },
+   "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+    [
+     43265.0,
+     272.0,
+     0.0
+    ],
+    [
+     6297.0,
+     49050.0,
+     35.0
+    ],
+    [
+     0.0,
+     4016.0,
+     10313.0
+    ]
+   ],
+   "cells_changing_class": 10639,
+   "cells_in_set_\u00b140NM": 113142,
+   "frac_cells_changing_class": 0.094,
+   "area_frac_by_class_ref": [
+    0.3844,
+    0.489,
+    0.1265
+   ],
+   "area_frac_by_class_new": [
+    0.4376,
+    0.471,
+    0.0914
+   ],
+   "mean_p90_ref_new": [
+    8.109,
+    7.232
+   ],
+   "mean_tri_ref_new": [
+    9.429,
+    15.401
+   ]
+  },
+  "SMOOTHED ref: 2-int slope+TRI": {
+   "label": "",
+   "B": {
+    "rem_mass_ref": 0.25114,
+    "rem_mass_new": 0.25467,
+    "TV": 0.03795,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1363,
+    "top1pct_retained_count": 0.8885,
+    "top1pct_area_ref_km2": 1530.2,
+    "top1pct_retained_area": 0.8895,
+    "top1pct_ref_cells_in_replaced_set": 1391,
+    "lead_ref": {
+     "centroid_lat": -37.758,
+     "centroid_lon": 88.537,
+     "area_km2": 1814.8,
+     "posterior_mass": 0.06491,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "lead_new": {
+     "centroid_lat": -37.75,
+     "centroid_lon": 88.515,
+     "area_km2": 1501.9,
+     "posterior_mass": 0.05106,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 9
+   },
+   "C": {
+    "rem_mass_ref": 0.27061,
+    "rem_mass_new": 0.27511,
+    "TV": 0.04247,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1455,
+    "top1pct_retained_count": 0.9485,
+    "top1pct_area_ref_km2": 1530.9,
+    "top1pct_retained_area": 0.9487,
+    "top1pct_ref_cells_in_replaced_set": 1499,
+    "lead_ref": {
+     "centroid_lat": -35.706,
+     "centroid_lon": 92.636,
+     "area_km2": 2253.6,
+     "posterior_mass": 0.17199,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "lead_new": {
+     "centroid_lat": -35.707,
+     "centroid_lon": 92.633,
+     "area_km2": 2489.5,
+     "posterior_mass": 0.17368,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 7
+   },
+   "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+    [
+     43181.0,
+     356.0,
+     0.0
+    ],
+    [
+     8323.0,
+     47015.0,
+     44.0
+    ],
+    [
+     0.0,
+     5020.0,
+     9309.0
+    ]
+   ],
+   "cells_changing_class": 13759,
+   "cells_in_set_\u00b140NM": 113142,
+   "frac_cells_changing_class": 0.1216,
+   "area_frac_by_class_ref": [
+    0.3844,
+    0.489,
+    0.1265
+   ],
+   "area_frac_by_class_new": [
+    0.4548,
+    0.4626,
+    0.0826
+   ],
+   "mean_p90_ref_new": [
+    8.109,
+    6.985
+   ],
+   "mean_tri_ref_new": [
+    9.429,
+    18.771
+   ]
+  },
+  "SMOOTHED ref: diag slope only (200 m)": {
+   "label": "",
+   "B": {
+    "rem_mass_ref": 0.25114,
+    "rem_mass_new": 0.23819,
+    "TV": 0.0363,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1363,
+    "top1pct_retained_count": 0.8885,
+    "top1pct_area_ref_km2": 1530.2,
+    "top1pct_retained_area": 0.8895,
+    "top1pct_ref_cells_in_replaced_set": 1391,
+    "lead_ref": {
+     "centroid_lat": -37.758,
+     "centroid_lon": 88.537,
+     "area_km2": 1814.8,
+     "posterior_mass": 0.06491,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "lead_new": {
+     "centroid_lat": -37.817,
+     "centroid_lon": 88.385,
+     "area_km2": 964.0,
+     "posterior_mass": 0.03525,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 6
+   },
+   "C": {
+    "rem_mass_ref": 0.27061,
+    "rem_mass_new": 0.25513,
+    "TV": 0.03964,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1444,
+    "top1pct_retained_count": 0.9413,
+    "top1pct_area_ref_km2": 1530.9,
+    "top1pct_retained_area": 0.9428,
+    "top1pct_ref_cells_in_replaced_set": 1499,
+    "lead_ref": {
+     "centroid_lat": -35.706,
+     "centroid_lon": 92.636,
+     "area_km2": 2253.6,
+     "posterior_mass": 0.17199,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "lead_new": {
+     "centroid_lat": -35.711,
+     "centroid_lon": 92.638,
+     "area_km2": 2290.5,
+     "posterior_mass": 0.17819,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 7
+   },
+   "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+    [
+     43265.0,
+     272.0,
+     0.0
+    ],
+    [
+     6297.0,
+     49050.0,
+     35.0
+    ],
+    [
+     0.0,
+     4016.0,
+     10313.0
+    ]
+   ],
+   "cells_changing_class": 10639,
+   "cells_in_set_\u00b140NM": 113142,
+   "frac_cells_changing_class": 0.094,
+   "area_frac_by_class_ref": [
+    0.3844,
+    0.489,
+    0.1265
+   ],
+   "area_frac_by_class_new": [
+    0.4376,
+    0.471,
+    0.0914
+   ],
+   "mean_p90_ref_new": [
+    8.109,
+    7.232
+   ],
+   "mean_tri_ref_new": [
+    9.429,
+    9.429
+   ]
+  },
+  "SMOOTHED ref: diag raw TRI only (200 m)": {
+   "label": "",
+   "B": {
+    "rem_mass_ref": 0.25114,
+    "rem_mass_new": 0.2633,
+    "TV": 0.02596,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1487,
+    "top1pct_retained_count": 0.9694,
+    "top1pct_area_ref_km2": 1530.2,
+    "top1pct_retained_area": 0.9719,
+    "top1pct_ref_cells_in_replaced_set": 1391,
+    "lead_ref": {
+     "centroid_lat": -37.758,
+     "centroid_lon": 88.537,
+     "area_km2": 1814.8,
+     "posterior_mass": 0.06491,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "lead_new": {
+     "centroid_lat": -37.761,
+     "centroid_lon": 88.533,
+     "area_km2": 1988.8,
+     "posterior_mass": 0.06817,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 10
+   },
+   "C": {
+    "rem_mass_ref": 0.27061,
+    "rem_mass_new": 0.28503,
+    "TV": 0.03008,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1509,
+    "top1pct_retained_count": 0.9837,
+    "top1pct_area_ref_km2": 1530.9,
+    "top1pct_retained_area": 0.9836,
+    "top1pct_ref_cells_in_replaced_set": 1499,
+    "lead_ref": {
+     "centroid_lat": -35.706,
+     "centroid_lon": 92.636,
+     "area_km2": 2253.6,
+     "posterior_mass": 0.17199,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "lead_new": {
+     "centroid_lat": -35.704,
+     "centroid_lon": 92.63,
+     "area_km2": 2384.2,
+     "posterior_mass": 0.16913,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 9
+   },
+   "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+    [
+     43537.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     55382.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     14329.0
+    ]
+   ],
+   "cells_changing_class": 0,
+   "cells_in_set_\u00b140NM": 113142,
+   "frac_cells_changing_class": 0.0,
+   "area_frac_by_class_ref": [
+    0.3844,
+    0.489,
+    0.1265
+   ],
+   "area_frac_by_class_new": [
+    0.3844,
+    0.489,
+    0.1265
+   ],
+   "mean_p90_ref_new": [
+    8.109,
+    8.109
+   ],
+   "mean_tri_ref_new": [
+    9.429,
+    15.401
+   ]
+  },
+  "resampling: GA on published lattice vs native 200 m offset (ref=native 200 m)": {
+   "label": "",
+   "B": {
+    "rem_mass_ref": 0.25975,
+    "rem_mass_new": 0.25811,
+    "TV": 0.01278,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1437,
+    "top1pct_retained_count": 0.9368,
+    "top1pct_area_ref_km2": 1530.3,
+    "top1pct_retained_area": 0.9387,
+    "top1pct_ref_cells_in_replaced_set": 1385,
+    "lead_ref": {
+     "centroid_lat": -37.757,
+     "centroid_lon": 88.539,
+     "area_km2": 1850.0,
+     "posterior_mass": 0.06317,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "lead_new": {
+     "centroid_lat": -37.763,
+     "centroid_lon": 88.532,
+     "area_km2": 1827.3,
+     "posterior_mass": 0.06264,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 9
+   },
+   "C": {
+    "rem_mass_ref": 0.28122,
+    "rem_mass_new": 0.27927,
+    "TV": 0.01447,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1501,
+    "top1pct_retained_count": 0.9785,
+    "top1pct_area_ref_km2": 1530.9,
+    "top1pct_retained_area": 0.9776,
+    "top1pct_ref_cells_in_replaced_set": 1499,
+    "lead_ref": {
+     "centroid_lat": -35.705,
+     "centroid_lon": 92.631,
+     "area_km2": 2428.4,
+     "posterior_mass": 0.17108,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "lead_new": {
+     "centroid_lat": -35.695,
+     "centroid_lon": 92.624,
+     "area_km2": 2578.5,
+     "posterior_mass": 0.17848,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 9
+   },
+   "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+    [
+     44673.0,
+     1609.0,
+     1.0
+    ],
+    [
+     2084.0,
+     51870.0,
+     732.0
+    ],
+    [
+     1.0,
+     850.0,
+     11428.0
+    ]
+   ],
+   "cells_changing_class": 5275,
+   "cells_in_set_\u00b140NM": 113142,
+   "frac_cells_changing_class": 0.0466,
+   "area_frac_by_class_ref": [
+    0.4087,
+    0.4829,
+    0.1084
+   ],
+   "area_frac_by_class_new": [
+    0.4129,
+    0.4797,
+    0.1074
+   ],
+   "mean_p90_ref_new": [
+    7.672,
+    7.62
+   ],
+   "mean_tri_ref_new": [
+    16.729,
+    16.289
+   ]
+  },
+  "resampling: GA on published lattice vs native 1-int (ref=native 1-int)": {
+   "label": "",
+   "B": {
+    "rem_mass_ref": 0.26634,
+    "rem_mass_new": 0.25811,
+    "TV": 0.04292,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1315,
+    "top1pct_retained_count": 0.8572,
+    "top1pct_area_ref_km2": 1530.0,
+    "top1pct_retained_area": 0.8556,
+    "top1pct_ref_cells_in_replaced_set": 1412,
+    "lead_ref": {
+     "centroid_lat": -37.771,
+     "centroid_lon": 88.522,
+     "area_km2": 2099.0,
+     "posterior_mass": 0.07397,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "lead_new": {
+     "centroid_lat": -37.763,
+     "centroid_lon": 88.532,
+     "area_km2": 1827.3,
+     "posterior_mass": 0.06264,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 9
+   },
+   "C": {
+    "rem_mass_ref": 0.28919,
+    "rem_mass_new": 0.27927,
+    "TV": 0.04655,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1438,
+    "top1pct_retained_count": 0.9374,
+    "top1pct_area_ref_km2": 1530.1,
+    "top1pct_retained_area": 0.9375,
+    "top1pct_ref_cells_in_replaced_set": 1511,
+    "lead_ref": {
+     "centroid_lat": -35.687,
+     "centroid_lon": 92.618,
+     "area_km2": 2519.6,
+     "posterior_mass": 0.17775,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "lead_new": {
+     "centroid_lat": -35.695,
+     "centroid_lon": 92.624,
+     "area_km2": 2578.5,
+     "posterior_mass": 0.17848,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 9
+   },
+   "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+    [
+     38222.0,
+     631.0,
+     2.0
+    ],
+    [
+     8535.0,
+     47023.0,
+     186.0
+    ],
+    [
+     1.0,
+     6675.0,
+     11973.0
+    ]
+   ],
+   "cells_changing_class": 16034,
+   "cells_in_set_\u00b140NM": 113142,
+   "frac_cells_changing_class": 0.1417,
+   "area_frac_by_class_ref": [
+    0.3431,
+    0.4922,
+    0.1647
+   ],
+   "area_frac_by_class_new": [
+    0.4129,
+    0.4797,
+    0.1074
+   ],
+   "mean_p90_ref_new": [
+    8.97,
+    7.62
+   ],
+   "mean_tri_ref_new": [
+    10.651,
+    16.289
+   ]
+  },
+  "published GMRT lattice vs native 1-int (ref=native 1-int)": {
+   "label": "",
+   "B": {
+    "rem_mass_ref": 0.26634,
+    "rem_mass_new": 0.25508,
+    "TV": 0.0516,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1263,
+    "top1pct_retained_count": 0.8233,
+    "top1pct_area_ref_km2": 1530.0,
+    "top1pct_retained_area": 0.8211,
+    "top1pct_ref_cells_in_replaced_set": 1412,
+    "lead_ref": {
+     "centroid_lat": -37.771,
+     "centroid_lon": 88.522,
+     "area_km2": 2099.0,
+     "posterior_mass": 0.07397,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "lead_new": {
+     "centroid_lat": -37.74,
+     "centroid_lon": 88.53,
+     "area_km2": 1554.0,
+     "posterior_mass": 0.05356,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 8
+   },
+   "C": {
+    "rem_mass_ref": 0.28919,
+    "rem_mass_new": 0.27571,
+    "TV": 0.0563,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1414,
+    "top1pct_retained_count": 0.9218,
+    "top1pct_area_ref_km2": 1530.1,
+    "top1pct_retained_area": 0.9211,
+    "top1pct_ref_cells_in_replaced_set": 1511,
+    "lead_ref": {
+     "centroid_lat": -35.687,
+     "centroid_lon": 92.618,
+     "area_km2": 2519.6,
+     "posterior_mass": 0.17775,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "lead_new": {
+     "centroid_lat": -35.707,
+     "centroid_lon": 92.632,
+     "area_km2": 2396.2,
+     "posterior_mass": 0.17212,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 7
+   },
+   "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+    [
+     37842.0,
+     1010.0,
+     3.0
+    ],
+    [
+     9887.0,
+     45555.0,
+     303.0
+    ],
+    [
+     7.0,
+     7489.0,
+     11153.0
+    ]
+   ],
+   "cells_changing_class": 18705,
+   "cells_in_set_\u00b140NM": 113142,
+   "frac_cells_changing_class": 0.1653,
+   "area_frac_by_class_ref": [
+    0.3431,
+    0.4922,
+    0.1647
+   ],
+   "area_frac_by_class_new": [
+    0.4215,
+    0.4773,
+    0.1012
+   ],
+   "mean_p90_ref_new": [
+    8.97,
+    7.477
+   ],
+   "mean_tri_ref_new": [
+    10.651,
+    15.85
+   ]
+  }
+ },
+ "wide_export": {
+  "valid cells small/wide": [
+   155005,
+   262115
+  ],
+  "valid \u00b140NM small/wide": [
+   135948,
+   173954
+  ],
+  "max |p90 wide-small| on small-valid": 13.0,
+  "cells p90 differ": 16685,
+  "cmp": {
+   "label": "",
+   "B": {
+    "rem_mass_ref": 0.25508,
+    "rem_mass_new": 0.24629,
+    "TV": 0.04717,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1494,
+    "top1pct_retained_count": 0.9739,
+    "top1pct_area_ref_km2": 1530.3,
+    "top1pct_retained_area": 0.9725,
+    "top1pct_ref_cells_in_replaced_set": 0,
+    "lead_ref": {
+     "centroid_lat": -37.74,
+     "centroid_lon": 88.53,
+     "area_km2": 1554.0,
+     "posterior_mass": 0.05356,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "lead_new": {
+     "centroid_lat": -37.739,
+     "centroid_lon": 88.531,
+     "area_km2": 1530.5,
+     "posterior_mass": 0.05493,
+     "pocket_type": "terrain_shadowed_searched"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 10
+   },
+   "C": {
+    "rem_mass_ref": 0.27571,
+    "rem_mass_new": 0.26758,
+    "TV": 0.04036,
+    "top1pct_cells_ref": 1534,
+    "top1pct_cells_kept": 1522,
+    "top1pct_retained_count": 0.9922,
+    "top1pct_area_ref_km2": 1530.8,
+    "top1pct_retained_area": 0.9921,
+    "top1pct_ref_cells_in_replaced_set": 3,
+    "lead_ref": {
+     "centroid_lat": -35.707,
+     "centroid_lon": 92.632,
+     "area_km2": 2396.2,
+     "posterior_mass": 0.17212,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "lead_new": {
+     "centroid_lat": -35.707,
+     "centroid_lon": 92.632,
+     "area_km2": 2401.2,
+     "posterior_mass": 0.17748,
+     "pocket_type": "mixed_edge_or_shadow"
+    },
+    "top10_pockets_matched_by_centroid(<0.1deg)": 10
+   },
+   "slope_class_area_km2 ref(rows)xnew(cols) in \u00b140NM": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     18730.0,
+     15927.0,
+     3299.0
+    ]
+   ],
+   "cells_changing_class": 34719,
+   "cells_in_set_\u00b140NM": 38006,
+   "frac_cells_changing_class": 0.9135,
+   "area_frac_by_class_ref": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "area_frac_by_class_new": [
+    0.4935,
+    0.4196,
+    0.0869
+   ],
+   "mean_p90_ref_new": [
+    NaN,
+    6.697
+   ],
+   "mean_tri_ref_new": [
+    NaN,
+    14.264
+   ]
+  }
+ },
+ "mask_export": {
+  "valid cells": 176347,
+  "slope samples mask/wide": [
+   4327450,
+   6649326
+  ],
+  "small-valid \u00b140NM cells with zero masked(high-res) samples": 17224,
+  "of": 135948,
+  "small-valid \u00b140NM cells fully high-res (mask n == wide n)": 112489,
+  "prior mass in small-valid cells w/o any high-res sample": 0.0393,
+  "B top1% cells w/o any high-res sample": 144,
+  "C top1% cells w/o any high-res sample": 4
+ }
+}

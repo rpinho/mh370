@@ -373,3 +373,41 @@ These failed the referee or are not MH370 studies. The reason is in the verdict 
 | proof336 | Do 336 Lean proofs compile under the pinned catalog? | All 336 current proofs compiled in Lean 4.36.0 from a clean clone, with 326 matching credited hashes and 10… | FAIL: NOT_MH370 | NOT_MH370 (claim HOLDS) | NONE |
 | reconcile | (none) Research log and handoff tooling. | (none) Running log mixing MH370 with non-MH370 topics (Tabby's Star, HIP 62207) and ~150 one-off ... | FAIL | HOLDS (for the WIND.md check; the rest has no claim) | WIDENS |
 | stack336 | Is the set of 54 AutoPrize statements certified in one Lean theorem? | A single Lean theorem names all 54 distinct statements and solutions (43 solutions keep recorded proof ... | FAIL | NOT_MH370 | NONE |
+
+## Audit of 15 December 2026 · PR #2
+
+These 31 retrospective checks are separate from the 296-study archive above. The first 28 were reviewed as a batch. The last three use independent reconstructions of additional findings. Revisions await final review. The folder status describes the scope of the result. A dead end can reproduce successfully. Hub lines refer to revision `7b0bba2`. Each linked README specifies which evidence the default replay rebuilds.
+
+| Folder | Status | Hub lines | Finding |
+|---|---|---|---|
+| [audit00last](audit00last/README.md) | Fragile | 72, 79 | Last-burst fits depend on the drag law |
+| [audit02steps](audit02steps/README.md) | Holds | 36, 66 | The 32.2°S single-station shadow depends on solver steps |
+| [audit03grid](audit03grid/README.md) | Holds | 23, 67 | A coarse search misses many synthetic arrivals |
+| [audit08stock](audit08stock/README.md) | Holds | 72, 78 | The fuel baseline changes which commands survive |
+| [audit14arc](audit14arc/README.md) | Holds | 78 | A small cross-track prior shift changes the leading cell |
+| [audit14fuel](audit14fuel/README.md) | Holds | 78, 79 | The delayed-turn map can stay stable while specific holds fail |
+| [audit14mass](audit14mass/README.md) | Holds | 78, 81 | Study 14 uses the full corridor for its quoted miss probabilities |
+| [audit14pixels](audit14pixels/README.md) | Holds | 78, 81 | A crop edge changes the rank of a delayed-turn cell |
+| [audit14speed](audit14speed/README.md) | Holds | 72, 78 | Changing the airspeed grid moves the immediate-turn leader |
+| [audit15climb](audit15climb/README.md) | Fragile | 74, 79 | A post-hold climb narrows the deficit in only one fuel model |
+| [audit15early](audit15early/README.md) | Holds | 79 | The fitted incoming segment misses two early timings |
+| [audit15image](audit15image/README.md) | Holds | 79 | The 15 m image match is a five-second integration artefact |
+| [audit15place](audit15place/README.md) | Holds | 79 | Nearby control locations can also pass the image screen |
+| [audit16call](audit16call/README.md) | Holds | 80 | Vertical speed changes what the first call rules out |
+| [audit18burst](audit18burst/README.md) | Fragile | 79, 80 | The earlier satellite records do not select a unique route |
+| [audit19seeds](audit19seeds/README.md) | Fragile | 37, 83 | Catalogue choice and particle seeds both change the win count |
+| [audit19wind](audit19wind/README.md) | Holds | 37, 83 | Direction averaging is step-sensitive in a fixed-speed drift control |
+| [auditfill](auditfill/README.md) | Holds | 104 | Wider tiles reduce the area assigned default terrain |
+| [auditgp](auditgp/README.md) | Dead end | 92 | Go Phoenix reports do not yet validate cross-sensor recovery |
+| [auditislands](auditislands/README.md) | Fragile | 117 | Reaggregating the archived island trials gives no gain in accurate recoveries |
+| [auditpaths](auditpaths/README.md) | Holds | 137 | A shallow box minimum is 14 km off the modeled path |
+| [auditphones](auditphones/README.md) | Holds | 53, 88 | Shorter distance does not guarantee higher modeled signal-to-noise |
+| [auditquake](auditquake/README.md) | Dead end | 137 | The December 2001 earthquake is a weak control for the 32.2°S path |
+| [auditregister](auditregister/README.md) | Holds | 37, 83 | One drift catalogue entry has no register match |
+| [auditridge](auditridge/README.md) | Holds | 137 | Curtin’s ridge comparison has the opposite sign |
+| [auditstrips](auditstrips/README.md) | Dead end | 92 | Two Go Phoenix reports share background imagery |
+| [auditterrain](auditterrain/README.md) | Holds | 36, 66, 104 | Seven labeled terrain tiles match GMRT exactly |
+| [auditwreck](auditwreck/README.md) | Dead end | 92 | Known wrecks failed the cross-sensor registration test |
+| [auditranks](auditranks/README.md) | Holds | 104 | A · The residual-map leader depends on how regions are defined |
+| [auditobjects](auditobjects/README.md) | Holds | 104 | B · The March satellite objects cannot calibrate the image floor |
+| [auditscale](auditscale/README.md) | Holds | 104 | C · Terrain scale changes local rankings and calibration depends on the null model |

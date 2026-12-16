@@ -1,12 +1,12 @@
-# Wider terrain inputs reduce imputation without changing the leading regions
+# Wider tiles reduce the area assigned default terrain
 
 **Holds** · 15 December 2026 · Hub README lines 104 at `7b0bba2`
 
-Default terrain falls from 21.97% to 0.28% of the ±40 NM band when filling only missing cells. About 37,955 km² gain values. Models B and C retain 98.70% and 100% of their highest-density percentile respectively. Total variation is 4.55% and 3.82%. A grid value can include interpolated relief.
+Wider tiles fill about 37,955 km². Terrain assigned by default falls from 21.97% to 0.28% of the ±40 NM area. This measures missing grid values. Some added relief is interpolated and unsearched cells keep survival one regardless of terrain. The shipped area replay does not establish ranking retention.
 
 ## Evidence and limits
 
-area.py recomputes the area from the derived terrain classes and checks saved posterior tables. To rerun the actual spatial models supply the original residual archive data directory as the only argument to replay.sh, with the auditterrain sibling present. The original restricted track inputs and their footprint are excluded. The default replay checks the summary level only. The underlying run held priors, search masks and detection settings fixed.
+The separate restricted-input run recorded 98.70% (B) and 100% (C) retention among the top 1% of positive-density cells in ±40 NM. Its posterior share in searched cells with default terrain fell from 12.14% to 0.22% (B) and 9.79% to 0.24% (C). These are unverified summaries in residual.csv and pockets.csv. area.py checks area and table consistency only. Missing tracks and footprints prevent a public replay of those posterior figures or a searched-only area calculation. The optional replay.sh argument is the original model data directory and requires the auditterrain sibling.
 
 ## What would change this conclusion
 
@@ -14,13 +14,13 @@ Independent survey support that changes the high-density cells, or accepted pass
 
 ## Replay
 
-Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before regenerating results. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
+Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before running and rechecks that inventory afterwards. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
 
-Python with NumPy, SciPy, pyproj, Pillow, Shapely, Matplotlib and xarray. Depth reading uses netCDF4 and the residual grid uses rasterio.
+The area replay needs Python, NumPy, pyproj and rasterio. Full modelling also uses SciPy and Shapely.
 
 ## Clean replay
 
-Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. This result covers the replay scope above. Independent review is pending.
+Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. This result covers the replay scope above. The blind review requested a correction to the scope or interpretation. This revision incorporates it and awaits final review.
 
 ## Sources
 

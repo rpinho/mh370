@@ -2,7 +2,7 @@
 
 **Holds** · 15 December 2026 · Hub README lines 78, 79 at `7b0bba2`
 
-Study 14 assigns equal delay weight from zero to 35 minutes. With the stock aligned to 18:25, the three released Study 15 holds run out about 35.7 minutes before the working power-loss time. A stable latitude ranking alone does not establish hold feasibility.
+Under the revised stock the zero-loiter 37–38°S share rises from 69.26% to 96.5%. The delay-allowed share moves only from 60.3% to 61.4% because the delay rule weights 0–35 minutes equally and omits the fuel cost of holding. All three published Study 15 holds run dry about 35.7 minutes early using Study 08 burn. They were tuned to the old stock. The bound here covers FL320–338 only.
 
 ## Evidence and limits
 
@@ -14,13 +14,13 @@ A documented alternative fuel ledger or a dynamically feasible delay that meets 
 
 ## Replay
 
-Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before regenerating results. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
+Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before running and rechecks that inventory afterwards. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
 
 Python 3.12 with NumPy and SciPy. Geometry and plotting scripts can also use pyproj and Matplotlib.
 
 ## Clean replay
 
-Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. The run also reported 10 successful file checksum checks. This result covers the replay scope above. Independent review is pending.
+Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. The run also reported 10 successful file checksum checks. This result covers the replay scope above. The blind review upheld the scoped result. Revised wording awaits final review.
 
 ## Sources
 

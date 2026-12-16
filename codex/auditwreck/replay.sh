@@ -8,3 +8,5 @@ py=${PYTHON:-python3}
 "$py" score.py
 shasum -a 256 -c scoring.sha256
 "$py" check.py
+
+shasum -a 256 -c inputs.sha256 >/dev/null

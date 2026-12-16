@@ -2,7 +2,7 @@
 
 **Dead end** · 15 December 2026 · Hub README lines 92 at `7b0bba2`
 
-The GP-020 and GP-021 line 17S overview backgrounds shift by 92 and 93 rows on the two sides. Count the background once. Recovery of relative overlap does not place the two features reliably on the public mosaic.
+Saved matches for GP-020 and GP-021 on line 17S show −92 and −93 row background shifts across three smoothing scales. Count the overlap once. The operator images on pages 41 and 44 are absent, so the shifts cannot be recomputed here. At roughly 3 m pitch, 92 rows means about 276 m, still unreconciled with about 376 m along line. Absolute placement remains unresolved.
 
 ## Evidence and limits
 
@@ -14,13 +14,13 @@ Native line coordinates, independently tied landmarks or a verified repeat from 
 
 ## Replay
 
-Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before regenerating results. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
+Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before running and rechecks that inventory afterwards. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
 
 Python 3.12 with NumPy and SciPy. Geometry and plotting scripts can also use pyproj and Matplotlib. Image processing also uses Pillow, PyMuPDF and rasterio.
 
 ## Clean replay
 
-Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. The run also reported 10 successful file checksum checks. This result covers the replay scope above. Independent review is pending.
+Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. The run also reported 10 successful file checksum checks. This result covers the replay scope above. The blind review upheld the scoped result. Revised wording awaits final review.
 
 ## Sources
 

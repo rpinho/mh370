@@ -2,11 +2,11 @@
 
 **Holds** · 15 December 2026 · Hub README lines 36, 66, 104 at `7b0bba2`
 
-All 3,938,081 finite depths and 10,037 missing values match seven crops from Study 04. The seven decoded float32 array hashes agree, with just 156 exact finite matches shifting either way one column. Grid spacing is about 191–207 m. This removes the claimed independent source check. It cannot establish the original delivery service or survey mix. Correcting the TIFF corner-to-center offset lowers RMS elevation difference from 12.71 to 10.27 m on 194,836 common pixels. The 2018 inner band has 437 of 441 points inside traced shading versus 441 in the broad outline. The four differences are within 310 m of the edge.
+All 3,938,081 finite depths and 10,037 missing values match seven Study 04 GMRT crops. This rules out independent validation by those arrays, while the delivery route and survey mix remain unknown. On 194,836 common pixels the RMS is 12.71 m with corner sampling, 10.27 m with half a pixel on both axes, and 3.43 m with half a pixel in latitude only. The best tested shift (+0.05 x, +0.50 y) gives 3.35 m. The comparison cannot assign the longitude error to either grid.
 
 ## Evidence and limits
 
-identity.py verifies all 14 source file hashes and uses metadata to set crop columns. bathy.py uses the high grid from sibling audit02steps. compare.py compares point membership with traced progress and the original outline. The tile identity concerns relief only. Native search-sonar acceptance remains unknown. See identity.csv, alignment.csv and groups.csv.
+identity.py verifies all 14 source file hashes and uses metadata to set crop columns. bathy.py uses the high grid from sibling audit02steps. compare.py compares point membership with traced progress and the original outline. The tile identity concerns relief only. Native search-sonar acceptance remains unknown. See identity.csv, alignment.csv and groups.csv. bathy.py prints the two-axis scan separately from alignment.csv, which contains only equal-axis offsets. The native lattice spans about 191–206 m. Traced 2018 shading contains 437 of 441 inner-band points versus 441 in the broad outline. The four differences are within 310 m of the boundary.
 
 ## What would change this conclusion
 
@@ -14,13 +14,13 @@ A documented independently sourced relief layer, and direct operator records for
 
 ## Replay
 
-Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before regenerating results. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
+Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before running and rechecks that inventory afterwards. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
 
 Python with NumPy, SciPy, pyproj, Pillow, Shapely, Matplotlib and xarray. Depth reading uses netCDF4 and the residual grid uses rasterio.
 
 ## Clean replay
 
-Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. This result covers the replay scope above. Independent review is pending.
+Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. This result covers the replay scope above. The blind review requested a correction to the scope or interpretation. This revision incorporates it and awaits final review.
 
 ## Sources
 

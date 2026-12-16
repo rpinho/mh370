@@ -2,7 +2,7 @@
 
 **Holds** · 15 December 2026 · Hub README lines 137 at `7b0bba2`
 
-In the 32.2°S HA08S case the 704.4 m node lies 14.025 km off the geodesic. The on-path high-grid minimum in that box is 977.6 m, close to the 982.8 m coarse sill. The small box cannot define the complete propagation environment.
+The 704.4 m node is on the edge of the small box and 14.025 km off the 32.2°S to HA08S geodesic. The on-path high-grid minimum inside the box is 977.6 m, close to the 982.8 m coarse sill. The box cannot define the full propagation environment.
 
 ## Evidence and limits
 
@@ -14,13 +14,13 @@ An on-path survey or a validated three-dimensional propagation calculation that 
 
 ## Replay
 
-Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before regenerating results. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
+Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before running and rechecks that inventory afterwards. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
 
 Python 3.14 with NumPy, SciPy, pyproj and netCDF4. The acoustic solver also uses PyRAM 1.3.0.
 
 ## Clean replay
 
-Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. This result covers the replay scope above. Independent review is pending.
+Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. This result covers the replay scope above. The blind review upheld the scoped result. Revised wording awaits final review.
 
 ## Sources
 

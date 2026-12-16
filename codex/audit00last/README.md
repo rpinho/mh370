@@ -2,7 +2,7 @@
 
 **Fragile** · 15 December 2026 · Hub README lines 72, 79 at `7b0bba2`
 
-For route 433 Study 08 fuel leaves 97 seconds unpowered before the first final burst. Six schedules connect selected early and final checks under both weather fields. None retains the tight result under both alternate drag equations. No location inference follows.
+For route 433 the unpowered interval to the first final burst is 97 s under Study 08 burn and 410 s under the endurance table. Removing the unusable-fuel allowance keeps the engines running at 00:19:29. Six schedules connect selected early and final checks in both weather fields. None retains the tight result under both alternate drag equations. No location inference follows.
 
 ## Evidence and limits
 
@@ -14,13 +14,13 @@ A solution stable across independently validated consumption, drag and receiver-
 
 ## Replay
 
-Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before regenerating results. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
+Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before running and rechecks that inventory afterwards. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
 
 Python 3.12 with NumPy and SciPy. Geometry and plotting scripts can also use pyproj and Matplotlib.
 
 ## Clean replay
 
-Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. The run also reported 23 successful file checksum checks. This result covers the replay scope above. Independent review is pending.
+Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. The run also reported 23 successful file checksum checks. This result covers the replay scope above. The blind review upheld the scoped result. Revised wording awaits final review.
 
 ## Sources
 

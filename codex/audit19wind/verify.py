@@ -1,6 +1,7 @@
+import forcing
 import numpy as np
 from scipy.interpolate import RegularGridInterpolator as RGI
-a=np.load('inputs.npz')
+a=forcing.load()
 table=np.loadtxt('paths.csv',delimiter=',',skiprows=1)
 init=np.loadtxt('launch.csv',delimiter=',',skiprows=1)
 P=(init[:,1]-1j*init[:,0])

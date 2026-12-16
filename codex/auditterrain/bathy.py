@@ -50,3 +50,17 @@ print('miss',np.sum((sa[good]>15)!=(sm[good]>15)),np.sum((sa[good]>15)!=(s['slop
 with open('slopes.csv','w')as f:
  w=csv.writer(f);w.writerow(['arc','nm','lat','lon','GMRT_native','GMRT_resampled','narrow_tile'])
  w.writerows(np.c_[a0,o,y0,x0,s['slope_deg'],sm,sa][good])
+
+# Use the same footprint for each registration. Keep the slope comparison above unchanged.
+def registration(dx,dy):
+ X=c+(x[common]+dx)*a
+ Y=d-(y[common]+dy)*b
+ delta=interp((Y,X))-z[common]
+ return float(np.sqrt(np.nanmean(delta**2)))
+print("common mask", common.sum())
+for dx,dy in [(0,0),(.5,.5),(.5,0),(0,.5)]:
+ print('x, y offsets (pixels), RMS m',dx,dy,registration(dx,dy))
+assert common.sum()==194836 and round(registration(0,.5),2)==3.43
+best=min((registration(i/20,j/20),i/20,j/20) for i in range(-4,7) for j in range(6,15))
+print('best RMS m, x, y in tested grid',best)
+assert best[1:]==(.05,.5) and round(best[0],2)==3.35

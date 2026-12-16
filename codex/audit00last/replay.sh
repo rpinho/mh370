@@ -9,3 +9,5 @@ done
 shasum -a 256 -c tables.sha256
 "${PYTHON:-python3}" -u shift.py
 shasum -a 256 -c shift.sha256
+
+shasum -a 256 -c inputs.sha256 >/dev/null

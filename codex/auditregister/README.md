@@ -2,11 +2,11 @@
 
 **Holds** · 15 December 2026 · Hub README lines 37, 83 at `7b0bba2`
 
-D10 in the drift configuration is Nature’s Valley, South Africa, 22 April 2016, marked almost certain. In the 32-row Malaysian summary there is no matching place or South African find on that date. Item 6 is in Mozambique. This is a record discrepancy. It cannot disprove a report outside that register.
+The full 32-row Malaysian summary contains neither Nature’s Valley nor any find on 22 April 2016. Upstream D10 assigns both to South Africa and calls it almost certain. Item 6 is in Mozambique. This discrepancy cannot exclude a report outside the register.
 
 ## Evidence and limits
 
-compare.py checks the input transcription against register.csv, lists same-day candidates and prints the five South African entries. The possible IDs are crosswalk notes, not validated matches. The exact upstream configuration hash is in source_hashes.json. The record is inherited through the drift implementation, rather than a separately observed find in Study 19.
+compare.py checks the input transcription against register.csv, lists same-day candidates and prints the five South African entries. The possible IDs are crosswalk notes, not validated matches. The exact upstream configuration hash is in source_hashes.json. The record is inherited through the drift implementation, rather than a separately observed find in Study 19. catalogue_check.py compares all ten transcriptions to the frozen upstream config.py without executing it. Relative to possible matches, D03 and D04 differ by one day each, D08 by three and D09 by six. D07 and D09 have ambiguous confidence assignments.
 
 ## What would change this conclusion
 
@@ -14,13 +14,13 @@ A primary recovery record linking that date, locality and confidence class, or a
 
 ## Replay
 
-Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before regenerating results. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
+Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before running and rechecks that inventory afterwards. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
 
 Python 3 with its standard library.
 
 ## Clean replay
 
-Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. This result covers the replay scope above. Independent review is pending.
+Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. This result covers the replay scope above. The blind review upheld the scoped result. Revised wording awaits final review.
 
 ## Sources
 

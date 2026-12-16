@@ -7,3 +7,5 @@ for job in burn rank holds bound reach south verify integrity; do
  "${PYTHON:-python3}" "$job.py"
 done
 shasum -a 256 -c tables.sha256
+
+shasum -a 256 -c inputs.sha256 >/dev/null

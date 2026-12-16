@@ -8,3 +8,5 @@ if [ "$#" -eq 1 ]; then
  "${PYTHON:-python3}" assemble.py "$1"
  "${PYTHON:-python3}" residual.py
 fi
+
+shasum -a 256 -c inputs.sha256 >/dev/null

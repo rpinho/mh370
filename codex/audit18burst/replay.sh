@@ -7,3 +7,5 @@ for job in frozen decay joint verify; do
  "${PYTHON:-python3}" -u "$job.py"
 done
 shasum -a 256 -c tables.sha256
+
+shasum -a 256 -c inputs.sha256 >/dev/null

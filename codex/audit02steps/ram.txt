@@ -1,0 +1,4 @@
+32.2S_0NM HA08s dr 300 dz 15 np 8 rho 1.0 chan real 101.28 flat 101.21 loss 0.07 | surf real 131.42 flat 134.92 loss -3.50
+32.2S_0NM HA08s dr 150 dz 10 np 8 rho 1.0 chan real 101.83 flat 101.12 loss 0.72 | surf real 132.23 flat 135.71 loss -3.48
+32.2S_0NM HA08s dr 75 dz 5 np 8 rho 1.0 chan real 101.45 flat 101.12 loss 0.33 | surf real 131.27 flat 135.73 loss -4.46
+32.2S_0NM HA08s dr 150 dz 10 np 8 rho 1.8 chan real 102.77 flat 101.14 loss 1.62 | surf real 135.10 flat 136.06 loss -0.97

@@ -19,3 +19,5 @@ case "${1:-tables}" in
  *) exit 1 ;;
 esac
 "$python" summary.py
+
+shasum -a 256 -c inputs.sha256 >/dev/null

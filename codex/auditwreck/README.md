@@ -2,7 +2,7 @@
 
 **Dead end** · 15 December 2026 · Hub README lines 92 at `7b0bba2`
 
-None of four wrecks or four masked flags passed the terrain alignment gate. Across the wider set of 24 paired contacts just GA1029 passed. A translated copy of the same imagery recovered the offset in all 24. Software translation recovery cannot establish repeatability across sensors. No wider aircraft scan is justified.
+None of four wrecks or four masked flags passed terrain alignment. Of 24 broader pairs, only GA1029 passed alignment. This did not establish repeat-object recovery. A translated copy of the same imagery recovered all 24 offsets. Cross-sensor repeatability remains unvalidated and the wider aircraft scan stays closed.
 
 ## Evidence and limits
 
@@ -14,13 +14,13 @@ Several independently located, withheld wrecks recovered by a frozen cross-senso
 
 ## Replay
 
-Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before regenerating results. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
+Use a fresh working copy of the checkout. Run `sh replay.sh` from this directory with `PYTHON` set to the interpreter if needed. The script verifies the supplied inputs and reference outputs in `inputs.sha256` before running and rechecks that inventory afterwards. Use a fresh copy again for subsequent runs. Some numerical comparisons use byte hashes and can vary across library versions.
 
 Python 3.12 with NumPy and SciPy. Geometry and plotting scripts can also use pyproj and Matplotlib.
 
 ## Clean replay
 
-Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. The run also reported 2 successful file checksum checks. This result covers the replay scope above. Independent review is pending.
+Passed in a separate copy on 15 December 2026. The default replay exited successfully after checking the input inventory. The run also reported 2 successful file checksum checks. This result covers the replay scope above. The blind review upheld the scoped result. Revised wording awaits final review.
 
 ## Sources
 

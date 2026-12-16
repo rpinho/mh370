@@ -9,3 +9,5 @@ py=${PYTHON:-python3}
 "$py" stress.py
 "$py" rounded.py
 "$py" check.py
+
+shasum -a 256 -c inputs.sha256 >/dev/null
