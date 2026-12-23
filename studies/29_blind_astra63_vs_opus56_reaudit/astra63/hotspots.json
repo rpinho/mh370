@@ -1,0 +1,281 @@
+{
+  "swarm": "astra63",
+  "errors_caught_in_prior_studies": [
+    {
+      "study": "markproposal",
+      "issue": "Arc 6 BFO scored as 240 Hz. The signalling record gives 252 Hz at the same timing.",
+      "evidence": "../../corpus_mh370_hub/codex/markproposal/src/physics.py",
+      "line": 78,
+      "log": "../../corpus_mh370_hub/codex/markclockdata/messages.csv",
+      "log_line": 596,
+      "utc": "2014-03-08T00:10:59.928Z",
+      "bto_us": 18040,
+      "scored_hz": 240,
+      "recorded_hz": 252,
+      "repair": "Regenerate cruise residuals and weights before markflowpath resampling. A10 and audit08stock already use 252 Hz."
+    },
+    {
+      "study": "Lead 50",
+      "issue": "Multiplying average misses assumes overlap between disjoint campaign fractions.",
+      "evidence": "../track2_sonar_gaps_bathymetry_search/results/statistics.json",
+      "disjoint_miss_formula": "1 - sum(f_i * p_i)",
+      "baseline_cells": 63351,
+      "mixed_cells": 522,
+      "mixed_prior_fraction": 0.09945983671252445,
+      "empty_probability_original": 0.140053528356864,
+      "empty_probability_corrected": 0.12748368091953197,
+      "posterior_total_variation": 0.08268690470848836,
+      "ranking_changed": false,
+      "scope": "Baseline proxy masks only. Actual survey overlap requires a pointwise calculation."
+    },
+    {
+      "study": "Study 05",
+      "issue": "The general 0.15 Hz approximation tolerance fails on a designed grid.",
+      "evidence": "../track1_bto_bfo_radar_kinematics/results/study05.csv",
+      "tested": 1080,
+      "exceedances": 741,
+      "max_packet_error_hz": 1.74,
+      "max_difference_error_hz": 0.36
+    },
+    {
+      "study": "Lead 47",
+      "issue": "A cell majority label assigns weight outside the modeled intersection to multiple coverage.",
+      "evidence": "../track2_sonar_gaps_bathymetry_search/results/statistics.json",
+      "scenario": "PA, independent misses, subpoint likelihood held fixed",
+      "majority_label_fraction": 0.04563975450551566,
+      "overlap_fraction": 0.03572443737084514
+    },
+    {
+      "study": "Study 11",
+      "issue": "The no-Armada label hid nonzero surface proxy overlaps below 5%.",
+      "evidence": "../../corpus_mh370_hub/studies/11_top10_holiday_pinpoint/results.json",
+      "overlap_fraction": {
+        "H01": 0.012,
+        "H08": 0.032
+      }
+    },
+    {
+      "study": "Study 17",
+      "issue": "The area comparison and official scenario use different time windows at a 5.5 km radius.",
+      "evidence": "../../corpus_mh370_hub/studies/17_armada_2025_2026_post_posterior/results.json",
+      "restricted_km2": 7414,
+      "full_phases_2_3_km2": 11947.5
+    },
+    {
+      "study": "Study 20",
+      "issue": "The fixed infill placement was compared with an average baseline. The mean blind area does not locate a permanent gap.",
+      "evidence": "../track2_sonar_gaps_bathymetry_search/results/study20.csv",
+      "H01_mean_km2": 1.163,
+      "H01_common_km2": 0.26
+    },
+    {
+      "study": "Lead 38",
+      "issue": "The inclusive 730-day Mozambique/Tanzania entry statistic stopped at day 725.",
+      "evidence": "../track3_hydro_seismic_debris_wspr/results/drift.log",
+      "maximum_increase_fraction": 0.004295891150016162,
+      "starts": 21,
+      "classes": 3
+    },
+    {
+      "study": "Hydro RESULT_R1",
+      "issue": "A tile minimum was described as lying on the 32.2 S, 95.94 E path to H08S2.",
+      "evidence": "../track3_hydro_seismic_debris_wspr/results/sill_positions.csv",
+      "tile_minimum_depth_m": 704.42,
+      "distance_from_path_km": 14.02,
+      "minimum_sampled_depth_in_tile_on_path_m": 977.64
+    },
+    {
+      "study": "Study 13",
+      "issue": "Its WSPR null cannot exclude any tested terminal route. The retained short paths missed the terminal segment.",
+      "evidence": "../track3_hydro_seismic_debris_wspr/results/radio_late.csv",
+      "utc_window": [
+        "2014-03-07T23:14:00Z",
+        "2014-03-08T00:19:00Z"
+      ],
+      "tracks": 4,
+      "retained_spots": 16,
+      "spots_within_500_km": 0,
+      "min_night_rank_p": 0.125
+    }
+  ],
+  "brand_new_leads": [
+    {
+      "lead": "Cruise frequency correction and six separate omission tests",
+      "evidence": "../track1_bto_bfo_radar_kinematics/results/replay_draws.npz",
+      "epoch_utc": "2014-03-08T00:19:29.416Z",
+      "scope": "Airborne latitude in markproposal, conditional on the original prior, winds and screens. Full engine override checked against residual reweighting.",
+      "trajectories": 196353,
+      "original_240_hz": {
+        "mean_deg_s": 33.483325,
+        "weight_south_of_37s": 0.025681,
+        "mean_predicted_bfo_hz": 248.5724
+      },
+      "corrected_252_hz": {
+        "mean_deg_s": 36.290467,
+        "weight_south_of_37s": 0.378814,
+        "mean_predicted_bfo_hz": 252.6529
+      },
+      "omitted": {
+        "mean_deg_s": 36.272383,
+        "weight_south_of_37s": 0.412424,
+        "mean_predicted_bfo_hz": 252.6256
+      },
+      "southward_shift_deg": 2.807142,
+      "mean_deg_s_by_omitted_frequency_utc": {
+        "240": {
+          "19:41": 33.35583,
+          "20:41": 33.296144,
+          "21:41": 33.438061,
+          "22:41": 33.120143,
+          "00:11": 36.272383,
+          "23:14": 33.775297
+        },
+        "252": {
+          "19:41": 36.211585,
+          "20:41": 35.95012,
+          "21:41": 36.534373,
+          "22:41": 36.325427,
+          "00:11": 36.272383,
+          "23:14": 36.830012
+        }
+      },
+      "alternative_radio_height_refit": {
+        "mean_deg_s": 36.05,
+        "central_95_pct_deg_s": [
+          32.38,
+          38.93
+        ]
+      }
+    },
+    {
+      "lead": "Survey records only",
+      "evidence": "../track2_sonar_gaps_bathymetry_search/results/pockets.geojson",
+      "scope": "Irregular display blanks within 20 NM of the 20,000 ft reference arc. The 40 m screen excludes expanded 2018 shading, an 8 km later ship proxy and the December footprint. Later positions are incomplete. The AIS snapshot ends 12 December 2026.",
+      "decision": "No verified under-searched box. Equator markings overlap both blanks. Check usable swaths, final acceptance, infill and subsequent Ocean Infinity vehicle records.",
+      "areas": [
+        {
+          "records_priority": 1,
+          "feature_id": "L1_SW",
+          "area_name": "Southwest L1 near A and 12062",
+          "accepted_coverage": "unknown",
+          "interior_lon_lat_wgs84": [
+            92.717484,
+            -34.795346
+          ],
+          "area_km2_at_3km_trace_buffer": 61.1728,
+          "retained_km2_at_5km_trace_buffer": 61.1728,
+          "km2_outside_44_narrower_study28_features": 1.1424,
+          "visible_auv_pixels": 0,
+          "sampled_auv_pixels": 2409744,
+          "figure65_equator_fraction": 1.0,
+          "modeled_swams2_minus_h01w2_seconds": [
+            -164.99,
+            -26.92
+          ]
+        },
+        {
+          "records_priority": 2,
+          "feature_id": "west",
+          "area_name": "Strip beside H04",
+          "accepted_coverage": "unknown",
+          "interior_lon_lat_wgs84": [
+            92.430622,
+            -34.938412
+          ],
+          "area_km2_at_3km_trace_buffer": 76.5984,
+          "retained_km2_at_5km_trace_buffer": 4.264,
+          "km2_outside_44_narrower_study28_features": 76.4208,
+          "visible_auv_pixels": 0,
+          "sampled_auv_pixels": 3019248,
+          "figure65_equator_fraction": 1.0,
+          "modeled_swams2_minus_h01w2_seconds": [
+            -197.25,
+            -29.72
+          ],
+          "km2_outside_study11_site_boxes": 76.4448
+        }
+      ]
+    },
+    {
+      "lead": "Reporting sensitivity for three confirmed fragments",
+      "evidence": "../track3_hydro_seismic_debris_wspr/results/effort.csv",
+      "bands_deg_s": [
+        [
+          34.5,
+          35.5
+        ],
+        [
+          37,
+          38
+        ]
+      ],
+      "scope": "Counts of settings favoring 34.5–35.5°S among 100 dependent settings per wind product, with discovery delays and no early temperature term. These counts do not estimate location probabilities.",
+      "middle_band_wins_without_wa": {
+        "NCEP": 18,
+        "Metop-A": 38
+      },
+      "middle_band_wins_shared_nominal_wa": {
+        "NCEP": 88,
+        "Metop-A": 99
+      },
+      "majority_flip_bracket_relative_reporting_odds": {
+        "NCEP": [
+          0.2,
+          0.25
+        ],
+        "Metop-A": [
+          0.05,
+          0.075
+        ]
+      }
+    },
+    {
+      "lead": "Common-pulse differential arrival test",
+      "evidence": "../track3_hydro_seismic_debris_wspr/results/delays.csv",
+      "observed_pair": false,
+      "delay": "SWAMS 2 minus H01W2, seconds",
+      "assumptions": "WGS84 direct paths, 10.7 km reference arc, 0.01 degree by 2 NM grid, independent effective speeds 1.45 to 1.52 km/s.",
+      "ranges_at_plus_minus_40_nm": [
+        {
+          "band_deg_s": [
+            31.75,
+            32.25
+          ],
+          "delay_seconds": [
+            246.87,
+            550.71
+          ]
+        },
+        {
+          "band_deg_s": [
+            34.5,
+            35.6
+          ],
+          "delay_seconds": [
+            -293.05,
+            115.04
+          ]
+        },
+        {
+          "band_deg_s": [
+            37,
+            38
+          ],
+          "delay_seconds": [
+            -788.51,
+            -377.96
+          ]
+        }
+      ],
+      "middle_south_gap_seconds_by_half_width_nm": {
+        "40": 84.9,
+        "80": 4.35,
+        "124": -84.22
+      },
+      "limits": "Negative gap means overlap. Intermediate latitudes can fill the gap. The two survey patches overlap in delay. Require calibrated clocks, matching waveform, consistent bearings and coincidence controls.",
+      "waveform_status": "No clock-corrected pair available for testing in the archive."
+    }
+  ],
+  "top_priority_search_boxes": [],
+  "strongest_publishable_story": "Restoring the logged 252 Hz in one cruise model moved the mean airborne latitude from 33.48°S to 36.29°S. Omitting that reading gave 36.27°S. The reproducible finding is the influence of a model input error. No new impact location or verified search gap follows."
+}

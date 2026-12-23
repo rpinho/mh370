@@ -1,0 +1,340 @@
+{
+ "swarm": "opus56",
+ "date": "2026-12-23",
+ "status": "unrefereed, not pre-registered; no location claim; not a search recommendation",
+ "errors_caught_in_prior_studies": [
+  {
+   "studies": "04, 11, 14, 17",
+   "issue": "Steep-ground sonar detection formula was never calibrated and is far harsher than the ATSB gap catalogue",
+   "size": "14,409 vs 1,133 km2 (ratio 12.7; 8.8 and 4.3 on more cautious comparisons)",
+   "previously_known": "no",
+   "confidence": "high for direction, medium for size"
+  },
+  {
+   "studies": "05, 22",
+   "issue": "log10 BF +428 for dive over glide is a Gaussian-tail artefact",
+   "size": "about 2 to 3.4 with an outlier allowance; still favours a dive",
+   "previously_known": "no",
+   "confidence": "high"
+  },
+  {
+   "studies": "05, hub synthesis",
+   "issue": "Requests 00:19:37 signal quality that is already public",
+   "size": "SIR 2018 Table 1.9D: C/N0 43.38, BER 0",
+   "previously_known": "no",
+   "confidence": "high (page checked)"
+  },
+  {
+   "studies": "22",
+   "issue": "32S and 29-30S failed on no-hold flights while Fork A is scored with a hold; withdrawn acoustic shadow counted as a FAIL",
+   "size": "all 4 FAILs at 32S affected",
+   "previously_known": "no",
+   "confidence": "high"
+  },
+  {
+   "studies": "13",
+   "issue": "Placebo-night p cannot go below 1/8, so p<0.05 was unattainable; \"falsified\" should read \"no evidence\"",
+   "size": "7 placebo nights",
+   "previously_known": "no",
+   "confidence": "high"
+  },
+  {
+   "studies": "21",
+   "issue": "HA01 noise too low; \"strictly rules out\" an implosion is too strong",
+   "size": "76.8 vs 89.0 dB",
+   "previously_known": "partly: correct value was in the hydro lane",
+   "confidence": "high"
+  },
+  {
+   "studies": "14, 17",
+   "issue": "Latitude prior applied at the impact point instead of the arc crossing",
+   "size": "about 0.43 deg at 30-40 NM off the arc",
+   "previously_known": "no",
+   "confidence": "high"
+  },
+  {
+   "studies": "11",
+   "issue": "H03 and H04 called 100% unsearched",
+   "size": "within 1.7 and 2.9 km of mapped coverage, about the map error",
+   "previously_known": "no",
+   "confidence": "medium-high"
+  },
+  {
+   "studies": "08, 14, 22",
+   "issue": "Corrected fuel stock not carried into Study 22 northern rows",
+   "size": "32S margin +4,821 kg becomes +675 kg",
+   "previously_known": "partly: audit08stock, audit14fuel",
+   "confidence": "high"
+  },
+  {
+   "studies": "19",
+   "issue": "100/100 drift result depends on the Western Australia weight and the Stokes choice",
+   "size": "51/100 with refereed term and no barnacle term; 100/100 again without extra Stokes",
+   "previously_known": "partly: audit19seeds",
+   "confidence": "medium-high"
+  },
+  {
+   "studies": "14, 17",
+   "issue": "Imaged seabed counted as unsearched by crop edges",
+   "size": "11 cells, 1,497 km2",
+   "previously_known": "partly: audit14pixels found one",
+   "confidence": "high"
+  },
+  {
+   "studies": "14, 17",
+   "issue": "Search priors give almost no weight south of 39.45S, unlike the refereed end-point result",
+   "size": "hub R1/R2 0.1% or less; refereed posterior 7.4%, or 1.6% with reachability and fuel",
+   "previously_known": "no",
+   "confidence": "medium-high"
+  }
+ ],
+ "corrections_to_own_tracks": [
+  {
+   "track": 2,
+   "claim": "P(missed) falls 23% to 7%",
+   "ruling": "Mixed two changes. Terrain fix alone, sigma 10 NM",
+   "value": [
+    0.108,
+    0.124
+   ]
+  },
+  {
+   "track": 2,
+   "claim": "Wide spread favoured 6-7x",
+   "ruling": "Terrain fix alone",
+   "value": [
+    3.92,
+    4.66
+   ]
+  },
+  {
+   "track": 1,
+   "claim": "Median end latitude 33.4-33.7S",
+   "ruling": "Dropped as an estimate; needs 3 deg track drift and is partly prior-driven"
+  },
+  {
+   "track": 1,
+   "claim": "0 of 106 bit-error bursts were wrong",
+   "ruling": "Only 3 were comparable to 18:25:27 (BER>=5, C/N0<32); unresolved"
+  },
+  {
+   "track": 1,
+   "claim": "Steep left spiral disfavoured by link quality",
+   "ruling": "Dropped; antenna pattern not public"
+  },
+  {
+   "track": 3,
+   "claim": "31-34S holds up to 32% of the remaining probability",
+   "ruling": "Used the faulty detection formula; almost no unmapped ground within 25 NM of the arc at 32.25-34S"
+  },
+  {
+   "track": 3,
+   "claim": "LANL sound near 41S fits the arc",
+   "ruling": "Dropped as a lead; not reachable"
+  }
+ ],
+ "brand_new_leads": [
+  {
+   "lead": "Nearly all unmapped ground within 25 NM of the arc (mapped latitudes) is at the southern end",
+   "numbers": {
+    "km2_32_25_to_39_2S": 553,
+    "km2_south_of_39_2S": 11489
+   },
+   "caveat": "Imagery ending near 39.45S is already public. Needs a southward turn within about 5 minutes of 18:28."
+  },
+  {
+   "lead": "The best remaining area depends on distance travelled after 00:19: southern end if short, flanks if long",
+   "caveat": "Spread widths are illustrative"
+  },
+  {
+   "lead": "If the descent was steep, most remaining probability is in ground already searched, so re-reading existing sonar comes first",
+   "numbers": {
+    "share_sigma_10nm": [
+     0.706,
+     0.972
+    ]
+   }
+  },
+  {
+   "lead": "Test low-quality log-on frequencies on the 20 earlier 9M-MRO flights",
+   "caveat": "Needs unreleased logs"
+  },
+  {
+   "lead": "Bench-test the oscillator after a one-minute power cut",
+   "caveat": "Existing warm-up data come from outages of 20 minutes or more"
+  },
+  {
+   "lead": "Pair SWAMS hydrophones with HA01",
+   "numbers": {
+    "seconds_per_degree_near_35S": 181
+   },
+   "caveat": "A surface impact is probably below the noise"
+  }
+ ],
+ "box_share_basis": "Given an arc crossing at 32.25-40S; terrain corrected, flat-seabed detection 0.90; [min, max] over three hub and three hold-time latitude priors",
+ "top_priority_search_boxes": [
+  {
+   "rank_note": "Conditional, unranked across scenarios; not search recommendations"
+  },
+  {
+   "name": "C. Southern end, on the arc",
+   "centre_lat_lon": [
+    -39.72,
+    84.76
+   ],
+   "bbox_latmin_latmax_lonmin_lonmax": [
+    -40.0,
+    -39.21,
+    83.51,
+    85.62
+   ],
+   "offset_from_arc_nm": [
+    -15,
+    15
+   ],
+   "unmapped_km2": 6784,
+   "share_of_remaining_probability": {
+    "sigma_10nm": [
+     0.0,
+     0.238
+    ],
+    "sigma_25nm": [
+     0.0,
+     0.066
+    ],
+    "sigma_45nm": [
+     0.0,
+     0.021
+    ]
+   },
+   "matters_when": "steep descent, short travel after 00:19",
+   "caveat": "Needs a turn south within about 5 minutes of 18:28; box is cut at 40.0S by the terrain tiles"
+  },
+  {
+   "name": "A. North-west flank, 37-38S",
+   "centre_lat_lon": [
+    -37.01,
+    88.66
+   ],
+   "bbox_latmin_latmax_lonmin_lonmax": [
+    -37.58,
+    -36.41,
+    87.73,
+    89.57
+   ],
+   "offset_from_arc_nm": [
+    -45,
+    -30
+   ],
+   "unmapped_km2": 4544,
+   "share_of_remaining_probability": {
+    "sigma_10nm": [
+     0.001,
+     0.007
+    ],
+    "sigma_25nm": [
+     0.015,
+     0.185
+    ],
+    "sigma_45nm": [
+     0.01,
+     0.112
+    ]
+   },
+   "matters_when": "long travel after 00:19",
+   "caveat": "Symmetric spread assumed; continued southward motion would weaken it"
+  },
+  {
+   "name": "B. North-west flank, 34-34.75S",
+   "centre_lat_lon": [
+    -33.94,
+    93.15
+   ],
+   "bbox_latmin_latmax_lonmin_lonmax": [
+    -34.4,
+    -33.47,
+    92.55,
+    93.72
+   ],
+   "offset_from_arc_nm": [
+    -45,
+    -26
+   ],
+   "unmapped_km2": 3771,
+   "share_of_remaining_probability": {
+    "sigma_10nm": [
+     0.0,
+     0.01
+    ],
+    "sigma_25nm": [
+     0.0,
+     0.117
+    ],
+    "sigma_45nm": [
+     0.0,
+     0.07
+    ]
+   },
+   "matters_when": "long travel after 00:19 plus a hold before 19:41",
+   "caveat": "Vanishes under zero-hold priors"
+  },
+  {
+   "name": "D. South-east flank, 33.75-35S",
+   "centre_lat_lon": [
+    -34.77,
+    94.25
+   ],
+   "bbox_latmin_latmax_lonmin_lonmax": [
+    -35.54,
+    -34.12,
+    93.23,
+    95.04
+   ],
+   "offset_from_arc_nm": [
+    22,
+    45
+   ],
+   "unmapped_km2": 3048,
+   "share_of_remaining_probability": {
+    "sigma_10nm": [
+     0.0,
+     0.003
+    ],
+    "sigma_25nm": [
+     0.0,
+     0.072
+    ],
+    "sigma_45nm": [
+     0.0,
+     0.047
+    ]
+   },
+   "matters_when": "long travel after 00:19 plus a hold before 19:41",
+   "caveat": "Vanishes under zero-hold priors"
+  },
+  {
+   "name": "E. L1 south and H04 (records check, not a search box)",
+   "centre_lat_lon": [
+    -34.82,
+    92.61
+   ],
+   "unmapped_km2": 164,
+   "matters_when": "always cheap to check",
+   "caveat": "Equator and 2018 Site 1 line files would settle it"
+  }
+ ],
+ "strongest_publishable_story": {
+  "title": "We checked our own MH370 search maps against the investigators' records, and ours were too pessimistic",
+  "summary": "Our terrain formula removed about 13 times more seabed than the ATSB gap catalogue. Correcting it alone roughly halves the modelled chance (about 23% to 11-12%) that wreckage close to the arc was missed, lowers the case for our steep-pocket targets, and leaves a choice between the southern end and the flanks that depends on how the flight ended.",
+  "before_publishing": [
+   "independent referee",
+   "request the ATSB sonar-coverage database"
+  ],
+  "do_not_claim": [
+   "a location",
+   "a most likely box",
+   "that the ATSB missed something",
+   "that 13x is a measured detection rate"
+  ]
+ }
+}
