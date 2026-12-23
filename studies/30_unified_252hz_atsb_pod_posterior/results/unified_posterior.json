@@ -1,0 +1,2282 @@
+{
+  "interpretation": "Conditional model calculation only. This analysis does not locate the aircraft.",
+  "model": {
+    "primary": "252_calibrated_90",
+    "domain": "32 to 40 degrees S, seventh-arc crossing, not pixel latitude",
+    "sigma_NM": [
+      10,
+      25,
+      45
+    ],
+    "bins": "0.01 degree by 0.5 NM, uniform by pixel area within cell",
+    "offset": "Normal(0,sigma^2), negative NW. Tails beyond 65 NM retained.",
+    "coverage": "GA maximum fraction >=0.5, OI 2018 trace, inferred Armada dwell 3.2 km",
+    "miss": "Product of pass miss probabilities. Zero detection credit off map.",
+    "prior": "Before search, conditional on arc crossing in domain",
+    "remaining": "Joint probability of region and non-detection given domain",
+    "posterior": "remaining / p_no_detection. Only partition categories are additive across regions.",
+    "mapped_only_partition": "Posterior renormalized over native pixels only",
+    "south_all_offsets": "39.2 to 40 S across all offsets, including searched and off-map",
+    "sensitivity": "Suffix 90 or 95 is flat ATSB POD in percent. Coarser uses central POD and 0.05 degree by 2.5 NM.",
+    "opus_reference": "Opus 0.25 degree x 2.5 NM mapping with corrected prior. Selected posterior shares and p_no_detection."
+  },
+  "opus_reference": {
+    "10": {
+      "searched": 0.9446100657898877,
+      "uncovered_south_0_25": 0.004358555362604758,
+      "uncovered_NW_25_45": 0.015766759548650405,
+      "uncovered_SE_25_45": 0.0014909354622853412,
+      "off_map": 0.008419854391001,
+      "p_no_detection": 0.11056956014196462
+    },
+    "25": {
+      "searched": 0.3307472938250132,
+      "uncovered_south_0_25": 0.0014131741956684358,
+      "uncovered_NW_25_45": 0.29821716033135065,
+      "uncovered_SE_25_45": 0.06002457685879392,
+      "off_map": 0.1411538763686619,
+      "p_no_detection": 0.2557342426934409
+    },
+    "45": {
+      "searched": 0.11847944212378532,
+      "uncovered_south_0_25": 0.0004641461109847231,
+      "uncovered_NW_25_45": 0.18123896507750545,
+      "uncovered_SE_25_45": 0.03925520874795709,
+      "off_map": 0.44523681713617996,
+      "p_no_detection": 0.4875801576926575
+    }
+  },
+  "replay": {
+    "retained": 196353,
+    "eligible": 120123,
+    "arc6_record": {
+      "page": "41",
+      "date": "8/03/2014",
+      "utc": "00:10:59.928",
+      "channel": "IOR-R1200-0-36ED",
+      "unit": "4",
+      "kind": "R",
+      "code": "0x15",
+      "hz": "252",
+      "bto": "18040"
+    },
+    "column_zero_based": 10,
+    "sigma_hz": 4.3,
+    "240": {
+      "mean_deg_S": 33.483324920733665,
+      "ESS": 78127.82349087161,
+      "north_of_32": 0.18131015957015653,
+      "inside_32_40": 0.8186898404291436,
+      "south_of_40": 6.962530629222121e-13,
+      "39.2_40": {
+        "mass": 5.1819924296365004e-05,
+        "ESS": 140.40060733223277
+      },
+      "39.4_40": {
+        "mass": 4.588039906540431e-06,
+        "ESS": 23.664754176575247
+      },
+      "39.45_40": {
+        "mass": 2.6149881561123913e-06,
+        "ESS": 13.873244668735278
+      }
+    },
+    "252": {
+      "mean_deg_S": 36.29046650702355,
+      "ESS": 39521.230895936475,
+      "north_of_32": 0.00828523546958937,
+      "inside_32_40": 0.9917147644567504,
+      "south_of_40": 7.366215356466106e-11,
+      "39.2_40": {
+        "mass": 0.003239809996670729,
+        "ESS": 142.0677083581445
+      },
+      "39.4_40": {
+        "mass": 0.00033097587259880317,
+        "ESS": 24.148067381502386
+      },
+      "39.45_40": {
+        "mass": 0.00019409315717290485,
+        "ESS": 14.488530995728565
+      }
+    }
+  },
+  "terrain": {
+    "pixels": 7634953,
+    "imaged_km2": 119778.93724202737,
+    "armada_km2": 8512.035240162164,
+    "original_loss_km2": 14408.89667032311,
+    "calibrated_loss_at_95_km2": 1132.6659999998826,
+    "LPD50_loss_at_95_km2": 1634.6840000000223,
+    "k": 4.498623205809267,
+    "k_LPD50": 3.7155010296402273,
+    "calibrated_loss_at_90_km2": 1073.0520000000001,
+    "LPD50_loss_at_90_km2": 1548.6480000000004,
+    "arc_length_km": 1407.4246501739315,
+    "area_32_40_within_65_km2": 338711.8882707793,
+    "off_map_within_65_km2": 54762.41366880642,
+    "searched_in_domain_km2": 165274.92521541938,
+    "uncovered_in_domain_km2": 118674.54938655347
+  },
+  "primary": {
+    "10": {
+      "p_no_detection": 0.11016951954894487,
+      "p_detection": 0.8898304804510552,
+      "partition": {
+        "searched": {
+          "prior": 0.9943421956045403,
+          "remaining": 0.10451171515348516,
+          "posterior": 0.9486445577812824
+        },
+        "uncovered_south_0_25": {
+          "prior": 0.00017997963942223297,
+          "remaining": 0.00017997963942223297,
+          "posterior": 0.001633660926897967
+        },
+        "uncovered_rest_0_25": {
+          "prior": 0.0028460515044930576,
+          "remaining": 0.0028460515044930576,
+          "posterior": 0.025833384008075354
+        },
+        "uncovered_NW_25_45": {
+          "prior": 0.0016564337635007,
+          "remaining": 0.0016564337635007,
+          "posterior": 0.015035318028820107
+        },
+        "uncovered_SE_25_45": {
+          "prior": 0.0001519218787025157,
+          "remaining": 0.0001519218787025157,
+          "posterior": 0.0013789828559161645
+        },
+        "uncovered_45_65": {
+          "prior": 4.385463994760432e-06,
+          "remaining": 4.385463994760432e-06,
+          "posterior": 3.980650921158013e-05
+        },
+        "off_map_within_65": {
+          "prior": 0.000819032065026432,
+          "remaining": 0.000819032065026432,
+          "posterior": 0.007434289160737981
+        },
+        "beyond_65": {
+          "prior": 8.032001167718175e-11,
+          "remaining": 8.032001167718175e-11,
+          "posterior": 7.290583820826965e-10
+        }
+      },
+      "south_all_offsets": {
+        "prior": 0.003266876840787439,
+        "remaining": 0.0005182813153300764,
+        "posterior": 0.004704398434812273
+      },
+      "off_map_total": {
+        "prior": 0.0008190321453464437,
+        "remaining": 0.0008190321453464437,
+        "posterior": 0.0074342898897963635
+      },
+      "mapped_total": {
+        "prior": 0.9991809678546535,
+        "remaining": 0.10935048740359843,
+        "posterior": 0.9925657101102037
+      },
+      "latitude_bands_S": {
+        "32_33": {
+          "prior": 0.029004810182183996,
+          "remaining": 0.003505718799225518,
+          "posterior": 0.031821131775636335,
+          "searched_posterior": 0.02298541201758308,
+          "uncovered_core_posterior": 0.0005645258845067059,
+          "uncovered_NW_25_45_posterior": 0.0007649188811405964,
+          "uncovered_SE_25_45_posterior": 0.00021771166522392118,
+          "uncovered_45_65_posterior": 1.3441417129462509e-06,
+          "off_map_posterior": 0.007287219185469082
+        },
+        "33_34": {
+          "prior": 0.06294490455159348,
+          "remaining": 0.0064208068271433,
+          "posterior": 0.0582811548369396,
+          "searched_posterior": 0.05537576589633547,
+          "uncovered_core_posterior": 0.0003584012670708156,
+          "uncovered_NW_25_45_posterior": 0.0022010144732670296,
+          "uncovered_SE_25_45_posterior": 0.0003418893902063614,
+          "uncovered_45_65_posterior": 3.2785703111408178e-06,
+          "off_map_posterior": 8.052397487794477e-07
+        },
+        "34_35": {
+          "prior": 0.11415965680225187,
+          "remaining": 0.01232271990012269,
+          "posterior": 0.11185235218029693,
+          "searched_posterior": 0.09862967780246358,
+          "uncovered_core_posterior": 0.009900322080740204,
+          "uncovered_NW_25_45_posterior": 0.002853491272621813,
+          "uncovered_SE_25_45_posterior": 0.000461258208424744,
+          "uncovered_45_65_posterior": 4.50037182333495e-06,
+          "off_map_posterior": 3.1024442232522317e-06
+        },
+        "35_36": {
+          "prior": 0.18588504696970745,
+          "remaining": 0.021277245389704737,
+          "posterior": 0.19313187056472478,
+          "searched_posterior": 0.17603615080466647,
+          "uncovered_core_posterior": 0.014600297629433913,
+          "uncovered_NW_25_45_posterior": 0.00214724114008641,
+          "uncovered_SE_25_45_posterior": 0.0003303507400268848,
+          "uncovered_45_65_posterior": 7.323127619144034e-06,
+          "off_map_posterior": 1.0507122891959522e-05
+        },
+        "36_37": {
+          "prior": 0.22602667085475583,
+          "remaining": 0.02419165130487518,
+          "posterior": 0.21958570214266557,
+          "searched_posterior": 0.2169552456639535,
+          "uncovered_core_posterior": 0.00036937268333911877,
+          "uncovered_NW_25_45_posterior": 0.002214350702816972,
+          "uncovered_SE_25_45_posterior": 1.0689630928733567e-05,
+          "uncovered_45_65_posterior": 1.0449492266332941e-05,
+          "off_map_posterior": 2.5593969360906266e-05
+        },
+        "37_38": {
+          "prior": 0.23038860666829125,
+          "remaining": 0.025642011886238256,
+          "posterior": 0.23275051022480236,
+          "searched_posterior": 0.23034261158274544,
+          "uncovered_core_posterior": 0.0,
+          "uncovered_NW_25_45_posterior": 0.002335930761509227,
+          "uncovered_SE_25_45_posterior": 3.17025152690068e-07,
+          "uncovered_45_65_posterior": 7.5535636023472775e-06,
+          "off_map_posterior": 6.409729179265018e-05
+        },
+        "38_39": {
+          "prior": 0.1389186578838885,
+          "remaining": 0.015243691168735224,
+          "posterior": 0.13836577695124583,
+          "searched_posterior": 0.13630840850490458,
+          "uncovered_core_posterior": 4.046446298459599e-05,
+          "uncovered_NW_25_45_posterior": 0.0019731767745497807,
+          "uncovered_SE_25_45_posterior": 0.0,
+          "uncovered_45_65_posterior": 4.836630960265361e-06,
+          "off_map_posterior": 3.889057784660783e-05
+        },
+        "39_39.2": {
+          "prior": 0.009404769246540219,
+          "remaining": 0.0010473929575698902,
+          "posterior": 0.009507102888876321,
+          "searched_posterior": 0.009108793397024972,
+          "uncovered_core_posterior": 0.0,
+          "uncovered_NW_25_45_posterior": 0.0003978875391037137,
+          "uncovered_SE_25_45_posterior": 0.0,
+          "uncovered_45_65_posterior": 4.218909339130231e-07,
+          "off_map_posterior": 6.181371966393274e-11
+        },
+        "39.2_40": {
+          "prior": 0.003266876840787439,
+          "remaining": 0.0005182813153300764,
+          "posterior": 0.004704398434812273,
+          "searched_posterior": 0.0029024921116053495,
+          "uncovered_core_posterior": 0.001633660926897967,
+          "uncovered_NW_25_45_posterior": 0.0001473064837245653,
+          "uncovered_SE_25_45_posterior": 1.676619595282957e-05,
+          "uncovered_45_65_posterior": 9.871998215547719e-08,
+          "off_map_posterior": 4.073996649406322e-06
+        }
+      },
+      "quarter_degree_posterior_N_to_S": [
+        0.010417852407641068,
+        0.005163227596571489,
+        0.006838951962824355,
+        0.009401099808599418,
+        0.011155114949304611,
+        0.012921151385173168,
+        0.015322768170223645,
+        0.01888212033223818,
+        0.021931369625884673,
+        0.023608668896225208,
+        0.026681260400360327,
+        0.03963105325782673,
+        0.04646776290899613,
+        0.04554504001018263,
+        0.05016310256192268,
+        0.05095596508362336,
+        0.05278703680007284,
+        0.05223143403365439,
+        0.05514629064974109,
+        0.05942094065919724,
+        0.058810257163988834,
+        0.06116819723663772,
+        0.05801804888690244,
+        0.054754006937273364,
+        0.04667067924060428,
+        0.03936881005267372,
+        0.030325044412404436,
+        0.022001243245563407,
+        0.01056754778608379,
+        0.002800630004050291,
+        0.0008430991015962894,
+        2.2443195822145003e-07
+      ],
+      "mapped_only_partition": {
+        "searched": 0.9557498794472311,
+        "uncovered_south_0_25": 0.001645897002342125,
+        "uncovered_rest_0_25": 0.026026875344310554,
+        "uncovered_NW_25_45": 0.015147932147636604,
+        "uncovered_SE_25_45": 0.0013893113996080494,
+        "uncovered_45_65": 4.0104658871562724e-05
+      },
+      "opus_boxes_uncovered": {
+        "A_NW_37_38_30_45": {
+          "prior": 0.0002573483696950725,
+          "remaining": 0.0002573483696950725,
+          "posterior": 0.002335930761509227
+        },
+        "B_NW_34_34.75_25_45": {
+          "prior": 0.00025699064491806304,
+          "remaining": 0.00025699064491806304,
+          "posterior": 0.002332683722051544
+        },
+        "C_south_39.4_40_0_15": {
+          "prior": 0.0001521508562496713,
+          "remaining": 0.0001521508562496713,
+          "posterior": 0.0013810612669693583
+        },
+        "D_SE_33.75_35_20_45": {
+          "prior": 7.581598105935e-05,
+          "remaining": 7.581598105935e-05,
+          "posterior": 0.0006881756530277627
+        }
+      },
+      "flanks_all_coverage": {
+        "NW_25_45": {
+          "prior": 0.006206267652651404,
+          "remaining": 0.002140321599428804,
+          "posterior": 0.01942752957616309
+        },
+        "SE_25_45": {
+          "prior": 0.006206267652651404,
+          "remaining": 0.0007243952434495024,
+          "posterior": 0.006575278229544028
+        }
+      },
+      "joint_domain_and_no_detection_full_replay": 0.10925673912979522
+    },
+    "25": {
+      "p_no_detection": 0.2551111608148576,
+      "p_detection": 0.7448888391851425,
+      "partition": {
+        "searched": {
+          "prior": 0.8295597548902155,
+          "remaining": 0.08467091570507299,
+          "posterior": 0.33189812407510233
+        },
+        "uncovered_south_0_25": {
+          "prior": 0.00013641192780282894,
+          "remaining": 0.00013641192780282894,
+          "posterior": 0.0005347156406921276
+        },
+        "uncovered_rest_0_25": {
+          "prior": 0.003626477712348426,
+          "remaining": 0.003626477712348426,
+          "posterior": 0.014215284430383186
+        },
+        "uncovered_NW_25_45": {
+          "prior": 0.07607429601144072,
+          "remaining": 0.07607429601144072,
+          "posterior": 0.29820057957656465
+        },
+        "uncovered_SE_25_45": {
+          "prior": 0.015273880471212966,
+          "remaining": 0.015273880471212966,
+          "posterior": 0.05987147101846209
+        },
+        "uncovered_45_65": {
+          "prior": 0.03945536095186312,
+          "remaining": 0.03945536095186312,
+          "posterior": 0.15465948579371308
+        },
+        "off_map_within_65": {
+          "prior": 0.026551441987679027,
+          "remaining": 0.026551441987679027,
+          "posterior": 0.10407793176460935
+        },
+        "beyond_65": {
+          "prior": 0.009322376047437495,
+          "remaining": 0.009322376047437495,
+          "posterior": 0.03654240770047315
+        }
+      },
+      "south_all_offsets": {
+        "prior": 0.003266876840787439,
+        "remaining": 0.0010467050988986692,
+        "posterior": 0.004102937306056543
+      },
+      "off_map_total": {
+        "prior": 0.03587381803511652,
+        "remaining": 0.03587381803511652,
+        "posterior": 0.14062033946508248
+      },
+      "mapped_total": {
+        "prior": 0.9641261819648836,
+        "remaining": 0.21923734277974105,
+        "posterior": 0.8593796605349175
+      },
+      "latitude_bands_S": {
+        "32_33": {
+          "prior": 0.029004810182183993,
+          "remaining": 0.009943699130556684,
+          "posterior": 0.03897790711623608,
+          "searched_posterior": 0.007310966556262006,
+          "uncovered_core_posterior": 0.0001372920565694432,
+          "uncovered_NW_25_45_posterior": 0.008815626371094499,
+          "uncovered_SE_25_45_posterior": 0.007727836492304957,
+          "uncovered_45_65_posterior": 0.004666359127142828,
+          "off_map_posterior": 0.010319826512862345
+        },
+        "33_34": {
+          "prior": 0.06294490455159348,
+          "remaining": 0.019152809068577928,
+          "posterior": 0.07507632754051768,
+          "searched_posterior": 0.017243141905987462,
+          "uncovered_core_posterior": 9.061631055599235e-05,
+          "uncovered_NW_25_45_posterior": 0.02637897993931866,
+          "uncovered_SE_25_45_posterior": 0.01384155424670968,
+          "uncovered_45_65_posterior": 0.011301958049483881,
+          "off_map_posterior": 0.006220077088461984
+        },
+        "34_35": {
+          "prior": 0.11415965680225186,
+          "remaining": 0.032062479910969874,
+          "posterior": 0.12568042812614794,
+          "searched_posterior": 0.03185500491483521,
+          "uncovered_core_posterior": 0.004319964166204888,
+          "uncovered_NW_25_45_posterior": 0.042372334353591855,
+          "uncovered_SE_25_45_posterior": 0.017294340684612452,
+          "uncovered_45_65_posterior": 0.017077776873020055,
+          "off_map_posterior": 0.012761007133883479
+        },
+        "35_36": {
+          "prior": 0.18588504696970745,
+          "remaining": 0.047628418320820466,
+          "posterior": 0.18669672533608184,
+          "searched_posterior": 0.05671124725930509,
+          "uncovered_core_posterior": 0.0093953594995731,
+          "uncovered_NW_25_45_posterior": 0.049739568234368606,
+          "uncovered_SE_25_45_posterior": 0.01990586578456303,
+          "uncovered_45_65_posterior": 0.02732824352822487,
+          "off_map_posterior": 0.023616441030047144
+        },
+        "36_37": {
+          "prior": 0.2260266708547558,
+          "remaining": 0.05379829120217438,
+          "posterior": 0.21088176240637915,
+          "searched_posterior": 0.07916948882562733,
+          "uncovered_core_posterior": 0.00025343168720730916,
+          "uncovered_NW_25_45_posterior": 0.062325781181316646,
+          "uncovered_SE_25_45_posterior": 0.0009529518001140059,
+          "uncovered_45_65_posterior": 0.036562642302459626,
+          "off_map_posterior": 0.031617466609654206
+        },
+        "37_38": {
+          "prior": 0.23038860666829122,
+          "remaining": 0.055799975869200075,
+          "posterior": 0.2187280857919655,
+          "searched_posterior": 0.08480186860990253,
+          "uncovered_core_posterior": 0.0,
+          "uncovered_NW_25_45_posterior": 0.06365344874376004,
+          "uncovered_SE_25_45_posterior": 1.1051486711954644e-06,
+          "uncovered_45_65_posterior": 0.03188536939954097,
+          "off_map_posterior": 0.038386293890090774
+        },
+        "38_39": {
+          "prior": 0.13891865788388852,
+          "remaining": 0.0331558232410521,
+          "posterior": 0.1299661807627239,
+          "searched_posterior": 0.050546008784196225,
+          "uncovered_core_posterior": 1.8620710272451773e-05,
+          "uncovered_NW_25_45_posterior": 0.03935190568363973,
+          "uncovered_SE_25_45_posterior": 0.0,
+          "uncovered_45_65_posterior": 0.02341240729312158,
+          "off_map_posterior": 0.016637238291493887
+        },
+        "39_39.2": {
+          "prior": 0.00940476924654022,
+          "remaining": 0.0025229589726073983,
+          "posterior": 0.009889645613891395,
+          "searched_posterior": 0.0032471387529142675,
+          "uncovered_core_posterior": 0.0,
+          "uncovered_NW_25_45_posterior": 0.004175107494764077,
+          "uncovered_SE_25_45_posterior": 0.0,
+          "uncovered_45_65_posterior": 0.0020732172594769872,
+          "off_map_posterior": 0.00039418210673606316
+        },
+        "39.2_40": {
+          "prior": 0.003266876840787439,
+          "remaining": 0.0010467050988986692,
+          "posterior": 0.004102937306056543,
+          "searched_posterior": 0.0010132584660722105,
+          "uncovered_core_posterior": 0.0005347156406921274,
+          "uncovered_NW_25_45_posterior": 0.001387827574710574,
+          "uncovered_SE_25_45_posterior": 0.0001478168614867616,
+          "uncovered_45_65_posterior": 0.00035151196124226535,
+          "off_map_posterior": 0.000667806801852604
+        }
+      },
+      "quarter_degree_posterior_N_to_S": [
+        0.009117634442444813,
+        0.007461056565454553,
+        0.00976073948904208,
+        0.012638476619294636,
+        0.015214734987532496,
+        0.01749183689795812,
+        0.019364929232519052,
+        0.02300482642250799,
+        0.02627195013448688,
+        0.03077813656982846,
+        0.030631734676770616,
+        0.03799860674506198,
+        0.0427063093278659,
+        0.04602902089523124,
+        0.05290345746851939,
+        0.045057937644465314,
+        0.04913853552223375,
+        0.050835175841545455,
+        0.055081360535044185,
+        0.05582669050755574,
+        0.05514721687016991,
+        0.05784314696854966,
+        0.05702865634699087,
+        0.04870906560625508,
+        0.041856074102957525,
+        0.037025991452142505,
+        0.02907734332173189,
+        0.022006771885891944,
+        0.011009348420106552,
+        0.002619046009540699,
+        0.00036409156956648814,
+        9.692073419959135e-08
+      ],
+      "mapped_only_partition": {
+        "searched": 0.3862066317330732,
+        "uncovered_south_0_25": 0.000622211189358724,
+        "uncovered_rest_0_25": 0.01654133217620596,
+        "uncovered_NW_25_45": 0.34699515623973565,
+        "uncovered_SE_25_45": 0.0696682429989038,
+        "uncovered_45_65": 0.17996642566272267
+      },
+      "opus_boxes_uncovered": {
+        "A_NW_37_38_30_45": {
+          "prior": 0.01623870519888966,
+          "remaining": 0.01623870519888966,
+          "posterior": 0.06365344874376004
+        },
+        "B_NW_34_34.75_25_45": {
+          "prior": 0.007881546788634786,
+          "remaining": 0.007881546788634786,
+          "posterior": 0.03089455891878709
+        },
+        "C_south_39.4_40_0_15": {
+          "prior": 8.090185963310881e-05,
+          "remaining": 8.090185963310881e-05,
+          "posterior": 0.0003171239524554628
+        },
+        "D_SE_33.75_35_20_45": {
+          "prior": 0.00539898467544568,
+          "remaining": 0.00539898467544568,
+          "posterior": 0.02116326333273948
+        }
+      },
+      "flanks_all_coverage": {
+        "NW_25_45": {
+          "prior": 0.12272493481853128,
+          "remaining": 0.08424136231017161,
+          "posterior": 0.3302143349632135
+        },
+        "SE_25_45": {
+          "prior": 0.12272493481853128,
+          "remaining": 0.02768927305649641,
+          "posterior": 0.10853807010266953
+        }
+      },
+      "joint_domain_and_no_detection_full_replay": 0.25299750475779464
+    },
+    "45": {
+      "p_no_detection": 0.4872511158982702,
+      "p_detection": 0.5127488841017298,
+      "partition": {
+        "searched": {
+          "prior": 0.5705675269432648,
+          "remaining": 0.05781864284153502,
+          "posterior": 0.11866292545055264
+        },
+        "uncovered_south_0_25": {
+          "prior": 8.563148301182924e-05,
+          "remaining": 8.563148301182924e-05,
+          "posterior": 0.0001757440469971292
+        },
+        "uncovered_rest_0_25": {
+          "prior": 0.0023669593385702388,
+          "remaining": 0.0023669593385702388,
+          "posterior": 0.004857781257630655
+        },
+        "uncovered_NW_25_45": {
+          "prior": 0.0882967918729235,
+          "remaining": 0.0882967918729235,
+          "posterior": 0.1812141398796886
+        },
+        "uncovered_SE_25_45": {
+          "prior": 0.019106340650965555,
+          "remaining": 0.019106340650965555,
+          "posterior": 0.039212512865654754
+        },
+        "uncovered_45_65": {
+          "prior": 0.10259780899591621,
+          "remaining": 0.10259780899591621,
+          "posterior": 0.2105645439246914
+        },
+        "off_map_within_65": {
+          "prior": 0.06836494426013598,
+          "remaining": 0.06836494426013598,
+          "posterior": 0.14030741445117476
+        },
+        "beyond_65": {
+          "prior": 0.14861399645521178,
+          "remaining": 0.14861399645521178,
+          "posterior": 0.3050049381236099
+        }
+      },
+      "south_all_offsets": {
+        "prior": 0.003266876840787439,
+        "remaining": 0.0017418356306926615,
+        "posterior": 0.003574821224332152
+      },
+      "off_map_total": {
+        "prior": 0.21697894071534776,
+        "remaining": 0.21697894071534776,
+        "posterior": 0.4453123525747847
+      },
+      "mapped_total": {
+        "prior": 0.7830210592846523,
+        "remaining": 0.27027217518292235,
+        "posterior": 0.5546876474252151
+      },
+      "latitude_bands_S": {
+        "32_33": {
+          "prior": 0.029004810182183996,
+          "remaining": 0.016842010278748355,
+          "posterior": 0.034565360097122244,
+          "searched_posterior": 0.0024348331863867823,
+          "uncovered_core_posterior": 4.2781361044641804e-05,
+          "uncovered_NW_25_45_posterior": 0.005023089327924291,
+          "uncovered_SE_25_45_posterior": 0.004956383643169638,
+          "uncovered_45_65_posterior": 0.006247060826416374,
+          "off_map_posterior": 0.015861211752180526
+        },
+        "33_34": {
+          "prior": 0.06294490455159348,
+          "remaining": 0.03440710564402,
+          "posterior": 0.0706147292871539,
+          "searched_posterior": 0.005783887516826173,
+          "uncovered_core_posterior": 2.832150916092524e-05,
+          "uncovered_NW_25_45_posterior": 0.015195223000402555,
+          "uncovered_SE_25_45_posterior": 0.009002768104081736,
+          "uncovered_45_65_posterior": 0.01503193081005872,
+          "off_map_posterior": 0.025572598346623794
+        },
+        "34_35": {
+          "prior": 0.11415965680225186,
+          "remaining": 0.05857460595871065,
+          "posterior": 0.12021441110653103,
+          "searched_posterior": 0.011062222429682394,
+          "uncovered_core_posterior": 0.0014339957856082594,
+          "uncovered_NW_25_45_posterior": 0.02500501515589602,
+          "uncovered_SE_25_45_posterior": 0.011133231661512888,
+          "uncovered_45_65_posterior": 0.023444235207240156,
+          "off_map_posterior": 0.048135710866591304
+        },
+        "35_36": {
+          "prior": 0.18588504696970745,
+          "remaining": 0.09048836413863948,
+          "posterior": 0.18571196901585324,
+          "searched_posterior": 0.019781497525007234,
+          "uncovered_core_posterior": 0.003258026976684247,
+          "uncovered_NW_25_45_posterior": 0.030536844447119522,
+          "uncovered_SE_25_45_posterior": 0.01331335081620887,
+          "uncovered_45_65_posterior": 0.03731343128149481,
+          "off_map_posterior": 0.0815088179693386
+        },
+        "36_37": {
+          "prior": 0.22602667085475583,
+          "remaining": 0.10669476822072063,
+          "posterior": 0.21897285555523838,
+          "searched_posterior": 0.028640228207699583,
+          "uncovered_core_posterior": 8.849294295539185e-05,
+          "uncovered_NW_25_45_posterior": 0.03888542510565557,
+          "uncovered_SE_25_45_posterior": 0.0007293765561684544,
+          "uncovered_45_65_posterior": 0.04872568771573971,
+          "off_map_posterior": 0.10190364502701968
+        },
+        "37_38": {
+          "prior": 0.23038860666829122,
+          "remaining": 0.10902042025835781,
+          "posterior": 0.22374586060695537,
+          "searched_posterior": 0.030817067578660966,
+          "uncovered_core_posterior": 0.0,
+          "uncovered_NW_25_45_posterior": 0.03948166942260921,
+          "uncovered_SE_25_45_posterior": 4.775316261767715e-07,
+          "uncovered_45_65_posterior": 0.043497124266453996,
+          "off_map_posterior": 0.10994952180760499
+        },
+        "38_39": {
+          "prior": 0.13891865788388852,
+          "remaining": 0.06484582614855373,
+          "posterior": 0.1330850233744615,
+          "searched_posterior": 0.018594440862376944,
+          "uncovered_core_posterior": 6.162682177188477e-06,
+          "uncovered_NW_25_45_posterior": 0.023937662710280236,
+          "uncovered_SE_25_45_posterior": 0.0,
+          "uncovered_45_65_posterior": 0.03289514898165924,
+          "off_map_posterior": 0.0576516081379679
+        },
+        "39_39.2": {
+          "prior": 0.00940476924654022,
+          "remaining": 0.004636179619826798,
+          "posterior": 0.009514969732352043,
+          "searched_posterior": 0.001184046031209159,
+          "uncovered_core_posterior": 0.0,
+          "uncovered_NW_25_45_posterior": 0.002375296233819558,
+          "uncovered_SE_25_45_posterior": 0.0,
+          "uncovered_45_65_posterior": 0.002964644797735497,
+          "off_map_posterior": 0.0029909826695878293
+        },
+        "39.2_40": {
+          "prior": 0.003266876840787439,
+          "remaining": 0.0017418356306926615,
+          "posterior": 0.003574821224332152,
+          "searched_posterior": 0.00036470211270341014,
+          "uncovered_core_posterior": 0.0001757440469971292,
+          "uncovered_NW_25_45_posterior": 0.0007739144759816545,
+          "uncovered_SE_25_45_posterior": 7.692455288699264e-05,
+          "uncovered_45_65_posterior": 0.00044528003789290593,
+          "off_map_posterior": 0.0017382559978700591
+        }
+      },
+      "quarter_degree_posterior_N_to_S": [
+        0.006713237829394864,
+        0.006969997134497018,
+        0.009139673139462751,
+        0.011742451993767618,
+        0.01421248612460168,
+        0.01634403362909838,
+        0.01841015944998653,
+        0.02164805008346731,
+        0.024610865391284466,
+        0.02903573916845767,
+        0.030700541757102184,
+        0.03586726478968669,
+        0.0396070208438602,
+        0.0461753369839613,
+        0.05141232549418151,
+        0.04851728569385027,
+        0.05168069205617042,
+        0.05265768765566592,
+        0.05681166777565266,
+        0.05782280806774937,
+        0.056922638771494956,
+        0.05906379672886245,
+        0.05779231310562546,
+        0.049967112000972466,
+        0.043037375403798664,
+        0.03830126856791254,
+        0.029880960481513,
+        0.0218654189212373,
+        0.01059628316838186,
+        0.0023028288026939814,
+        0.00019062824060192164,
+        5.074500642877603e-08
+      ],
+      "mapped_only_partition": {
+        "searched": 0.21392747071504087,
+        "uncovered_south_0_25": 0.00031683425403992543,
+        "uncovered_rest_0_25": 0.008757687826977608,
+        "uncovered_NW_25_45": 0.326695827319862,
+        "uncovered_SE_25_45": 0.07069296215207589,
+        "uncovered_45_65": 0.3796092177320037
+      },
+      "opus_boxes_uncovered": {
+        "A_NW_37_38_30_45": {
+          "prior": 0.01923748748369295,
+          "remaining": 0.01923748748369295,
+          "posterior": 0.03948166942260921
+        },
+        "B_NW_34_34.75_25_45": {
+          "prior": 0.008758268980833803,
+          "remaining": 0.008758268980833803,
+          "posterior": 0.017974856691066833
+        },
+        "C_south_39.4_40_0_15": {
+          "prior": 4.6937443503669257e-05,
+          "remaining": 4.6937443503669257e-05,
+          "posterior": 9.63311154601214e-05
+        },
+        "D_SE_33.75_35_20_45": {
+          "prior": 0.006617726208561096,
+          "remaining": 0.006617726208561096,
+          "posterior": 0.013581756906520387
+        }
+      },
+      "flanks_all_coverage": {
+        "NW_25_45": {
+          "prior": 0.13060210682251489,
+          "remaining": 0.09737601043051865,
+          "posterior": 0.19984769096116162
+        },
+        "SE_25_45": {
+          "prior": 0.13060210682251489,
+          "remaining": 0.03295910546479926,
+          "posterior": 0.06764295532507424
+        }
+      },
+      "joint_domain_and_no_detection_full_replay": 0.48321412563434185
+    }
+  },
+  "sensitivity": {
+    "252_LPD50_90": {
+      "10": {
+        "p_no_detection": 0.11400486579164881,
+        "p_detection": 0.8859951342083512,
+        "partition": {
+          "searched": {
+            "prior": 0.9943421956045403,
+            "remaining": 0.10834706139618909,
+            "posterior": 0.9503722551123412
+          },
+          "uncovered_south_0_25": {
+            "prior": 0.00017997963942223297,
+            "remaining": 0.00017997963942223297,
+            "posterior": 0.0015787013841247555
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.0028460515044930576,
+            "remaining": 0.0028460515044930576,
+            "posterior": 0.024964298538751838
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.0016564337635007,
+            "remaining": 0.0016564337635007,
+            "posterior": 0.014529500578755461
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.0001519218787025157,
+            "remaining": 0.0001519218787025157,
+            "posterior": 0.0013325911806269977
+          },
+          "uncovered_45_65": {
+            "prior": 4.385463994760432e-06,
+            "remaining": 4.385463994760432e-06,
+            "posterior": 3.846734053242208e-05
+          },
+          "off_map_within_65": {
+            "prior": 0.000819032065026432,
+            "remaining": 0.000819032065026432,
+            "posterior": 0.007184185160335748
+          },
+          "beyond_65": {
+            "prior": 8.032001167718175e-11,
+            "remaining": 8.032001167718175e-11,
+            "posterior": 7.045314348597341e-10
+          }
+        },
+        "south_all_offsets": {
+          "prior": 0.003266876840787439,
+          "remaining": 0.0005241874642539319,
+          "posterior": 0.004597939400340316
+        },
+        "off_map_total": {
+          "prior": 0.0008190321453464437,
+          "remaining": 0.0008190321453464437,
+          "posterior": 0.007184185864867183
+        },
+        "mapped_total": {
+          "prior": 0.9991809678546535,
+          "remaining": 0.11318583364630237,
+          "posterior": 0.9928158141351329
+        }
+      },
+      "25": {
+        "p_no_detection": 0.25808612335536874,
+        "p_detection": 0.7419138766446313,
+        "partition": {
+          "searched": {
+            "prior": 0.8295597548902155,
+            "remaining": 0.08764587824558415,
+            "posterior": 0.33959934422704763
+          },
+          "uncovered_south_0_25": {
+            "prior": 0.00013641192780282894,
+            "remaining": 0.00013641192780282894,
+            "posterior": 0.0005285519656358978
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.003626477712348426,
+            "remaining": 0.003626477712348426,
+            "posterior": 0.01405142463763923
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.07607429601144072,
+            "remaining": 0.07607429601144072,
+            "posterior": 0.2947632171090853
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.015273880471212966,
+            "remaining": 0.015273880471212966,
+            "posterior": 0.05918133169128885
+          },
+          "uncovered_45_65": {
+            "prior": 0.03945536095186312,
+            "remaining": 0.03945536095186312,
+            "posterior": 0.15287672362583984
+          },
+          "off_map_within_65": {
+            "prior": 0.026551441987679027,
+            "remaining": 0.026551441987679027,
+            "posterior": 0.10287822391411305
+          },
+          "beyond_65": {
+            "prior": 0.009322376047437495,
+            "remaining": 0.009322376047437495,
+            "posterior": 0.036121182829350174
+          }
+        },
+        "south_all_offsets": {
+          "prior": 0.003266876840787439,
+          "remaining": 0.0010515569127257187,
+          "posterior": 0.004074441891933064
+        },
+        "off_map_total": {
+          "prior": 0.03587381803511652,
+          "remaining": 0.03587381803511652,
+          "posterior": 0.13899940674346323
+        },
+        "mapped_total": {
+          "prior": 0.9641261819648836,
+          "remaining": 0.2222123053202522,
+          "posterior": 0.8610005932565368
+        }
+      },
+      "45": {
+        "p_no_detection": 0.48924138628958425,
+        "p_detection": 0.5107586137104158,
+        "partition": {
+          "searched": {
+            "prior": 0.5705675269432648,
+            "remaining": 0.05980891323284914,
+            "posterior": 0.1222482702995367
+          },
+          "uncovered_south_0_25": {
+            "prior": 8.563148301182924e-05,
+            "remaining": 8.563148301182924e-05,
+            "posterior": 0.00017502910712697468
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.0023669593385702388,
+            "remaining": 0.0023669593385702388,
+            "posterior": 0.004838019441734687
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.0882967918729235,
+            "remaining": 0.0882967918729235,
+            "posterior": 0.18047694726435146
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.019106340650965555,
+            "remaining": 0.019106340650965555,
+            "posterior": 0.039052993443315163
+          },
+          "uncovered_45_65": {
+            "prior": 0.10259780899591621,
+            "remaining": 0.10259780899591621,
+            "posterior": 0.20970795168008965
+          },
+          "off_map_within_65": {
+            "prior": 0.06836494426013598,
+            "remaining": 0.06836494426013598,
+            "posterior": 0.13973663344104428
+          },
+          "beyond_65": {
+            "prior": 0.14861399645521178,
+            "remaining": 0.14861399645521178,
+            "posterior": 0.30376415532280104
+          }
+        },
+        "south_all_offsets": {
+          "prior": 0.003266876840787439,
+          "remaining": 0.0017452232599652223,
+          "posterior": 0.003567202834578301
+        },
+        "off_map_total": {
+          "prior": 0.21697894071534776,
+          "remaining": 0.21697894071534776,
+          "posterior": 0.44350078876384535
+        },
+        "mapped_total": {
+          "prior": 0.7830210592846523,
+          "remaining": 0.2722624455742365,
+          "posterior": 0.5564992112361548
+        }
+      }
+    },
+    "252_calibrated_95": {
+      "10": {
+        "p_no_detection": 0.065688643197781,
+        "p_detection": 0.934311356802219,
+        "partition": {
+          "searched": {
+            "prior": 0.9943421956045403,
+            "remaining": 0.060030838802321296,
+            "posterior": 0.9138693673665217
+          },
+          "uncovered_south_0_25": {
+            "prior": 0.00017997963942223297,
+            "remaining": 0.00017997963942223297,
+            "posterior": 0.0027398897383271387
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.0028460515044930576,
+            "remaining": 0.0028460515044930576,
+            "posterior": 0.043326385900891905
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.0016564337635007,
+            "remaining": 0.0016564337635007,
+            "posterior": 0.025216440511845666
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.0001519218787025157,
+            "remaining": 0.0001519218787025157,
+            "posterior": 0.0023127571419780477
+          },
+          "uncovered_45_65": {
+            "prior": 4.385463994760432e-06,
+            "remaining": 4.385463994760432e-06,
+            "posterior": 6.676137276205112e-05
+          },
+          "off_map_within_65": {
+            "prior": 0.000819032065026432,
+            "remaining": 0.000819032065026432,
+            "posterior": 0.012468396744935346
+          },
+          "beyond_65": {
+            "prior": 8.032001167718175e-11,
+            "remaining": 8.032001167718175e-11,
+            "posterior": 1.2227381746239965e-09
+          }
+        },
+        "south_all_offsets": {
+          "prior": 0.003266876840787439,
+          "remaining": 0.0003655815639157786,
+          "posterior": 0.005565369386836843
+        },
+        "off_map_total": {
+          "prior": 0.0008190321453464437,
+          "remaining": 0.0008190321453464437,
+          "posterior": 0.01246839796767352
+        },
+        "mapped_total": {
+          "prior": 0.9991809678546535,
+          "remaining": 0.06486961105243458,
+          "posterior": 0.9875316020323267
+        }
+      },
+      "25": {
+        "p_no_detection": 0.2214740889178674,
+        "p_detection": 0.7785259110821325,
+        "partition": {
+          "searched": {
+            "prior": 0.8295597548902155,
+            "remaining": 0.051033843808082846,
+            "posterior": 0.23042805620032825
+          },
+          "uncovered_south_0_25": {
+            "prior": 0.00013641192780282894,
+            "remaining": 0.00013641192780282894,
+            "posterior": 0.0006159272557315572
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.003626477712348426,
+            "remaining": 0.003626477712348426,
+            "posterior": 0.01637427533878822
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.07607429601144072,
+            "remaining": 0.07607429601144072,
+            "posterior": 0.3434907278912095
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.015273880471212966,
+            "remaining": 0.015273880471212966,
+            "posterior": 0.06896463846331573
+          },
+          "uncovered_45_65": {
+            "prior": 0.03945536095186312,
+            "remaining": 0.03945536095186312,
+            "posterior": 0.17814888028050518
+          },
+          "off_map_within_65": {
+            "prior": 0.026551441987679027,
+            "remaining": 0.026551441987679027,
+            "posterior": 0.1198850940866744
+          },
+          "beyond_65": {
+            "prior": 0.009322376047437495,
+            "remaining": 0.009322376047437495,
+            "posterior": 0.04209240048344731
+          }
+        },
+        "south_all_offsets": {
+          "prior": 0.003266876840787439,
+          "remaining": 0.0009233622243492931,
+          "posterior": 0.0041691659230246
+        },
+        "off_map_total": {
+          "prior": 0.03587381803511652,
+          "remaining": 0.03587381803511652,
+          "posterior": 0.16197749457012173
+        },
+        "mapped_total": {
+          "prior": 0.9641261819648836,
+          "remaining": 0.18560027088275088,
+          "posterior": 0.8380225054298783
+        }
+      },
+      "45": {
+        "p_no_detection": 0.4647327426256719,
+        "p_detection": 0.5352672573743281,
+        "partition": {
+          "searched": {
+            "prior": 0.5705675269432648,
+            "remaining": 0.03530026956893677,
+            "posterior": 0.07595821497210509
+          },
+          "uncovered_south_0_25": {
+            "prior": 8.563148301182924e-05,
+            "remaining": 8.563148301182924e-05,
+            "posterior": 0.00018425962958414316
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.0023669593385702388,
+            "remaining": 0.0023669593385702388,
+            "posterior": 0.005093162416741427
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.0882967918729235,
+            "remaining": 0.0882967918729235,
+            "posterior": 0.18999477285387634
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.019106340650965555,
+            "remaining": 0.019106340650965555,
+            "posterior": 0.041112533932981636
+          },
+          "uncovered_45_65": {
+            "prior": 0.10259780899591621,
+            "remaining": 0.10259780899591621,
+            "posterior": 0.22076733482614896
+          },
+          "off_map_within_65": {
+            "prior": 0.06836494426013598,
+            "remaining": 0.06836494426013598,
+            "posterior": 0.14710593420615053
+          },
+          "beyond_65": {
+            "prior": 0.14861399645521178,
+            "remaining": 0.14861399645521178,
+            "posterior": 0.31978378716241185
+          }
+        },
+        "south_all_offsets": {
+          "prior": 0.003266876840787439,
+          "remaining": 0.0016571111190207292,
+          "posterior": 0.0035657292181701986
+        },
+        "off_map_total": {
+          "prior": 0.21697894071534776,
+          "remaining": 0.21697894071534776,
+          "posterior": 0.4668897213685624
+        },
+        "mapped_total": {
+          "prior": 0.7830210592846523,
+          "remaining": 0.2477538019103241,
+          "posterior": 0.5331102786314376
+        }
+      }
+    },
+    "252_LPD50_95": {
+      "10": {
+        "p_no_detection": 0.0697249466624095,
+        "p_detection": 0.9302750533375905,
+        "partition": {
+          "searched": {
+            "prior": 0.9943421956045403,
+            "remaining": 0.06406714226694979,
+            "posterior": 0.9188553786515842
+          },
+          "uncovered_south_0_25": {
+            "prior": 0.00017997963942223297,
+            "remaining": 0.00017997963942223297,
+            "posterior": 0.002581280417375559
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.0028460515044930576,
+            "remaining": 0.0028460515044930576,
+            "posterior": 0.040818267216078584
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.0016564337635007,
+            "remaining": 0.0016564337635007,
+            "posterior": 0.02375668742381019
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.0001519218787025157,
+            "remaining": 0.0001519218787025157,
+            "posterior": 0.0021788740755598265
+          },
+          "uncovered_45_65": {
+            "prior": 4.385463994760432e-06,
+            "remaining": 4.385463994760432e-06,
+            "posterior": 6.289662745808521e-05
+          },
+          "off_map_within_65": {
+            "prior": 0.000819032065026432,
+            "remaining": 0.000819032065026432,
+            "posterior": 0.011746614436178452
+          },
+          "beyond_65": {
+            "prior": 8.032001167718175e-11,
+            "remaining": 8.032001167718175e-11,
+            "posterior": 1.151955154101026e-09
+          }
+        },
+        "south_all_offsets": {
+          "prior": 0.003266876840787439,
+          "remaining": 0.0003718158322242927,
+          "posterior": 0.005332608342097852
+        },
+        "off_map_total": {
+          "prior": 0.0008190321453464437,
+          "remaining": 0.0008190321453464437,
+          "posterior": 0.011746615588133606
+        },
+        "mapped_total": {
+          "prior": 0.9991809678546535,
+          "remaining": 0.06890591451706304,
+          "posterior": 0.9882533844118663
+        }
+      },
+      "25": {
+        "p_no_detection": 0.22459879876447958,
+        "p_detection": 0.7754012012355205,
+        "partition": {
+          "searched": {
+            "prior": 0.8295597548902155,
+            "remaining": 0.05415855365469499,
+            "posterior": 0.2411346541149008
+          },
+          "uncovered_south_0_25": {
+            "prior": 0.00013641192780282894,
+            "remaining": 0.00013641192780282894,
+            "posterior": 0.0006073582252141705
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.003626477712348426,
+            "remaining": 0.003626477712348426,
+            "posterior": 0.016146469759846085
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.07607429601144072,
+            "remaining": 0.07607429601144072,
+            "posterior": 0.3387119451658969
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.015273880471212966,
+            "remaining": 0.015273880471212966,
+            "posterior": 0.06800517436083696
+          },
+          "uncovered_45_65": {
+            "prior": 0.03945536095186312,
+            "remaining": 0.03945536095186312,
+            "posterior": 0.17567040059389225
+          },
+          "off_map_within_65": {
+            "prior": 0.026551441987679027,
+            "remaining": 0.026551441987679027,
+            "posterior": 0.11821720389306976
+          },
+          "beyond_65": {
+            "prior": 0.009322376047437495,
+            "remaining": 0.009322376047437495,
+            "posterior": 0.041506793886343055
+          }
+        },
+        "south_all_offsets": {
+          "prior": 0.003266876840787439,
+          "remaining": 0.0009284835833889565,
+          "posterior": 0.0041339650456572105
+        },
+        "off_map_total": {
+          "prior": 0.03587381803511652,
+          "remaining": 0.03587381803511652,
+          "posterior": 0.15972399777941282
+        },
+        "mapped_total": {
+          "prior": 0.9641261819648836,
+          "remaining": 0.18872498072936306,
+          "posterior": 0.8402760022205872
+        }
+      },
+      "45": {
+        "p_no_detection": 0.4668226815675073,
+        "p_detection": 0.5331773184324927,
+        "partition": {
+          "searched": {
+            "prior": 0.5705675269432648,
+            "remaining": 0.03739020851077214,
+            "posterior": 0.08009509817565524
+          },
+          "uncovered_south_0_25": {
+            "prior": 8.563148301182924e-05,
+            "remaining": 8.563148301182924e-05,
+            "posterior": 0.0001834347095652979
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.0023669593385702388,
+            "remaining": 0.0023669593385702388,
+            "posterior": 0.005070360614489449
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.0882967918729235,
+            "remaining": 0.0882967918729235,
+            "posterior": 0.1891441769205357
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.019106340650965555,
+            "remaining": 0.019106340650965555,
+            "posterior": 0.04092847542627936
+          },
+          "uncovered_45_65": {
+            "prior": 0.10259780899591621,
+            "remaining": 0.10259780899591621,
+            "posterior": 0.21977897186017412
+          },
+          "off_map_within_65": {
+            "prior": 0.06836494426013598,
+            "remaining": 0.06836494426013598,
+            "posterior": 0.14644734919601313
+          },
+          "beyond_65": {
+            "prior": 0.14861399645521178,
+            "remaining": 0.14861399645521178,
+            "posterior": 0.3183521330972876
+          }
+        },
+        "south_all_offsets": {
+          "prior": 0.003266876840787439,
+          "remaining": 0.0016606869499195438,
+          "posterior": 0.003557425582542933
+        },
+        "off_map_total": {
+          "prior": 0.21697894071534776,
+          "remaining": 0.21697894071534776,
+          "posterior": 0.4647994822933007
+        },
+        "mapped_total": {
+          "prior": 0.7830210592846523,
+          "remaining": 0.2498437408521595,
+          "posterior": 0.5352005177066992
+        }
+      }
+    },
+    "252_original_90": {
+      "10": {
+        "p_no_detection": 0.21851473142829236,
+        "p_detection": 0.7814852685717076,
+        "partition": {
+          "searched": {
+            "prior": 0.9943421956045403,
+            "remaining": 0.21285692703283265,
+            "posterior": 0.9741079040370495
+          },
+          "uncovered_south_0_25": {
+            "prior": 0.00017997963942223297,
+            "remaining": 0.00017997963942223297,
+            "posterior": 0.0008236499125062191
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.0028460515044930576,
+            "remaining": 0.0028460515044930576,
+            "posterior": 0.013024529220022018
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.0016564337635007,
+            "remaining": 0.0016564337635007,
+            "posterior": 0.007580421478559555
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.0001519218787025157,
+            "remaining": 0.0001519218787025157,
+            "posterior": 0.0006952477652627749
+          },
+          "uncovered_45_65": {
+            "prior": 4.385463994760432e-06,
+            "remaining": 4.385463994760432e-06,
+            "posterior": 2.006942033653947e-05
+          },
+          "off_map_within_65": {
+            "prior": 0.000819032065026432,
+            "remaining": 0.000819032065026432,
+            "posterior": 0.0037481777986909087
+          },
+          "beyond_65": {
+            "prior": 8.032001167718175e-11,
+            "remaining": 8.032001167718175e-11,
+            "posterior": 3.6757252544110283e-10
+          }
+        },
+        "south_all_offsets": {
+          "prior": 0.003266876840787439,
+          "remaining": 0.000718164415718553,
+          "posterior": 0.0032865720815451077
+        },
+        "off_map_total": {
+          "prior": 0.0008190321453464437,
+          "remaining": 0.0008190321453464437,
+          "posterior": 0.003748178166263434
+        },
+        "mapped_total": {
+          "prior": 0.9991809678546535,
+          "remaining": 0.2176956992829459,
+          "posterior": 0.9962518218337365
+        }
+      },
+      "25": {
+        "p_no_detection": 0.33987150144432393,
+        "p_detection": 0.6601284985556761,
+        "partition": {
+          "searched": {
+            "prior": 0.8295597548902155,
+            "remaining": 0.16943125633453932,
+            "posterior": 0.4985156319800903
+          },
+          "uncovered_south_0_25": {
+            "prior": 0.00013641192780282894,
+            "remaining": 0.00013641192780282894,
+            "posterior": 0.00040136324235227254
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.003626477712348426,
+            "remaining": 0.003626477712348426,
+            "posterior": 0.010670143559955107
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.07607429601144072,
+            "remaining": 0.07607429601144072,
+            "posterior": 0.22383252402203202
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.015273880471212966,
+            "remaining": 0.015273880471212966,
+            "posterior": 0.04494016240345194
+          },
+          "uncovered_45_65": {
+            "prior": 0.03945536095186312,
+            "remaining": 0.03945536095186312,
+            "posterior": 0.11608905361053493
+          },
+          "off_map_within_65": {
+            "prior": 0.026551441987679027,
+            "remaining": 0.026551441987679027,
+            "posterior": 0.0781220016236888
+          },
+          "beyond_65": {
+            "prior": 0.009322376047437495,
+            "remaining": 0.009322376047437495,
+            "posterior": 0.027429119557894562
+          }
+        },
+        "south_all_offsets": {
+          "prior": 0.003266876840787439,
+          "remaining": 0.0012103821233502197,
+          "posterior": 0.0035612933658943405
+        },
+        "off_map_total": {
+          "prior": 0.03587381803511652,
+          "remaining": 0.03587381803511652,
+          "posterior": 0.10555112118158337
+        },
+        "mapped_total": {
+          "prior": 0.9641261819648836,
+          "remaining": 0.3039976834092074,
+          "posterior": 0.8944488788184166
+        }
+      },
+      "45": {
+        "p_no_detection": 0.5441362027861952,
+        "p_detection": 0.45586379721380477,
+        "partition": {
+          "searched": {
+            "prior": 0.5705675269432648,
+            "remaining": 0.11470372972946015,
+            "posterior": 0.21079966585963428
+          },
+          "uncovered_south_0_25": {
+            "prior": 8.563148301182924e-05,
+            "remaining": 8.563148301182924e-05,
+            "posterior": 0.00015737141284362586
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.0023669593385702388,
+            "remaining": 0.0023669593385702388,
+            "posterior": 0.004349939089607453
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.0882967918729235,
+            "remaining": 0.0882967918729235,
+            "posterior": 0.16226965127629547
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.019106340650965555,
+            "remaining": 0.019106340650965555,
+            "posterior": 0.03511315834736494
+          },
+          "uncovered_45_65": {
+            "prior": 0.10259780899591621,
+            "remaining": 0.10259780899591621,
+            "posterior": 0.1885517053829066
+          },
+          "off_map_within_65": {
+            "prior": 0.06836494426013598,
+            "remaining": 0.06836494426013598,
+            "posterior": 0.1256393967357439
+          },
+          "beyond_65": {
+            "prior": 0.14861399645521178,
+            "remaining": 0.14861399645521178,
+            "posterior": 0.27311911189560373
+          }
+        },
+        "south_all_offsets": {
+          "prior": 0.003266876840787439,
+          "remaining": 0.0018554908204857744,
+          "posterior": 0.0034099749492588773
+        },
+        "off_map_total": {
+          "prior": 0.21697894071534776,
+          "remaining": 0.21697894071534776,
+          "posterior": 0.39875850863134765
+        },
+        "mapped_total": {
+          "prior": 0.7830210592846523,
+          "remaining": 0.3271572620708475,
+          "posterior": 0.6012414913686525
+        }
+      }
+    },
+    "240_original_90": {
+      "10": {
+        "p_no_detection": 0.2183886544893207,
+        "p_detection": 0.7816113455106792,
+        "partition": {
+          "searched": {
+            "prior": 0.9794921333499041,
+            "remaining": 0.19788078783922483,
+            "posterior": 0.9060946334503897
+          },
+          "uncovered_south_0_25": {
+            "prior": 2.9295949200020135e-06,
+            "remaining": 2.9295949200020135e-06,
+            "posterior": 1.3414593019278261e-05
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.0033156995814831126,
+            "remaining": 0.0033156995814831126,
+            "posterior": 0.015182563348982268
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.002699889515635236,
+            "remaining": 0.002699889515635236,
+            "posterior": 0.012362773707034591
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.0005575901519772138,
+            "remaining": 0.0005575901519772138,
+            "posterior": 0.0025532010959135247
+          },
+          "uncovered_45_65": {
+            "prior": 4.9057974183069955e-06,
+            "remaining": 4.9057974183069955e-06,
+            "posterior": 2.2463609338034045e-05
+          },
+          "off_map_within_65": {
+            "prior": 0.013926851928342029,
+            "remaining": 0.013926851928342029,
+            "posterior": 0.06377094982753811
+          },
+          "beyond_65": {
+            "prior": 8.032001167718175e-11,
+            "remaining": 8.032001167718175e-11,
+            "posterior": 3.677847270271516e-10
+          }
+        },
+        "south_all_offsets": {
+          "prior": 6.329616142378402e-05,
+          "remaining": 1.3437503078638288e-05,
+          "posterior": 6.153022513949041e-05
+        },
+        "off_map_total": {
+          "prior": 0.01392685200866204,
+          "remaining": 0.01392685200866204,
+          "posterior": 0.06377095019532285
+        },
+        "mapped_total": {
+          "prior": 0.9860731479913382,
+          "remaining": 0.20446180248065868,
+          "posterior": 0.9362290498046771
+        }
+      },
+      "25": {
+        "p_no_detection": 0.37888987747479685,
+        "p_detection": 0.6211101225252031,
+        "partition": {
+          "searched": {
+            "prior": 0.763924357485171,
+            "remaining": 0.14281423495996762,
+            "posterior": 0.37692808240691883
+          },
+          "uncovered_south_0_25": {
+            "prior": 2.2345578959003105e-06,
+            "remaining": 2.2345578959003105e-06,
+            "posterior": 5.89764474784352e-06
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.003507287508605113,
+            "remaining": 0.003507287508605113,
+            "posterior": 0.009256746398136255
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.08428939862496451,
+            "remaining": 0.08428939862496451,
+            "posterior": 0.22246410800608235
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.049156528615377004,
+            "remaining": 0.049156528615377004,
+            "posterior": 0.12973830006489634
+          },
+          "uncovered_45_65": {
+            "prior": 0.04028975144091513,
+            "remaining": 0.04028975144091513,
+            "posterior": 0.10633630993109637
+          },
+          "off_map_within_65": {
+            "prior": 0.04950806571963412,
+            "remaining": 0.04950806571963412,
+            "posterior": 0.1306661081831813
+          },
+          "beyond_65": {
+            "prior": 0.009322376047437495,
+            "remaining": 0.009322376047437495,
+            "posterior": 0.024604447364940767
+          }
+        },
+        "south_all_offsets": {
+          "prior": 6.329616142378402e-05,
+          "remaining": 2.299650786762478e-05,
+          "posterior": 6.069443718288429e-05
+        },
+        "off_map_total": {
+          "prior": 0.05883044176707161,
+          "remaining": 0.05883044176707161,
+          "posterior": 0.15527055554812208
+        },
+        "mapped_total": {
+          "prior": 0.9411695582329286,
+          "remaining": 0.3200594357077253,
+          "posterior": 0.8447294444518781
+        }
+      },
+      "45": {
+        "p_no_detection": 0.5879555057001306,
+        "p_detection": 0.41204449429986945,
+        "partition": {
+          "searched": {
+            "prior": 0.5038102699313314,
+            "remaining": 0.09176577563146189,
+            "posterior": 0.15607605463646143
+          },
+          "uncovered_south_0_25": {
+            "prior": 1.4042719480224652e-06,
+            "remaining": 1.4042719480224652e-06,
+            "posterior": 2.3883983301598215e-06
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.0022513101838734515,
+            "remaining": 0.0022513101838734515,
+            "posterior": 0.0038290485624292566
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.0939462821876523,
+            "remaining": 0.0939462821876523,
+            "posterior": 0.1597846797535847
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.06063532075933421,
+            "remaining": 0.06063532075933421,
+            "posterior": 0.10312909764682003
+          },
+          "uncovered_45_65": {
+            "prior": 0.10342727683610459,
+            "remaining": 0.10342727683610459,
+            "posterior": 0.17591004052754738
+          },
+          "off_map_within_65": {
+            "prior": 0.08731413937454433,
+            "remaining": 0.08731413937454433,
+            "posterior": 0.14850467174479753
+          },
+          "beyond_65": {
+            "prior": 0.1486139964552118,
+            "remaining": 0.1486139964552118,
+            "posterior": 0.25276401873002957
+          }
+        },
+        "south_all_offsets": {
+          "prior": 6.329616142378402e-05,
+          "remaining": 3.561410574352323e-05,
+          "posterior": 6.057279062488644e-05
+        },
+        "off_map_total": {
+          "prior": 0.23592813582975614,
+          "remaining": 0.23592813582975614,
+          "posterior": 0.4012686904748271
+        },
+        "mapped_total": {
+          "prior": 0.764071864170244,
+          "remaining": 0.3520273698703745,
+          "posterior": 0.598731309525173
+        }
+      }
+    },
+    "240_calibrated_90": {
+      "10": {
+        "p_no_detection": 0.11522796799743942,
+        "p_detection": 0.8847720320025606,
+        "partition": {
+          "searched": {
+            "prior": 0.9794921333499041,
+            "remaining": 0.0947201013473435,
+            "posterior": 0.8220235329451298
+          },
+          "uncovered_south_0_25": {
+            "prior": 2.9295949200020135e-06,
+            "remaining": 2.9295949200020135e-06,
+            "posterior": 2.5424338994393397e-05
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.0033156995814831126,
+            "remaining": 0.0033156995814831126,
+            "posterior": 0.028775128461492903
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.002699889515635236,
+            "remaining": 0.002699889515635236,
+            "posterior": 0.023430852444566518
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.0005575901519772138,
+            "remaining": 0.0005575901519772138,
+            "posterior": 0.00483901748566463
+          },
+          "uncovered_45_65": {
+            "prior": 4.9057974183069955e-06,
+            "remaining": 4.9057974183069955e-06,
+            "posterior": 4.257471084117366e-05
+          },
+          "off_map_within_65": {
+            "prior": 0.013926851928342029,
+            "remaining": 0.013926851928342029,
+            "posterior": 0.12086346891625746
+          },
+          "beyond_65": {
+            "prior": 8.032001167718175e-11,
+            "remaining": 8.032001167718175e-11,
+            "posterior": 6.970530946008404e-10
+          }
+        },
+        "south_all_offsets": {
+          "prior": 6.329616142378402e-05,
+          "remaining": 9.535570879130673e-06,
+          "posterior": 8.275396194908663e-05
+        },
+        "off_map_total": {
+          "prior": 0.01392685200866204,
+          "remaining": 0.01392685200866204,
+          "posterior": 0.12086346961331054
+        },
+        "mapped_total": {
+          "prior": 0.9860731479913382,
+          "remaining": 0.10130111598877738,
+          "posterior": 0.8791365303866894
+        }
+      },
+      "25": {
+        "p_no_detection": 0.3067088059538995,
+        "p_detection": 0.6932911940461005,
+        "partition": {
+          "searched": {
+            "prior": 0.763924357485171,
+            "remaining": 0.0706331634390702,
+            "posterior": 0.23029388810468931
+          },
+          "uncovered_south_0_25": {
+            "prior": 2.2345578959003105e-06,
+            "remaining": 2.2345578959003105e-06,
+            "posterior": 7.285600714823233e-06
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.003507287508605113,
+            "remaining": 0.003507287508605113,
+            "posterior": 0.011435235769305831
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.08428939862496451,
+            "remaining": 0.08428939862496451,
+            "posterior": 0.2748189715740793
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.049156528615377004,
+            "remaining": 0.049156528615377004,
+            "posterior": 0.16027100513953152
+          },
+          "uncovered_45_65": {
+            "prior": 0.04028975144091513,
+            "remaining": 0.04028975144091513,
+            "posterior": 0.13136157377552102
+          },
+          "off_map_within_65": {
+            "prior": 0.04950806571963412,
+            "remaining": 0.04950806571963412,
+            "posterior": 0.1614171642892951
+          },
+          "beyond_65": {
+            "prior": 0.009322376047437495,
+            "remaining": 0.009322376047437495,
+            "posterior": 0.030394875746863018
+          }
+        },
+        "south_all_offsets": {
+          "prior": 6.329616142378402e-05,
+          "remaining": 1.9793069287713728e-05,
+          "posterior": 6.453374961359528e-05
+        },
+        "off_map_total": {
+          "prior": 0.05883044176707161,
+          "remaining": 0.05883044176707161,
+          "posterior": 0.1918120400361581
+        },
+        "mapped_total": {
+          "prior": 0.9411695582329286,
+          "remaining": 0.24787836418682785,
+          "posterior": 0.8081879599638419
+        }
+      },
+      "45": {
+        "p_no_detection": 0.5422506715020927,
+        "p_detection": 0.4577493284979073,
+        "partition": {
+          "searched": {
+            "prior": 0.5038102699313314,
+            "remaining": 0.04606094143342404,
+            "posterior": 0.08494400072540302
+          },
+          "uncovered_south_0_25": {
+            "prior": 1.4042719480224652e-06,
+            "remaining": 1.4042719480224652e-06,
+            "posterior": 2.5897099290490147e-06
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.0022513101838734515,
+            "remaining": 0.0022513101838734515,
+            "posterior": 0.004151788650878163
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.0939462821876523,
+            "remaining": 0.0939462821876523,
+            "posterior": 0.17325249580127028
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.06063532075933421,
+            "remaining": 0.06063532075933421,
+            "posterior": 0.11182156877992949
+          },
+          "uncovered_45_65": {
+            "prior": 0.10342727683610459,
+            "remaining": 0.10342727683610459,
+            "posterior": 0.1907370193744526
+          },
+          "off_map_within_65": {
+            "prior": 0.08731413937454433,
+            "remaining": 0.08731413937454433,
+            "posterior": 0.16102172659864997
+          },
+          "beyond_65": {
+            "prior": 0.1486139964552118,
+            "remaining": 0.1486139964552118,
+            "posterior": 0.2740688103594875
+          }
+        },
+        "south_all_offsets": {
+          "prior": 6.329616142378402e-05,
+          "remaining": 3.338764251805333e-05,
+          "posterior": 6.15723396442571e-05
+        },
+        "off_map_total": {
+          "prior": 0.23592813582975614,
+          "remaining": 0.23592813582975614,
+          "posterior": 0.4350905369581375
+        },
+        "mapped_total": {
+          "prior": 0.764071864170244,
+          "remaining": 0.3063225356723366,
+          "posterior": 0.5649094630418625
+        }
+      }
+    },
+    "252_coarser": {
+      "10": {
+        "p_no_detection": 0.11018432590665124,
+        "p_detection": 0.8898156740933487,
+        "partition": {
+          "searched": {
+            "prior": 0.9942829969464295,
+            "remaining": 0.10446732285308083,
+            "posterior": 0.9481141895044684
+          },
+          "uncovered_south_0_25": {
+            "prior": 0.0001924361750643003,
+            "remaining": 0.0001924361750643003,
+            "posterior": 0.0017464931920292664
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.0027940444169477934,
+            "remaining": 0.0027940444169477934,
+            "posterior": 0.025357911789694328
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.0017403928110071693,
+            "remaining": 0.0017403928110071693,
+            "posterior": 0.015795284825553497
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.00016216494452522598,
+            "remaining": 0.00016216494452522598,
+            "posterior": 0.0014717605538796235
+          },
+          "uncovered_45_65": {
+            "prior": 4.462137847377258e-06,
+            "remaining": 4.462137847377258e-06,
+            "posterior": 4.049702905254968e-05
+          },
+          "off_map_within_65": {
+            "prior": 0.0008235024878585248,
+            "remaining": 0.0008235024878585248,
+            "posterior": 0.007473862376361957
+          },
+          "beyond_65": {
+            "prior": 8.032001167718175e-11,
+            "remaining": 8.032001167718175e-11,
+            "posterior": 7.289604126201153e-10
+          }
+        },
+        "south_all_offsets": {
+          "prior": 0.003266876840787439,
+          "remaining": 0.0005305423389644062,
+          "posterior": 0.004815043651615971
+        },
+        "off_map_total": {
+          "prior": 0.0008235025681785365,
+          "remaining": 0.0008235025681785365,
+          "posterior": 0.00747386310532237
+        },
+        "mapped_total": {
+          "prior": 0.9991764974318215,
+          "remaining": 0.1093608233384727,
+          "posterior": 0.9925261368946776
+        }
+      },
+      "25": {
+        "p_no_detection": 0.25540399788264545,
+        "p_detection": 0.7445960021173545,
+        "partition": {
+          "searched": {
+            "prior": 0.8292119296005869,
+            "remaining": 0.08461592748323232,
+            "posterior": 0.3313022825982237
+          },
+          "uncovered_south_0_25": {
+            "prior": 0.00014411827921868663,
+            "remaining": 0.00014411827921868663,
+            "posterior": 0.0005642757373160108
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.003607713607533287,
+            "remaining": 0.003607713607533287,
+            "posterior": 0.014125517366376468
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.07626269700680963,
+            "remaining": 0.07626269700680963,
+            "posterior": 0.2985963322385081
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.015339030586082127,
+            "remaining": 0.015339030586082127,
+            "posterior": 0.06005791104777536
+          },
+          "uncovered_45_65": {
+            "prior": 0.03945313608197345,
+            "remaining": 0.03945313608197345,
+            "posterior": 0.15447344759302323
+          },
+          "off_map_within_65": {
+            "prior": 0.02665899879035844,
+            "remaining": 0.02665899879035844,
+            "posterior": 0.10437972393293497
+          },
+          "beyond_65": {
+            "prior": 0.009322376047437495,
+            "remaining": 0.009322376047437495,
+            "posterior": 0.036500509485842096
+          }
+        },
+        "south_all_offsets": {
+          "prior": 0.0032668768407874394,
+          "remaining": 0.0010568927951602612,
+          "posterior": 0.004138121579623388
+        },
+        "off_map_total": {
+          "prior": 0.03598137483779594,
+          "remaining": 0.03598137483779594,
+          "posterior": 0.1408802334187771
+        },
+        "mapped_total": {
+          "prior": 0.9640186251622042,
+          "remaining": 0.2194226230448495,
+          "posterior": 0.8591197665812229
+        }
+      },
+      "45": {
+        "p_no_detection": 0.48738602838624534,
+        "p_detection": 0.5126139716137547,
+        "partition": {
+          "searched": {
+            "prior": 0.5704038616836906,
+            "remaining": 0.057789890069935804,
+            "posterior": 0.11857108473396426
+          },
+          "uncovered_south_0_25": {
+            "prior": 9.026742147799387e-05,
+            "remaining": 9.026742147799387e-05,
+            "posterior": 0.0001852072407099418
+          },
+          "uncovered_rest_0_25": {
+            "prior": 0.0023626681206128423,
+            "remaining": 0.0023626681206128423,
+            "posterior": 0.00484763202678528
+          },
+          "uncovered_NW_25_45": {
+            "prior": 0.08836872152955068,
+            "remaining": 0.08836872152955068,
+            "posterior": 0.18131156082201014
+          },
+          "uncovered_SE_25_45": {
+            "prior": 0.019145181256905057,
+            "remaining": 0.019145181256905057,
+            "posterior": 0.039281350186207674
+          },
+          "uncovered_45_65": {
+            "prior": 0.10256124859937824,
+            "remaining": 0.10256124859937824,
+            "posterior": 0.21043124469316987
+          },
+          "off_map_within_65": {
+            "prior": 0.06845405493317291,
+            "remaining": 0.06845405493317291,
+            "posterior": 0.1404514100657071
+          },
+          "beyond_65": {
+            "prior": 0.14861399645521178,
+            "remaining": 0.14861399645521178,
+            "posterior": 0.3049205102314457
+          }
+        },
+        "south_all_offsets": {
+          "prior": 0.003266876840787439,
+          "remaining": 0.0017486091074239336,
+          "posterior": 0.003587729244544921
+        },
+        "off_map_total": {
+          "prior": 0.2170680513883847,
+          "remaining": 0.2170680513883847,
+          "posterior": 0.4453719202971528
+        },
+        "mapped_total": {
+          "prior": 0.7829319486116153,
+          "remaining": 0.27031797699786053,
+          "posterior": 0.554628079702847
+        }
+      }
+    }
+  },
+  "by_seed": {
+    "241381": {
+      "10": {
+        "p_no_detection": 0.11027644988596598,
+        "south_all_posterior": 0.005545840941849321,
+        "searched": 0.9479510267056619,
+        "uncovered_south_0_25": 0.002129657499211333,
+        "uncovered_rest_0_25": 0.02556674746105547,
+        "uncovered_NW_25_45": 0.015060940297578098,
+        "uncovered_SE_25_45": 0.0013874366530522593,
+        "uncovered_45_65": 3.955667208137326e-05,
+        "off_map_within_65": 0.007864633983008086,
+        "beyond_65": 7.283514454830437e-10
+      },
+      "25": {
+        "p_no_detection": 0.25540284051936757,
+        "south_all_posterior": 0.004698802459165751,
+        "searched": 0.3315363034277119,
+        "uncovered_south_0_25": 0.000690335610021821,
+        "uncovered_rest_0_25": 0.014072231341504024,
+        "uncovered_NW_25_45": 0.29755484598338855,
+        "uncovered_SE_25_45": 0.059967097002910114,
+        "uncovered_45_65": 0.15387276527440596,
+        "off_map_within_65": 0.1058057464713986,
+        "beyond_65": 0.03650067488865914
+      },
+      "45": {
+        "p_no_detection": 0.4875387278903151,
+        "south_all_posterior": 0.004044841612879545,
+        "searched": 0.11858474582865634,
+        "uncovered_south_0_25": 0.00022664311921211374,
+        "uncovered_rest_0_25": 0.004810912659403083,
+        "uncovered_NW_25_45": 0.18080697934638984,
+        "uncovered_SE_25_45": 0.03928390820035513,
+        "uncovered_45_65": 0.20972905301341985,
+        "off_map_within_65": 0.14173275018999848,
+        "beyond_65": 0.30482500764256515
+      }
+    },
+    "394733": {
+      "10": {
+        "p_no_detection": 0.11009243930772383,
+        "south_all_posterior": 0.003766392166964553,
+        "searched": 0.9490749673927369,
+        "uncovered_south_0_25": 0.0009802131052517535,
+        "uncovered_rest_0_25": 0.026129684690601573,
+        "uncovered_NW_25_45": 0.015046791869038125,
+        "uncovered_SE_25_45": 0.0013708326968816706,
+        "uncovered_45_65": 3.995122023549111e-05,
+        "off_map_within_65": 0.007357558295685624,
+        "beyond_65": 7.295688258180567e-10
+      },
+      "25": {
+        "p_no_detection": 0.2549897197606127,
+        "south_all_posterior": 0.003509743255739954,
+        "searched": 0.3320179296109252,
+        "uncovered_south_0_25": 0.00033699261505363643,
+        "uncovered_rest_0_25": 0.014351439069189202,
+        "uncovered_NW_25_45": 0.2988968068271547,
+        "uncovered_SE_25_45": 0.05967354420324579,
+        "uncovered_45_65": 0.15498081991333112,
+        "off_map_within_65": 0.10318265642364924,
+        "beyond_65": 0.036559811337450974
+      },
+      "45": {
+        "p_no_detection": 0.4871253576000614,
+        "south_all_posterior": 0.0031349841927928064,
+        "searched": 0.11868456562446152,
+        "uncovered_south_0_25": 0.00011159971612424453,
+        "uncovered_rest_0_25": 0.00490257481606296,
+        "uncovered_NW_25_45": 0.18165403590150803,
+        "uncovered_SE_25_45": 0.03908024702427386,
+        "uncovered_45_65": 0.2108648767445254,
+        "off_map_within_65": 0.13961842071239364,
+        "beyond_65": 0.3050836794606504
+      }
+    },
+    "711023": {
+      "10": {
+        "p_no_detection": 0.11014051876193932,
+        "south_all_posterior": 0.004802435107483053,
+        "searched": 0.9489024049825361,
+        "uncovered_south_0_25": 0.0017907893611869062,
+        "uncovered_rest_0_25": 0.02580324205822125,
+        "uncovered_NW_25_45": 0.014998741102792354,
+        "uncovered_SE_25_45": 0.0013787091071135876,
+        "uncovered_45_65": 3.990961282505496e-05,
+        "off_map_within_65": 0.007086203046074518,
+        "beyond_65": 7.292503483734953e-10
+      },
+      "25": {
+        "p_no_detection": 0.2549442527766074,
+        "south_all_posterior": 0.004102180613817646,
+        "searched": 0.33213627478769914,
+        "uncovered_south_0_25": 0.0005768376127864409,
+        "uncovered_rest_0_25": 0.014221652947428222,
+        "uncovered_NW_25_45": 0.2981486113553298,
+        "uncovered_SE_25_45": 0.05997292443631419,
+        "uncovered_45_65": 0.15511715346099023,
+        "off_map_within_65": 0.1032602139528429,
+        "beyond_65": 0.03656633144660901
+      },
+      "45": {
+        "p_no_detection": 0.48709247774893294,
+        "south_all_posterior": 0.0035468234779026126,
+        "searched": 0.11871851666084536,
+        "uncovered_south_0_25": 0.00018903856884681242,
+        "uncovered_rest_0_25": 0.004859648965283754,
+        "uncovered_NW_25_45": 0.18118017934725014,
+        "uncovered_SE_25_45": 0.039272972496812594,
+        "uncovered_45_65": 0.21109035224968983,
+        "off_map_within_65": 0.1395850184077256,
+        "beyond_65": 0.3051042733035459
+      }
+    }
+  },
+  "likelihood_ratio_vs_10": {
+    "10": 1.0,
+    "25": 2.3156237937619366,
+    "45": 4.422739773152952
+  },
+  "environment": {
+    "python": "3.12.13",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "inputs_sha256": {
+    "mh370_megaswarms_1223/swarm_astra63/track1_bto_bfo_radar_kinematics/results/replay_draws.npz": "c5ffa43da0976c52b63e8401f09d33192c001330d637e5c7cd2914cafb7cfdcf",
+    "mh370_megaswarms_1223/swarm_astra63/track1_bto_bfo_radar_kinematics/results/paired.csv": "b7db2750280715bdd7ab3f041519423541197932a4966a4c2d17f354f19d6c23",
+    "mh370_megaswarms_1223/corpus_mh370_hub/codex/markclockdata/messages.csv": "efd7a526d49b7cd657750e42c938a7f3ba738ce1bb3ba9d493887ec829eccf0d",
+    "mh370_megaswarms_1223/corpus_mh370_hub/codex/markgrid/raw/doc.kml": "dafa767f03419ccf482c2d338702c9f8c9e05ac0e950fdb53f416fe0c39018ab",
+    "mh370_megaswarms_1223/swarm_opus56/track2_sonar_gaps_bathymetry_search/results/pod_calibration.json": "99bd7f971bbe58b6fd20c202032f18957514d38814c1913e5fa3fc4ff833efdf",
+    "mh370_megaswarms_1223/swarm_opus56/track2_sonar_gaps_bathymetry_search/data_cache/px_32.npz": "3109e562e97591b719cecd0872ffddc8aeb37ee7e35853a7099f3050f0962dd7",
+    "mh370_megaswarms_1223/swarm_opus56/track2_sonar_gaps_bathymetry_search/data_cache/px_33.npz": "b7057f9c369f9293da5745224a885249a23fbdf99263434e8eca08b2f1ec51a8",
+    "mh370_megaswarms_1223/swarm_opus56/track2_sonar_gaps_bathymetry_search/data_cache/px_34.npz": "6d395bc1e2deeeaa53f2011fa3246e272de5bb8e534d63f07042d8dc5cfd97af",
+    "mh370_megaswarms_1223/swarm_opus56/track2_sonar_gaps_bathymetry_search/data_cache/px_35.npz": "f68948a9c7a4a855785708cce228ad48bf1d37568850f3c2e9ace38b13658a2a",
+    "mh370_megaswarms_1223/swarm_opus56/track2_sonar_gaps_bathymetry_search/data_cache/px_36.npz": "7e56cf77a22f1041b05aaa771837b8a81259fea72f6a5bd358632cc21aecb8cb",
+    "mh370_megaswarms_1223/swarm_opus56/track2_sonar_gaps_bathymetry_search/data_cache/px_37.npz": "039bf6b9582d51dc55d3160584a653c7dda7747d9b891fb88194b3b4217ba522",
+    "mh370_megaswarms_1223/swarm_opus56/track2_sonar_gaps_bathymetry_search/data_cache/px_38.npz": "23fc5ee88cc0c177abed0e7792633b2afab4d2a4473fdd7daf7b519b3f2d8f87",
+    "mh370_megaswarms_1223/swarm_opus56/track2_sonar_gaps_bathymetry_search/data_cache/px_39.npz": "c8f353c685858bef162f656feff8958c1adf4b4bf9f61d304503e7d0f4dd64ec",
+    "mh370_search_theory_1213/s34_35_coverage/sources/oi2025/csv/caption_7806_phase1.csv": "6d91572b3cba2c76c3dc613ed77ba4c1775df05aa765f282530a0560a9293201",
+    "mh370_search_theory_1213/s34_35_coverage/sources/oi2025/csv/caption_7806_phase2.csv": "808b6cbeab57b5494c684a950fe7c47f462bba6f0dd5dbf31bcf4685a9256a55",
+    "mh370_search_theory_1213/s34_35_coverage/sources/oi2025/csv/caption_8605_phase3.csv": "2decfd4aff145f9d7fa18234f7cb392fbfecdbd1ff8c452fee1df8c04c78f41e",
+    "mh370_search_theory_1213/s34_35_coverage/sources/oi2025/csv/caption_8605_live.csv": "a5ae32ec2b4df54d52d87505ba0a23b811393506fb7a509a6be01c3b9a0b57ab"
+  }
+}

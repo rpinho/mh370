@@ -1,6 +1,6 @@
 # MH370 Open-Science Forensic Checks, Verified Nulls & Audits
 
-This repository is the central hub for **362 reproducible open-science checks** on Malaysia Airlines Flight 370 (29 new studies inside [`studies/`](studies/), 37 standalone public repositories indexed below, and 296 refereed Codex studies in [`codex/`](codex/INDEX.md)).
+This repository is the central hub for **363 reproducible open-science checks** on Malaysia Airlines Flight 370 (30 new studies inside [`studies/`](studies/), 37 standalone public repositories indexed below, and 296 refereed Codex studies in [`codex/`](codex/INDEX.md)).
 
 Most of this work rules out dead ends, logs our own self-falsifications and bug fixes, and narrows the remaining sonar blind spots and open technical checks along the 7th Arc. **We make no wreckage discovery claim.** All seabed coordinates listed here are sonar coverage blanks, steep-slope acoustic shadow zones, or historical records-check targets.
 
@@ -91,6 +91,7 @@ These studies were done with Gemini (Antigravity) and are unrefereed. Large raw 
 | 27 | [`studies/27_sita_antgain_fsx_audit`](studies/27_sita_antgain_fsx_audit/REPORT.md) | Dead `dBi` / FSX | Proves public SITA `AES Ant Gain (dBi)` is blank; audits 80 C-channel power bursts and deleted FSX 6-waypoint track. |
 | 28 | [`studies/28_unified_fork_a_targets`](studies/28_unified_fork_a_targets/REPORT.md) | 26 clusters ready | Unifies 45 sonar-blank/shadow targets from 3 pipelines on the same GA mosaic into 26 clusters + positive control for NCI `iy57` check ([audit](docs/sonar-coverage/README.md): FE0196 is 134 m outside L1). Audit: known wrecks failed the cross-sensor registration test and the Go Phoenix reports don't validate it yet, so a wider scan isn't justified ([`auditwreck`](codex/auditwreck/README.md), [`auditgp`](codex/auditgp/README.md), [`auditstrips`](codex/auditstrips/README.md)). |
 | 29 | [`studies/29_blind_astra63_vs_opus56_reaudit`](studies/29_blind_astra63_vs_opus56_reaudit/README.md) | Dual blind re-audit | Strictly isolated `GPT-6.3 Astra` vs. `Claude Opus 5.6` re-audit of our December MH370 hub: 4 independent convergences (SWAMS+HA01 pairing, Study 13 WSPR placebo floor, Study 19 WA weighting sensitivity, Study 11 H01–H08 coverage overlaps), Astra's `markproposal/src/physics.py:78` `240→252 Hz` bug (`2.81°` south shift across `196,353` trajectories), and Opus's steep-ground POD calibration (`4.3×–12.7×` harsher than ATSB catalog) + `log10 BF +428` tail artifact + SIR Table 1.9D `C/N0 43.38, BER 0` catch. |
+| 30 | [`studies/30_unified_252hz_atsb_pod_posterior`](studies/30_unified_252hz_atsb_pod_posterior/REPORT.md) | Unified corrected posterior | Fuses Astra's `240→252 Hz` Arc 6 BFO fix (`196,353` trajectories) with Opus's calibrated ATSB steep-ground POD fix: at `10 NM` steep descent, `94.86%` of remaining probability sits on ground modeled as already searched (`39.2–40.0°S` < `0.5%`); at `25 NM` moderate glide, `35.81%` sits on uncovered NW/SE flanks. |
 
 ---
 
