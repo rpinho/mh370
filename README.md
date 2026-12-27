@@ -1,3 +1,5 @@
+![rpinho/mh370: 364 Reproducible Forensic Checks Along the 7th Arc](assets/social_preview.png)
+
 # MH370 Open-Science Forensic Checks, Verified Nulls & Audits
 
 [![Study 31 Unified Posterior v2 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25672405.svg)](https://doi.org/10.5281/zenodo.25672405)
