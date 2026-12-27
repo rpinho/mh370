@@ -1,6 +1,10 @@
 # MH370 Open-Science Forensic Checks, Verified Nulls & Audits
 
-This repository is the central hub for **363 reproducible open-science checks** on Malaysia Airlines Flight 370 (30 new studies inside [`studies/`](studies/), 37 standalone public repositories indexed below, and 296 refereed Codex studies in [`codex/`](codex/INDEX.md)).
+[![Study 31 Unified Posterior v2 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25672405.svg)](https://doi.org/10.5281/zenodo.25672405)
+
+> **Latest Refereed Release (Study 31, `VERDICT: ACCEPT`, 2-round blind Claude Opus 5.6 referee):** [`unified_posterior_v2/`](unified_posterior_v2/README.md) ([`REPORT.md`](unified_posterior_v2/REPORT.md), Zenodo DOI [`10.5281/zenodo.25672405`](https://doi.org/10.5281/zenodo.25672405)). Extends the unified `252 Hz` + calibrated-POD posterior across `196,353` trajectories and `7.63M` pixels with Gaussian-copula correlated sonar misses, the joint empty-search x `00:19 UTC` final-descent BFO Bayes court, and a 28-endpoint coverage audit against Arc 7. Conditional model calculation only; makes no wreckage claim.
+
+This repository is the central hub for **364 reproducible open-science checks** on Malaysia Airlines Flight 370 (31 new studies including [`unified_posterior_v2/`](unified_posterior_v2/README.md) and [`studies/`](studies/), 37 standalone public repositories indexed below, and 296 refereed Codex studies in [`codex/`](codex/INDEX.md)).
 
 Most of this work rules out dead ends, logs our own self-falsifications and bug fixes, and narrows the remaining sonar blind spots and open technical checks along the 7th Arc. **We make no wreckage discovery claim.** All seabed coordinates listed here are sonar coverage blanks, steep-slope acoustic shadow zones, or historical records-check targets.
 
