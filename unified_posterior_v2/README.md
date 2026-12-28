@@ -5,7 +5,7 @@
 
 > **Disclaimer:** Conditional model calculation only. This analysis does **not** locate MH370 and provides no basis for claiming a wreckage location. Coverage classifications mean imaged or traced in public layers, not cleared of wreckage.
 
-**Referee status:** Independently audited across 2 rounds by a blind clean-room AI referee (`Claude Opus 5.6`, **`VERDICT: ACCEPT`**; see [`REFEREE_R1.md`](REFEREE_R1.md) and [`REFEREE_R2.md`](REFEREE_R2.md)).
+**Referee status:** Independently audited across 2 rounds by a blind clean-room AI referee (`Claude Opus 5.6`, **`VERDICT: ACCEPT_WITH_EDITS`** (edits applied); see [`REFEREE_R1.md`](REFEREE_R1.md) and [`REFEREE_R2.md`](REFEREE_R2.md)).
 
 ## Summary
 
@@ -18,10 +18,10 @@ Extends the Wave 2 unified MH370 posterior (`196,353` `252 Hz`-corrected traject
 ## Contents
 
 - [`REPORT.md`](REPORT.md): Full refereed technical report.
-- [`FREEZE.md`](FREEZE.md) & [`FREEZE_AMENDMENTS.md`](FREEZE_AMENDMENTS.md): Pre-registered protocol (`SHA-256: 71e33792714d1750132ab2a746b4770d0f4dc2e7506bbc01ec3f072fe3d3b022`) and amendments.
+- [`FREEZE.md`](FREEZE.md) & [`FREEZE_AMENDMENTS.md`](FREEZE_AMENDMENTS.md): Pre-registered protocol (`SHA-256: 098b9ae4f295ab8a784f0d4129a04a579ad363813e0720f1fcfe823583e30fa8`) and amendments.
 - [`scripts/run_unified_v2.py`](scripts/run_unified_v2.py): Reproducible analysis script.
 - [`results/unified_posterior_v2.json`](results/unified_posterior_v2.json): Full machine-readable posterior and endpoint audit tables.
-- [`REFEREE_R1.md`](REFEREE_R1.md) & [`REFEREE_R2.md`](REFEREE_R2.md): Independent 2-round blind referee audit trail (`VERDICT: ACCEPT`).
+- [`REFEREE_R1.md`](REFEREE_R1.md) & [`REFEREE_R2.md`](REFEREE_R2.md): Independent 2-round blind referee audit trail (`VERDICT: ACCEPT_WITH_EDITS`, edits applied).
 
 ## Citation
 

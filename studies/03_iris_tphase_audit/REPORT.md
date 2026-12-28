@@ -5,12 +5,12 @@ We queried public **IRIS/EarthScope FDSN Web Services** for real continuous broa
 
 - **Data Retrieved:** **14 of 15** targeted broadband channels achieved **100.0% continuous coverage** (8 Western Australia channels + 6 Indian Ocean island stations: `II.COCO`, `II.DGAR`, `G.PAF`, `G.CRZF`, `G.RER`, `G.RODM`; only `AU.RKGY.--.HHZ` returned HTTP 204 No Data).
 - **Forensic Sensor Artifact Identified & Resolved:** Surface channel `IU.MBWA.10.BHZ` (Marble Bar, WA) exhibited periodic `~18.5`-minute instrumental/mass-recentering spikes (`SNR 1,700–33,780` at `00:09:06`, `00:27:26`, `00:46:18`, `01:04:36`, `01:23:09 UTC`). Cross-checking the co-located 102 m borehole seismometer (`IU.MBWA.00.BHZ`) confirmed complete silence (`STA/LTA = 1.02–1.78`) at all five timestamps; `IU.MBWA.00.BHZ` was therefore used as the clean Marble Bar station in the final 14-station audit.
-- **Detection Verdict — CLEAN MULTI-STATION NULL:**
+- **Detection Verdict - CLEAN MULTI-STATION NULL:**
   - **0 uncatalogued triggers** in the body-wave band (`0.5–2.0 Hz` and `1.0–2.5 Hz`) or primary ocean T-phase band (`1.0–5.0 Hz`) inside the 7th Arc (`25°S–40°S`) arrival windows across all 14 clean stations.
   - Only **2 unconfirmed single-station high-frequency (`2–10 Hz`) transients** fell inside a T-phase window (`AU.BLDU` at `00:37:33 UTC`, `STA/LTA = 7.03`, absent at nearby `AU.MUN`, `AU.MORW`, `IU.NWAO`; and borderline `II.COCO` at `00:52:42 UTC`, `STA/LTA = 3.64`, absent at all 13 other stations).
   - **14-station coherent 7th-Arc grid-search stacks** (`25°S–40°S`, origin `00:19:00–00:25:00 UTC`) yielded peak mean STA/LTA stacks **below** the pre-impact baseline noise maxima for both **P-waves** (`1.289` vs. null max `1.400`, `0` stations `>= 3.0`) and **T-phases** (`1.225` vs. null max `1.306`, `1` station `>= 3.0`).
 - **Quantitative 5σ Impact-Energy Upper Bounds (vs. Boeing 777-200ER KE ≈ 1.05–2.37 metric tons TNT at 200–300 m/s):**
-  - **Body-wave P-wave (`1.0–2.5 Hz`):** Tightest station `AU.MORW` (`mb_min = 3.77`, `AU.BLDU = 3.79`, `IU.NWAO = 4.02`) rules out any well-coupled underwater explosion **≥ 492 metric tons TNT** (or air-water surface impact **≥ 9,836 metric tons TNT** at 5% relative seismic coupling) — confirming that broadband body-wave seismology at `2,200+ km` cannot detect a conventional B777 ocean impact, while ruling out any anomalous multi-kiloton explosive event.
+  - **Body-wave P-wave (`1.0–2.5 Hz`):** Tightest station `AU.MORW` (`mb_min = 3.77`, `AU.BLDU = 3.79`, `IU.NWAO = 4.02`) rules out any well-coupled underwater explosion **≥ 492 metric tons TNT** (or air-water surface impact **≥ 9,836 metric tons TNT** at 5% relative seismic coupling) - confirming that broadband body-wave seismology at `2,200+ km` cannot detect a conventional B777 ocean impact, while ruling out any anomalous multi-kiloton explosive event.
   - **Ocean T-phase (`1.0–5.0 Hz`) at direct volcanic-island receivers:** Tightest island stations `G.RER` (La Réunion) and `G.PAF` (Kerguelen, `2,388 km`, `SL_min = 241.5 dB re 1 µPa @ 1 m`) rule out any well-coupled underwater SOFAR source **≥ 245–278 kg TNT** (`0.24–0.28 metric tons TNT`), or a surface water impact with `0.1%` SOFAR acoustic coupling efficiency **≥ 12.2–13.9 metric tons TNT** (~5–13× a B777 kinetic impact).
   - **Inland WA craton stations (`AU.MEEK`, `AU.BLDU`, `AU.MORW`, `IU.NWAO`):** While quieter (`v_rms = 6.9–12.5 nm/s`, nominal direct-slope limit `2.7–10.3 kg TNT` underwater), they sit `150–400 km` inland behind the broad Western Australian continental shelf, which attenuates oceanic T-phases by `20–40 dB` (`100–10,000×` in energy), leaving island stations (`G.PAF`, `G.RER`, `II.DGAR`, `II.COCO`) as the physically decisive T-phase constraints.
 
@@ -50,7 +50,7 @@ Exact WGS84 geodesic distances were computed from 31 waypoints along the eastern
 
 ## 4. Reproducibility & Verification
 All scripts, local data, and automated tests are contained in ``:
-- [fetch_data.py](fetch_data.py) — downloads real IRIS/EarthScope MiniSEED + StationXML + USGS ComCat catalog.
-- [analyze_tphase.py](analyze_tphase.py) — response removal, multi-band STA/LTA, spectrogram scan, IASP91/SOFAR USGS cross-matching, 14-station 7th-Arc stacking, upper-limit calculations, and plotting.
-- [test_audit.py](test_audit.py) — pytest verification suite (including synthetic 3-Hz T-phase injection recovery on real `IU.NWAO.00.BHZ` data).
-- [results.json](results.json) — complete machine-readable audit output.
+- [fetch_data.py](fetch_data.py) - downloads real IRIS/EarthScope MiniSEED + StationXML + USGS ComCat catalog.
+- [analyze_tphase.py](analyze_tphase.py) - response removal, multi-band STA/LTA, spectrogram scan, IASP91/SOFAR USGS cross-matching, 14-station 7th-Arc stacking, upper-limit calculations, and plotting.
+- [test_audit.py](test_audit.py) - pytest verification suite (including synthetic 3-Hz T-phase injection recovery on real `IU.NWAO.00.BHZ` data).
+- [results.json](results.json) - complete machine-readable audit output.

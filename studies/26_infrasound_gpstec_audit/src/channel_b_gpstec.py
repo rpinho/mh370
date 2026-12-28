@@ -512,17 +512,17 @@ def estimate_impact_energy_upper_limit_t_tnt(dvtec_5sigma_tecu: float, min_dist_
       W [t TNT] ≈ 1000 * (delta_vTEC / 0.10)^2 * (R / 500 km)^2
     """
     w_t_tnt = 1000.0 * ((dvtec_5sigma_tecu / 0.10) ** 2) * ((min_dist_km / 500.0) ** 2)
-    # Boeing 777-200ER kinetic energy at impact: ~200 tonnes at 250 m/s -> 0.5 * 2e5 * 250^2 = 6.25 GJ = 0.0015 t TNT (1.5 kg TNT)!
+    # Boeing 777-200ER kinetic energy at impact: ~200 tonnes at 250 m/s -> 0.5 * 2e5 * 250^2 = 6.25 GJ = 1.494 t TNT (6.25e9 / 4.184e9).
     # Even full 10 tonnes remaining Jet-A1 deflagration (~43 MJ/kg * 1e4 kg = 430 GJ) ≈ 103 t TNT thermal (non-detonative).
     return {
         "dvtec_5sigma_floor_tecu": round(dvtec_5sigma_tecu, 4),
         "reference_ipp_distance_km": round(min_dist_km, 1),
         "empirical_agw_yield_upper_limit_t_tnt": round(w_t_tnt, 1),
-        "b777_impact_ke_t_tnt": 0.0015,
+        "b777_impact_ke_t_tnt": 1.494,
         "interpretation": (
             "Rules out any multi-hundred-ton-to-kiloton atmospheric explosion/bolide near the 7th Arc, "
-            "while confirming a standard B777 water impact (~0.0015 t TNT kinetic energy) is ~5 orders "
-            "of magnitude below ionospheric GPS-TEC detection threshold."
+            "while confirming a standard B777 water impact (~1.494 t TNT kinetic energy) is ~2 orders "
+            "of magnitude (~153x) below ionospheric GPS-TEC detection threshold."
         ),
     }
 

@@ -1,8 +1,7 @@
-# FREEZE — MH370 Unified 252 Hz + Calibrated-POD Posterior v2 (Correlated Misses, Final-Descent BFO Bayes Court & 28-Endpoint Coverage Audit)
+# FREEZE - MH370 Unified 252 Hz + Calibrated-POD Posterior v2 (Correlated Misses, Final-Descent BFO Bayes Court & 28-Endpoint Coverage Audit)
 
 **Pre-registered:** 2026-12-26 (before running any v2 target computations)  
 **Directory:** `$OPEN_SCIENCE_ROOT/mh370_unified_posterior_v2_1226/`  
-**Social Embargo:** STRICTLY LOCAL SCIENCE + GITHUB/ZENODO PREP ONLY. Zero X/IG/TikTok posts or drafts.  
 **Disclaimer:** Conditional model calculation only. This analysis does **not** locate MH370.
 
 ---
@@ -29,7 +28,7 @@
 
 ## 2. Frozen Methodology
 
-### Module 1 — AF447-Calibrated Terrain-Coupled Correlated Sonar Misses (`LEADS.md` #47)
+### Module 1 - AF447-Calibrated Terrain-Coupled Correlated Sonar Misses (`LEADS.md` #47)
 - **Baseline reproduction gate:** Must reproduce Wave 2 `unified_posterior.py` at $\rho = 0$ to `< 10⁻¹⁰` (`P(no detection) = 11.0170%, 25.5111%, 48.7251%`; searched share `94.8645%, 33.1898%, 11.8663%`).
 - **Gaussian-copula multi-campaign miss model:** For any pixel $c$ covered by active campaign set $S_c \subseteq \{\text{ATSB}, \text{OI18}, \text{Armada}\}$ with calibrated per-campaign detection probabilities $p_{c,s}$:
   - Detection on campaign $s$ occurs iff $\sqrt{\rho_c} Z_c + \sqrt{1 - \rho_c} \varepsilon_{c,s} < \Phi^{-1}(p_{c,s})$, with $Z_c, \varepsilon_{c,s} \stackrel{\text{i.i.d.}}{\sim} \mathcal{N}(0,1)$.
@@ -41,7 +40,7 @@
 - **Uniform sensitivity (`uniform`):** $\rho_c = \rho$ on all multi-campaign pixels.
 - **Outputs:** Posterior shifts across all 8 partition regions, multiply-covered pixel share (`|S_c| >= 2`), hard-terrain share, and `P(no detection)` for $\sigma \in \{10, 25, 45\}\text{ NM}$.
 
-### Module 2 — Joint Empty-Search + `00:19 UTC` Final-Descent BFO + Single-Relaxed-Assumption Bayes Court (`LEADS.md` #50)
+### Module 2 - Joint Empty-Search + `00:19 UTC` Final-Descent BFO + Single-Relaxed-Assumption Bayes Court (`LEADS.md` #50)
 - **Part A (Joint Empty-Search × Final-Descent BFO):**
   - Compute exact marginal likelihoods `log Z_BFO` for `(00:19:29 = +182 Hz, 00:19:37 = -2 Hz)` under:
     - `H_steep` ($\sigma = 10\text{ NM}$): $v_{z1} \sim U(-15000, 0)\text{ fpm}$, $a_z \sim U(-1.0, 0)\ g$, OCXO $A \in [0, 162]\text{ Hz}$ (minimal or calibrated).
@@ -59,7 +58,7 @@
     6. `relax_pod_075`: flat-ground ATSB POD lowered from `0.90` to `0.75` (and OI/Armada `0.92 → 0.77`).
     7. `relax_corr_rho075`: terrain-coupled correlated misses $\rho = 0.75$.
 
-### Module 3 — 28-Endpoint Coverage Audit (`rpinho/mh370` §7)
+### Module 3 - 28-Endpoint Coverage Audit (`rpinho/mh370` §7)
 - Audit all **28 published location estimates** enumerated in `PRIOR_ART.md` §7 (7 Recent 7th-Arc Reconstructions, 8 South-of-40°S / Near-40°S, 8 North-of-30°S / 20°S–33°S, 5 Off-Arc / Fringe Entries).
 - For every endpoint:
   1. Compute exact great-circle distance & signed cross-arc offset (NM, NW negative / SE positive) to the `Arc 7 at 20000ft` reference curve (`doc.kml`), plus nearest arc latitude.
@@ -71,13 +70,13 @@
 
 ## 3. Frozen Controls (Must Pass Before Interpreting Target Results)
 
-1. **C1 — Wave 2 Exact Regression:** At $\rho = 0$, all 3 primary scenarios (`10, 25, 45 NM`) match Wave 2 `unified_posterior.json` to `rtol < 1e-10`.
-2. **C2 — Copula Mathematical & AF447 Calibration Control:**
+1. **C1 - Wave 2 Exact Regression:** At $\rho = 0$, all 3 primary scenarios (`10, 25, 45 NM`) match Wave 2 `unified_posterior.json` to `rtol < 1e-10`.
+2. **C2 - Copula Mathematical & AF447 Calibration Control:**
    - Quadrature matches exact $\rho = 0$ product and $\rho = 1$ `1 - max(p)` limits to `< 1e-10`; marginal per-pass POD preserved identically for single-pass pixels.
    - AF447 dead-beacon / multi-pass calibration check: verify that two-pass miss probability rises from `0.0025` ($\rho=0$) to `0.0124` ($\rho=0.50$) to `0.0500` ($\rho=1.0$) at $p=0.95$, and on a synthetic AF447-style 2-pass grid with true $\rho = 0.50$, the empirical missed-target fraction in multiply-covered cells matches the copula posterior within $2\text{ SE}$ while the independent ($\rho=0$) model underestimates it.
-3. **C3 — Synthetic Planted-Assumption Identifiability Control (`LEADS.md` #50):**
+3. **C3 - Synthetic Planted-Assumption Identifiability Control (`LEADS.md` #50):**
    - 300 synthetic empty-search worlds with randomly planted assumption failures (Baseline, Glide-25, Glide-45, Low-POD, Correlated-Miss, Bias-Shift).
    - Measure top-1 recovery accuracy with **empty-search likelihood alone** vs **joint empty-search + `00:19 UTC` BFO likelihood** (expected: search-only is weakly diagnostic / biased toward Glide; adding `00:19 UTC` BFO sharply separates Glide from steep-descent hypotheses).
-4. **C4 — 28-Endpoint Geometry Positive & Negative Controls:**
+4. **C4 - 28-Endpoint Geometry Positive & Negative Controls:**
    - Known searched control (`37.80°S, 89.00°E`, IOS-001/002 ATSB shipwreck zone) must classify as `COVERED` (`>90%` ATSB imaged).
    - Known off-arc far control (`12.083°N, 104.150°E`, Cambodia) must classify as `OFF_ARC_FAR` with `0%` coverage and `>5000 km` from 7th Arc.

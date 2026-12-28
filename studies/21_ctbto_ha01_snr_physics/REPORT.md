@@ -4,14 +4,14 @@
 
 **The 12-year MH370 hydroacoustic paradox is quantitatively resolved:**
 
-1. **CTBTO `HA01` & `HA08s` silence at `00:19 UTC` is COMPLETELY EXPECTED for an ocean-surface aircraft impact (`z_s = 10 m`) at BOTH Fork A (`34.5°S–35.6°S`: `MH370-H01`, `H02`, `H04`) AND `37.36°S, 0 NM` — with NO bathymetric shadow required.**
+1. **CTBTO `HA01` & `HA08s` silence at `00:19 UTC` is COMPLETELY EXPECTED for an ocean-surface aircraft impact (`z_s = 10 m`) at BOTH Fork A (`34.5°S–35.6°S`: `MH370-H01`, `H02`, `H04`) AND `37.36°S, 0 NM` - with NO bathymetric shadow required.**
    - Using the bug-fixed GMRT v4.5.1 + WOA18 March split-step Fourier PE engine with an analytically calibrated monopole Greene starter (verified against free-space `20 log10(R)` and exact Lloyd's mirror), a `10 m` surface impact suffers a **`+27.9 to +48.6 dB` transmission-loss penalty** relative to an in-SOFAR (`1,000 m`) source (`+11.5 / +5.8 / +1.1 dB` Lloyd's-mirror surface-dipole cancellation at `5 / 10 / 20 Hz`, plus `+27 to +38 dB` surface-to-SOFAR trapping/bottom-bounce loss).
    - Real 2014-03-08 `00:00–01:00 UTC` ERA5 meteorology at `HA01` Cape Leeuwin shows fresh-to-strong **Beaufort 5–6 wind (`10.29 m/s`, `20.0 kt`, gusts `14 m/s`)**, elevating the `HA01` ambient noise floor to **`79.8 / 76.8 / 80.3 dB re 1 µPa²/Hz`** at `5 / 10 / 20 Hz` (Wenz parametric: `86.1 / 78.0 / 74.2 dB`).
-   - Across realistic air-to-water surface-impact coupling efficiencies (`η_ac = 10^-5` to `10^-4` of `1.5–2.4 t TNT` kinetic energy), a **high-speed steep impact (`250 m/s`)** at Fork A or `37.36°S` yields **`HA01` triad SNR = `-17.0 to -4.0 dB`** at `10–20 Hz` (`-28.3 to -14.8 dB` at `5 Hz`) — **deeply buried in ambient noise**. Even at an optimistic `η_ac = 10^-3`, `1.5 t TNT` reaches only **`+3.0 to +6.0 dB`** at `HA01` (at or below the `+6.0 dB` unambiguous CTBTO triad detection threshold) and **`-22.5 to -6.7 dB`** at `HA08s`.
-   - A **controlled ditching (`75 m/s`, `0.135 t TNT`)** is **`-15.2 to -17.4 dB`** at `η_ac = 10^-4` (and `-4.5 to -7.5 dB` even at `η_ac = 10^-3`) — **100% invisible** to both stations.
+   - Across realistic air-to-water surface-impact coupling efficiencies (`η_ac = 10^-5` to `10^-4` of `1.5–2.4 t TNT` kinetic energy), a **high-speed steep impact (`250 m/s`)** at Fork A or `37.36°S` yields **`HA01` triad SNR = `-17.0 to -4.0 dB`** at `10–20 Hz` (`-28.3 to -14.8 dB` at `5 Hz`) - **deeply buried in ambient noise**. Even at an optimistic `η_ac = 10^-3`, `1.5 t TNT` reaches only **`+3.0 to +6.0 dB`** at `HA01` (at or below the `+6.0 dB` unambiguous CTBTO triad detection threshold) and **`-22.5 to -6.7 dB`** at `HA08s`.
+   - A **controlled ditching (`75 m/s`, `0.135 t TNT`)** is **`-15.2 to -17.4 dB`** at `η_ac = 10^-4` (and `-4.5 to -7.5 dB` even at `η_ac = 10^-3`) - **100% invisible** to both stations.
 2. **What `HA01` + `HA08s` silence DOES strictly rule out is a deep intact-fuselage / pressure-vessel implosion inside the SOFAR channel (`500–1,000 m`).**
    - Even a modest **`ΔV = 10 m³`** sealed air cavity imploding at `1,000 m` (`E_impl = P ΔV = 0.024 t TNT`, `η_ac = 10^-2`) bypasses both Lloyd's mirror and surface-trapping loss, producing **`+29.0 to +31.3 dB`** triad SNR at `HA01` AND **`+19.2 to +24.2 dB`** at `HA08s` simultaneously (`+13.9 to +23.5 dB` even at `500 m`).
-   - Absence of a dual-station SOFAR implosion transient confirms that **MH370 breached and flooded at or near the ocean surface** rather than sinking intact as a sealed pressure vessel to `500–1,000 m` — independently consistent with the recovered fractured flaperon and interior cabin debris.
+   - Absence of a dual-station SOFAR implosion transient confirms that **MH370 breached and flooded at or near the ocean surface** rather than sinking intact as a sealed pressure vessel to `500–1,000 m` - independently consistent with the recovered fractured flaperon and interior cabin debris.
 
 ---
 
@@ -62,7 +62,7 @@ Includes CTBTO 3-element triad coherent beamforming gain (`AG = +4.77 dB`), `B_s
 | **`37.36°S → HA08s`** | -26.8 dB | -16.8 dB | -6.8 dB | +3.2 dB | -4.8 dB | -27.3 dB | **+14.3 dB** | **+24.2 dB** |
 
 ### Frequency Sensitivity (`5 Hz` and `20 Hz` at `HA01`)
-- **`5 Hz`**: Stronger Lloyd's-mirror cancellation (`+11.5 dB`) and Southern Ocean microseisms (`79.8 dB`) push Steep `1.5 t` down to **`-18.3 to -14.8 dB`** (`η = 10^-4`) and **`-8.3 to -4.8 dB`** (`η = 10^-3`) — completely invisible even at `η = 10^-3`.
+- **`5 Hz`**: Stronger Lloyd's-mirror cancellation (`+11.5 dB`) and Southern Ocean microseisms (`79.8 dB`) push Steep `1.5 t` down to **`-18.3 to -14.8 dB`** (`η = 10^-4`) and **`-8.3 to -4.8 dB`** (`η = 10^-3`) - completely invisible even at `η = 10^-3`.
 - **`20 Hz`**: Lower Lloyd's-mirror loss (`+1.1 dB`) is offset by higher Cape Leeuwin shipping + whale chorus (`80.3 dB`), giving `HA01` SNR nearly identical to `10 Hz` (`-6.7 to -4.0 dB` at `η = 10^-4`; `+3.3 to +6.0 dB` at `η = 10^-3`).
 
 ---

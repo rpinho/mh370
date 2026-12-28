@@ -24,7 +24,7 @@ This audit updates Wave 2 Worker 6's **960-cell (`0.25° × 5 NM`) Master Bayesi
      - **All Armada Phases 1–4 (`r = 5.5 km`):** Removed **`4.032 pp`** (`11.15%` of residual; `36.15% → 32.12%`; **`3.101 pp` / `8.58%`** AIS-discounted). Official Phase 3 cleared the post-2018 `#5` cell (`-34.374°, 94.713°E`, `+37.5 NM SE`), promoting the unsearched NW flank cell `(-34.125°, 92.868°E`, `-37.5 NM NW`) into the Top 5.
 2. **Top-10 Steep-Slope Holidays (`MH370-H01..H10`) Remain Overwhelmingly Untouched After 2026:**
    - **Official Phases 2 + 3 (`7,571 km²`):** **`10 of 10` (`100%`) UNTOUCHED (`0.0%` overlap on every single target)**.
-   - **Contract Phases 2 + 3 + Ongoing Phase 4 (Dec 2026):** **`9 of 10` UNTOUCHED (`0.0%` overlap)** — only `MH370-H03` (`44.1%` overlap in Phase 4 Dec 2026, leaving `~138 km²` unsearched) was partially visited.
+   - **Contract Phases 2 + 3 + Ongoing Phase 4 (Dec 2026):** **`9 of 10` UNTOUCHED (`0.0%` overlap)** - only `MH370-H03` (`44.1%` overlap in Phase 4 Dec 2026, leaving `~138 km²` unsearched) was partially visited.
    - **Including Unpublished Pre-Contract Feb 2025 Infill (Phase 1):** **`6 of 10` (`H02`, `H04`, `H05`, `H06`, `H07`, `H09`) have `0.0%` overlap even at `r = 8.0 km`**; **`H01` (`1.5%`) and `H08` (`0.5%`)** have `0.0%` overlap at `r = 3.0 km` (tiny Phase 1 edge grazes at `r = 5.5 km`); and **`H10` (`50.2%` Phase 1 only)** sits `100%` inside Claude's `L1` (`359 km²`) bounding box.
 
 ---
@@ -46,7 +46,7 @@ Applying Worker 4's strict OI 2018 audit principle (surface vessel AIS ≠ accep
 
 ### MOT `7,571 km²` Empirical Calibration
 Malaysia's MOT reported **`7,571 km²`** cleared over 28 operational days across the two official contract windows (`25–28 Mar 2025` + `31 Dec 2025 – 23 Jan 2026`; The Star / MOT, 8 Mar 2026):
-- **Strict 28-day MOT window (`Phase 2 ≥ Mar 25` + `Phase 3`):** At our baseline **`r = 5.5 km`**, the dwell union is **`7,414.0 km²`** (`ratio = 0.979` vs `7,571 km²` — matching MOT to within **`2.1%`**!).
+- **Strict 28-day MOT window (`Phase 2 ≥ Mar 25` + `Phase 3`):** At our baseline **`r = 5.5 km`**, the dwell union is **`7,414.0 km²`** (`ratio = 0.979` vs `7,571 km²` - matching MOT to within **`2.1%`**!).
 - **Full Phase 2 (`Mar 11–28`) + Phase 3:** At **`r = 3.2 km`**, the dwell union is **`7,591.7 km²`** (`ratio = 1.003`), while `r = 5.5 km` yields **`11,947.5 km²`** (`1.578×` MOT, providing an upper-bound clearance estimate).
 
 ---
@@ -75,7 +75,7 @@ $$\text{POD}_{\text{post2026}}(p) = 1 - \bigl(1 - \text{POD}_{\text{2014–2018}
 
 ## 4. Updated Top 5 Post-2026 Residual `0.25° × 5 NM` Cells (`all_1234_r5p5`)
 
-### Regime 1: Zero-Loiter Autopilot (`P_unfound = 22.73%`, Unchanged — `0%` Armada)
+### Regime 1: Zero-Loiter Autopilot (`P_unfound = 22.73%`, Unchanged - `0%` Armada)
 
 | Post-2026 Rank | Post-2018 Rank | Center `(Lat, Lon)` | Offset (`NM`) | Armada Cov | `POD` (`2018 → 2026`) | **Residual Share** | Search Status |
 |---:|---:|---|---:|---:|---:|---:|---|

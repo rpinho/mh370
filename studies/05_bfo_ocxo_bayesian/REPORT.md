@@ -21,7 +21,7 @@ We perform an independent, first-principles Bayesian audit of the final MH370 (`
    - **Accelerating dive (`H1b`) vs Controlled glide + calibrated OCXO (`H2`):** **`log10 BF = +428.44`**.
    - **Spiral bank + vertical acceleration + calibrated OCXO (`H3`) vs `H2`:** **`log10 BF = +428.45`**.
    - **Accelerating dive (`H1b`) vs Steady `-15,000` to `-25,000 fpm` dive (`H1a`, `a_z = 0`):** **`log10 BF = +283.80`**.
-   - **Spiral bank + acceleration (`H3`) vs Bank-only without acceleration (`H3_bank_only`):** **`log10 BF = +156.77`**. Exact 3D bank-only upper bounds at `500 kt` are **`3.41 Hz`** (`45°` bank) and **`5.82 Hz`** (`60°` bank) over 8 s — `< 3.2%` of the `-184 Hz` drop.
+   - **Spiral bank + acceleration (`H3`) vs Bank-only without acceleration (`H3_bank_only`):** **`log10 BF = +156.77`**. Exact 3D bank-only upper bounds at `500 kt` are **`3.41 Hz`** (`45°` bank) and **`5.82 Hz`** (`60°` bank) over 8 s - `< 3.2%` of the `-184 Hz` drop.
    - **`H1b` vs `H3`:** **`log10 BF = -0.01`** (BFO alone cannot separate straight accelerating dive from banked spiral dive, nor isolate `A_ocxo` from initial `v_z1`).
 4. **Strict Invariance of Downward Acceleration `a_z` to `Δf_0` Uncertainty (`±1.5` to `±30 Hz`):**
    - Analytically marginalizing `Δf_0 ~ N(μ, σ_df0^2)` in the orthogonal sum/difference basis proves `d = r2 - r1` is **strictly independent of `σ_df0`**.
@@ -36,13 +36,13 @@ Using exact 3D WGS84 geometry, C1 `CubicHermiteSpline` Inmarsat-3F1 ephemeris (A
 
 | Calibration Segment | Epochs Used | Calibrated `Δf_0` (Hz) | Empirical Scatter | Notes |
 |---|---|---:|---:|---|
-| Early Known-Position (`16:00–17:07`) | `16:30:00` (KLIA tarmac), `17:07:19` (FL350) | `150.46 ± 3.04` | — | `16:42:32` (`+20.2 Hz` → `+992 fpm`), `16:55:53` (`+33.5 Hz` → `+1,662 fpm`) |
+| Early Known-Position (`16:00–17:07`) | `16:30:00` (KLIA tarmac), `17:07:19` (FL350) | `150.46 ± 3.04` | - | `16:42:32` (`+20.2 Hz` → `+992 fpm`), `16:55:53` (`+33.5 Hz` → `+1,662 fpm`) |
 | Steady Southern Cruise (`19:41–00:11`) | 6 arcs (`19:41`, `20:41`, `21:41`, `22:41`, `23:14`, `00:11`) | `148.74 ± 1.76` | `2.90 Hz` | `18:39:58` voice avg independently yields `146.69 Hz` |
-| **Joint Precision-Weighted** | **8 level-flight epochs** | **`149.17 ± 1.52`** | — | **Early − Cruise = `+1.71 Hz` (`z = +0.49`)** |
+| **Joint Precision-Weighted** | **8 level-flight epochs** | **`149.17 ± 1.52`** | - | **Early − Cruise = `+1.71 Hz` (`z = +0.49`)** |
 
 ### 2.2 `18:25 UTC` SDU Power-Up OCXO Model (`9M-MRO`, Same Night)
 Following a ~63-minute SDU power outage (`17:22–18:25 UTC`), `9M-MRO` transmitted 7 bursts between `18:25:27` and `18:28:15 UTC`:
-- **`18:25:27 UTC` (`+142 Hz`, `0x10` Log-on Request):** Flagged untrustworthy by Holland (2018, Sec. V-A) due to **non-zero BER and unusually low `C/N0`** (mirroring a `-170 Hz` low-`C/N0` outlier in `9M-MRO`'s prior 20 flights). Extrapolating the subsequent exponential decay 7 s backward predicts **`+285.0 Hz` (`[274.9, 295.7]`)**. Even if `18:25:27` were physical, the `18:25:27 → 18:25:34` step was **`+131 Hz` UPWARD** — opposite in sign to the `-184 Hz` drop at `00:19 UTC`.
+- **`18:25:27 UTC` (`+142 Hz`, `0x10` Log-on Request):** Flagged untrustworthy by Holland (2018, Sec. V-A) due to **non-zero BER and unusually low `C/N0`** (mirroring a `-170 Hz` low-`C/N0` outlier in `9M-MRO`'s prior 20 flights). Extrapolating the subsequent exponential decay 7 s backward predicts **`+285.0 Hz` (`[274.9, 295.7]`)**. Even if `18:25:27` were physical, the `18:25:27 → 18:25:34` step was **`+131 Hz` UPWARD** - opposite in sign to the `-184 Hz` drop at `00:19 UTC`.
 - **`18:25:34–18:28:15 UTC` (`+273, +176, +175, +172, +144, +143 Hz`, `N = 6`):**
   - **Free-asymptote MLE / MCMC:** `BFO_inf = 111.61 Hz` (`MCMC 112.33 [86.24, 130.17]`), `A = +161.41 Hz` (`MCMC +160.79 [141.87, 186.07]`), `τ = 96.55 s` (`MCMC 95.73 [73.20, 130.25]`), `RMS = 0.71 Hz`, `χ² = 0.16` (vs constant-BFO null `χ² = 617.50`).
   - **Radar-constrained MLE** (`BFO_inf = 141.53 Hz`, NW `300°` track): `A = +132.38 Hz`, `τ = 60.94 s`, `RMS = 5.31 Hz`, 8-second drop = `16.29 Hz`.
@@ -65,7 +65,7 @@ Exact marginal likelihoods (`log Z`) were computed via defensive mixture importa
 ### Adversarial Test: What OCXO Anomaly Would Be Needed to Rescue `H2`?
 For a `-2,000 fpm` controlled glide at `260 kt` south (`BFO_no_ocxo = +224.2 Hz, +224.3 Hz`), matching `(+182, -2) Hz` requires:
 - **`Δf_ocxo(00:19:29) = -42.2 Hz`** and **`Δf_ocxo(00:19:37) = -226.3 Hz`**
-- An 8-second drop of **`-184.1 Hz` (`-23.01 Hz/s`)** — **opposite in sign** to all 7 observed `9M-MRO` SDU power-ups and **`13.7×` steeper** than the `18:25 UTC` decay slope (`-1.68 Hz/s`).
+- An 8-second drop of **`-184.1 Hz` (`-23.01 Hz/s`)** - **opposite in sign** to all 7 observed `9M-MRO` SDU power-ups and **`13.7×` steeper** than the `18:25 UTC` decay slope (`-1.68 Hz/s`).
 
 ---
 

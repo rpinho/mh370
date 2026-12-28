@@ -11,7 +11,7 @@
 
 A live, unauthenticated audit across **five independent public Earth-observation APIs** (USGS LandsatLook STAC, Microsoft Planetary Computer STAC, Element84 Earth Search STAC, NASA CMR, and ASF DAAC SAR) yields a decisive real-world finding:
 
-1. **ZERO (0) high-resolution (<50 m) public optical scenes exist over the open-ocean 7th Arc (`25°S–40°S`, `84°E–106°E`) in March 8–26, 2014 — or even through April 30, 2014:**
+1. **ZERO (0) high-resolution (<50 m) public optical scenes exist over the open-ocean 7th Arc (`25°S–40°S`, `84°E–106°E`) in March 8–26, 2014 - or even through April 30, 2014:**
    - **Landsat 8 OLI/TIRS & Landsat 7 ETM+ (30 m / 15 m pan):** `0` scenes across USGS LandsatLook (`landsat-c2l1`, `landsat-c2l2-sr`), Planetary Computer (`landsat-c2-l1`, `landsat-c2-l2`), Element84 (`landsat-c2-l2`), and NASA CMR (`LANDSAT_8_C1`). A positive-control query over nearby Western Australia (`112°E–116°E`, `35°S–30°S`) returns **`18` Landsat 7/8 scenes**, proving the query pipeline works and confirming **USGS did NOT task Landsat 8 for open-ocean MH370 acquisitions** (Landsat's Long-Term Acquisition Plan only acquires over land/islands/reefs).
    - **ASTER (15 m optical):** `0` scenes across NASA CMR (`AST_L1T`, `AST_L1B`, `AST_L1A`) and Planetary Computer (`aster-l1t`).
    - **EO-1 ALI / Hyperion (10 m / 30 m):** `0` scenes in NASA CMR (`EO1_ALI`, `EO1_HYP`).
@@ -70,7 +70,7 @@ A live, unauthenticated audit across **five independent public Earth-observation
 | `MYD02QKM.A2014073.0825.061.2018052085506.hdf` | `2014-03-14T08:25:00Z` | **58.66%** | `35.75°S – 31.25°S` | [HDF](https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MYD02QKM/MYD02QKM.A2014073.0825.061.2018052085506.hdf) |
 | `MOD02QKM.A2014067.0440.061.2017309025731.hdf` | `2014-03-08T04:40:00Z` | **59.15%** | `34.00°S – 33.50°S` | [HDF](https://data.laadsdaac.earthdatacloud.nasa.gov/prod-lads/MOD02QKM/MOD02QKM.A2014067.0440.061.2017309025731.hdf) |
 
-### 3.3 Immediate Post-Impact Daylight Passes (March 8, 2014 — Hours After 00:19 UTC)
+### 3.3 Immediate Post-Impact Daylight Passes (March 8, 2014 - Hours After 00:19 UTC)
 
 First daylight optical passes over the 7th Arc began **2 hours 41 minutes** after the 00:19:29 UTC final handshake:
 
@@ -100,6 +100,6 @@ First daylight optical passes over the 7th Arc began **2 hours 41 minutes** afte
 
 ## 4. Physical Detectability & Operational Takeaways
 
-1. **No public sub-50 m debris-resolving optical/SAR imagery exists for March 8–26, 2014:** All sub-meter/meter-scale optical imagery from March 2014 (Airbus Pléiades-1A/1B, DigitalGlobe WorldView-2/GeoEye-1, Thaichote, Gaofen-1) and SAR (RADARSAT-2, TerraSAR-X) remains commercial/government-restricted — never released to open STAC/CMR/ASF catalogs.
+1. **No public sub-50 m debris-resolving optical/SAR imagery exists for March 8–26, 2014:** All sub-meter/meter-scale optical imagery from March 2014 (Airbus Pléiades-1A/1B, DigitalGlobe WorldView-2/GeoEye-1, Thaichote, Gaofen-1) and SAR (RADARSAT-2, TerraSAR-X) remains commercial/government-restricted - never released to open STAC/CMR/ASF catalogs.
 2. **What IS testable in public 2014 data:** At `250 m` (MODIS), `275 m` (MISR 9-angle), and `375 m` (VIIRS I-bands), individual 1–5 m floating aircraft fragments are far below pixel resolution (`<0.01%` pixel fill). However, **kilometer-scale fuel/oil slicks** (on March 8–10, especially under sun-glint geometry in **MODIS `MOD02QKM`/`MYD02QKM` + MISR `MI1B2T`**) or **anomalous multi-hundred-meter surface foam/slicks** in cloud-free breaks are the only physically viable public-archive targets.
 3. **Full machine-readable catalog:** All `355` 7th-Arc-intersecting MODIS/VIIRS granules (with timestamps, cloud cover, footprints, and direct URLs) are exported in `catalog_modis_viirs_7th_arc.csv` and `results.json`.

@@ -7,14 +7,14 @@
 
 ## 1. Executive Verdict
 
-1. **Yes — an active March 8, 2014 OHASISBIO station (`SWAMS 1/2/3` 3-element triad) ACTUALLY BEAT CTBTO `HA01` Cape Leeuwin on both Fork A and Diamantina!**
+1. **Yes - an active March 8, 2014 OHASISBIO station (`SWAMS 1/2/3` 3-element triad) ACTUALLY BEAT CTBTO `HA01` Cape Leeuwin on both Fork A and Diamantina!**
    - Deployed just **28 days before MH370** (`2014-02-07/08`, R/V *Marion Dufresne* cruise `MD197`), the **`SWAMS` 3-element triad** (`~42.97°S, 74.58°E`, `z_r = 1,050 m`, `+4.77 dB` triad gain, `240 Hz` continuous) sat under a calm **`5.89 m/s`** high-pressure ridge (`1028.0 hPa`) on `2014-03-08 00:00–01:00 UTC`, versus rough **`10.29 m/s`** winds at `HA01` (`1014.5 hPa`).
    - **For Diamantina (`S3736_0NM`, `37.36°S` & `S3765_SCARP`, `37.65°S`):** `SWAMS_T` is **`798–991 km` closer than `HA01`** (`1,320–1,418 km` vs. `2,216–2,310 km`) over a 100% unobstructed deep SOFAR path (`min_depth = 2,512–2,571 m`). It **beats `HA01` on every single metric**:
      - `S3736_0NM`: **`+0.71 dB`** (`10 Hz`, `10 m` surface), **`+3.88 dB`** (`20 Hz`, `10 m` surface), **`+9.22 dB`** (`10 Hz`, `1,000 m` implosion), **`+10.08 dB`** (`20 Hz`, `1,000 m` implosion).
      - `S3765_SCARP`: **`+9.10 dB`** (`10 Hz`, `10 m` surface), **`+4.80 dB`** (`20 Hz`, `10 m` surface), **`+9.80 dB`** (`10 Hz`, `1,000 m` implosion), **`+11.10 dB`** (`20 Hz`, `1,000 m` implosion).
    - **For Fork A (`MH370-H01`, `H02`, `H04`):** `SWAMS_T` (`1,755–1,911 km`) is **comparable to `HA01` on surface impacts** (`-1.88` to `+1.10 dB`) and **beats `HA01` by `+4.5` to `+7.5 dB` at `20 Hz` on `1,000 m` implosions** (`+5.1 dB` at `10 Hz` for `MH370-H04`).
    - Even the single-element **`SSEIR`** mooring (`33.50°S, 70.87°E`, newly installed `2014-02-13`, `0 dB` array gain) beats `HA01` by **`+1.2` to `+3.6 dB`** on `1,000 m` Diamantina implosions.
-2. **Critical Operational Correction — `NEAMS` (`31°35'S, 83°14'E`) Had NO DATA on March 8, 2014:**
+2. **Critical Operational Correction - `NEAMS` (`31°35'S, 83°14'E`) Had NO DATA on March 8, 2014:**
    - Although `NEAMS` was the closest OHASISBIO site to the 7th Arc (`830–1,041 km`) and would have beaten `HA01` by `+3.5` to `+6.4 dB` (counterfactual benchmark), **Leroy et al. (2016, *PLOS ONE* `10.1371/journal.pone.0163587`, Table 1)** documents that the 2013 `NEAMS` deployment ended **`2014-02-10`** (26 days before MH370) and the 2014 `NEAMS` deployment returned **no data (`x x` / unrecovered)**.
    - **`ELAN` (added 2017)** and **`RTJ` (added 2018)** were **not yet deployed in 2014**.
 3. **Public Raw-Waveform Availability Audit:**
@@ -37,7 +37,7 @@ Verified from Leroy et al. (2016) *PLOS ONE* Table 1 (`10.1371/journal.pone.0163
 | **`WKER2`** | OHASISBIO (single) | `46.567°S, 60.517°E` | `500 m` | `240 Hz` | **YES** | `2014-01-15` – `2015-01-01` (`MD197`) | **Request-only** (LGO/IUEM, J.-Y. Royer) |
 | **`NCRO3`** | OHASISBIO (single) | `41.233°S, 52.983°E` | `1,100 m` | `240 Hz` | **YES** | `2014-01-11` – `2015-01-11` (`MD197`) | **Request-only** (LGO/IUEM, J.-Y. Royer) |
 | **`NEAMS`** | OHASISBIO (single) | `31.583°S, 83.233°E` | `1,200 m` | `240 Hz` | **NO** | 2013 leg ended `2014-02-10`; 2014 = `x x` (no data) | **No 2014 data** (modeled as counterfactual) |
-| `ELAN` / `RTJ` | OHASISBIO | — | — | `240 Hz` | **NO** | Not deployed until `2017` (`ELAN`) / `2018` (`RTJ`) | N/A |
+| `ELAN` / `RTJ` | OHASISBIO | - | - | `240 Hz` | **NO** | Not deployed until `2017` (`ELAN`) / `2018` (`RTJ`) | N/A |
 | **`AAD_KERG`** | AAD / IWC SOHN (`EDS 4502`) | `62.380°S, 81.797°E` | `~1,900 m` | `12 kHz` | **YES** | `2014-02-10/28` – `2015-02-06/04-21` (`AAS_4102`) | **Public** on AADC (`DOI 10.26179/eg85-gk57`, portal) |
 | **`AAD_CAS`** | AAD / IWC SOHN (`EDS 4501`) | `63.796°S, 111.787°E` | `~2,735 m` | `12 kHz` | **YES** | `2013-12-25` – `2014-12-11` (`AAS_4102`) | **Public** on AADC (`DOI 10.26179/eg85-gk57`, portal) |
 | `Prydz2013` | AAD / IWC SOHN | `66.575°S, 77.650°E` | `1,787 m` | `12 kHz` | **NO** | Ended `2013-11-08` | N/A |
@@ -101,18 +101,18 @@ Modeled with the exact analytically calibrated un-renormalized Greene monopole P
 
 ---
 
-## 5. Exact Data-Request Specification (For Future Use Only — ZERO Emails Sent)
+## 5. Exact Data-Request Specification (For Future Use Only - ZERO Emails Sent)
 
 If and only if the embargo is ever lifted and an official scientific request is made to **LGO / IUEM (CNRS / Université de Bretagne Occidentale, Brest; PI Jean-Yves Royer)** for OHASISBIO `MD197` (`2014`) continuous `240 Hz` recordings:
 
-1. **Highest-Value Priority #1 — `SWAMS 1/2/3` Triad (`240 Hz`, 3 channels):**
+1. **Highest-Value Priority #1 - `SWAMS 1/2/3` Triad (`240 Hz`, 3 channels):**
    - **Window:** `2014-03-08 00:25:00–00:50:00 UTC` (plus `±24 h` placebo baseline `2014-03-07` & `2014-03-09`).
    - **Predicted Fork A arrival:** `00:37:48–00:42:33 UTC` from back-azimuth **`65.7°–67.0°`**.
    - **Predicted Diamantina arrival:** `00:32:56–00:37:02 UTC` from back-azimuth **`68.1°–69.0°`**.
    - **Why decisive:** 3-element triad beamforming yields both **higher SNR than `HA01`** (`+0.7` to `+11.1 dB`) and an **independent western bearing** that intersects `HA01` / 7th Arc cleanly.
-2. **Priority #2 — `SSEIR` (`240 Hz`, 1 channel):**
+2. **Priority #2 - `SSEIR` (`240 Hz`, 1 channel):**
    - **Window:** `2014-03-08 00:35:00–00:50:00 UTC` (Fork A `00:40:20–00:44:52 UTC`, Diamantina `00:36:44–00:40:43 UTC`).
-   - **Why useful:** Provides an independent western T-phase arrival-time cross-check (`Δt(SSEIR − SWAMS_T) = +152 s` for Fork A vs. `+221–228 s` for Diamantina — a **`~70 s` differential discriminant**!).
+   - **Why useful:** Provides an independent western T-phase arrival-time cross-check (`Δt(SSEIR − SWAMS_T) = +152 s` for Fork A vs. `+221–228 s` for Diamantina - a **`~70 s` differential discriminant**!).
 3. **Not Recommended:** `AAD_KERG` (`EDS 4502`) & `AAD_CAS` (`EDS 4501`) (`-19` to `-50 dB` worse than `HA01`); `NEAMS` (no 2014 data).
 
 ---
@@ -120,6 +120,6 @@ If and only if the embargo is ever lifted and an official scientific request is 
 ## 6. Reproducibility & Verification
 
 - **Code:** [ohasisbio_kerguelen_audit.py](src/ohasisbio_kerguelen_audit.py)
-- **Tests:** [test_ohasisbio_audit.py](tests/test_ohasisbio_audit.py) — **`6 passed in 0.74s`** (`pytest -q`).
+- **Tests:** [test_ohasisbio_audit.py](tests/test_ohasisbio_audit.py) - **`6 passed in 0.74s`** (`pytest -q`).
 - **Results JSON:** [results.json](results.json)
 - **Inputs:** Real GMRT v4.5.1 bathymetry (`data/gmrt_ohasisbio_aad_med.nc`, 13 MB), real WOA18 March SSP (`woa18_march_io.npz`), real 2014-03-08 ERA5 hourly winds (`data/era5_ohasisbio_aad_20140308.json`).

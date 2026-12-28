@@ -1,4 +1,4 @@
-# REPORT.md — Joint MH370 Debris-Drift + *Lepas* Barnacle SST/Isotope Calibration (NOAA OISST v2.1)
+# REPORT.md - Joint MH370 Debris-Drift + *Lepas* Barnacle SST/Isotope Calibration (NOAA OISST v2.1)
 
 ---
 
@@ -59,11 +59,11 @@ Combining the exact unblinded drift log-likelihoods with the flat-top interval b
 1. **Cross-Model Convergence:** Adding the barnacle `[18–22°C]` SST constraint simultaneously pulls the southern-leaning surface-drift models (`A_soda_synoptic`, `A_gdp_clim`, `B_undrogued`) **northward** out of the cold `<18°C` waters south of `36.5°S` AND pulls the northern-leaning `C_gyre_ig` **southward** (`-30.37° → -31.50°`) out of warm `>22°C` waters north of `29.5°S`. Total 4-model mean spread shrinks from **`6.68°`** down to **`4.20°`** (`3.44°` static).
 2. **Joint Latitude Ranking (Primary Synoptic Model A & Empirical Model B):**
    - **#1 `34.5°S–35.6°S`** (`26.0%` in A-SODA, `23.7%` in B-undrogued; MAP shifts from `-36.5°` to **`-34.5°`** in both models!)
-   - **#2 `33.5°S`** (`22.7%` in A-SODA, `20.2%` in B-undrogued — boosted by a real March 2014 `21.0°C` warm eddy filament along the 7th Arc)
+   - **#2 `33.5°S`** (`22.7%` in A-SODA, `20.2%` in B-undrogued - boosted by a real March 2014 `21.0°C` warm eddy filament along the 7th Arc)
    - **#3 `31.8°S–32.2°S`** (`12.4%` in A-SODA, `12.7%` in B-undrogued; `#1` at `29.5%` in Model C)
-   - **#4 `37.36°S`** (`6.9%` in A-SODA, `12.5%` in B-undrogued — penalized by `16.9–17.2°C` March SST)
+   - **#4 `37.36°S`** (`6.9%` in A-SODA, `12.5%` in B-undrogued - penalized by `16.9–17.2°C` March SST)
    - **#5 `29°S–30°S`** (`5.3%` in A-SODA, `4.6%` in B-undrogued)
-   - **#6 `39°S`** (`3.8%` advected / `1.4%` static in A-SODA — **3.2× to 9.1× suppression** vs drift-only!)
+   - **#6 `39°S`** (`3.8%` advected / `1.4%` static in A-SODA - **3.2× to 9.1× suppression** vs drift-only!)
 
 ---
 

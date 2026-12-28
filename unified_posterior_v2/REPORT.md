@@ -2,7 +2,7 @@
 
 **Disclaimer:** Conditional model calculation only. This analysis does **not** locate MH370 and provides no basis for claiming a wreckage location. All numbers depend on the stated flight model, coverage masks, and detection-rate assumptions. Coverage classifications (`COVERED_*`) mean imaged or traced in public layers, not cleared of wreckage.
 
-**Pre-registration:** [`FREEZE.md`](FREEZE.md) (SHA-256 `71e33792714d1750132ab2a746b4770d0f4dc2e7506bbc01ec3f072fe3d3b022`) · [`FREEZE_AMENDMENTS.md`](FREEZE_AMENDMENTS.md)  
+**Pre-registration:** [`FREEZE.md`](FREEZE.md) (SHA-256 `098b9ae4f295ab8a784f0d4129a04a579ad363813e0720f1fcfe823583e30fa8`) · [`FREEZE_AMENDMENTS.md`](FREEZE_AMENDMENTS.md)  
 **Reproducible Code & Results:** [`scripts/run_unified_v2.py`](scripts/run_unified_v2.py) · [`results/unified_posterior_v2.json`](results/unified_posterior_v2.json)
 
 ---

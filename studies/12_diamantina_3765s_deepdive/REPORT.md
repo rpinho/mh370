@@ -1,4 +1,4 @@
-# REPORT.md — Deep Forensic Audit of Hypothesis B (`37.18°S–37.75°S` Zero-Loiter Envelope & `#1` Diamantina Cluster `-37.650, 88.529`)
+# REPORT.md - Deep Forensic Audit of Hypothesis B (`37.18°S–37.75°S` Zero-Loiter Envelope & `#1` Diamantina Cluster `-37.650, 88.529`)
 
 **Worker:** MH370 Wave 2 Worker 4 (`12_diamantina_3765s_deepdive`)  
 **Timestamp (UTC):** 2026-12-14  
@@ -9,17 +9,17 @@
 
 ## 1. Executive Verdict
 
-**Hypothesis B (`37.18°S–37.75°S` zero-loiter envelope & `#1` Diamantina escarpment cluster at `-37.650, 88.529`) PARTIALLY SURVIVES — it passes the terrain/sonar-holiday audit with flying colors, fails any acoustic-shadowing claim (wide open to both `HA01` and `HA08s`), and survives the barnacle SST constraint ONLY if *Lepas* colonization lagged `≥ 14–21 days` during northward SODA drift (while remaining `4.3×–6.6×` disfavored vs Fork A `34.5°S` in joint drift + SST likelihood).**
+**Hypothesis B (`37.18°S–37.75°S` zero-loiter envelope & `#1` Diamantina escarpment cluster at `-37.650, 88.529`) PARTIALLY SURVIVES - it passes the terrain/sonar-holiday audit with flying colors, fails any acoustic-shadowing claim (wide open to both `HA01` and `HA08s`), and survives the barnacle SST constraint ONLY if *Lepas* colonization lagged `≥ 14–21 days` during northward SODA drift (while remaining `4.3×–6.6×` disfavored vs Fork A `34.5°S` in joint drift + SST likelihood).**
 
 | Forensic Pillar | Verdict | Decisive Quantitative Finding |
 |---|---|---|
 | **1. High-Res Terrain, Koopman POD & ATSB Provenance** | **SURVIVES STRONGLY** | `-37.650, 88.529` sits **`-17.85 NM` (`-33.06 km`) inside/west** of the 7th Arc (nearest arc point `-37.886°S, 88.757°E`). At `97 m` GMRT (`RMSE = 11.79 m` vs AusSeabed over `2.31M` px), the connected Diamantina escarpment spans **`388.08 km²`** with **`1,233 m` relief**, **`max slope = 61.2°`**, **`109.6 km² > 25°`**, and **`45.1 km² > 35°`**. Deep Tow SSS `POD = 0.186` (`100% < 0.50`, `57.0% < 0.20`); even with HUGIN 6000 AUV infill `POD = 0.438` (`52.9% < 0.50`). **`6.68%` (`25.9 km²`)** is unimaged even in the 4-layer 5 m mosaic (only **`0.10%`** AUV-only infill beyond Deep Tow); **0%** OI 2018 / OI 2024 / Armada coverage. |
 | **2. Barnacle SST & SODA Drift Lag (`0–45d`)** | **CONDITIONAL / PENALIZED** | On March 8 (`lag 0d`), `37.36°S` is **`16.48°C`** (`Δ ln L = -2.664`, **`14.3×`** SST penalty vs `34.5°S`) and `Diamantina #1` sits in a **`15.50°C`** cold filament (`Δ ln L = -5.001`, **`148.6×`** SST penalty!). However, SODA 3.3.1 northward drift (`+0.34°` at `14d` → `+2.16°` at `45d`) warms particles into **`17.5°C–18.8°C`**, shrinking the pure SST penalty to **`1.96×–2.43×`** (`14d`) and **`1.29×–1.36×`** (`45d`). Including SODA drift (`Δ ln L_drift = -1.208`), `34.5°S` still beats `37.36°S` by **`6.6×` (`14d`)** to **`4.3×` (`45d`)**. |
-| **3. 3D Acoustic Propagation (`HA01` & `HA08s`)** | **OPEN TO BOTH (NO SHADOW)** | **`0 / 6`** Hypothesis B targets have `≥ 20 dB` bathymetric shadow at either `HA01` or `HA08s`. `Diamantina #1` is wide open: **`+0.30 dB` SOFAR / `+8.38 dB` 10 m** to `HA01` (`min_h = 1,646 m` at Cape Leeuwin slope) and **`+0.14 dB` SOFAR / `+4.49 dB` 10 m** to `HA08s` (`min_h = 1,620 m` at Chagos, passing west of Broken Ridge). Non-detection at CTBTO cannot be explained by bathymetry here — only by weak air-to-water surface-impact coupling (consistent with Wave 1 Worker 3). |
+| **3. 3D Acoustic Propagation (`HA01` & `HA08s`)** | **OPEN TO BOTH (NO SHADOW)** | **`0 / 6`** Hypothesis B targets have `≥ 20 dB` bathymetric shadow at either `HA01` or `HA08s`. `Diamantina #1` is wide open: **`+0.30 dB` SOFAR / `+8.38 dB` 10 m** to `HA01` (`min_h = 1,646 m` at Cape Leeuwin slope) and **`+0.14 dB` SOFAR / `+4.49 dB` 10 m** to `HA08s` (`min_h = 1,620 m` at Chagos, passing west of Broken Ridge). Non-detection at CTBTO cannot be explained by bathymetry here - only by weak air-to-water surface-impact coupling (consistent with Wave 1 Worker 3). |
 
 ---
 
-## 2. Pillar 1 — High-Resolution Terrain (`97 m` GMRT), Koopman POD & ATSB Search Provenance
+## 2. Pillar 1 - High-Resolution Terrain (`97 m` GMRT), Koopman POD & ATSB Search Provenance
 
 GMRT v4.5.1 (`96.9 m × 97.1 m` native spacing) cross-checked against local `bathy_S37_38.tif` over **`2,313,510`** overlapping pixels yields **`mean_bias = -0.17 m`**, **`RMSE = 11.79 m`**, **`P95 |diff| = 24.32 m`** (`6,560` edge/gap NaN pixels filled cleanly via nearest-neighbor EDT before derivative filtering).
 
@@ -42,9 +42,9 @@ GMRT v4.5.1 (`96.9 m × 97.1 m` native spacing) cross-checked against local `bat
 | **`#1` Connected Diamantina Scarp** | **388.08** | `3,139 / 3,815 / 4,372` | **`21.93 / 41.31 / 61.20`** | **`286.8 / 109.6 / 45.1`** | **`0.186` / `100.0%` / `57.0%`** | **`0.438` / `52.9%`** | **`315.9` / `218.0`** |
 | `#1` Local `20 × 20 km` Box | 402.30 | `3,119 / 3,781 / 4,369` | `8.58 / 26.99 / 59.14` | `74.7 / 23.1 / 11.4` | `0.643` / `27.7%` / `13.2%` | `0.770` / `12.0%` | `143.5` / `92.6` |
 | **Hyp B `37.18°S–37.75°S` (`±25 NM`)** | **9,433.22** | `2,844 / 3,785 / 4,286` | `4.73 / 15.30 / 61.52` | **`494.6 / 85.3 / 9.0`** | **`0.779` / `9.3%` / `3.3%`** | **`0.860` / `2.9%`** | **`2,087.7` / `1,316.9`** |
-| — Inner `±10 NM` | 3,782.42 | `3,087 / 3,796 / 4,273` | `4.37 / 13.74 / 49.76` | `155.6 / 24.1 / 0.9` | `0.793` / `7.4%` / `2.6%` | `0.869` / `2.3%` | `783.0` / `496.5` |
-| — **West Flank (`-25` to `-10 NM`)** | **2,798.05** | `2,844 / 3,710 / 4,286` | **`5.83 / 18.66 / 61.52`** | **`245.1 / 47.0 / 7.2`** | **`0.734` / `15.3%` / `5.6%`** | **`0.835` / `4.9%`** | **`743.2` / `462.4`** |
-| — East Flank (`+10` to `+25 NM`) | 2,852.75 | `3,604 / 3,795 / 4,150` | `4.13 / 12.28 / 42.43` | `93.8 / 14.1 / 0.8` | `0.803` / `6.0%` / `2.1%` | `0.875` / `1.8%` | `561.5` / `358.0` |
+| - Inner `±10 NM` | 3,782.42 | `3,087 / 3,796 / 4,273` | `4.37 / 13.74 / 49.76` | `155.6 / 24.1 / 0.9` | `0.793` / `7.4%` / `2.6%` | `0.869` / `2.3%` | `783.0` / `496.5` |
+| - **West Flank (`-25` to `-10 NM`)** | **2,798.05** | `2,844 / 3,710 / 4,286` | **`5.83 / 18.66 / 61.52`** | **`245.1 / 47.0 / 7.2`** | **`0.734` / `15.3%` / `5.6%`** | **`0.835` / `4.9%`** | **`743.2` / `462.4`** |
+| - East Flank (`+10` to `+25 NM`) | 2,852.75 | `3,604 / 3,795 / 4,150` | `4.13 / 12.28 / 42.43` | `93.8 / 14.1 / 0.8` | `0.803` / `6.0%` / `2.1%` | `0.875` / `1.8%` | `561.5` / `358.0` |
 | Hyp B Extended (`±40 NM`) | 14,019.33 | `2,844 / 3,771 / 4,380` | `4.98 / 16.35 / 61.52` | `850.5 / 160.4 / 24.2` | `0.770` / `10.5%` / `3.9%` | `0.855` / `3.5%` | `3,229.5` / `2,035.6` |
 
 ### 2.3 ATSB Phase 1/2 Vessel & HUGIN AUV Infill Provenance
@@ -53,14 +53,14 @@ GMRT v4.5.1 (`96.9 m × 97.1 m` native spacing) cross-checked against local `bat
 |---|---:|---:|---:|---:|---:|---:|---:|
 | **`#1` Connected Diamantina Scarp** | `99.99%` | `97.80%` | **`0.00%`** | `4.14%`* (`0.0%` in 20 km core) | **`93.32%`** (`6.68%` unimaged!) | **`0.10%`** (`0.39 km²`) | **`0.00%`** |
 | **Hyp B `37.18°S–37.75°S` (`±25 NM`)** | `100.00%` | `99.40%` | **`0.00%`** | `59.78%`* | **`97.98%`** | **`0.60%`** (`56.6 km²`) | **`0.00%`** |
-| — West Flank (`-25` to `-10 NM`) | `100.00%` | `99.97%` | `0.00%` | `30.78%`* | `96.11%` | `0.03%` | `0.00%` |
-| — East Flank (`+10` to `+25 NM`) | `100.00%` | `98.04%` | `0.00%` | `64.10%`* | `97.16%` | `1.95%` | `0.00%` |
+| - West Flank (`-25` to `-10 NM`) | `100.00%` | `99.97%` | `0.00%` | `30.78%`* | `96.11%` | `0.03%` | `0.00%` |
+| - East Flank (`+10` to `+25 NM`) | `100.00%` | `98.04%` | `0.00%` | `64.10%`* | `97.16%` | `1.95%` | `0.00%` |
 
 *\*Note: `mh370_sas_swath_pod_map` proved the public DHJ 101 WFS bounding box overstates real DHJ 5 m SAS pixels by `14.81×` (`46,887 km²` vs `3,165 km²`), and DHJ's real COG western bound (`88.680°E`) lies east of `-37.650, 88.529`. Thus **neither GO Phoenix nor DHJ 101 ever imaged `-37.650, 88.529`**, and **HUGIN AUV infill did NOT clear the steep Diamantina walls**: `6.68%` (`25.9 km²`) of the `#1` scarp remains completely unimaged even in the 4-layer 5 m mosaic, `auv_only_infill_beyond_deeptow` is only `0.10%`, and `109.6 km²` exceeds the HUGIN 6000 `25°` pitch/altitude-tracking limit (`POD_AUV = 0.438`).*
 
 ---
 
-## 3. Pillar 2 — Barnacle SST & SODA Northward-Drift Colonization-Lag Stress Test (`0–45d`)
+## 3. Pillar 2 - Barnacle SST & SODA Northward-Drift Colonization-Lag Stress Test (`0–45d`)
 
 Using Worker 6's real **NOAA OISST v2.1** daily/monthly fields and `mh370_drift_bayesian`'s real **SODA 3.3.1 synoptic currents + ASCAT 2014 winds** (`N = 1,000` `high_flaperon` particles per site, seed `20140308`), we track exact SST trajectories and log-likelihood penalties relative to **Fork A (`34.50°S, 0 NM`)** under the `[18, 22]°C` *Lepas* interval likelihood (`σ_cal = 1.0°C`) and conservative `T ≥ 18°C` ecological floor:
 
@@ -78,19 +78,19 @@ Using Worker 6's real **NOAA OISST v2.1** daily/monthly fields and `mh370_drift_
 
 ---
 
-## 4. Pillar 3 — 3D Acoustic Propagation Check (`HA01` Cape Leeuwin & `HA08s` Diego Garcia)
+## 4. Pillar 3 - 3D Acoustic Propagation Check (`HA01` Cape Leeuwin & `HA08s` Diego Garcia)
 
 Using Worker 2's bug-fixed `5 Hz` / `10 Hz` wide-angle PE solver (`CompositeOceanEnv` with `97 m` GMRT + regional SIO GMRT + WOA18 March, unclipped `clamp = 200 m` SOFAR source & `10 m` surface impact, verified against `32.2°S, 0 NM` positive control):
 
 | Target ID | Lat, Lon | `h0` (m) | `HA01` `min_h` (`r`) | `HA01` `5 Hz` SOFAR / `10 m` (dB) | `HA08s` `min_h` (`r`) | `HA08s` `5 Hz` SOFAR / `10 m` (dB) | `10 Hz` SOFAR (`HA01` / `HA08s`) |
 |---|---|---:|---:|---:|---:|---:|---:|
-| `37.18S_0NM` | `-37.180, 89.881` | `3,844` | `1,646 m` (`2,191 km`) | **`+0.22 / +4.99`** | `1,522 m` (`678 km`) | `+8.67 / +16.68` | — |
+| `37.18S_0NM` | `-37.180, 89.881` | `3,844` | `1,646 m` (`2,191 km`) | **`+0.22 / +4.99`** | `1,522 m` (`678 km`) | `+8.67 / +16.68` | - |
 | `37.36S_0NM` | `-37.360, 89.603` | `3,916` | `1,646 m` (`2,216 km`) | **`+0.01 / +4.80`** | `1,620 m` (`3,729 km`) | **`+2.37 / +13.86`** | `+0.09 / +0.44` |
 | `37.65S_0NM` | `-37.650, 89.143` | `3,704` | `1,646 m` (`2,256 km`) | **`+0.14 / +7.29`** | `1,620 m` (`3,735 km`) | **`+1.48 / +6.71`** | `+0.25 / +0.37` |
-| `37.75S_0NM` | `-37.750, 88.981` | `3,482` | `1,646 m` (`2,271 km`) | **`+0.46 / +6.00`** | `1,620 m` (`3,737 km`) | **`+1.25 / +4.43`** | — |
+| `37.75S_0NM` | `-37.750, 88.981` | `3,482` | `1,646 m` (`2,271 km`) | **`+0.46 / +6.00`** | `1,620 m` (`3,737 km`) | **`+1.25 / +4.43`** | - |
 | **`diamantina_rank1_centroid`** | **`-37.650, 88.529`** | **`4,335`** | **`1,646 m` (`2,310 km`)** | **`+0.30 / +8.38`** | **`1,620 m` (`3,708 km`)** | **`+0.14 / +4.49`** | **`+0.19 / +0.10`** |
-| `diamantina_rank1_scarp_west` | `-37.620, 88.450` | `3,666` | `1,646 m` (`2,317 km`) | **`+0.27 / +5.63`** | `1,620 m` (`3,702 km`) | **`-0.18 / +5.32`** | — |
-| *Positive Control: `32.2S_0NM`* | `-32.200, 95.939` | `2,605` | `1,646 m` (`1,712 km`) | `-0.22 / +6.66` | **`1,004 m` (`74 km`)** | **`+23.72 / +27.77`** | — |
+| `diamantina_rank1_scarp_west` | `-37.620, 88.450` | `3,666` | `1,646 m` (`2,317 km`) | **`+0.27 / +5.63`** | `1,620 m` (`3,702 km`) | **`-0.18 / +5.32`** | - |
+| *Positive Control: `32.2S_0NM`* | `-32.200, 95.939` | `2,605` | `1,646 m` (`1,712 km`) | `-0.22 / +6.66` | **`1,004 m` (`74 km`)** | **`+23.72 / +27.77`** | - |
 
 **Key Takeaway:** Hypothesis B sits in deep abyssal water (`3,482–4,335 m`) south and west of Broken Ridge. Its acoustic sightlines to **both `HA01` and `HA08s` are completely unblocked** (`min_h > 1,620 m` across the entire open ocean; `ΔTL_SOFAR = -0.18 to +2.37 dB` at `37.36°S–37.75°S` and `Diamantina #1`). Even the faint `+13.86 dB` surface-mode grazing at `37.36°S → HA08s` drops to `+8.53 dB` under a `+2°` azimuthal bypass.
 

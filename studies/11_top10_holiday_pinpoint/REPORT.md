@@ -15,7 +15,7 @@ This dossier fuses four independent Wave 1 forensic datasets into a single coord
 3. **Real NOAA OISST v2.1 Barnacle-SST × Debris-Drift Posterior (Worker 6):** 14-day advected *Lepas* `[18–22°C]` colonization likelihood combined with real SODA 3.3.1 synoptic + undrogued GDP surface-drift posteriors ($P_{\text{ens}}(\text{lat}) = \tfrac{1}{2}(P_{\text{A,SODA}} + P_{\text{B,GDP}})$, MAP at **`34.5°S`**).
 
 ### Key Operational Findings
-- **Pure Objective Natural Ranking Spans Both Surviving Hypotheses:** Across **26 extracted candidates** (`24` steep-slope searched holidays with `POD < 0.35`, `max slope > 20°`, `area >= 10 km²`, plus `2` unsearched OI 2018 site-box gaps inside `±20 NM`), the top 10 naturally comprise **8 Fork A (`34.46°S–35.44°S`)** and **2 Diamantina (`37.39°S`, `37.70°S`)** targets — with zero manual override.
+- **Pure Objective Natural Ranking Spans Both Surviving Hypotheses:** Across **26 extracted candidates** (`24` steep-slope searched holidays with `POD < 0.35`, `max slope > 20°`, `area >= 10 km²`, plus `2` unsearched OI 2018 site-box gaps inside `±20 NM`), the top 10 naturally comprise **8 Fork A (`34.46°S–35.44°S`)** and **2 Diamantina (`37.39°S`, `37.70°S`)** targets - with zero manual override.
 - **8 of 10 Targets Have ZERO Armada 2025/2026 Overlap (`0%`):** Only `MH370-H03` (`45%` Armada overlap) and `MH370-H10` (`30%` Armada overlap) were partially revisited by Armada 78 06 / 86 05. Every single other Top-10 target (**`H01`, `H02`, `H04`, `H05`, `H06`, `H07`, `H08`, `H09`**) remains completely untouched by Armada 2025/2026!
 - **All 7 Top-Ranked Steep-Slope Holidays Were Searched ONLY by ATSB Phase 2 Deep Tow (`POD = 0.08–0.16`):** None of `H01`, `H02`, `H05`, `H06`, `H07`, `H08`, `H09` were re-surveyed by OI 2018 HUGIN AUVs or Armada 2025/2026.
 - **One Completely Unsearched `84.1 km²` OI 2018 Site-Box Pocket (`MH370-H04`) Sits Inside Fork A (`POD = 0.000`):** Located at `(-34.8554, 92.5000)`, `18.0 NM W` of the 7th Arc, with walls up to `33.9°` and **zero** ATSB Phase 2, **zero** OI 2018 traced AUV, and **zero** Armada 2025/2026 coverage.
@@ -84,7 +84,7 @@ Any target among **`MH370-H01`, `H02`, `H05`, `H06`, `H07`, `H08`, `H09`** that 
 
 ## 4. Verification & Reproducibility
 
-- **Test Suite:** `pytest -q tests/test_top10_pinpoint.py` — **5/5 PASSED (`0.30s`)**:
+- **Test Suite:** `pytest -q tests/test_top10_pinpoint.py` - **5/5 PASSED (`0.30s`)**:
   - Negative control: flat abyssal plain with border `NaN` rows produces `0.000°` slope and exact flat-seabed `POD` (`0.90` ATSB / `0.92` AUV).
   - Positive control: synthetic `35.0°` planar ramp recovers `35.00° ± 0.05°` and collapses ATSB `POD < 0.01`, AUV `POD < 0.15`.
   - Exact 7th Arc signed distance sign (`+` East/SE, `-` West/NW, `< 0.1 NM` on-arc) and `σ = 10 NM` Gaussian prior values.

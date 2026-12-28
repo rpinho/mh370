@@ -18,7 +18,7 @@ Coupling these **80 millisecond-resolved bursts** with Wave 1 Worker 5's indepen
    - **Zero BTO:** All 29 bursts are C-Channel telephony (no BTO recorded by Inmarsat Classic Aero).
    - **Hidden Sub-Minute Step & Time-Weighting Bias:** The widely cited `217 Hz` summary is skewed low because **17/29 bursts cluster in the first `2.8 s`** (`23:14:00.9–03.7`, mean **`216.12 ± 0.33 Hz`**). Between `t = 2.8 s` and `t = 7.8 s`, BFO jumps **`+3.55 Hz`** to **`219.67 ± 1.51 Hz`** across the 6 ten-second `Status Report` bursts (`23:14:08.7–58.7`), then finishes at **`218.17 ± 0.98 Hz`** (`Channel Release`, `23:15:01.2–02.0`). The **time-weighted mean** across the 61.1 s call is **`219.39 Hz`** (vs unweighted `217.28 Hz`).
    - **Fork A vs. Zero-Loiter:** Exact NCEP-wind trajectory integration predicts **`219.22 Hz` (`34.5°S`, resid `-0.17 Hz`)**, **`220.03 Hz` (`35.0°S`, `+0.64 Hz`)**, and **`220.89 Hz` (`35.6°S`, `+1.50 Hz`)** vs **`224.15 Hz` (`37.36°S` Zero-Loiter, resid `+4.76 Hz` time-weighted / `+6.77 Hz` unweighted)**.
-   - **Why Call 2 alone is `1.15σ–1.70σ` (NOT `> 2σ`):** Naively dividing by `sqrt(29)` (`σ_eff = 1.55 Hz`) would claim a spurious `3.1σ–4.4σ` rejection of Zero-Loiter. **However, Call 2's own internal `+3.55 Hz` jump inside 5 seconds proves empirically** that correlated `~2–3.5 Hz` fluctuations (equivalent to a `+180 fpm` vertical turbulence draft or C-channel AFC settling) occur within a single 61 s call and do **not** average down as `1/sqrt(29)`. Under honest correlated single-epoch error (`σ_emp = 2.90 Hz` or Holland `4.30 Hz`), the `3.26–4.93 Hz` separation is **`1.13σ–1.70σ` (empirical)** or **`0.76σ–1.15σ` (conservative)** — a clean directional nudge toward Fork A, not a standalone `> 2σ` falsification.
+   - **Why Call 2 alone is `1.15σ–1.70σ` (NOT `> 2σ`):** Naively dividing by `sqrt(29)` (`σ_eff = 1.55 Hz`) would claim a spurious `3.1σ–4.4σ` rejection of Zero-Loiter. **However, Call 2's own internal `+3.55 Hz` jump inside 5 seconds proves empirically** that correlated `~2–3.5 Hz` fluctuations (equivalent to a `+180 fpm` vertical turbulence draft or C-channel AFC settling) occur within a single 61 s call and do **not** average down as `1/sqrt(29)`. Under honest correlated single-epoch error (`σ_emp = 2.90 Hz` or Holland `4.30 Hz`), the `3.26–4.93 Hz` separation is **`1.13σ–1.70σ` (empirical)** or **`0.76σ–1.15σ` (conservative)** - a clean directional nudge toward Fork A, not a standalone `> 2σ` falsification.
 
 ---
 
@@ -83,9 +83,9 @@ Integrating Worker 10's exact NCEP-wind-coupled trajectories from Arc 2 (`19:41:
 | **Zero-Loiter `37.36°S`** | `-29.06°S, 90.38°E` | `FL323 / M0.811 / 185.9°` | **`224.15`** | **`+4.76`** | **`+6.77`** | **`+5.41`** | `+3.07σ` | `+1.45σ` | `+1.04σ` |
 
 ### Pairwise Separation (`Zero-Loiter 37.36°S` minus `Fork A`)
-- **`37.36°S` vs. `34.5°S`:** `ΔBFO = +4.93 Hz` (`Δlat = -3.19°`) → **`1.70σ`** (empirical `2.90 Hz`) / **`1.15σ`** (conservative `4.30 Hz`) — **Favors Fork A**, `< 2σ` honest.
-- **`37.36°S` vs. `35.0°S`:** `ΔBFO = +4.12 Hz` (`Δlat = -2.64°`) → **`1.42σ`** (empirical) / **`0.96σ`** (conservative) — **Favors Fork A**, `< 2σ` honest.
-- **`37.36°S` vs. `35.6°S`:** `ΔBFO = +3.26 Hz` (`Δlat = -2.01°`) → **`1.13σ`** (empirical) / **`0.76σ`** (conservative) — **Favors Fork A**, `< 2σ` honest.
+- **`37.36°S` vs. `34.5°S`:** `ΔBFO = +4.93 Hz` (`Δlat = -3.19°`) → **`1.70σ`** (empirical `2.90 Hz`) / **`1.15σ`** (conservative `4.30 Hz`) - **Favors Fork A**, `< 2σ` honest.
+- **`37.36°S` vs. `35.0°S`:** `ΔBFO = +4.12 Hz` (`Δlat = -2.64°`) → **`1.42σ`** (empirical) / **`0.96σ`** (conservative) - **Favors Fork A**, `< 2σ` honest.
+- **`37.36°S` vs. `35.6°S`:** `ΔBFO = +3.26 Hz` (`Δlat = -2.01°`) → **`1.13σ`** (empirical) / **`0.76σ`** (conservative) - **Favors Fork A**, `< 2σ` honest.
 
 ---
 

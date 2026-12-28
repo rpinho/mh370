@@ -5,14 +5,14 @@
 Coupling Worker 8's real **2014-03-07/08 NOAA/NCEP Reanalysis 1 upper-air wind/temperature fields** (`08_fuel_wind_envelope/data/ncep_20140307_08.npz`), calibrated **Boeing 777-200ER / Trent 892B-17 (`9M-MRO`)** aerodynamics & TSFC (including `25°`-bank load-factor induced drag `n = 1/cos(25°) = 1.103` during turns), **IGRF-2014** declination, and **exact Inmarsat 3F1 Hermite-ephemeris BTO/BFO physics** (Ashton et al. 2015, Tables 4–6), we tested all three `18:25–19:41 UTC` maneuver families targeting **Fork A (`34.5°S`, `35.0°S`, `35.6°S`)** against the zero-loiter **`37.36°S` baseline**.
 
 ### Bottom-Line Verdict
-1. **Family 2 — Holding / Loiter Loop (`27.5–37.9 min` racetrack orbit near `IGOGU` / NW of Banda Aceh, entered before `18:39:58Z`, exiting `19:07–19:17Z`, cruising `FL326–FL329, M0.814–0.821`) is the ONLY physically plausible normal-envelope maneuver that cleanly reconciles ALL THREE Fork A latitudes (`34.5°S`, `35.0°S`, `35.6°S`) with ALL 7 BTO rings, ALL 7 BFOs (including `18:39:58Z`), and `00:19 UTC` fuel exhaustion simultaneously:**
-   - **`34.5°S` (Fork A MAP):** `BTO RMS = 29.3 µs` (`≤ 30 µs`), `BFO7 RMS = 4.4 Hz` (`≤ 6 Hz`), `Fuel margin = -30 kg` (`±500 kg`) — **PASS**.
-   - **`35.0°S` (Fork A Center):** `BTO RMS = 28.1 µs` (`≤ 30 µs`), `BFO7 RMS = 4.2 Hz` (`≤ 6 Hz`), `Fuel margin = +5 kg` (`±500 kg`) — **PASS**.
-   - **`35.6°S` (Fork A South):** `BTO RMS = 27.0 µs` (`≤ 30 µs`), `BFO7 RMS = 3.7 Hz` (`≤ 6 Hz`), `Fuel margin = +11 kg` (`±500 kg`) — **PASS** (strictly beats the zero-loiter `37.36°S` baseline of `27.5 µs` / `4.6 Hz` / `+11 kg` on both BTO and BFO!).
-2. **Family 1 — Late Final Major Turn (`FMT 18:45–19:25 UTC` continuing NW along `N571` / `MEKAR` / `NILAM` / `ANOKO` / `BEDAX`) is FALSIFIED by the `18:39:58 UTC` BFO (`88.0 ± 4.3 Hz`):**
+1. **Family 2 - Holding / Loiter Loop (`27.5–37.9 min` racetrack orbit near `IGOGU` / NW of Banda Aceh, entered before `18:39:58Z`, exiting `19:07–19:17Z`, cruising `FL326–FL329, M0.814–0.821`) is the ONLY physically plausible normal-envelope maneuver that cleanly reconciles ALL THREE Fork A latitudes (`34.5°S`, `35.0°S`, `35.6°S`) with ALL 7 BTO rings, ALL 7 BFOs (including `18:39:58Z`), and `00:19 UTC` fuel exhaustion simultaneously:**
+   - **`34.5°S` (Fork A MAP):** `BTO RMS = 29.3 µs` (`≤ 30 µs`), `BFO7 RMS = 4.4 Hz` (`≤ 6 Hz`), `Fuel margin = -30 kg` (`±500 kg`) - **PASS**.
+   - **`35.0°S` (Fork A Center):** `BTO RMS = 28.1 µs` (`≤ 30 µs`), `BFO7 RMS = 4.2 Hz` (`≤ 6 Hz`), `Fuel margin = +5 kg` (`±500 kg`) - **PASS**.
+   - **`35.6°S` (Fork A South):** `BTO RMS = 27.0 µs` (`≤ 30 µs`), `BFO7 RMS = 3.7 Hz` (`≤ 6 Hz`), `Fuel margin = +11 kg` (`±500 kg`) - **PASS** (strictly beats the zero-loiter `37.36°S` baseline of `27.5 µs` / `4.6 Hz` / `+11 kg` on both BTO and BFO!).
+2. **Family 1 - Late Final Major Turn (`FMT 18:45–19:25 UTC` continuing NW along `N571` / `MEKAR` / `NILAM` / `ANOKO` / `BEDAX`) is FALSIFIED by the `18:39:58 UTC` BFO (`88.0 ± 4.3 Hz`):**
    - Although a Late FMT at `18:47–18:51 UTC` near `ANOKO` (`+8.9° to +9.3°N, 93.7°–94.0°E`, cruising `FL321–FL328, M0.807–0.820`) fits Arcs 2–7 BTO (`26.0–30.2 µs`), Cruise-6 BFO (`3.8–4.0 Hz`), and `00:19 UTC` fuel exhaustion (`+10 to +15 kg`), continuing NW along `N571` past `18:39:58 UTC` produces an unavoidable **`+60.1 to +70.5 Hz` (`14–16σ`) BFO spike at `18:39:58 UTC`**, raising 7-point BFO RMS to **`23.0–26.9 Hz`**!
    - *Physical reason:* At `18:39:58Z`, Inmarsat 3F1 sits at `+1.6°N` (`z ≈ 1,170 km`) while the aircraft's AES Doppler pre-compensation assumes `0°N`, creating an `~85 Hz` north-south velocity discriminator: flying NW (`300°T`) predicts `148 Hz` (`+60 Hz` error), whereas flying south/southwest (`160°–220°T`) predicts `85–95 Hz` (`0–7 Hz` error). Thus **9M-MRO had ALREADY turned southbound/southwestbound by `18:39:58 UTC`**, ruling out a pure late-FMT NW continuation past `18:40 UTC`.
-3. **Family 3 — Mid-Flight Speed/Altitude Change (NO `18:25–19:41` loiter) FAILS inside the B777-200ER cruise envelope (`FL290–FL400`, `M0.78–M0.86`):**
+3. **Family 3 - Mid-Flight Speed/Altitude Change (NO `18:25–19:41` loiter) FAILS inside the B777-200ER cruise envelope (`FL290–FL400`, `M0.78–M0.86`):**
    - Single constant `(FL, Mach)` yields `BTO RMS = 129.2–194.3 µs` and fuel excess `+970 to +3,727 kg`.
    - Even a two-segment mid-flight step-descent (`FL400 -> FL290`, `M0.78`, constant track) yields `BTO RMS = 91.3–150.2 µs` and fuel excess `+491 to +2,273 kg`.
    - Mathematical reconciliation without a `18:25–19:41` loiter (`Fam3c`: `BTO = 2.8–6.0 µs`, `BFO7 = 3.1–3.5 Hz`, `Fuel = +3 to +6 kg`) is **only** possible if the aircraft simultaneously (a) drops below the B777 cruise Mach envelope (`M0.729–0.762 < M0.78`), (b) descends to low altitude (`FL253–FL294`), AND (c) executes a `5°–7°` left course change in mid-ocean around `21:10–21:18 UTC` (`~12°S, 92.6°E`).
@@ -42,15 +42,15 @@ Acceptance criteria: **BTO RMS (Arcs 2–7) `≤ 30 µs`**, **ALL-7 BFO RMS `≤
 
 ## 2. Detailed Physics Breakdown by Family
 
-### Family 1 — Late Final Major Turn (`FMT 18:45–19:25 UTC`)
+### Family 1 - Late Final Major Turn (`FMT 18:45–19:25 UTC`)
 - **Geometry:** Continuing NW along `N571` (`~300°–315°T`) past `MEKAR`/`NILAM`/`IGOGU` to `~+9.0° to +9.3°N, 93.7°–94.0°E` (near `ANOKO`, `18:47–18:51 UTC`) absorbs `~22–26 min` of southbound progress, placing the aircraft at `Arc 2 (19:41:03Z)` near **`(+1.7°N to +2.6°N, 93.66°–93.72°E)`**. From there, a steady `FL321–FL328, M0.807–0.820` southern cruise (`180.1°–182.3°T`) fits Arcs 2–7 BTO (`26.0–30.2 µs`), Cruise-6 BFO (`3.8–4.0 Hz`), and `00:19 UTC` fuel exhaustion (`+10 to +15 kg`).
 - **Great-circle vs. Constant True Track:** Virtually identical (`ΔBTO ≤ 1.4 µs`, `ΔFuel ≤ 3 kg`) because the track is nearly meridional (`180°–182°T`).
 - **Fatal Physical Obstacle:** Because `t_fmt > 18:45 UTC`, the aircraft is still moving northwest at `18:39:58 UTC`, producing a **`+60.1 to +70.5 Hz` (`14–16σ`) BFO mismatch** against the observed `88.0 Hz` satellite phone-call BFO. Even when optimizing explicitly against all 7 BFOs (`const_track_all7_bfo`), the optimizer cannot eliminate the `18:39:58Z` spike (`+60.1 to +66.5 Hz`, `BFO7 RMS = 23.0–25.3 Hz`, `BTO RMS = 48.2–59.0 µs`).
 - **Altitude Constraint:** Fixing `FL350` on `N571` degrades both BTO (`64.8–82.1 µs`) and fuel exhaustion (`+2,156 to +2,522 kg` excess fuel remaining at `00:19 UTC`).
 
-### Family 2 — Holding / Loiter Loop (`18:25–19:35 UTC`, `27.5–37.9 min`)
+### Family 2 - Holding / Loiter Loop (`18:25–19:35 UTC`, `27.5–37.9 min`)
 - **How It Solves EVERY Constraint Simultaneously:**
-  1. From the `18:22:12 UTC` radar fix `(6.50°N, 96.50°E)`, 9M-MRO flies W/WNW for `~17 min` to `~(+6.0° to +6.6°N, 94.1°E)` (between `IGOGU` and Banda Aceh) and enters a racetrack holding pattern at **`18:39:04–18:39:29 UTC`** — **just before the `18:39:58 UTC` satcom call!**
+  1. From the `18:22:12 UTC` radar fix `(6.50°N, 96.50°E)`, 9M-MRO flies W/WNW for `~17 min` to `~(+6.0° to +6.6°N, 94.1°E)` (between `IGOGU` and Banda Aceh) and enters a racetrack holding pattern at **`18:39:04–18:39:29 UTC`** - **just before the `18:39:58 UTC` satcom call!**
   2. Because the aircraft is on the **southbound/southwestbound leg** (`204°–222°T`) of the racetrack at `18:39:58 UTC`, it satisfies the `88.0 Hz` BFO observation (`residual = -1.1 to +6.4 Hz`, yielding **`ALL-7 BFO RMS = 3.7–4.4 Hz`**!).
   3. Holding for **`27.5 min` (`35.6°S`)**, **`36.6 min` (`35.0°S`)**, or **`37.9 min` (`34.5°S`)** with realistic `25°`-bank turns (`n = 1.103`, `+2.5%` time-averaged fuel burn during the hold) exits at **`19:07:00Z`–`19:17:10Z`** near `(+5.6° to +6.4°N, 93.70°–93.92°E)` and crosses **Arc 2 (`19:41:03Z`)** at **`(+1.78°N to +2.85°N, 93.69°–93.74°E)`**!
   4. Cruising south at **`FL326–FL329, M0.814–0.821`** (well inside the normal B777-200ER cruise envelope!) reconciles:
@@ -59,7 +59,7 @@ Acceptance criteria: **BTO RMS (Arcs 2–7) `≤ 30 µs`**, **ALL-7 BFO RMS `≤
      - **`00:19 UTC` Fuel Exhaustion Margin:** **`-30 to +11 kg`** (`~0.1%` of usable fuel!)
 - **Note on `FL350` Holding (`hold_Mach = 0.80`):** Holding at `FL350` (`M0.80` hold, `M0.846` cruise) still hits fuel exhaustion within `±500 kg` (`+328 to +364 kg`) and `BFO7 = 4.1–4.3 Hz`, but suffers a `54.3–62.1 µs` BTO RMS because `M0.846` is too fast between Arc 2 and Arc 7 for `34.5°S–35.6°S`. Cruise altitude `FL326–FL330` (`M0.814–0.821`) is the exact sweet spot where both BTO ring spacing AND `00:19 UTC` fuel exhaustion lock in simultaneously (matching the exact same `FL323, M0.811` fuel-exhaustion sweet spot found for the `37.36°S` zero-loiter baseline!).
 
-### Family 3 — Mid-Flight Speed/Altitude Change (No `18:25–19:41` Loiter)
+### Family 3 - Mid-Flight Speed/Altitude Change (No `18:25–19:41` Loiter)
 - **Normal B777-200ER Cruise Envelope (`FL290–FL400`, `M0.78–M0.86`, Early FMT `18:25–18:40Z`):**
   - **Completely ruled out.** Without an `18:25–19:41` delay, the aircraft reaches Arc 2 (`19:41:03Z`) too far south (`-0.26°S to +0.22°N`) to reach `34.5°S–35.6°S` at `M ≥ 0.78` without violating intermediate BTO rings by **`91.3–194.3 µs`** and leaving **`+491 to +3,727 kg`** of unburned fuel at `00:19 UTC`.
 - **Relaxed Sub-Cruise Envelope (`Fam3c`: `FL250–FL400`, `M0.72–M0.86` + mid-flight course change):**

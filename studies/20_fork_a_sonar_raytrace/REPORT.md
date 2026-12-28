@@ -1,4 +1,4 @@
-# MH370 Wave 3 Worker 6 — 3D Geometric Side-Scan Sonar Ray-Tracing Over Real `50 m / 100 m` GMRT & `150 m` AusSeabed Micro-Relief (`MH370-H01..H04`)
+# MH370 Wave 3 Worker 6 - 3D Geometric Side-Scan Sonar Ray-Tracing Over Real `50 m / 100 m` GMRT & `150 m` AusSeabed Micro-Relief (`MH370-H01..H04`)
 
 **Workspace:** ``  
 **Machine-Readable Outputs:** [results.json](results.json) | [blind_pockets.geojson](blind_pockets.geojson)  
@@ -34,13 +34,13 @@ Wave 2 Worker 3 ranked the Top 4 Fork A (`34.0°S–36.0°S`) targets (`MH370-H0
 | **`MH370-H02`** | `37.02` | `57.0°` / `1,076` | **`4.35`** (`11.74%`) | `3.18%` / `8.57%` | **`9.00`** (`24.31%`) | **`0.385`** (`1.04%`) | **`2.337`** (`6.31%`) | `0.033` (`0.09%`) | `91.6%` |
 | **`MH370-H03`**\* | `246.84` | `43.2°` / `898` | `21.87` (`8.86%`) | `0.26%` / `8.60%` | `22.58` (`9.15%`) | `0.235` (`0.10%`) | `0.543` (`0.22%`) | `0.005` (`0.00%`) | `97.9%` |
 | **`MH370-H04`**\* | `83.84` | `50.4°` / `768` | `7.75` (`9.25%`) | `0.65%` / `8.60%` | `8.39` (`10.01%`) | `0.196` (`0.23%`) | `0.562` (`0.67%`) | `0.020` (`0.02%`) | `89.8%` |
-| **Total (H01–H04)** | **`423.32`** | — | **`42.25`** (`9.98%`) | — | **`58.65`** (`13.85%`) | **`1.979`** (`0.47%`) | **`10.817`** (`2.56%`) | **`0.181`** (`0.04%`) | **`90.9%`** |
+| **Total (H01–H04)** | **`423.32`** | - | **`42.25`** (`9.98%`) | - | **`58.65`** (`13.85%`) | **`1.979`** (`0.47%`) | **`10.817`** (`2.56%`) | **`0.181`** (`0.04%`) | **`90.9%`** |
 
 *\*Note: `MH370-H03` and `MH370-H04` are unsearched OI 2018 Site-Box Gaps (`0%` ATSB Phase 2 coverage; `H04` has `0%` Armada 25/26 coverage). Values above show the simulated SSS shadow fraction if ATSB-style Deep Tow lines were flown across them.*
 
 ### Directional Look Asymmetry & Cable-Smoothing Sensitivity
-- **Escarpment Look-Direction Asymmetry (`MH370-H01`):** A strictly SE-looking (`130°T`) pass suffers **`21.27%` (`11.83 km²`)** pure-LOS blindness vs **`12.12%` (`6.74 km²`)** for NW-looking (`310°T`) — nearly a `2:1` directional asymmetry caused by the SE-dipping Diamantina escarpment wall. In `MH370-H02`, SE-looking (`13.38%`) exceeds NW-looking (`10.78%`).
-- **Cable-Response Smoothing (`300 m` vs `400 m` vs `500 m`):** Highly stable — in `MH370-H01`, dual-look pure-LOS shadow varies only from `2.11%` (`300 m`) → `2.14%` (`400 m`) → `2.23%` (`500 m`); in `MH370-H02`, `1.09%` (`300 m`) → `1.11%` (`400 m`) → `1.12%` (`500 m`).
+- **Escarpment Look-Direction Asymmetry (`MH370-H01`):** A strictly SE-looking (`130°T`) pass suffers **`21.27%` (`11.83 km²`)** pure-LOS blindness vs **`12.12%` (`6.74 km²`)** for NW-looking (`310°T`) - nearly a `2:1` directional asymmetry caused by the SE-dipping Diamantina escarpment wall. In `MH370-H02`, SE-looking (`13.38%`) exceeds NW-looking (`10.78%`).
+- **Cable-Response Smoothing (`300 m` vs `400 m` vs `500 m`):** Highly stable - in `MH370-H01`, dual-look pure-LOS shadow varies only from `2.11%` (`300 m`) → `2.14%` (`400 m`) → `2.23%` (`500 m`); in `MH370-H02`, `1.09%` (`300 m`) → `1.11%` (`400 m`) → `1.12%` (`500 m`).
 
 ---
 
@@ -87,7 +87,7 @@ These are the exact seabed hiding spots inside `MH370-H01..H04` where a B777 deb
 
 ## 5. Verification & Reproducibility
 
-`pytest -q tests/test_sonar_raytrace.py` — **7/7 PASSED (`1.09s`)**:
+`pytest -q tests/test_sonar_raytrace.py` - **7/7 PASSED (`1.09s`)**:
 1. **Analytical 1D upward ridge shadow length:** $h = 100\text{ m}$, $H = 50\text{ m}$ at $r_0 = 200\text{ m}$ recovers exact $L_{\text{shadow}} = r_0 H / (h - H) = 200.0\text{ m}$ (`±1 m`).
 2. **Analytical 1D downward step-cliff shadow length:** $h = 100\text{ m}$, drop $D = 50\text{ m}$ at $r_0 = 200\text{ m}$ recovers exact $L_{\text{shadow}} = r_0 D / h = 100.0\text{ m}$ (`±1 m`).
 3. **Tall ridge total occlusion ($H = 120\text{ m} > h = 100\text{ m}$):** 100% occlusion behind crest to swath edge.

@@ -6,18 +6,18 @@ We audited two previously untouched forensic stones using the unredacted SITA/In
 
 ### Bottom-Line Verdicts
 
-1. **Part A — SITA Telephony `Current AES Ant Gain (dBi)` (`Lead #59`) & Unread C-Channel `Rx Power`/`C/No` (`80 bursts`):**
+1. **Part A - SITA Telephony `Current AES Ant Gain (dBi)` (`Lead #59`) & Unread C-Channel `Rx Power`/`C/No` (`80 bursts`):**
    - **`Lead #59` (`Current AES Ant Gain (dBi)` / `Current AES EIRP (dBW)`) is CONCLUSIVELY DEAD on public SITA records:** All 4 rows of unredacted SITA `Telephony.csv` (Calls 1 & 2) have `Current AES Ant Gain (dBi)`, `Initial AES Ant Gain (dBi)`, `Current AES EIRP (dBW)`, and `Initial AES EIRP (dBW)` **100% BLANK (`""`)**. `Initial C-Channel AES EIRP (dBW) = 21.5` and `Initial C-Channel GES EIRP (dBW) = 22.5` are static nominal constants across all 4 rows. The 47-page ATSB PDF redacts `Rx Power`, `C/No`, `BER`, and the `Telephony` sheet completely.
    - **Unread C-Channel `Rx Power (dBm)` & `C/No` Time Series (`51` bursts in Call 1 `18:39:55–18:40:56Z`; `29` bursts in Call 2 `23:14:00–23:15:02Z`):**
      - **Cannot distinguish Fork A (`34.5°S–35.6°S`) from Zero-Loiter (`37.36°S`):** At `23:14 UTC`, both regimes lie on the same range ring (`El = 45.05°–45.16°`, `ΔFSPL = 0.002 dB`) and nearly identical starboard broadside body azimuth (`128.9°–129.7°`) on 9M-MRO's dual side-mounted Ball HGA (Door 3L/3R, Malaysian SIR 2018 Sec. 1.9). The net predicted link difference is **`+0.026 dB`**, far below the `0.3–1.0 dB` block/power-control floor.
      - **Independently confirms steady, wings-level autopilot flight at Call 2 (`23:14:00–23:15:02Z`):** Call 2's initial plateau 2 (`10 bursts`) has `Rx Power SD = 0.037 dB` (`-41.90 dBm`), final steady state (`7 bursts`) has `SD = 0.136 dB` (`-52.41 dBm`), and the 6 closed-loop 10-second power-control steps match `Telephony.csv`'s `Total GES Adjustments Applied = 6` (`-1.82, -2.16, -1.77, -2.19, -1.79, -0.93 dB`, total `-11.23 dB`). A `+25°` to `+35°` right bank would drop starboard HGA gain by `-0.90` to `-1.65 dB`; no such fade occurs.
      - **Call 1 Dual-Carrier Discovery (`18:39:56.2–18:39:59.9Z`):** Simultaneous overlap of the second call setup (`Ref 336006`, `IOR-373E-21000`) with `IOR-3730-21000` (`Ref 336005`) produces a transient `~0.7–1.3 dB` multi-carrier HPA dip (`-41.3 → -42.0 dBm`) before settling at `-51.37 ± 0.06 dBm` after 4 GES adjustments (`-10.05 dB` total drop).
 
-2. **Part B — Captain Zaharie's Deleted `FSX/FS9` 6-Waypoint Track (`Feb 2, 2014`) Kinematic & Fuel Audit:**
+2. **Part B - Captain Zaharie's Deleted `FSX/FS9` 6-Waypoint Track (`Feb 2, 2014`) Kinematic & Fuel Audit:**
    - **McMurdo (`NZPG`) Great-Circle Alignment is Statistically Real (`p = 0.0011`):** `10N (10.1831°N, 90.2245°E)` → `45S1 (-45.0852°S, 104.1455°E)` has initial bearing `168.271°T` vs `10N → NZPG (-77.9633°S, 166.5250°E)` bearing `168.218°T` (`Δ = +0.053°`, cross-track miss **`2.66 NM`** over `3,395 NM`; Monte Carlo `N = 10,000` random southern bearings `[120°, 240°]` gives **`p = 0.0011`**). FSX departed KLIA with `68,424 kg` fuel (`62,700 kg` at `10N`, matching KLIA→Jeddah MH150, **`+25,200 kg` more** than real MH370's `37,500 kg` at `18:25Z`), explaining why FSX reached `45.1°S`.
    - **Literal FSX Track (`10N → 45S1`) & LNAV to `45S1` or `NZPG` are FALSIFIED on March 8, 2014:** Under real March 8 NCEP winds and B777-200ER fuel burn, ALL literal `45S1`/`NZPG` trajectories cross the 7th Arc **`410–567 NM` too far northeast (`27.3°S–29.4°S, 98.9°–100.7°E`)** and fail both BTO (`44.1–597.3 µs` RMS, or `3,212.7 µs` from `IGOGU`) and BFO (`6.32–9.34 Hz` RMS; `+60+ Hz` at `18:39Z` if flying NW to `10N`).
    - **Near-Meridional South Pole Rule (`180.0°T` / `45S1`'s `178.2°T` heading) Lands Squarely on Fork A (`34.39°S–34.50°S`):** Applying LNAV due south (`NZSP`, `180°T`) from optimal `19:41Z` Arc-2 (reached via the `~37 min` `IGOGU` hold) crosses the 7th Arc at **`34.39°S, 93.74°E` (`8.7 NM` from Fork A MAP `34.50°S, 93.62°E`)** with **`BTO RMS = 30.1 µs`, `BFO6 RMS = 3.96 Hz`, `Fuel Margin = +1 kg`**.
-   - **Terminal Descent (`45S1 → 45S2`) Does NOT Match Real `00:19Z` BFO:** Real MH370 `00:19:29Z` (`182 Hz`) and `00:19:37Z` (`-2 Hz`) imply a steep accelerating dive (`-4,219 fpm` → `-14,730 fpm`, sensitivity `-17.51 Hz / 1,000 fpm`). By contrast, FSX `45S1` (`+663 fpm`) and `45S2` (`+2,029 fpm`, `Alt = 4,000 ft` while `AGL = 37,654 ft` — a manual FS9 Map-window teleport) have positive vertical velocity (`+267` / `+291 Hz` predicted BFO).
+   - **Terminal Descent (`45S1 → 45S2`) Does NOT Match Real `00:19Z` BFO:** Real MH370 `00:19:29Z` (`182 Hz`) and `00:19:37Z` (`-2 Hz`) imply a steep accelerating dive (`-4,219 fpm` → `-14,730 fpm`, sensitivity `-17.51 Hz / 1,000 fpm`). By contrast, FSX `45S1` (`+663 fpm`) and `45S2` (`+2,029 fpm`, `Alt = 4,000 ft` while `AGL = 37,654 ft` - a manual FS9 Map-window teleport) have positive vertical velocity (`+267` / `+291 Hz` predicted BFO).
 
 ---
 
@@ -31,7 +31,7 @@ We audited two previously untouched forensic stones using the unredacted SITA/In
 | **SITA `Telephony.csv` Call 1 (`336005`, `3730`)** | 1 | **BLANK (`""`)** | **BLANK (`""`)** | `21.5 / 22.5` | `81 / 92` | `5 / 4` |
 | **SITA `Telephony.csv` Call 2 (`336590`, `3729`)** | 1 | **BLANK (`""`)** | **BLANK (`""`)** | `21.5 / 22.5` | `None / None` | `None / None` |
 | **SITA `Telephony.csv` Call 2 (`336589`, `3737`)** | 1 | **BLANK (`""`)** | **BLANK (`""`)** | `21.5 / 22.5` | `75 / 74` | `6 / 6` |
-| **SITA `AES_Process.csv`** | 95 | Class only (`High-gain`/`Low-gain`) | Not present | R-Ch nominal: `10.5` (HGA) / `9.0` (LGA) | — | — |
+| **SITA `AES_Process.csv`** | 95 | Class only (`High-gain`/`Low-gain`) | Not present | R-Ch nominal: `10.5` (HGA) / `9.0` (LGA) | - | - |
 | **ATSB 47-Page PDF** | 47 pp | **Omitted** | **Omitted** | **Omitted** (`Rx Power`/`C/No` dropped) | **Omitted** | **Omitted** |
 
 ### A.2. Unread C-Channel `Rx Power (dBm)` & `C/No` Time Series (`SU_Log.csv`)
@@ -41,11 +41,11 @@ We audited two previously untouched forensic stones using the unredacted SITA/In
 | **Call 1 (`3730`) Init Single-Carrier** (`18:39:55.3–56.2Z`) | 5 | `-41.26` | `0.357` | `56.02` | `87.2` | Before `373E` starts |
 | **Call 1 (`3730`) Init Pre-Dip** (`18:39:55.3–57.6Z`) | 12 | `-41.32` | `0.234` | `56.02` | `87.8` | Nominal `21.5 dBW` EIRP |
 | **Call 1 (`3730`) Dual-Carrier Overlap Dip** (`18:39:57.6–59.9Z`) | 5 | `-42.03` | `0.131` | `55.24` | `88.6` | Overlaps `373E` (`Ref 336006`) |
-| **Call 1 (`3730`) 10s Power-Control Steps** (`18:40:03–53Z`) | 6 | `-42.70 → -51.41` | — | `54.41 → 46.43` | `87.3` | Steps: `-2.18, -1.91, -3.16, -2.11, +0.65 dB` |
+| **Call 1 (`3730`) 10s Power-Control Steps** (`18:40:03–53Z`) | 6 | `-42.70 → -51.41` | - | `54.41 → 46.43` | `87.3` | Steps: `-2.18, -1.91, -3.16, -2.11, +0.65 dB` |
 | **Call 1 (`3730`) Final Steady State** (`18:40:53–56.4Z`) | 7 | `-51.37` | `0.057` | `46.52` | `88.9` | Total ramp drop: **`-10.05 dB`** |
 | **Call 2 (`3737`) Init Plateau 1** (`23:14:00.9–02.0Z`) | 7 | `-41.18` | `0.075` | `56.23` | `216.1` | `+0.139 dB` vs Call 1 init |
 | **Call 2 (`3737`) Init Plateau 2** (`23:14:02.2–03.7Z`) | 10 | `-41.90` | **`0.037`** | `55.58` | `216.1` | Ultra-flat wings-level |
-| **Call 2 (`3737`) 10s Power-Control Steps** (`23:14:08–58Z`) | 6 | `-43.72 → -52.56` | — | `53.68 → 45.54` | `219.7` | Steps: `-1.82, -2.16, -1.77, -2.19, -1.79, -0.93 dB` |
+| **Call 2 (`3737`) 10s Power-Control Steps** (`23:14:08–58Z`) | 6 | `-43.72 → -52.56` | - | `53.68 → 45.54` | `219.7` | Steps: `-1.82, -2.16, -1.77, -2.19, -1.79, -0.93 dB` |
 | **Call 2 (`3737`) Final Steady State** (`23:14:58–15:02Z`) | 7 | `-52.41` | **`0.136`** | `45.66` | `218.1` | Total ramp drop: **`-11.23 dB`** |
 
 ### A.3. Dual Side-Mounted Ball HGA Link Budget & Bank-Angle Sensitivity

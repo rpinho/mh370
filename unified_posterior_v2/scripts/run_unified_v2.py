@@ -23,6 +23,7 @@ import csv
 import hashlib
 import json
 import math
+import os
 import platform
 import re
 import time
@@ -36,7 +37,7 @@ from shapely.geometry import Point, shape as shp_shape
 from shapely.prepared import prep
 
 ROOT = Path(__file__).resolve().parents[1]
-OPEN_SCI = Path("$OPEN_SCIENCE_ROOT")
+OPEN_SCI = Path(os.environ.get("OPEN_SCIENCE_ROOT", "."))
 R_EARTH_KM = 6371.0088
 NM_KM = 1.852
 LAT = np.arange(3200, 4001) / 100.0

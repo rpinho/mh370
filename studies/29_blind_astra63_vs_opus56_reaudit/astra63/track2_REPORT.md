@@ -2,11 +2,11 @@
 
 23 December 2026 · Retrospective analysis of the supplied archive · WGS84 · Unsuitable for navigation
 
-**First records request — Fugro Equator coverage at the southwest end of L1, followed by the strip immediately southeast of H04.** The two largest patches that survive wider map and vessel exclusions in this window cover **61.17 and 76.60 km²**. Across both, the archived 5 m AUV counts contain zero visible pixels out of 5,428,992. Both patches also fall under Equator markings on ATSB Figure 65. A documented contact elsewhere in blank imagery shows why that contradiction matters. **Accepted coverage is unknown.** There is no aircraft identification or verified never-searched box here.
+**First records request - Fugro Equator coverage at the southwest end of L1, followed by the strip immediately southeast of H04.** The two largest patches that survive wider map and vessel exclusions in this window cover **61.17 and 76.60 km²**. Across both, the archived 5 m AUV counts contain zero visible pixels out of 5,428,992. Both patches also fall under Equator markings on ATSB Figure 65. A documented contact elsewhere in blank imagery shows why that contradiction matters. **Accepted coverage is unknown.** There is no aircraft identification or verified never-searched box here.
 
-**Most consequential arithmetic correction — Lead 50.** Combining disjoint campaign footprints correctly reduces its probability of three empty searches from **14.005% to 12.748%**. The posterior changes by **8.27% in total variation**. The explanations retain their order. The empty searches still cannot distinguish a glide from an overly optimistic detection model reliably.
+**Most consequential arithmetic correction - Lead 50.** Combining disjoint campaign footprints correctly reduces its probability of three empty searches from **14.005% to 12.748%**. The posterior changes by **8.27% in total variation**. The explanations retain their order. The empty searches still cannot distinguish a glide from an overly optimistic detection model reliably.
 
-**Largest change in how to read a terrain target — repeat coverage.** In the 32–39°S scan, 41.85% of steep ground with a Deep Tow or SAS image also has AUV imagery, versus 13.50% on gentler ground. The historical model merges these layers and applies a single tow response. Treating the AUV as a separate look moves the leading delayed-turn square about 68 km. There is no measured basis for assigning full independent credit.
+**Largest change in how to read a terrain target - repeat coverage.** In the 32–39°S scan, 41.85% of steep ground with a Deep Tow or SAS image also has AUV imagery, versus 13.50% on gentler ground. The historical model merges these layers and applies a single tow response. Treating the AUV as a separate look moves the leading delayed-turn square about 68 km. There is no measured basis for assigning full independent credit.
 
 [Machine summary](track2.json) · [Patch polygons](results/pockets.geojson) · [Selected 5 km squares](results/boxes.geojson) · [All model runs](results/models.csv) · [Reproduction](#reproduction-and-evidence)
 
@@ -112,7 +112,7 @@ A 120 m nadir stripe alone takes 8.57% at 1,400 m and 7.06% at 1,700 m. A 200 m 
 
 ## 5. Four search-theory leads
 
-### Lead 50 — disjoint masks lost in aggregation
+### Lead 50 - disjoint masks lost in aggregation
 
 In `lead50_bayes_factors/src/grid_mh370.py`, C2 excludes C1 and C3 is a strip outside C2 excluding C1. In `model.py`, the miss function multiplies cell averages. If fractions `fᵢ` are disjoint, the correct cell miss is **1 − Σ fᵢ pᵢ**. Multiplication gives **Π(1 − fᵢ pᵢ)**. Two equal halves at POD 0.9 leave 0.10, while multiplication leaves 0.3025. The model creates both implied repeat coverage and an implied unsearched remainder. The synthetic worlds use binary masks, so their recovery control cannot detect the bug.
 
@@ -130,7 +130,7 @@ I retained the exact grid, selection, priors and parameter quadratures and repla
 
 The original synthetic recovery was 20.9% against a 28.6% threshold. No new significance claim follows. The original null percentile applies to its original statistic. The corrected ranking remains sensitive to how much prior each relaxation places outside the proxies.
 
-### Leads 46–48 — calibration and dependence
+### Leads 46–48 - calibration and dependence
 
 - **46, wreck counts.** Integrating the Poisson likelihood analytically over a uniform POD for each of 200,000 archived rate draws reproduces the two-wreck median 0.759 and 90% interval 0.324–0.979. The complete operational report p. 90 records **four** wrecks, already corrected in the hub README and later repo 35. The two museum examples alone cannot establish the campaign total. With all four treated as exchangeable under the *same* denominator, the median rises to 0.848. Yet even at perfect detection the probability of at least four is **0.605%**. This is a strong warning about the denominator or reference population. Multiplying the rates by ten moves the four-count median to 0.657. Neither model calibrates aircraft POD.
 - **47, repeat misses.** For two 95% looks, Gaussian latent correlation 0.5 gives joint miss 0.01219 and binary miss correlation **0.204**. Binary correlation 0.5 would give 0.02625. The model defines latent correlation correctly. Summary language risks conflating them. The frozen rule also discards singly covered portions when both masks pass 50%, and uses a different OI fill than the subpoint sensitivity. Under PA and independence, the frozen majority-multiple share is 12.08%, versus 4.56% using the subpoint likelihood but retaining majority labels, and **3.57%** allocating miss mass to actual overlapping subpoints. At latent 0.5 the three are 15.77%, 9.07% and 8.45%. These are properties of the old outlines. Its AF447 control failed. The model's exclusion of OI from previously covered subpoints prevents it from measuring cross-campaign dependence.

@@ -2,22 +2,22 @@
 
 ## Executive Verdict
 
-1. **Regional 2014 Primary Radar Visibility — FEASIBLE (100% Invisible to All Active 2014 Radars; Southern Hold Also Invisible to Car Nicobar):**
-   - **RMAF Western Hill (Penang, `830 m` ASL, `245 NM` max)** sees MH370 at `18:22:12 UTC` (`233.2 NM` to `(6.50°N, 96.50°E)`, `244.9 NM` to `MEKAR`), then loses it `~1.5 min` later. During the entire `IGOGU` / NW-Aceh hold (`354–407 NM`), the aircraft is **`68–120 NM` beyond Western Hill's `4/3 R_e` radio horizon (`286 NM` at FL330)** — radar floor **`55,800–74,200 ft`** (`0.0 min` visible).
+1. **Regional 2014 Primary Radar Visibility - FEASIBLE (100% Invisible to All Active 2014 Radars; Southern Hold Also Invisible to Car Nicobar):**
+   - **RMAF Western Hill (Penang, `830 m` ASL, `245 NM` max)** sees MH370 at `18:22:12 UTC` (`233.2 NM` to `(6.50°N, 96.50°E)`, `244.9 NM` to `MEKAR`), then loses it `~1.5 min` later. During the entire `IGOGU` / NW-Aceh hold (`354–407 NM`), the aircraft is **`68–120 NM` beyond Western Hill's `4/3 R_e` radio horizon (`286 NM` at FL330)** - radar floor **`55,800–74,200 ft`** (`0.0 min` visible).
    - **RMAF Butterworth AFB (`10 m` ASL)** (`83,900–105,900 ft` floor), **RTAF Phuket (`529 m` ASL, `240 NM` max)** (`264–340 NM`, `30,100–44,900 ft` floor), and **IAF Port Blair (`80 m` ASL)** (`305–417 NM`, `53,700–80,900 ft` floor) all have **`0.0 min` visibility** during the hold.
    - **IAF Car Nicobar (`9.15°N, 92.82°E`, `15 m` ASL, `200 NM` max, `231 NM` horizon):**
-     - Geometrically sees the **northern Wave 2 holds (`6.0°–6.6°N`)** at `167–200 NM` (`9.3–38.1 min`, floor `16,600–24,300 ft`) — consistent with non-detection *only* because Indian military officials confirmed Andaman & Nicobar radars operated "as-required" / not 24/7 overnight in 2014.
-     - **Shifting the hold `~40–60 NM` south to `4.8°–5.8°N`** (our smooth `≤25°`-bank `35.0°S` hold and `35.6°S` VIIRS-intercept hold) pushes the ENTIRE hold to **`213.6–268.8 NM`** from Car Nicobar — **`0.0 min` visible** even if Car Nicobar *had* been switched on!
+     - Geometrically sees the **northern Wave 2 holds (`6.0°–6.6°N`)** at `167–200 NM` (`9.3–38.1 min`, floor `16,600–24,300 ft`) - consistent with non-detection *only* because Indian military officials confirmed Andaman & Nicobar radars operated "as-required" / not 24/7 overnight in 2014.
+     - **Shifting the hold `~40–60 NM` south to `4.8°–5.8°N`** (our smooth `≤25°`-bank `35.0°S` hold and `35.6°S` VIIRS-intercept hold) pushes the ENTIRE hold to **`213.6–268.8 NM`** from Car Nicobar - **`0.0 min` visible** even if Car Nicobar *had* been switched on!
    - **Indonesian TNI-AU Sabang (`5.89°N, 95.32°E`, `55–119 NM`) & Lhokseumawe (`5.23°N, 96.95°E`, `155–214 NM`):** Both have geometric line-of-sight to the hold (Lhokseumawe is partially screened by Aceh's Northern Barisan Ridge / Mount Seulawah Agam `1,810 m`, raising its floor to `18,000–30,700 ft`, but FL324–330 still clears it). Non-detection relies on TNI-AU's official March 2014 statement that northern Sumatra military primary radars were **switched off overnight** (`01:22–02:41 WIB`).
 
-2. **Kinematic Continuity & Bank-Angle Audit — Wave 2 Over-Bank Bug Caught & Fixed (`≤25°`-Bank Smooth Autopilot Hold STILL PASSES):**
-   - **Audit Finding on Wave 2 Family 2:** Wave 2's `5.0 min` racetrack (`35.6S_GreatCircle_FreeFL`) allocated `60.0 s` per `180°` turn at `TAS = 490 kt`, physically requiring a **`53.4°` bank angle** (`R = 2.60 NM`) — exceeding the B777-200ER autopilot limit (`25°`) by more than `2×`. Wave 2's `flex_period` holds (`9.1–11.3 min`) still required **`30.7°–36.3°` bank** and had instantaneous heading jumps of `36.9°–68.3°` (entry) and `68.8°–165.8°` (exit).
+2. **Kinematic Continuity & Bank-Angle Audit - Wave 2 Over-Bank Bug Caught & Fixed (`≤25°`-Bank Smooth Autopilot Hold STILL PASSES):**
+   - **Audit Finding on Wave 2 Family 2:** Wave 2's `5.0 min` racetrack (`35.6S_GreatCircle_FreeFL`) allocated `60.0 s` per `180°` turn at `TAS = 490 kt`, physically requiring a **`53.4°` bank angle** (`R = 2.60 NM`) - exceeding the B777-200ER autopilot limit (`25°`) by more than `2×`. Wave 2's `flex_period` holds (`9.1–11.3 min`) still required **`30.7°–36.3°` bank** and had instantaneous heading jumps of `36.9°–68.3°` (entry) and `68.8°–165.8°` (exit).
    - **Fix Verified (`simulate_smooth_bank_hold`):** Enforcing **exact B777 autopilot `≤25.0°` bank kinematics** (`ω = g tan(25°)/TAS ≈ 1.04°/s`, `t_180 ≈ 172 s`, `R ≈ 7.45 NM`, **zero instantaneous heading jumps**) STILL reconciles Fork A with ALL 7 BTOs, ALL 7 BFOs, and `00:19 UTC` fuel exhaustion:
-     - **`35.6°S` Smooth `≤25°` Hold:** `BTO RMS = 27.65 µs`, `BFO7 RMS = 3.73 Hz`, `Fuel = +4.9 kg` — **STRICT PASS**.
-     - **`35.0°S` Smooth `≤25°` Hold:** `BTO RMS = 28.11 µs`, `BFO7 RMS = 3.62 Hz`, `Fuel = -0.3 kg` — **STRICT PASS** (and `0.0 min` visible to Car Nicobar!).
-     - **`34.5°S` Smooth `≤25°` Hold:** `BTO RMS = 31.04 µs` (`+1.04 µs` over `30 µs`), `BFO7 RMS = 4.03 Hz`, `Fuel = +6.5 kg` — **NEAR-PASS**.
+     - **`35.6°S` Smooth `≤25°` Hold:** `BTO RMS = 27.65 µs`, `BFO7 RMS = 3.73 Hz`, `Fuel = +4.9 kg` - **STRICT PASS**.
+     - **`35.0°S` Smooth `≤25°` Hold:** `BTO RMS = 28.11 µs`, `BFO7 RMS = 3.62 Hz`, `Fuel = -0.3 kg` - **STRICT PASS** (and `0.0 min` visible to Car Nicobar!).
+     - **`34.5°S` Smooth `≤25°` Hold:** `BTO RMS = 31.04 µs` (`+1.04 µs` over `30 µs`), `BFO7 RMS = 4.03 Hz`, `Fuel = +6.5 kg` - **NEAR-PASS**.
 
-3. **Ulich & Bodin `18:55:37 UTC` VIIRS DNB Pixel `(5.357°N, 94.208°E)` — DIRECT DEAD-CENTER INTERCEPT PASSES ALL CONSTRAINTS AT `35.6°S`!**
+3. **Ulich & Bodin `18:55:37 UTC` VIIRS DNB Pixel `(5.357°N, 94.208°E)` - DIRECT DEAD-CENTER INTERCEPT PASSES ALL CONSTRAINTS AT `35.6°S`!**
    - The original Wave 2 `IGOGU` holds miss `(5.357°N, 94.208°E)` at `18:55:37 UTC` by **`40.5–66.4 NM`** (`75–123 km`).
    - **HOWEVER**, a slight `~0.6°` southward shift of the smooth `≤25°`-bank CW racetrack (`4.8°–5.6°N, 93.9°–94.3°E`, entry `18:39:03Z`, `35.95 min` hold, exit `19:15:00Z`, cruise `FL324.2 / M0.8104 / 182.22°T`) **passes dead-center through `(5.357°N, 94.208°E)` at `18:55:37 UTC` (`miss = 0.008 NM = 15 meters`, inside the `750 m` VIIRS pixel!)** while STILL achieving:
      - **Fork A `35.6°S` (`-35.605°S, 92.117°E`)** at `00:19:29 UTC`,
@@ -36,13 +36,13 @@ Evaluated at FL324–330 (`~32,400–33,000 ft`) using exact `4/3 R_e` (`R_eff =
 
 | Radar Site (`Lat, Lon`, Elev) | Max Range / `4/3 R_e` Horizon | 2014-03-07 Operational Status | Wave 2 `IGOGU` Holds (`6.0°–6.6°N`) | Smooth `35.0°S` & VIIRS `35.6°S` Holds (`4.8°–5.8°N`) | Terrain Blockers |
 |---|---:|---|---|---|---|
-| **RMAF Western Hill, Penang** (`5.424°N, 100.252°E`, `830 m`) | `245 / 286 NM` | **ACTIVE** (last MH370 plot `18:22:12Z` at `233–245 NM`) | `365–398 NM`, floor `60–74k ft` — **`0.0 min`** | `354–401 NM`, floor `56–70k ft` — **`0.0 min`** | None (Earth curvature) |
-| **RMAF Butterworth AFB** (`5.460°N, 100.390°E`, `10 m`) | `200 / 229 NM` | **ACTIVE** (C2 hub; airfield radar) | `373–406 NM`, floor `89–106k ft` — **`0.0 min`** | `362–410 NM`, floor `84–100k ft` — **`0.0 min`** | None (Earth curvature) |
-| **RTAF Phuket** (`8.110°N, 98.310°E`, `529 m`) | `240 / 273 NM` | **ACTIVE** (lost MH370 westbound `~18:35Z`) | `266–312 NM`, floor `31–45k ft` — **`0.0 min`** | `278–340 NM`, floor `34–48k ft` — **`0.0 min`** | None (Earth curvature) |
-| **IAF Port Blair** (`11.650°N, 92.730°E`, `80 m`) | `250 / 242 NM` | **INTERMITTENT** (not 24/7 overnight) | `310–366 NM`, floor `56–79k ft` — **`0.0 min`** | `359–417 NM`, floor `76–95k ft` — **`0.0 min`** | None (Earth curvature) |
-| **IAF Car Nicobar** (`9.150°N, 92.820°E`, `15 m`) | `200 / 231 NM` | **INTERMITTENT** (not 24/7 overnight) | `167–218 NM`, floor `17–29k ft` — **`9.3–38.1 min` (if on)** | **`214–269 NM`**, floor `28–38k ft` — **`0.0 min` (OUT OF RANGE!)** | None (Earth curvature) |
-| **TNI-AU Sabang (Pulau Weh)** (`5.890°N, 95.320°E`, `220 m`) | `220 / 255 NM` | **OFF OVERNIGHT** (official TNI-AU statement) | `70–103 NM`, floor `0.9–3.2k ft` — `27.7–38.1 min` *(if on)* | `61–119 NM`, floor `0.5–3.5k ft` — `36.1–42.3 min` *(if on)* | Pulau Weh (`617 m`, minor) |
-| **TNI-AU Lhokseumawe (Aceh)** (`5.230°N, 96.950°E`, `30 m`) | `220 / 234 NM` | **OFF OVERNIGHT** (official TNI-AU statement) | `174–207 NM`, floor `18–31k ft` — `27.7–38.1 min` *(if on)* | `158–204 NM`, floor `20–30k ft` — `36.1–36.1 min` *(if on)* | **Mt. Seulawah Agam (`1,810 m`) & Aceh Barisan Ridge** |
+| **RMAF Western Hill, Penang** (`5.424°N, 100.252°E`, `830 m`) | `245 / 286 NM` | **ACTIVE** (last MH370 plot `18:22:12Z` at `233–245 NM`) | `365–398 NM`, floor `60–74k ft` - **`0.0 min`** | `354–401 NM`, floor `56–70k ft` - **`0.0 min`** | None (Earth curvature) |
+| **RMAF Butterworth AFB** (`5.460°N, 100.390°E`, `10 m`) | `200 / 229 NM` | **ACTIVE** (C2 hub; airfield radar) | `373–406 NM`, floor `89–106k ft` - **`0.0 min`** | `362–410 NM`, floor `84–100k ft` - **`0.0 min`** | None (Earth curvature) |
+| **RTAF Phuket** (`8.110°N, 98.310°E`, `529 m`) | `240 / 273 NM` | **ACTIVE** (lost MH370 westbound `~18:35Z`) | `266–312 NM`, floor `31–45k ft` - **`0.0 min`** | `278–340 NM`, floor `34–48k ft` - **`0.0 min`** | None (Earth curvature) |
+| **IAF Port Blair** (`11.650°N, 92.730°E`, `80 m`) | `250 / 242 NM` | **INTERMITTENT** (not 24/7 overnight) | `310–366 NM`, floor `56–79k ft` - **`0.0 min`** | `359–417 NM`, floor `76–95k ft` - **`0.0 min`** | None (Earth curvature) |
+| **IAF Car Nicobar** (`9.150°N, 92.820°E`, `15 m`) | `200 / 231 NM` | **INTERMITTENT** (not 24/7 overnight) | `167–218 NM`, floor `17–29k ft` - **`9.3–38.1 min` (if on)** | **`214–269 NM`**, floor `28–38k ft` - **`0.0 min` (OUT OF RANGE!)** | None (Earth curvature) |
+| **TNI-AU Sabang (Pulau Weh)** (`5.890°N, 95.320°E`, `220 m`) | `220 / 255 NM` | **OFF OVERNIGHT** (official TNI-AU statement) | `70–103 NM`, floor `0.9–3.2k ft` - `27.7–38.1 min` *(if on)* | `61–119 NM`, floor `0.5–3.5k ft` - `36.1–42.3 min` *(if on)* | Pulau Weh (`617 m`, minor) |
+| **TNI-AU Lhokseumawe (Aceh)** (`5.230°N, 96.950°E`, `30 m`) | `220 / 234 NM` | **OFF OVERNIGHT** (official TNI-AU statement) | `174–207 NM`, floor `18–31k ft` - `27.7–38.1 min` *(if on)* | `158–204 NM`, floor `20–30k ft` - `36.1–36.1 min` *(if on)* | **Mt. Seulawah Agam (`1,810 m`) & Aceh Barisan Ridge** |
 
 ---
 

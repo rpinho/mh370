@@ -1,6 +1,6 @@
 # Blind Placebo-Controlled Audit of Public WSPRnet Archive (`wspr.live`) for MH370 (`2014-03-07/08`)
 
-**Verdict: FALSIFIED (CLEAN NULL — ZERO STATISTICALLY SIGNIFICANT WSPR TRACKING SIGNAL)**
+**Verdict: FALSIFIED (CLEAN NULL - ZERO STATISTICALLY SIGNIFICANT WSPR TRACKING SIGNAL)**
 
 Across **873,362 real global WSPRnet spots** (`8,239` intersecting the Indian Ocean / SE Asia / Australia search box `lat ∈ [-45°, +15°], lon ∈ [75°, 130°]`) downloaded directly from the public `wspr.live` ClickHouse archive (`https://db1.wspr.live/`) across `2014-03-08` (`16:00–02:00 UTC`) and **7 preceding placebo control nights** (`2014-03-01` through `2014-03-07`, same UTC hours), **not a single one of the 4 candidate MH370 Southern Indian Ocean tracks achieves `p < 0.05`** on any SNR, frequency-drift, or combined Godfrey dual-anomaly metric at any corridor radius (`50 km`, `100 km`, `200 km`, or `500 km` steelman) against **either** the 7 placebo nights **or** 100 matched spatially/time-shifted null tracks on `2014-03-08`.
 
@@ -19,9 +19,9 @@ Every spot was fetched verbatim from `https://db1.wspr.live/` (`wspr.rx`: `time,
 | `2014-03-05` (Placebo 5) | Wed | 109,638 | 1,180 | 641 | 449 | 190 (`42.3%`) | 73 (`16.3%`) | 133 (`20.7%`) | 26 (`4.1%`) | 37 (`8.2%`) |
 | `2014-03-06` (Placebo 6) | Thu | 101,366 | 1,027 | 706 | 481 | 188 (`39.1%`) | 56 (`11.6%`) | 185 (`26.2%`) | 46 (`6.5%`) | 49 (`10.2%`) |
 | `2014-03-07` (Placebo 7) | Fri | 111,923 | 786 | 590 | 421 | 131 (`31.1%`) | 26 (`6.2%`) | 109 (`18.5%`) | 20 (`3.4%`) | 18 (`4.3%`) |
-| **Placebo Pooled (7 nights)** | — | **755,616** | **6,826** | **4,658** | **3,525** | **1,441 (`40.9%`)** | **430 (`12.2%`)** | **1,063 (`22.8%`)** | **176 (`3.8%`)** | **300 (`8.5%`)** |
+| **Placebo Pooled (7 nights)** | - | **755,616** | **6,826** | **4,658** | **3,525** | **1,441 (`40.9%`)** | **430 (`12.2%`)** | **1,063 (`22.8%`)** | **176 (`3.8%`)** | **300 (`8.5%`)** |
 | **`2014-03-08` (MH370 Night)** | **Sat** | **117,746** | **1,413** | **982** | **716** | **243 (`33.9%`)** | **59 (`8.2%`)** | **281 (`28.6%`)** | **33 (`3.4%`)** | **66 (`9.2%`)** |
-| **8-Night Total** | — | **873,362** | **8,239** | **5,640** | **4,241** | **1,684** | **489** | **1,344** | **209** | **366** |
+| **8-Night Total** | - | **873,362** | **8,239** | **5,640** | **4,241** | **1,684** | **489** | **1,344** | **209** | **366** |
 
 ### Box-Wide Sanity Check (`18:00–00:30 UTC`)
 - **`|ΔSNR| ≥ 3 dB` rate on `2014-03-08`**: **`33.9%`** vs placebo pooled **`40.9%`** (`p_placebo_night = 0.875`, **lower** than 6 of 7 placebo nights).
@@ -33,7 +33,7 @@ Every spot was fetched verbatim from `https://db1.wspr.live/` (`wspr.rx`: `time,
 
 ## 2. Blind Placebo-Controlled Track-Scoring Results (`18:25–00:19 UTC`)
 
-Each of the 4 candidate MH370 tracks was scored at exact 2-minute WSPR frames against every active WSPR great-circle path passing within `R = 100 km` (~54 NM, primary corridor) — plus sensitivity runs at `R = 50 km`, `R = 200 km`, HF-only (`7–28 MHz`), and `R = 500 km` steelman — and benchmarked against:
+Each of the 4 candidate MH370 tracks was scored at exact 2-minute WSPR frames against every active WSPR great-circle path passing within `R = 100 km` (~54 NM, primary corridor) - plus sensitivity runs at `R = 50 km`, `R = 200 km`, HF-only (`7–28 MHz`), and `R = 500 km` steelman - and benchmarked against:
 1. The **exact same track** on all **7 placebo nights** (`2014-03-01..07`) → `p_placebo_night` (exact one-sided empirical) and `p_fisher` (one-sided Fisher exact against pooled placebo rate).
 2. **100 matched null tracks** on `2014-03-08` (50 spatially shifted by `Δlat ∈ [-6°, +6°], Δlon ∈ [-12°, +12°]` with `r ≥ 2°`, plus 50 circularly time-shifted within `18:25–00:19 UTC` by `|Δt| ≥ 16 min`) → `p_null100`.
 
@@ -75,8 +75,8 @@ Each of the 4 candidate MH370 tracks was scored at exact 2-minute WSPR frames ag
 
 ## 3. Forensic Conclusion
 
-1. **Sparsity + Background Noise Floor**: Over the entire 6-hour SIO flight (`18:25–00:19 UTC`) on `2014-03-08`, only **7 to 13** real WSPR spots pass within `100 km` of any physically plausible MH370 trajectory (`4–10` with valid `±1 h` link baselines). Meanwhile, across the broader Indian Ocean / SE Asia / Australia box, `33.9%` of all spots naturally fluctuate by `|ΔSNR| ≥ 3 dB`, `28.6%` have `|drift| ≥ 1 Hz` (65.5% from just two drifting ham transmitters `VK3DXE` and `HB9CZF`), and `9.2%` satisfy the combined Godfrey Dual criterion — **indistinguishable from the 7 placebo nights** (`40.9%`, `22.8%`, `8.5%`).
-2. **Exact Empirical Falsification**: Under a strictly blind, placebo-controlled protocol, **Godfrey's WSPRnet MH370 tracking hypothesis is FALSIFIED**. On Godfrey's own claimed `33.177°S` track (`R = 100 km`), `2014-03-08` yields **1 / 10 (`10.0%`)** Godfrey Dual anomalies (`p_placebo_night = 0.250`, `p_fisher = 0.508`, `p_null100 = 0.475` — *below* the `15.0%` mean of 100 shifted null tracks on the same night) and **0 / 10** strong (`≥ 6 dB`) SNR anomalies. Apparent "tracks" constructed from WSPRnet anomalies on `2014-03-08` are post-hoc selections from normal ionospheric fading and amateur oscillator drift, not physical aircraft-scattering detections.
+1. **Sparsity + Background Noise Floor**: Over the entire 6-hour SIO flight (`18:25–00:19 UTC`) on `2014-03-08`, only **7 to 13** real WSPR spots pass within `100 km` of any physically plausible MH370 trajectory (`4–10` with valid `±1 h` link baselines). Meanwhile, across the broader Indian Ocean / SE Asia / Australia box, `33.9%` of all spots naturally fluctuate by `|ΔSNR| ≥ 3 dB`, `28.6%` have `|drift| ≥ 1 Hz` (65.5% from just two drifting ham transmitters `VK3DXE` and `HB9CZF`), and `9.2%` satisfy the combined Godfrey Dual criterion - **indistinguishable from the 7 placebo nights** (`40.9%`, `22.8%`, `8.5%`).
+2. **Exact Empirical Falsification**: Under a strictly blind, placebo-controlled protocol, **Godfrey's WSPRnet MH370 tracking hypothesis is FALSIFIED**. On Godfrey's own claimed `33.177°S` track (`R = 100 km`), `2014-03-08` yields **1 / 10 (`10.0%`)** Godfrey Dual anomalies (`p_placebo_night = 0.250`, `p_fisher = 0.508`, `p_null100 = 0.475` - *below* the `15.0%` mean of 100 shifted null tracks on the same night) and **0 / 10** strong (`≥ 6 dB`) SNR anomalies. Apparent "tracks" constructed from WSPRnet anomalies on `2014-03-08` are post-hoc selections from normal ionospheric fading and amateur oscillator drift, not physical aircraft-scattering detections.
 
 ---
 

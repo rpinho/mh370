@@ -4,7 +4,7 @@
 
 [![Study 31 Unified Posterior v2 DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25672405.svg)](https://doi.org/10.5281/zenodo.25672405)
 
-> **Latest Refereed Release (Study 31, `VERDICT: ACCEPT`, 2-round blind Claude Opus 5.6 referee):** [`unified_posterior_v2/`](unified_posterior_v2/README.md) ([`REPORT.md`](unified_posterior_v2/REPORT.md), Zenodo DOI [`10.5281/zenodo.25672405`](https://doi.org/10.5281/zenodo.25672405)). Extends the unified `252 Hz` + calibrated-POD posterior across `196,353` trajectories and `7.63M` pixels with Gaussian-copula correlated sonar misses, the joint empty-search x `00:19 UTC` final-descent BFO Bayes court, and a 28-endpoint coverage audit against Arc 7. Conditional model calculation only; makes no wreckage claim.
+> **Latest Refereed Release (Study 31, `VERDICT: ACCEPT_WITH_EDITS` (edits applied), 2-round blind Claude Opus 5.6 referee):** [`unified_posterior_v2/`](unified_posterior_v2/README.md) ([`REPORT.md`](unified_posterior_v2/REPORT.md), Zenodo DOI [`10.5281/zenodo.25672405`](https://doi.org/10.5281/zenodo.25672405)). Extends the unified `252 Hz` + calibrated-POD posterior across `196,353` trajectories and `7.63M` pixels with Gaussian-copula correlated sonar misses, the joint empty-search x `00:19 UTC` final-descent BFO Bayes court, and a 28-endpoint coverage audit against Arc 7. Conditional model calculation only; makes no wreckage claim.
 
 This repository is the central hub for **364 reproducible open-science checks** on Malaysia Airlines Flight 370 (31 new studies including [`unified_posterior_v2/`](unified_posterior_v2/README.md) and [`studies/`](studies/), 37 standalone public repositories indexed below, and 296 refereed Codex studies in [`codex/`](codex/INDEX.md)).
 
@@ -16,7 +16,7 @@ Full cross-study synthesis: [`docs/SYNTHESIS_2026_12_14.md`](docs/SYNTHESIS_2026
 
 ---
 
-## Section 1 — Verified Nulls & Closed Dead Ends
+## Section 1 - Verified Nulls & Closed Dead Ends
 
 Every row below ran on public archival data with explicit controls or placebo baselines. These 28 studies in `studies/` were done with Gemini (Antigravity) and are **unrefereed**; where a refereed repo disagrees, the refereed result is given first. **Audit:** notes give what Codex's 31 blind-refereed audits found on 15–16 December ([index](codex/INDEX.md)).
 
@@ -35,7 +35,7 @@ Every row below ran on public archival data with explicit controls or placebo ba
 
 ---
 
-## Section 2 — Corrections & Self-Falsifications
+## Section 2 - Corrections & Self-Falsifications
 
 When a follow-up check broke one of our own earlier findings or caught a bug in a script or upstream table, we logged it directly instead of burying it:
 
@@ -46,23 +46,23 @@ When a follow-up check broke one of our own earlier findings or caught a bug in 
 
 ---
 
-## Section 3 — Open Technical Checks & Remaining Sonar Blind Spots
+## Section 3 - Open Technical Checks & Remaining Sonar Blind Spots
 
 These nine studies hold the open questions, kinematic constraints, and remaining steep-slope seabed blind spots worth checking next:
 
-- [`15_radar_igogu_hold_audit`](studies/15_radar_igogu_hold_audit/REPORT.md) — 2014 military primary radar visibility, smooth `≤25°`-bank holding-loop kinematics, and dead-center intercept check on the `18:55:37 UTC` VIIRS DNB pixel `(5.357°N, 94.208°E)`.
-- [`16_phone_call_bfo_forensics`](studies/16_phone_call_bfo_forensics/REPORT.md) — Millisecond-resolved audit of all `80` C-channel RX bursts across the `18:39:55Z` and `23:14:00Z` unanswered phone calls. Strong sustained turns during Call 1 are disfavored; level flight is not uniquely established (a 185 ft/min climb fits as well).
-- [`17_armada_2025_2026_post_posterior`](studies/17_armada_2025_2026_post_posterior/REPORT.md) — 960-cell residual Bayesian posterior updated with Ocean Infinity *Armada 78 06* / *86 05* 2025–2026 Phases 1–4 sustained AUV-dwell tracks.
-- [`18_debris_impact_forensics`](studies/18_debris_impact_forensics/REPORT.md) — Structural fracture-energy analysis of recovered ATSB-cataloged debris independent of the `00:19:37 UTC` BFO burst.
-- [`19_windage_leeway_sweep`](studies/19_windage_leeway_sweep/REPORT.md) — 100-point CSIRO windage × leeway sweep combining WIO arrival times, WA zero-find effort, and NOAA OISST v2.1 barnacle temperatures.
-- [`20_fork_a_sonar_raytrace`](studies/20_fork_a_sonar_raytrace/REPORT.md) — 3D geometric side-scan sonar LOS ray-tracing over `50 m` GMRT and `150 m` AusSeabed micro-relief in `MH370-H01..H04`: modelled line-of-sight pockets that need vehicle geometry to confirm (see [`docs/sonar-coverage`](docs/sonar-coverage/README.md)).
-- [`24_ohasisbio_kerguelen_hydro`](studies/24_ohasisbio_kerguelen_hydro/REPORT.md) — Acoustic propagation audit of the active March 8, 2014 French OHASISBIO `SWAMS 1/2/3` hydrophone triad (`798–991 km` closer than `HA01` to Diamantina); raw waveforms are a clean remaining data request.
-- [`25_pleiades_40obj_backdrift`](studies/25_pleiades_40obj_backdrift/REPORT.md) — 15-day back-drift of all 39 Rating-4/5 (70 total) March 23, 2014 Pléiades 1A floating objects from GA Record 2017/13 against Fork A and Diamantina.
-- [`28_unified_fork_a_targets`](studies/28_unified_fork_a_targets/REPORT.md) — Master unification of 45 sonar-blank and acoustic-shadow targets from three pipelines on the same GA mosaic into 26 deduplicated clusters (`U-01`..`U-26`) plus a positive control and verifier ready for a pending NCI `iy57` raw sonar data request. The [sonar-coverage audit](docs/sonar-coverage/README.md) found FE0196 lies 134 m outside L1.
+- [`15_radar_igogu_hold_audit`](studies/15_radar_igogu_hold_audit/REPORT.md) - 2014 military primary radar visibility, smooth `≤25°`-bank holding-loop kinematics, and dead-center intercept check on the `18:55:37 UTC` VIIRS DNB pixel `(5.357°N, 94.208°E)`.
+- [`16_phone_call_bfo_forensics`](studies/16_phone_call_bfo_forensics/REPORT.md) - Millisecond-resolved audit of all `80` C-channel RX bursts across the `18:39:55Z` and `23:14:00Z` unanswered phone calls. Strong sustained turns during Call 1 are disfavored; level flight is not uniquely established (a 185 ft/min climb fits as well).
+- [`17_armada_2025_2026_post_posterior`](studies/17_armada_2025_2026_post_posterior/REPORT.md) - 960-cell residual Bayesian posterior updated with Ocean Infinity *Armada 78 06* / *86 05* 2025–2026 Phases 1–4 sustained AUV-dwell tracks.
+- [`18_debris_impact_forensics`](studies/18_debris_impact_forensics/REPORT.md) - Structural fracture-energy analysis of recovered ATSB-cataloged debris independent of the `00:19:37 UTC` BFO burst.
+- [`19_windage_leeway_sweep`](studies/19_windage_leeway_sweep/REPORT.md) - 100-point CSIRO windage × leeway sweep combining WIO arrival times, WA zero-find effort, and NOAA OISST v2.1 barnacle temperatures.
+- [`20_fork_a_sonar_raytrace`](studies/20_fork_a_sonar_raytrace/REPORT.md) - 3D geometric side-scan sonar LOS ray-tracing over `50 m` GMRT and `150 m` AusSeabed micro-relief in `MH370-H01..H04`: modelled line-of-sight pockets that need vehicle geometry to confirm (see [`docs/sonar-coverage`](docs/sonar-coverage/README.md)).
+- [`24_ohasisbio_kerguelen_hydro`](studies/24_ohasisbio_kerguelen_hydro/REPORT.md) - Acoustic propagation audit of the active March 8, 2014 French OHASISBIO `SWAMS 1/2/3` hydrophone triad (`798–991 km` closer than `HA01` to Diamantina); raw waveforms are a clean remaining data request.
+- [`25_pleiades_40obj_backdrift`](studies/25_pleiades_40obj_backdrift/REPORT.md) - 15-day back-drift of all 39 Rating-4/5 (70 total) March 23, 2014 Pléiades 1A floating objects from GA Record 2017/13 against Fork A and Diamantina.
+- [`28_unified_fork_a_targets`](studies/28_unified_fork_a_targets/REPORT.md) - Master unification of 45 sonar-blank and acoustic-shadow targets from three pipelines on the same GA mosaic into 26 deduplicated clusters (`U-01`..`U-26`) plus a positive control and verifier ready for a pending NCI `iy57` raw sonar data request. The [sonar-coverage audit](docs/sonar-coverage/README.md) found FE0196 lies 134 m outside L1.
 
 ---
 
-## Section 4 — Full Index of All 28 Studies in This Repo
+## Section 4 - Full Index of All 28 Studies in This Repo
 
 These studies were done with Gemini (Antigravity) and are unrefereed. Large raw downloads (`.nc`, `.tif`, `.mseed`, `.pdf`, raw satellite PNGs) are excluded to keep the repository lightweight; each study's scripts fetch or reference the public archival datasets directly.
 
@@ -101,7 +101,7 @@ These studies were done with Gemini (Antigravity) and are unrefereed. Large raw 
 
 ---
 
-## Section 5 — Standalone `rpinho/mh370-*` Public Repositories (37)
+## Section 5 - Standalone `rpinho/mh370-*` Public Repositories (37)
 
 These standalone public repositories remain live at their original URLs so existing links and DOIs stay intact. Going forward, all new MH370 studies will be added as subfolders inside this hub repository.
 
@@ -122,7 +122,7 @@ These standalone public repositories remain live at their original URLs so exist
 | 13 | [mh370-final-descent-bfo-2026](https://github.com/rpinho/mh370-final-descent-bfo-2026) | MH370 final-descent BFOs (00:19:29, 00:19:37): conditional posteriors on vertical speed; frozen controls; three blind referee rounds |
 | 14 | [mh370-fragment-powerlaw-2026](https://github.com/rpinho/mh370-fragment-powerlaw-2026) | Selection-corrected Bayesian and power-law analysis of the official 27-item MH370 floating debris catalog (R1 VERDICT: ACCEPT) |
 | 15 | [mh370-global-bto-bfo-2026](https://github.com/rpinho/mh370-global-bto-bfo-2026) | Pre-registered, blinded global 7-arc Inmarsat BTO+BFO trajectory inversion for MH370 with Tempered SMC posteriors and 4,250 pre-unblinding controls |
-| 16 | [mh370-island-seismic-tphase-2026](https://github.com/rpinho/mh370-island-seismic-tphase-2026) | Pre-registered blind multi-station Indian Ocean island seismic & T-phase search for MH370 (2014-03-08) — R2 VERDICT: ACCEPT. The non-detection stands; reaggregating the archived trials gives no gain in accurate recoveries ([`auditislands`](codex/auditislands/README.md)). |
+| 16 | [mh370-island-seismic-tphase-2026](https://github.com/rpinho/mh370-island-seismic-tphase-2026) | Pre-registered blind multi-station Indian Ocean island seismic & T-phase search for MH370 (2014-03-08) - R2 VERDICT: ACCEPT. The non-detection stands; reaggregating the archived trials gives no gain in accurate recoveries ([`auditislands`](codex/auditislands/README.md)). |
 | 17 | [mh370-joint-target-pinpoint-2026](https://github.com/rpinho/mh370-joint-target-pinpoint-2026) | Pre-registered, pixel-streamed Bayesian target pinpointing map for MH370 fusing 7 physical, oceanographic, geochemical, acoustic-search, and bathymetric constraints (R1 VERDICT: ACCEPT) |
 | 18 | [mh370-logon-1825-2026](https://github.com/rpinho/mh370-logon-1825-2026) | MH370 18:25-18:28 UTC SATCOM log-on: which hypotheses the BTOs and BFOs can and cannot tell apart; frozen controls, two blind referee rounds |
 | 19 | [mh370-longliner-negative-evidence-2026](https://github.com/rpinho/mh370-longliner-negative-evidence-2026) | Pre-registered Bayesian negative-evidence audit of Mar-Jun 2014 pelagic longline effort along the MH370 7th arc (IOTC + SODA/ASCAT + NOAA GDP drifters; R1 VERDICT: ACCEPT) |
@@ -147,7 +147,7 @@ These standalone public repositories remain live at their original URLs so exist
 
 ---
 
-## Section 6 — Corrections from the 12-14 re-review
+## Section 6 - Corrections from the 12-14 re-review
 
 On 14 December I had every MH370 result from Claude and Codex re-reviewed, together with the prior art behind them (see [`docs/PRIOR_ART.md`](docs/PRIOR_ART.md) for the full prior-art ledger and audit cross-reference). Gemini's own results (Antigravity), including the 28 studies in this repo, were not re-reviewed; only their prior art was. These are the corrections that change what this hub says. The rest is in the re-review ledgers and will be published with the work it belongs to.
 
@@ -168,7 +168,7 @@ On 14 December I had every MH370 result from Claude and Codex re-reviewed, toget
 - **Repo 7 (end point from BTO/BFO):** its constant-heading starting points at 19:41 mostly can't be reached from the 18:22 radar fix (in v1.0, 83% of constant-true-heading and 96% of constant-magnetic-heading samples needed a straight-line average above 1,000 km/h). With a 1,000 km/h limit, the 95% range is 40.7-27.0°S, not 43.1-26.1°S. The constant-magnetic-heading result no longer holds. The corrected v1.1.0 is out (see Section 5).
 - **New versions with citation fixes** (no headline result changed): seismic v1.1.0 (doi:10.5281/zenodo.25210486), log-on v1.1.0 (doi:10.5281/zenodo.25210421), radar v2.2 (doi:10.5281/zenodo.25210434), contrail v1.1.0 (doi:10.5281/zenodo.25210439). The end-point repo (row 7) has a corrected v1.1.0, doi:10.5281/zenodo.25215059, refereed blind with no fatal items. The debris repo's v1.2 is released (doi:10.5281/zenodo.25250325, wording fixes only; v1.1 doi:10.5281/zenodo.25238858, blind referee round 4: accept with edits).
 
-## Section 7 — Codex studies and work not released yet
+## Section 7 - Codex studies and work not released yet
 
 None of this locates the aircraft.
 

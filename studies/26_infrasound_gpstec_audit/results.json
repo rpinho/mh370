@@ -9,7 +9,7 @@
   "verdict": {
     "channel_a_infrasound": "CLEAN_NULL_AND_EASTWARD_STRATOSPHERIC_SHADOW",
     "channel_b_gpstec": "CLEAN_NULL_VS_3_PLACEBO_DAYS",
-    "overall": "Both untouched physical channels return clean nulls with zero coherent impact transients. Real 2014-03-08 00Z NCEP reanalysis proves the Southern Hemisphere stratospheric jet (10-30 hPa) was still EASTERLY (u = -10.9 to -15.0 m/s across 25S-40S), ducting infrasound WESTWARD toward Diego Garcia/Reunion and placing Western Australia (IS04/NWAO/MBWA) in an upwind stratospheric shadow zone. Public GPS-TEC from 8 Indian Ocean/WA/Kerguelen GNSS stations (39 arcs within 1,500 km, closest IPP 375.9 km) shows median 2-10 min delta-vTEC RMS = 0.01273 TECU vs 0.01222 TECU on placebo days DOY 065/066/068 (ratio 1.04x), setting a 5-sigma atmospheric energy upper limit of ~230 t TNT at 376 km (~1.0 kt TNT along the southern 7th Arc at ~770 km) \u2014 ruling out any bolide/high-yield airburst while confirming a standard B777 ocean impact (~0.0015 t TNT KE) is ~5 orders of magnitude below GPS-TEC sensitivity."
+    "overall": "Both untouched physical channels return clean nulls with zero coherent impact transients. Real 2014-03-08 00Z NCEP reanalysis proves the Southern Hemisphere stratospheric jet (10-30 hPa) was still EASTERLY (u = -10.9 to -15.0 m/s across 25S-40S), ducting infrasound WESTWARD toward Diego Garcia/Reunion and placing Western Australia (IS04/NWAO/MBWA) in an upwind stratospheric shadow zone. Public GPS-TEC from 8 Indian Ocean/WA/Kerguelen GNSS stations (39 arcs within 1,500 km, closest IPP 375.9 km) shows median 2-10 min delta-vTEC RMS = 0.01273 TECU vs 0.01222 TECU on placebo days DOY 065/066/068 (ratio 1.04x), setting a 5-sigma atmospheric energy upper limit of ~230 t TNT at 376 km (~1.0 kt TNT along the southern 7th Arc at ~770 km) \u2014 ruling out any bolide/high-yield airburst while confirming a standard B777 ocean impact (~1.494 t TNT KE) is ~2 orders of magnitude (~153x) below GPS-TEC sensitivity."
   },
   "channel_a_summary": {
     "public_channels_retrieved": 9,
@@ -32,8 +32,8 @@
       "dvtec_5sigma_floor_tecu": 0.0636,
       "reference_ipp_distance_km": 375.9,
       "empirical_agw_yield_upper_limit_t_tnt": 229.0,
-      "b777_impact_ke_t_tnt": 0.0015,
-      "interpretation": "Rules out any multi-hundred-ton-to-kiloton atmospheric explosion/bolide near the 7th Arc, while confirming a standard B777 water impact (~0.0015 t TNT kinetic energy) is ~5 orders of magnitude below ionospheric GPS-TEC detection threshold."
+      "b777_impact_ke_t_tnt": 1.494,
+      "interpretation": "Rules out any multi-hundred-ton-to-kiloton atmospheric explosion/bolide near the 7th Arc, while confirming a standard B777 water impact (~1.494 t TNT kinetic energy) is ~2 orders of magnitude (~153x) below ionospheric GPS-TEC detection threshold."
     }
   },
   "channel_a": {
@@ -3911,8 +3911,8 @@
         "dvtec_5sigma_floor_tecu": 0.0636,
         "reference_ipp_distance_km": 375.9,
         "empirical_agw_yield_upper_limit_t_tnt": 229.0,
-        "b777_impact_ke_t_tnt": 0.0015,
-        "interpretation": "Rules out any multi-hundred-ton-to-kiloton atmospheric explosion/bolide near the 7th Arc, while confirming a standard B777 water impact (~0.0015 t TNT kinetic energy) is ~5 orders of magnitude below ionospheric GPS-TEC detection threshold."
+        "b777_impact_ke_t_tnt": 1.494,
+        "interpretation": "Rules out any multi-hundred-ton-to-kiloton atmospheric explosion/bolide near the 7th Arc, while confirming a standard B777 water impact (~1.494 t TNT kinetic energy) is ~2 orders of magnitude (~153x) below ionospheric GPS-TEC detection threshold."
       }
     }
   }

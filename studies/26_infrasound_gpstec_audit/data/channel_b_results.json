@@ -2677,8 +2677,8 @@
       "dvtec_5sigma_floor_tecu": 0.0636,
       "reference_ipp_distance_km": 375.9,
       "empirical_agw_yield_upper_limit_t_tnt": 229.0,
-      "b777_impact_ke_t_tnt": 0.0015,
-      "interpretation": "Rules out any multi-hundred-ton-to-kiloton atmospheric explosion/bolide near the 7th Arc, while confirming a standard B777 water impact (~0.0015 t TNT kinetic energy) is ~5 orders of magnitude below ionospheric GPS-TEC detection threshold."
+      "b777_impact_ke_t_tnt": 1.494,
+      "interpretation": "Rules out any multi-hundred-ton-to-kiloton atmospheric explosion/bolide near the 7th Arc, while confirming a standard B777 water impact (~1.494 t TNT kinetic energy) is ~2 orders of magnitude (~153x) below ionospheric GPS-TEC detection threshold."
     }
   }
 }

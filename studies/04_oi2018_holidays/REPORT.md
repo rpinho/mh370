@@ -18,8 +18,8 @@ This audit directly resolves the core forensic gap flagged in prior reviews: **s
    - As Codex's independent documentary audit (`mark18ind` / `mark18sources` / `marksiteone`) also established, **no public record links any individual 2018 AUV line to a quality/acceptance disposition**, so neither AIS vessel position nor indicative site boxes can certify seabed clearance.
 
 2. **Full 7th-Arc Three-Way Seafloor Partition (`25.0°S–39.5°S`, `±40 NM` = `331,934.8 km²`):**
-   - **(a) Confirmed Unsearched:** **`122,465.1 km²` (`36.89%`)** — dominated by the northern arc (`25°S–27°S`: `36,319.2 km²`, `94.7%` unsearched), outer `±40 NM` flanks of OI Sites 2–4 (`27°S–32°S`), OI internal site-box gaps (`3,794.3 km²`), and unmapped `site-4-north` (`3,181.4 km²`).
-   - **(b) Searched-with-Documented-Holiday / Steep-Slope Low-POD (`slope > 15°`, `σ_z > 150 m`, or `POD < 0.50`):** **`11,598.2 km²` (`3.49%`)** — of which **`6,485.5 km²`** exceeds **`15°`** (ATSB towfish shadow/layback limit), **`1,099.8 km²`** exceeds **`25°`** (HUGIN 6000 AUV pitch/altitude-tracking limit), and **`134.6 km²`** exceeds **`35°`** (near-vertical escarpment total acoustic shadow, max **`54.2°`**).
+   - **(a) Confirmed Unsearched:** **`122,465.1 km²` (`36.89%`)** - dominated by the northern arc (`25°S–27°S`: `36,319.2 km²`, `94.7%` unsearched), outer `±40 NM` flanks of OI Sites 2–4 (`27°S–32°S`), OI internal site-box gaps (`3,794.3 km²`), and unmapped `site-4-north` (`3,181.4 km²`).
+   - **(b) Searched-with-Documented-Holiday / Steep-Slope Low-POD (`slope > 15°`, `σ_z > 150 m`, or `POD < 0.50`):** **`11,598.2 km²` (`3.49%`)** - of which **`6,485.5 km²`** exceeds **`15°`** (ATSB towfish shadow/layback limit), **`1,099.8 km²`** exceeds **`25°`** (HUGIN 6000 AUV pitch/altitude-tracking limit), and **`134.6 km²`** exceeds **`35°`** (near-vertical escarpment total acoustic shadow, max **`54.2°`**).
    - **(c) Cleanly Searched Flat Abyssal Plain:** **`197,871.4 km²` (`59.61%`)**.
    - **Terrain-Degraded Effective Cleared Area:** **`174,149.2 km²`** (`52.46%`), leaving **`157,785.6 km²`** effectively uncleared across the `±40 NM` corridor.
 
@@ -120,7 +120,7 @@ Ranked by effective uncleared area (`eff_uncleared_km2` inside nominally searche
 
 - **Code:** `src/fetch_bathy.py`, `src/audit_oi2018_holidays.py`
 - **Data:** 15 GMRT `resolution=med` GeoTIFFs (`data/bathy/bathy_S25_26.tif`–`bathy_S39_40.tif`, SHA-256 logged in `data/bathy/bathy_provenance.json`); read-only OI 2018 traced/site/ship GeoJSONs (CC BY 4.0 / Global Fishing Watch v3) and Geoscience Australia Phase 1/2 WFS + 4-layer 5 m mosaic masks.
-- **Tests:** `pytest -q tests/test_audit_oi2018.py` — **8/8 PASSED (`0.33s`)**, including:
+- **Tests:** `pytest -q tests/test_audit_oi2018.py` - **8/8 PASSED (`0.33s`)**, including:
   - Negative control: flat abyssal plain with top/bottom border `NaN` rows produces `0.000°` spurious slope (preventing GMRT edge-NaN cliff artifacts).
   - Positive controls: synthetic planar ramps (`10°`, `20°`, `30°`, `40°`) recover exact slope within `0.05°`.
   - Sensor ordering & collapse: HUGIN 6000 AUV outperforms ATSB towfish on `15°–25°` slopes while both collapse (`< 0.02`) on `40°` cliffs.

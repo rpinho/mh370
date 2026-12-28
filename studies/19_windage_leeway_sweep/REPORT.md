@@ -8,7 +8,7 @@
 
 ## 1. Executive Verdict
 
-**Fork A (`34.5°S–35.6°S`) beats Zero-Loiter (`37.36°S`) in `100/100 (100.0%)` of the physically measured CSIRO Griffin et al. (2017) windage × leeway parameter space on the full joint likelihood — ZERO physically valid CSIRO parameter points allow `37.36°S` to beat Fork A.**
+**Fork A (`34.5°S–35.6°S`) beats Zero-Loiter (`37.36°S`) in `100/100 (100.0%)` of the physically measured CSIRO Griffin et al. (2017) windage × leeway parameter space on the full joint likelihood - ZERO physically valid CSIRO parameter points allow `37.36°S` to beat Fork A.**
 
 - **Full Joint Likelihood (`WIO multi-item arrival + WA zero-find effort-weighted + NOAA OISST v2.1 barnacle SST`):**
   - **Primary (`stokes = 1.2%`, `N = 10` WIO items, `lag = 14 d`):** Fork A wins **`100/100 (100.0%)`** by equal-width `1.5°` band (`[-35.5°, -34.5°]` vs `[-38.0°, -37.0°]`) AND **`100/100 (100.0%)`** by exact point (`-35.0°S` vs `-37.36°S`).
@@ -23,7 +23,7 @@
 ## 2. Physics, Real Datasets & Parameter Envelope
 
 - **Currents & Diffusivity:** SODA 3.3.1 synoptic surface currents (`2014-03` to `2015-12`) with NOAA GDP monthly climatology fallback (`2016+`) and spatially varying NOAA GDP eddy diffusivity (`tau_L = 3 d`, `K_H in [500, 15000] m²/s`).
-- **Winds (Critical Data Fix — `LEADS #92`):** Uses Claude's **gap-filled ASCAT + NCEP R1** wind dataset (`<LOCAL_DATA_DIR>`), replacing the corrupt `mh370_drift_bayesian/data/ascat_wind_2014_2016.nc` (which had `0` valid cells in May 2014 and corrupted April 2014 winds).
+- **Winds (Critical Data Fix - `LEADS #92`):** Uses Claude's **gap-filled ASCAT + NCEP R1** wind dataset (`<LOCAL_DATA_DIR>`), replacing the corrupt `mh370_drift_bayesian/data/ascat_wind_2014_2016.nc` (which had `0` valid cells in May 2014 and corrupted April 2014 winds).
 - **Lagrangian Integrator:** Heun/RK2 spherical advection + Euler-Maruyama eddy diffusion (`N_p = 2,000` particles per 7th-Arc latitude across all `31` latitudes `-25.0°` to `-40.0°` in `0.5°` steps; `62,000` particles per parameter point; `1,100` days; `60` total ensembles = `3.72M` particle trajectories).
 - **2D × 1D CSIRO Parameter Grid (`100` combinations):**
   - **Flaperon (`D01`, Réunion Jul 2015):** `windage_pct ∈ {0.8%, 1.2%, 1.6%, 2.0%, 2.5%}` × `leeway_deg ∈ {-25°, -20°, -15°, -10°, 0°}` (negative = **left of wind** in Southern Hemisphere, implemented as positive CCW rotation `theta_ccw = -leeway_deg` in `(u=East, v=North)`, regression-tested in pytest).

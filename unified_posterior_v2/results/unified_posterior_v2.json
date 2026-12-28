@@ -1,6 +1,6 @@
 {
   "disclaimer": "Conditional model calculation only. This analysis does not locate MH370.",
-  "freeze_sha256": "71e33792714d1750132ab2a746b4770d0f4dc2e7506bbc01ec3f072fe3d3b022",
+  "freeze_sha256": "098b9ae4f295ab8a784f0d4129a04a579ad363813e0720f1fcfe823583e30fa8",
   "elapsed_s": 16.33,
   "environment": {
     "python": "3.12.13",
