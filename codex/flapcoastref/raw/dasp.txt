@@ -295,7 +295,7 @@ Attributes {
     String contributor_name "NOAA Global Drifter Program";
     String contributor_role "Data Acquisition Center";
     String Conventions "CF-1.6, ACDD-1.3, COARDS";
-    String creator_email "aoml.dftr@noaa.gov";
+    String creator_email "[redacted]";
     String creator_name "GDP drifter DAC";
     String creator_type "institution";
     String creator_url "https://www.aoml.noaa.gov/phod/gdp";
@@ -326,7 +326,7 @@ Attributes {
     String metadata_link "https://www.aoml.noaa.gov/phod/dac/dirall.html";
     Float64 Northernmost_Northing 89.89858;
     String processing_level "Level 2 QC by GDP drifter DAC";
-    String publisher_email "aoml.dftr@noaa.gov";
+    String publisher_email "[redacted]";
     String publisher_name "GDP Drifter DAC";
     String publisher_type "institution";
     String publisher_url "https://www.aoml.noaa.gov/phod/gdp";

@@ -30,4 +30,4 @@ latest/gdp_v2.00.nc        : this is the same as above but with corrections and 
 latest/gdp_v2.00.parquet   : same but as a parquet file (https://parquet.apache.org/docs/)
 latest/gdp_v2.00.zarr/     : same but as a zarr store (https://zarr.readthedocs.io/en/stable/)
 
-Questions about the dataset can be directed to selipot@miami.edu and Rick.Lumpkin@noaa.gov
+Questions about the dataset can be directed to [redacted] and [redacted]

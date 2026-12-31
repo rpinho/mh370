@@ -12,7 +12,7 @@
             "license": "freely available",
             "metadata_link": "https://www.aoml.noaa.gov/phod/dac/dirall.html",
             "processing_level": "Level 2 QC by GDP drifter DAC",
-            "publisher_email": "aoml.dftr@noaa.gov",
+            "publisher_email": "[redacted]",
             "publisher_name": "GDP Drifter DAC",
             "publisher_url": "https://www.aoml.noaa.gov/phod/gdp",
             "summary": "Global Drifter Program hourly data",
